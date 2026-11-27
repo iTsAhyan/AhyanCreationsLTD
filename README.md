@@ -35,3 +35,14 @@ The founder section currently uses a designed monogram placeholder. Replace it w
 
 ## Contact form
 The form writes to `public.contact_messages` via the Supabase Data API using the publishable key and database RLS. Admin messages are read from the private admin page.
+
+
+## Multi-project Cloudflare Pages layout
+
+This repository is being organized as a monorepo. Each standalone Pages project has its own root directory:
+
+- `project-1/` — Ahyan Creations website (deploy this first)
+- `project-2/` — reserved for a future project
+- `project-3/` — reserved for a future project
+
+For project 1, create a Cloudflare Pages project connected to this repository with branch `main`, framework `None`, build command `exit 0`, and output directory `project-1`. Then add your chosen subdomain (for example `project1.ahyancreations.top`) under **Custom domains**. Create a separate Pages project for each future folder, changing only the output directory and custom domain.
