@@ -1,17 +1,37 @@
 # Ahyan Creations LTD
 
-Responsive landing page for [ahyancreations.top](https://ahyancreations.top), the digital home of Ahyan Creations LTD.
+A mobile-first, Bengali-first brand website for Ahyan Creations LTD. Built as a lightweight static PWA for Cloudflare Pages.
 
-## About
-A polished, mobile-first single-page brand site introducing the company's vision and its Education, Technology and Creative Projects areas. Includes founder/CEO ownership attribution, responsive navigation, accessible reduced-motion handling, and lightweight scroll reveals.
+## Pages
+- `index.html` — home, CEO message, Education platform, founder section, contact form
+- `install.html` — PWA installation instructions and install prompt
+- `login.html` — Supabase Auth login
+- `register.html` — registration-closed notice
+- `admin.html` — protected contact inbox
+- `about.html`, `privacy.html` — company and privacy information
 
-## Files
-- `index.html` — page structure and SEO metadata
-- `styles.css` — responsive visual system and layout
-- `app.js` — mobile navigation, dynamic copyright year, and reveal interactions
+## Cloudflare Pages
+Connect this GitHub repository to Cloudflare Pages:
+- Production branch: `main`
+- Framework preset: `None`
+- Build command: leave empty (or `exit 0` if required)
+- Build output directory: `.` (repository root)
+- Root directory: `/`
 
-## Preview / deployment
-This is a static site and can be deployed with GitHub Pages or any static hosting provider. Configure the custom domain `ahyancreations.top` in the hosting provider and set DNS records as directed there.
+Add custom domains `ahyancreations.top` and `www.ahyancreations.top` from the Pages project. Set DNS/nameservers as Cloudflare directs. GitHub Pages workflow and CNAME have been removed so Cloudflare Pages is the intended host.
 
-## Contact
-The page currently uses `hello@ahyancreations.top` as a placeholder contact address; replace it with the preferred public contact email before launch.
+## Supabase
+- Project URL and publishable key are in `config.js`. The publishable key is intended for browser use; never add a service-role/secret key to this repository.
+- `contact_messages` table has RLS enabled. Anonymous visitors can only INSERT valid contact form entries. Only the authenticated user listed in `public.admin_users` with role `admin` can SELECT messages. Public UPDATE/DELETE is not granted.
+- The requested admin email already exists in Supabase Auth and is present in `public.admin_users` as an admin. Sign in via `login.html`; successful admin verification redirects to `admin.html`.
+- Registration is intentionally disabled in the UI.
+- The administrator password is not stored in source code. Because a password was shared in chat, reset it in Supabase Auth before launch.
+
+## Founder portrait
+The founder section currently uses a designed monogram placeholder. Replace it with Ahyan's real portrait when the owner supplies an image; do not treat the placeholder as a real photograph.
+
+## PWA
+`manifest.webmanifest` and `sw.js` enable install metadata and offline caching. The direct install prompt appears only in supported browsers; iOS Safari users should use Share → Add to Home Screen.
+
+## Contact form
+The form writes to `public.contact_messages` via the Supabase Data API using the publishable key and database RLS. Admin messages are read from the private admin page.
