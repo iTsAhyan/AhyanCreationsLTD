@@ -92,3 +92,34 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
 @keyframes cardReveal{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 @media(min-width:800px){.bottom-tabs{bottom:22px}.welcome-space{padding-top:110px}.platform-art{height:250px}.site-footer{padding-bottom:110px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* Header: only menu + animated feature icon */
+.topbar{grid-template-columns:1fr 1fr;justify-content:space-between}
+.topbar>.menu-trigger{justify-self:start}.topbar>.feature-trigger{justify-self:end}
+.topbar>.brand{display:none!important}
+.welcome-space{padding-top:clamp(62px,10vw,100px)}
+.ceo-message-body{position:relative;max-width:740px;margin:0 auto;padding:0 6px;animation:ceoRise .9s cubic-bezier(.16,.8,.25,1) both}
+.ceo-message-body:before{content:"";position:absolute;left:-18px;top:3px;bottom:3px;width:2px;background:linear-gradient(180deg,#b9a2ff,#687be5,transparent);transform-origin:top;animation:ceoLine 1s .2s both}
+.ceo-message-body .message-eyebrow{font-size:clamp(19px,3.5vw,26px);font-weight:650;letter-spacing:-.4px;color:#e9e5ff;margin:0 0 16px}
+.ceo-message-body .message-text{font:500 13px/1.7 var(--sans);color:#a9abc9;margin:0 0 22px}
+.ceo-quote{font:400 clamp(18px,3.8vw,24px)/1.95 var(--sans);letter-spacing:.01em;color:#f1efff;margin:0;max-width:690px;animation:quoteReveal 1s .25s both}
+@keyframes ceoRise{from{opacity:0;transform:translateY(28px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes ceoLine{from{transform:scaleY(0);opacity:0}to{transform:scaleY(1);opacity:1}}
+@keyframes quoteReveal{from{opacity:0;letter-spacing:.05em}to{opacity:1;letter-spacing:.01em}}
+.menu-drawer{background:radial-gradient(ellipse at top right,#43346b88,transparent 46%),linear-gradient(155deg,#171a2c,#0b0d17 78%);border:1px solid #ffffff20;box-shadow:0 30px 90px #000a;color:#f4f2ff;padding:25px 20px}
+.drawer-head{font-family:var(--sans);font-size:16px;font-weight:700;color:#f2efff}.drawer-head button{background:#ffffff12;color:#f2efff;border:1px solid #ffffff12}
+.drawer-login{border:1px solid #a894ff35;background:linear-gradient(120deg,#4e3a91,#273d6d);box-shadow:0 14px 34px #6d51e326;border-radius:16px;padding:16px}
+.drawer-icon{background:#ffffff18;color:#e4d9ff;border:1px solid #ffffff13}
+.drawer-label{color:#9b91c8;font-size:9px;letter-spacing:1.8px;margin:22px 0 9px}
+.drawer-link{background:linear-gradient(110deg,#ffffff08,#ffffff02);border:1px solid #ffffff0d;border-radius:12px;margin:6px 0;padding:13px 14px;color:#e8e7f7;font-size:13px;transition:transform .2s,border-color .2s,background .2s}
+.drawer-link:hover{transform:translateX(3px);background:#ffffff0d;border-color:#a895ff35}.drawer-link span:last-child{color:#b8a5ff;font-size:17px}
+.drawer-foot{color:#9699b8;border-color:#ffffff14}
+.site-footer{text-align:center;padding-left:20px;padding-right:20px}
+.footer-main{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:15px}
+.footer-brand{justify-self:center}.footer-main p{text-align:center}
+.footer-links{justify-content:center;align-items:center}.footer-bottom{justify-content:center;flex-wrap:wrap;text-align:center}
+.bottom-tab{font-size:11px}.bottom-tab .tab-icon{font-size:19px}
+.install-step .direct-install{width:100%;margin-top:13px;justify-content:center;gap:10px}
+.direct-install.visible{display:flex}
+@media(max-width:560px){.welcome-space{padding-top:70px}.ceo-message-body{padding-left:4px}.ceo-message-body:before{left:-10px}.ceo-quote{line-height:1.9}.footer-bottom{flex-direction:column;gap:5px}}
+@media(prefers-reduced-motion:reduce){.ceo-message-body,.ceo-quote,.ceo-message-body:before{animation:none!important}}
