@@ -1,0 +1,2 @@
+// Public publishable key only. Never place a Supabase secret/service-role key in a browser.
+window.FASTCHAT_CONFIG={url:"https://wbamoffpmdefxgmdoidw.supabase.co",key:"sb_publishable_b6Z6-PAWuYXEwscjaJDB7Q_F_xAeT3m"};
