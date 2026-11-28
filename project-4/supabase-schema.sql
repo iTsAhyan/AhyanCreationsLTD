@@ -233,3 +233,18 @@ begin
 end;
 $$;
 revoke all on function public.fastchatbd_new_profile() from public, anon, authenticated;
+
+
+-- Private internal helper; not exposed through the public Data API.
+create schema if not exists fastchatbd_internal;
+revoke all on schema fastchatbd_internal from public, anon;
+grant usage on schema fastchatbd_internal to authenticated;
+create or replace function fastchatbd_internal.is_member(p_conversation_id uuid)
+returns boolean language sql stable security definer set search_path = public, pg_temp
+as $$ select auth.uid() is not null and exists(select 1 from public.fastchatbd_members m where m.conversation_id=p_conversation_id and m.user_id=auth.uid()); $$;
+revoke all on function fastchatbd_internal.is_member(uuid) from public, anon;
+grant execute on function fastchatbd_internal.is_member(uuid) to authenticated;
+drop policy if exists fastchatbd_realtime_presence_read on realtime.messages;
+create policy fastchatbd_realtime_presence_read on realtime.messages for select to authenticated using (extension='presence' and realtime.topic() ~ '^fastchatbd:conversation:[0-9a-f-]{36}$' and exists(select 1 from public.fastchatbd_members m where m.user_id=auth.uid() and m.conversation_id=split_part(realtime.topic(),':',3)::uuid));
+drop policy if exists fastchatbd_realtime_presence_send on realtime.messages;
+create policy fastchatbd_realtime_presence_send on realtime.messages for insert to authenticated with check (extension='presence' and realtime.topic() ~ '^fastchatbd:conversation:[0-9a-f-]{36}$' and exists(select 1 from public.fastchatbd_members m where m.user_id=auth.uid() and m.conversation_id=split_part(realtime.topic(),':',3)::uuid));
