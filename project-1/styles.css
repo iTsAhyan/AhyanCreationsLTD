@@ -238,3 +238,17 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
 @keyframes softRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:560px){.topbar{padding:0 16px!important;border-radius:0 0 17px 17px!important}.platform-art:before{animation-duration:28s}.platform-art:after{animation-duration:21s}}
 @media(prefers-reduced-motion:reduce){.platform-card,.platform-art:before,.platform-art:after,.edu-book,.game-orb,.service-symbol,.contact-form{animation:none!important}.bottom-tab:after{display:none}}
+
+
+/* Welcome headline gives the homepage a graceful opening */
+.welcome-intro{max-width:740px;margin:0 auto 38px;text-align:center;animation:welcomeIn .8s cubic-bezier(.16,.8,.25,1) both}
+.welcome-intro-kicker{display:inline-flex;align-items:center;gap:9px;color:#a8a4cb;font-size:9px;letter-spacing:2px;font-weight:650}
+.welcome-intro-kicker i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#b7a2ff;box-shadow:0 0 13px #a78bff;animation:welcomeDot 2s ease-in-out infinite}
+.welcome-intro h1{font:500 clamp(28px,6vw,43px)/1.45 var(--serif);letter-spacing:-.5px;color:#f4f1ff;margin:15px 0 7px}
+.welcome-intro h1 em{font-style:normal;background:linear-gradient(100deg,#d5caff,#9fafff);background-clip:text;-webkit-background-clip:text;color:transparent}
+.welcome-intro p{font-size:clamp(11px,2.5vw,13px);color:#a7a8c4;margin:0;letter-spacing:.015em}
+.ceo-message-body{margin-top:0}
+@keyframes welcomeIn{from{opacity:0;transform:translateY(16px);filter:blur(4px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes welcomeDot{0%,100%{opacity:.65;transform:scale(.85)}50%{opacity:1;transform:scale(1.15)}}
+@media(max-width:560px){.welcome-intro{margin-bottom:30px}.welcome-intro-kicker{font-size:8px;letter-spacing:1.5px}.welcome-intro h1{margin-top:12px}.welcome-intro p{max-width:290px;margin:0 auto;line-height:1.8}}
+@media(prefers-reduced-motion:reduce){.welcome-intro,.welcome-intro-kicker i{animation:none!important}}
