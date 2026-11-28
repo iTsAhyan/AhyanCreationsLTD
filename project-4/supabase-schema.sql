@@ -322,3 +322,23 @@ drop policy if exists fastchatbd_messages_edit_own on public.fastchatbd_messages
 create policy fastchatbd_messages_edit_own on public.fastchatbd_messages for update to authenticated using (sender_id=(select auth.uid())) with check (sender_id=(select auth.uid()) and fastchatbd_internal.is_member(conversation_id));
 drop policy if exists fastchatbd_reactions_add_self on public.fastchatbd_reactions;
 create policy fastchatbd_reactions_add_self on public.fastchatbd_reactions for insert to authenticated with check ((user_id=(select auth.uid())) and exists(select 1 from public.fastchatbd_messages m where m.id=message_id and fastchatbd_internal.is_member(m.conversation_id)));
+
+
+-- Only create a FastChatBD profile for accounts registered through this app.
+create or replace function public.fastchatbd_new_profile()
+returns trigger language plpgsql security definer
+set search_path = public, pg_temp
+as $$
+declare wanted text; display text;
+begin
+  if coalesce(new.raw_user_meta_data->>'app','') <> 'fastchatbd' then return new; end if;
+  wanted := lower(regexp_replace(coalesce(new.raw_user_meta_data->>'username', split_part(coalesce(new.email,''),'@',1), 'user'), '[^a-zA-Z0-9_]', '', 'g'));
+  if length(wanted)<3 then wanted := 'user_'||substr(new.id::text,1,8); end if;
+  wanted := substr(wanted,1,24);
+  if exists(select 1 from public.fastchatbd_profiles p where p.username=wanted) then wanted := substr(wanted,1,15)||'_'||substr(new.id::text,1,8); end if;
+  display := left(coalesce(nullif(trim(new.raw_user_meta_data->>'display_name'),''),nullif(split_part(coalesce(new.email,''),'@',1),''),'FastChatBD User'),60);
+  insert into public.fastchatbd_profiles(id,username,display_name) values(new.id,wanted,display) on conflict do nothing;
+  return new;
+end;
+$$;
+revoke all on function public.fastchatbd_new_profile() from public, anon, authenticated;
