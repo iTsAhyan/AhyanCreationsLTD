@@ -314,3 +314,11 @@ drop policy if exists fastchatbd_realtime_presence_read on realtime.messages;
 create policy fastchatbd_realtime_presence_read on realtime.messages for select to authenticated using (extension='presence' and realtime.topic() ~ '^fastchatbd:conversation:[0-9a-f-]{36}$' and exists(select 1 from public.fastchatbd_members m where m.user_id=(select auth.uid()) and m.conversation_id=split_part(realtime.topic(),':',3)::uuid));
 drop policy if exists fastchatbd_realtime_presence_send on realtime.messages;
 create policy fastchatbd_realtime_presence_send on realtime.messages for insert to authenticated with check (extension='presence' and realtime.topic() ~ '^fastchatbd:conversation:[0-9a-f-]{36}$' and exists(select 1 from public.fastchatbd_members m where m.user_id=(select auth.uid()) and m.conversation_id=split_part(realtime.topic(),':',3)::uuid));
+
+
+drop policy if exists fastchatbd_messages_send_member on public.fastchatbd_messages;
+create policy fastchatbd_messages_send_member on public.fastchatbd_messages for insert to authenticated with check (sender_id=(select auth.uid()) and fastchatbd_internal.is_member(conversation_id));
+drop policy if exists fastchatbd_messages_edit_own on public.fastchatbd_messages;
+create policy fastchatbd_messages_edit_own on public.fastchatbd_messages for update to authenticated using (sender_id=(select auth.uid())) with check (sender_id=(select auth.uid()) and fastchatbd_internal.is_member(conversation_id));
+drop policy if exists fastchatbd_reactions_add_self on public.fastchatbd_reactions;
+create policy fastchatbd_reactions_add_self on public.fastchatbd_reactions for insert to authenticated with check ((user_id=(select auth.uid())) and exists(select 1 from public.fastchatbd_messages m where m.id=message_id and fastchatbd_internal.is_member(m.conversation_id)));
