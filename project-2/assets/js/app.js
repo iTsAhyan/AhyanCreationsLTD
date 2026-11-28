@@ -12,13 +12,23 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const t=k=>words[language][k]||words.en[k]||k;
 const dateText=v=>{const d=new Date(String(v||'')+'T00:00:00');return Number.isNaN(d.getTime())?'':new Intl.DateTimeFormat(language==='bn'?'bn-BD':'en',{day:'numeric',month:'short',year:'numeric'}).format(d)};
 function render(){
+ if(articleSlug && main){
+  const p=posts.find(x=>x.slug===decodeURIComponent(articleSlug));
+  if(!p){main.innerHTML='<section class="section wrap article-page"><h1>Story not found</h1><a href="../../">Back to stories</a></section>';return;}
+  const bn=language==='bn', title=bn?(p.title_bn||p.title):p.title, desc=bn?(p.description_bn||p.description):p.description, body=bn?(p.content_html_bn||p.content_html):p.content_html;
+  const image=p.image?'<img class="article-hero-image" src="'+esc(p.image)+'" alt="'+esc(p.image_alt||title)+'">':'';
+  main.innerHTML='<article class="article-page wrap"><a class="outline-btn" href="../../">← '+esc(t('navLatest'))+'</a><div class="article-category"><span class="story-category">'+esc(p.category||'Stories')+'</span></div><h1>'+esc(title)+'</h1><p class="article-meta">'+esc(dateText(p.date))+' · '+esc(p.read_time||'4 min read')+'</p><p class="article-meta">'+esc(desc||'')+'</p>'+image+'<div class="article-content">'+(body||'')+'</div><div class="article-actions"><a class="outline-btn" href="../../">'+esc(t('navLatest'))+'</a></div></article>';
+  document.title=title+' | PulseOrbit';return;
+ }
  if(!grid)return;
- const list=posts.filter(p=>(category==='All'||p.category===category)&&[p.title,p.description,p.category].join(' ').toLowerCase().includes(query));
+ const list=posts.filter(p=>(category==='All'||p.category===category)&&[p.title,p.title_bn,p.description,p.description_bn,p.category].join(' ').toLowerCase().includes(query));
  if(count)count.textContent=language==='bn'?String(list.length)+'টি লেখা':String(list.length)+' '+(list.length===1?'story':'stories');
  if(empty){empty.hidden=!!list.length;empty.textContent=t('empty');}
+ const categoryLabel=c=>t(({Technology:'technology',Science:'science',Business:'business',Culture:'culture'})[c]||c);
  grid.innerHTML=list.map(p=>{
-  const href='posts/'+encodeURIComponent(p.slug)+'/'; const img=p.image||'/assets/images/placeholder.svg';
-  return '<article class="story-card"><a class="story-link" href="'+href+'"><img class="story-image" loading="lazy" src="'+esc(img)+'" alt="'+esc(p.image_alt||p.title)+'" onerror="this.onerror=null;this.src=\'assets/images/placeholder.svg\'"><div class="story-body"><span class="story-category">'+esc(p.category||'Stories')+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.description||'Read the latest story from PulseOrbit.')+'</p><div class="story-meta"><span>'+esc(dateText(p.date))+'</span><span>'+esc(p.read_time||'4 min read')+' ↗</span></div></div></a></article>';
+  const href='posts/'+encodeURIComponent(p.slug)+'/'; const img=p.image||'assets/images/placeholder.svg';
+  const title=language==='bn'?(p.title_bn||p.title):p.title, description=language==='bn'?(p.description_bn||p.description):p.description;
+  return '<article class="story-card"><a class="story-link" href="'+href+'"><img class="story-image" loading="lazy" src="'+esc(img)+'" alt="'+esc(p.image_alt||title)+'" onerror="this.onerror=null;this.src=\'assets/images/placeholder.svg\'"><div class="story-body"><span class="story-category">'+esc(categoryLabel(p.category||'Stories'))+'</span><h3>'+esc(title)+'</h3><p>'+esc(description||'Read the latest story from PulseOrbit.')+'</p><div class="story-meta"><span>'+esc(dateText(p.date))+'</span><span>'+esc(p.read_time||'4 min read')+' ↗</span></div></div></a></article>';
  }).join('')||'<div class="loading-card">'+esc(posts.length?t('empty'):t('noStories'))+'</div>';
 }
 function applyLanguage(){
