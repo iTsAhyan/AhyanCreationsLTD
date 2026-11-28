@@ -199,3 +199,37 @@ create policy fastchatbd_realtime_call_send on realtime.messages for insert to a
   extension='broadcast' and realtime.topic() ~ '^fastchatbd:call:[0-9a-f-]{36}$' and
   exists(select 1 from public.fastchatbd_calls c where c.id=split_part(realtime.topic(),':',3)::uuid and auth.uid() in (c.caller_id,c.callee_id))
 );
+
+
+-- Invite delivery is restricted to the callee of a ringing call.
+drop policy if exists fastchatbd_realtime_user_invites_send on realtime.messages;
+create policy fastchatbd_realtime_user_invites_send on realtime.messages
+for insert to authenticated
+with check (
+  extension='broadcast'
+  and realtime.topic() ~ '^fastchatbd:user:[0-9a-f-]{36}$'
+  and exists (
+    select 1 from public.fastchatbd_calls c
+    where c.callee_id=split_part(realtime.topic(),':',3)::uuid
+      and c.caller_id=auth.uid()
+      and c.status='ringing'
+  )
+);
+create or replace function public.fastchatbd_new_profile()
+returns trigger language plpgsql security definer
+set search_path = public, pg_temp
+as $$
+declare wanted text; display text;
+begin
+  wanted := lower(regexp_replace(coalesce(new.raw_user_meta_data->>'username', split_part(coalesce(new.email,''),'@',1), 'user'), '[^a-zA-Z0-9_]', '', 'g'));
+  if length(wanted)<3 then wanted := 'user_'||substr(new.id::text,1,8); end if;
+  wanted := substr(wanted,1,24);
+  if exists(select 1 from public.fastchatbd_profiles p where p.username=wanted) then
+    wanted := substr(wanted,1,15)||'_'||substr(new.id::text,1,8);
+  end if;
+  display := left(coalesce(nullif(trim(new.raw_user_meta_data->>'display_name'),''),nullif(split_part(coalesce(new.email,''),'@',1),''),'FastChatBD User'),60);
+  insert into public.fastchatbd_profiles(id,username,display_name) values(new.id,wanted,display) on conflict do nothing;
+  return new;
+end;
+$$;
+revoke all on function public.fastchatbd_new_profile() from public, anon, authenticated;
