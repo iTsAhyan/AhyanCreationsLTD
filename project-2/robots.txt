@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahyancreations.top/project-2/sitemap.xml
