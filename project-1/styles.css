@@ -347,3 +347,11 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
 .welcome-intro h1{font-size:clamp(25px,5vw,36px);margin-top:12px}
 .welcome-intro p{font-size:clamp(10px,2vw,11.5px);line-height:1.75}
 @media(max-width:560px){.welcome-intro-kicker{font-size:10px;letter-spacing:1.2px}.welcome-intro h1{font-size:clamp(24px,6vw,31px)}.welcome-intro p{font-size:10px;max-width:270px}}
+
+/* Blogs service tile */
+.art-blogs{background:radial-gradient(ellipse at 50% 45%,#46346c 0%,#25213f 48%,#151827 100%)}
+.blog-sheet{position:relative;z-index:1;width:94px;height:118px;border:1px solid #c6b6ff55;border-radius:12px;background:linear-gradient(145deg,#282445,#171a2b);box-shadow:0 18px 35px #0005;padding:25px 15px;transform:rotate(-5deg)}
+.blog-sheet span{display:block;height:5px;border-radius:5px;background:#a99bff55;margin:0 0 12px}
+.blog-sheet span:first-child{width:62%}.blog-sheet span:nth-child(2){width:100%}.blog-sheet span:nth-child(3){width:78%}
+.blog-sheet b{position:absolute;right:13px;bottom:10px;color:#d1c4ff;font-size:22px}
+@media(min-width:700px){.platform-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
