@@ -205,3 +205,36 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
  .footer-english-tagline{font-size:11px!important}
  .footer-bottom{font-size:10px}
 }
+
+
+/* Full-bleed header and refined motion */
+.topbar{width:100%!important;max-width:none!important;margin:0!important;padding:0  clamp(16px,4vw,42px)!important;border-radius:0 0 22px 22px!important;border-left:0!important;border-right:0!important;background:linear-gradient(100deg,rgba(12,13,25,.96),rgba(16,17,34,.88),rgba(12,13,25,.96))!important;box-shadow:0 12px 34px #0003,0 1px #ffffff0b inset!important}
+.topbar>.menu-trigger{margin-left:0!important}
+.topbar>.feature-trigger{margin-right:0!important}
+.menu-trigger,.feature-trigger{transition:transform .25s cubic-bezier(.2,.8,.2,1),border-color .25s,box-shadow .25s}
+.menu-trigger:hover{transform:translateY(-2px) scale(1.03);border-color:#b7a2ff70;box-shadow:0 8px 24px #7c5aff20}
+.feature-trigger:hover{transform:translateY(-2px) rotate(5deg);box-shadow:0 0 32px #8866ff40}
+.platform-card{animation:platformIn .75s cubic-bezier(.16,.8,.25,1) both}
+.platform-card:nth-child(2){animation-delay:.12s}
+.platform-card:nth-child(3){animation-delay:.22s}
+.platform-card:nth-child(4){animation-delay:.32s}
+.platform-art:before{animation:orbitSlow 22s linear infinite}
+.platform-art:after{animation:orbitSlow 16s linear infinite reverse}
+.edu-book,.game-orb,.service-symbol{animation:artFloat 4.5s ease-in-out infinite}
+.book-b{animation-delay:-1.2s}.book-c{animation-delay:-2.3s}
+.platform-card:hover .edu-book,.platform-card:hover .game-orb,.platform-card:hover .service-symbol{animation-duration:2.6s}
+.bottom-tab{overflow:hidden}
+.bottom-tab:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(110deg,transparent 20%,#ffffff12 50%,transparent 80%);transform:translateX(-130%);pointer-events:none}
+.bottom-tab:not(.soon):hover{transform:translateY(-2px);color:#f5f0ff}
+.bottom-tab:not(.soon):hover:after{animation:tabShimmer .7s ease}
+.submit-button:active{transform:scale(.985)}
+.contact-form{animation:softRise .7s .08s both}
+.footer-brand-text{transition:letter-spacing .3s,color .3s}
+.footer-brand-text:hover{letter-spacing:.045em;color:#d4c7ff}
+@keyframes platformIn{from{opacity:0;transform:translateY(22px) scale(.975);filter:blur(4px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+@keyframes orbitSlow{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes artFloat{0%,100%{translate:0 0}50%{translate:0 -6px}}
+@keyframes tabShimmer{to{transform:translateX(130%)}}
+@keyframes softRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:560px){.topbar{padding:0 16px!important;border-radius:0 0 17px 17px!important}.platform-art:before{animation-duration:28s}.platform-art:after{animation-duration:21s}}
+@media(prefers-reduced-motion:reduce){.platform-card,.platform-art:before,.platform-art:after,.edu-book,.game-orb,.service-symbol,.contact-form{animation:none!important}.bottom-tab:after{display:none}}
