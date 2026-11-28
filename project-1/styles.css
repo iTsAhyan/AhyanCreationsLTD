@@ -341,3 +341,9 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
 .founder-name{font-size:17px;margin-top:14px}
 .founder-title{font-size:8.5px;line-height:1.55}
 @media(max-width:560px){.portrait-frame{width:160px;height:160px}.founder-name{font-size:16px;margin-top:12px}.founder-title{font-size:8px}}
+
+/* Emphasize the full welcome title and slightly reduce supporting text */
+.welcome-intro-kicker{font-size:clamp(11px,1.8vw,14px);letter-spacing:1.7px;font-weight:700}
+.welcome-intro h1{font-size:clamp(25px,5vw,36px);margin-top:12px}
+.welcome-intro p{font-size:clamp(10px,2vw,11.5px);line-height:1.75}
+@media(max-width:560px){.welcome-intro-kicker{font-size:10px;letter-spacing:1.2px}.welcome-intro h1{font-size:clamp(24px,6vw,31px)}.welcome-intro p{font-size:10px;max-width:270px}}
