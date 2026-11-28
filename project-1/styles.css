@@ -178,3 +178,30 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
  .footer-brand-text{font-size:14px}
 }
 @media(prefers-reduced-motion:reduce){.platform-card,.ceo-signature{animation:none!important}}
+
+
+/* Two-column square platform cards and more readable footer */
+.platform-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.platform-card{aspect-ratio:1/1;display:flex;flex-direction:column}
+.platform-art{flex:1;min-height:0;height:auto}
+.platform-details{flex:0 0 auto;min-height:0;padding:17px 16px 19px}
+.platform-details h2{font-size:21px}
+.platform-details p{font-size:11px}
+.platform-label{font-size:8px;letter-spacing:.8px}
+.footer-brand-text{font-size:19px}
+.footer-bengali-tagline{font-size:14px!important}
+.footer-english-tagline{font-size:12px!important}
+.footer-bottom{font-size:11px;line-height:1.8}
+@media(max-width:560px){
+ .platform-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .platform-card{aspect-ratio:1/1}
+ .platform-art{flex:1;min-height:0;height:auto}
+ .platform-details{padding:12px 10px 14px}
+ .platform-details h2{font-size:16px}
+ .platform-details p{font-size:9px}
+ .platform-label{font-size:6px;letter-spacing:.45px}
+ .footer-brand-text{font-size:17px}
+ .footer-bengali-tagline{font-size:13px!important}
+ .footer-english-tagline{font-size:11px!important}
+ .footer-bottom{font-size:10px}
+}
