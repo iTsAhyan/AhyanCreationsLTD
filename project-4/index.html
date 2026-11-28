@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071b17"><meta name="description" content="FastChatBD — fast, simple messaging and peer-to-peer voice and video calls.">
+<meta name="robots" content="index,follow"><link rel="canonical" href="https://ahyancreations.top/project-4/">
+<meta property="og:title" content="FastChatBD — Talk freely"><meta property="og:description" content="A fast, simple chat and calling experience by Ahyan Creations LTD."><meta property="og:type" content="website"><meta property="og:url" content="https://ahyancreations.top/project-4/"><meta property="og:image" content="https://cdn.ahyancreations.top/logo.png">
+<title>FastChatBD — Chat & Calls</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<script src="config.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.91.0"></script><script defer src="app.js"></script>
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+<header class="side-head"><a class="brand" href="./"><span class="brand-icon">f</span><span>fastchat<span>bd</span><small>CHAT · CALL · CONNECT</small></span></a><div class="head-actions"><button class="icon-btn" id="newChatBtn" title="New chat" aria-label="New chat">＋</button><button class="icon-btn" id="menuBtn" title="Menu" aria-label="Menu">⋯</button></div></header>
+<div class="sidebar-tabs"><button class="tab active" data-filter="all">All chats</button><button class="tab" data-filter="unread">Unread</button><button class="tab" data-filter="groups">Groups</button></div>
+<label class="search-box"><span>⌕</span><input id="chatSearch" type="search" placeholder="Search or start a new chat" autocomplete="off"><button id="clearSearch" aria-label="Clear search" hidden>×</button></label>
+<div class="chat-list" id="chatList"><div class="list-loading">Loading your chats…</div></div>
+<footer class="sidebar-footer"><button id="profileBtn" class="profile-mini"><span class="avatar avatar-self" id="selfAvatar">A</span><span><b id="selfName">Your profile</b><small id="selfStatus">Available</small></span></button><button class="icon-btn" id="settingsBtn" title="Settings" aria-label="Settings">⚙</button></footer>
+</aside>
+<main class="chat-area">
+<section class="empty-state" id="emptyState"><div class="empty-art"><div class="art-ring ring-a"></div><div class="art-ring ring-b"></div><div class="art-core">f</div><span class="art-dot dot-a"></span><span class="art-dot dot-b"></span></div><h1>Good conversations<br><em>start here.</em></h1><p>Pick a chat, find a friend, or start a new conversation.</p><button class="start-btn" id="emptyNewChat">Start a chat <span>↗</span></button><div class="end-to-end-note"><span>◇</span> Private conversations. Peer-to-peer calls.</div></section>
+<section class="conversation" id="conversation" hidden>
+<header class="chat-header"><button class="back-btn" id="backBtn" aria-label="Back to chats">‹</button><button class="contact-heading" id="contactHeading"><span class="avatar" id="chatAvatar">F</span><span><b id="chatTitle">Chat</b><small id="chatSubtitle">tap for details</small></span></button><div class="chat-actions"><button class="icon-btn" id="audioCallBtn" title="Voice call" aria-label="Voice call">♧</button><button class="icon-btn" id="videoCallBtn" title="Video call" aria-label="Video call">▣</button><button class="icon-btn" id="chatMoreBtn" title="Chat menu" aria-label="Chat menu">⋯</button></div></header>
+<div class="message-scroll" id="messageScroll"><div class="date-chip">TODAY</div><div class="messages" id="messages"></div></div>
+<div class="typing-line" id="typingLine" hidden>Someone is typing…</div>
+<form class="composer" id="messageForm"><button class="composer-icon" type="button" id="emojiBtn" aria-label="Emoji">☺</button><button class="composer-icon attach-btn" type="button" id="attachBtn" aria-label="Attach file">＋</button><input id="messageInput" type="text" maxlength="5000" placeholder="Write a message…" autocomplete="off"><button class="send-btn" id="sendBtn" type="submit" aria-label="Send message"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20 21 12 3 4l2 7 10 1-10 1z"/></svg></button></form>
+</section>
+</main>
+</div>
+
+<div class="auth-layer" id="authLayer"><div class="auth-card"><div class="auth-brand"><span class="brand-icon">f</span><span>fastchat<span>bd</span></span></div><div class="auth-orbit"><span>f</span></div><h1 id="authTitle">Your people.<br><em>One tap away.</em></h1><p id="authCopy">Sign in to start messaging and calling.</p><form id="authForm"><label id="displayNameWrap" hidden>Display name<input id="displayName" maxlength="60" autocomplete="name" placeholder="Your name"></label><label id="usernameWrap" hidden>Username<input id="username" maxlength="24" pattern="[a-zA-Z0-9_]{3,24}" autocomplete="username" placeholder="your_username"></label><label>Email<input id="authEmail" type="email" required autocomplete="email" placeholder="you@example.com"></label><label>Password<input id="authPassword" type="password" required minlength="6" autocomplete="current-password" placeholder="At least 6 characters"></label><button class="auth-submit" id="authSubmit" type="submit">Sign in <span>↗</span></button></form><button class="auth-switch" id="authSwitch">New here? Create an account</button><div class="auth-divider"><span>OR</span></div><button class="demo-btn" id="demoBtn">Explore the demo first</button><div class="auth-foot">A project by <b>Ahyan Creations LTD</b><br><span>Messaging backend powered by Supabase</span></div></div></div>
+
+<div class="modal-backdrop" id="modalBackdrop" hidden><section class="modal" id="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="modalContent"></div></section></div>
+<div class="call-overlay" id="callOverlay" hidden><div class="call-top"><span class="call-status" id="callStatus">Connecting…</span><button class="icon-btn" id="minimizeCall" aria-label="Minimize call">⌄</button></div><div class="call-video-stage"><video id="remoteVideo" autoplay playsinline></video><div class="call-avatar" id="callAvatar">F</div><video id="localVideo" autoplay muted playsinline></video></div><div class="call-person"><h2 id="callName">Calling…</h2><p id="callTimer">Connecting securely peer-to-peer</p></div><div class="call-controls"><button id="muteBtn" aria-label="Mute microphone">♩<small>Mute</small></button><button id="cameraBtn" aria-label="Turn camera off">▣<small>Camera</small></button><button id="endCallBtn" class="end-call" aria-label="End call">☎<small>End</small></button></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body></html>
