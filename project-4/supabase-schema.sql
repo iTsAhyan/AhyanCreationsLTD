@@ -270,3 +270,47 @@ create policy fastchatbd_reactions_add_self on public.fastchatbd_reactions for i
 drop policy if exists fastchatbd_calls_create_caller on public.fastchatbd_calls;
 create policy fastchatbd_calls_create_caller on public.fastchatbd_calls for insert to authenticated with check (caller_id=auth.uid() and fastchatbd_internal.is_member(conversation_id) and exists(select 1 from public.fastchatbd_members m where m.conversation_id=conversation_id and m.user_id=callee_id));
 drop function if exists public.fastchatbd_is_member(uuid);
+
+
+-- Query-path indexes and cached auth.uid() calls for row-level policy performance.
+create index if not exists fastchatbd_calls_callee_idx on public.fastchatbd_calls(callee_id,created_at desc);
+create index if not exists fastchatbd_calls_conversation_idx on public.fastchatbd_calls(conversation_id);
+create index if not exists fastchatbd_conversations_created_by_idx on public.fastchatbd_conversations(created_by);
+create index if not exists fastchatbd_messages_reply_to_idx on public.fastchatbd_messages(reply_to);
+create index if not exists fastchatbd_reactions_user_idx on public.fastchatbd_reactions(user_id);
+drop policy if exists fastchatbd_profiles_insert_self on public.fastchatbd_profiles;
+create policy fastchatbd_profiles_insert_self on public.fastchatbd_profiles for insert to authenticated with check (id=(select auth.uid()));
+drop policy if exists fastchatbd_profiles_update_self on public.fastchatbd_profiles;
+create policy fastchatbd_profiles_update_self on public.fastchatbd_profiles for update to authenticated using (id=(select auth.uid())) with check (id=(select auth.uid()));
+drop policy if exists fastchatbd_conversations_create_self on public.fastchatbd_conversations;
+create policy fastchatbd_conversations_create_self on public.fastchatbd_conversations for insert to authenticated with check (created_by=(select auth.uid()));
+drop policy if exists fastchatbd_members_add_self_or_created on public.fastchatbd_members;
+create policy fastchatbd_members_add_self_or_created on public.fastchatbd_members for insert to authenticated with check (user_id=(select auth.uid()) or exists(select 1 from public.fastchatbd_conversations c where c.id=conversation_id and c.created_by=(select auth.uid())));
+drop policy if exists fastchatbd_members_update_self on public.fastchatbd_members;
+create policy fastchatbd_members_update_self on public.fastchatbd_members for update to authenticated using (user_id=(select auth.uid())) with check (user_id=(select auth.uid()));
+drop policy if exists fastchatbd_messages_delete_own on public.fastchatbd_messages;
+create policy fastchatbd_messages_delete_own on public.fastchatbd_messages for delete to authenticated using (sender_id=(select auth.uid()));
+drop policy if exists fastchatbd_reactions_delete_self on public.fastchatbd_reactions;
+create policy fastchatbd_reactions_delete_self on public.fastchatbd_reactions for delete to authenticated using (user_id=(select auth.uid()));
+drop policy if exists fastchatbd_calls_read_participant on public.fastchatbd_calls;
+create policy fastchatbd_calls_read_participant on public.fastchatbd_calls for select to authenticated using ((select auth.uid()) in (caller_id,callee_id));
+drop policy if exists fastchatbd_calls_create_caller on public.fastchatbd_calls;
+create policy fastchatbd_calls_create_caller on public.fastchatbd_calls for insert to authenticated with check (caller_id=(select auth.uid()) and fastchatbd_internal.is_member(conversation_id) and exists(select 1 from public.fastchatbd_members m where m.conversation_id=conversation_id and m.user_id=callee_id));
+drop policy if exists fastchatbd_calls_update_participant on public.fastchatbd_calls;
+create policy fastchatbd_calls_update_participant on public.fastchatbd_calls for update to authenticated using ((select auth.uid()) in (caller_id,callee_id)) with check ((select auth.uid()) in (caller_id,callee_id));
+drop policy if exists fastchatbd_realtime_conversation_read on realtime.messages;
+create policy fastchatbd_realtime_conversation_read on realtime.messages for select to authenticated using (extension='broadcast' and realtime.topic() ~ '^fastchatbd:conversation:[0-9a-f-]{36}$' and exists(select 1 from public.fastchatbd_members m where m.user_id=(select auth.uid()) and m.conversation_id=split_part(realtime.topic(),':',3)::uuid));
+drop policy if exists fastchatbd_realtime_conversation_send on realtime.messages;
+create policy fastchatbd_realtime_conversation_send on realtime.messages for insert to authenticated with check (extension='broadcast' and realtime.topic() ~ '^fastchatbd:conversation:[0-9a-f-]{36}$' and exists(select 1 from public.fastchatbd_members m where m.user_id=(select auth.uid()) and m.conversation_id=split_part(realtime.topic(),':',3)::uuid));
+drop policy if exists fastchatbd_realtime_user_invites on realtime.messages;
+create policy fastchatbd_realtime_user_invites on realtime.messages for select to authenticated using (extension='broadcast' and realtime.topic()='fastchatbd:user:'||(select auth.uid())::text);
+drop policy if exists fastchatbd_realtime_user_invites_send on realtime.messages;
+create policy fastchatbd_realtime_user_invites_send on realtime.messages for insert to authenticated with check (extension='broadcast' and realtime.topic() ~ '^fastchatbd:user:[0-9a-f-]{36}$' and exists(select 1 from public.fastchatbd_calls c where c.callee_id=split_part(realtime.topic(),':',3)::uuid and c.caller_id=(select auth.uid()) and c.status='ringing'));
+drop policy if exists fastchatbd_realtime_call_read on realtime.messages;
+create policy fastchatbd_realtime_call_read on realtime.messages for select to authenticated using (extension='broadcast' and realtime.topic() ~ '^fastchatbd:call:[0-9a-f-]{36}$' and exists(select 1 from public.fastchatbd_calls c where c.id=split_part(realtime.topic(),':',3)::uuid and (select auth.uid()) in (c.caller_id,c.callee_id)));
+drop policy if exists fastchatbd_realtime_call_send on realtime.messages;
+create policy fastchatbd_realtime_call_send on realtime.messages for insert to authenticated with check (extension='broadcast' and realtime.topic() ~ '^fastchatbd:call:[0-9a-f-]{36}$' and exists(select 1 from public.fastchatbd_calls c where c.id=split_part(realtime.topic(),':',3)::uuid and (select auth.uid()) in (c.caller_id,c.callee_id)));
+drop policy if exists fastchatbd_realtime_presence_read on realtime.messages;
+create policy fastchatbd_realtime_presence_read on realtime.messages for select to authenticated using (extension='presence' and realtime.topic() ~ '^fastchatbd:conversation:[0-9a-f-]{36}$' and exists(select 1 from public.fastchatbd_members m where m.user_id=(select auth.uid()) and m.conversation_id=split_part(realtime.topic(),':',3)::uuid));
+drop policy if exists fastchatbd_realtime_presence_send on realtime.messages;
+create policy fastchatbd_realtime_presence_send on realtime.messages for insert to authenticated with check (extension='presence' and realtime.topic() ~ '^fastchatbd:conversation:[0-9a-f-]{36}$' and exists(select 1 from public.fastchatbd_members m where m.user_id=(select auth.uid()) and m.conversation_id=split_part(realtime.topic(),':',3)::uuid));
