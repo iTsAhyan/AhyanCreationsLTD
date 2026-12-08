@@ -13,10 +13,10 @@ A mobile-first installable Progressive Web App for Seher AI.
 - Production branch: `main`
 - Framework preset: None
 - Build command: leave empty (or `exit 0`)
-- Build output directory: `project-5`
-- Root directory: `/`
+- Root directory: `project-5`
+- Build output directory: `.`
 
-The `functions/api/chat.js` file must be included in the Pages project. If the dashboard configuration does not pick up Functions from a monorepo output folder, use Wrangler with `project-5` as the project directory or configure the Pages root directory as `project-5` and output directory as `.`.
+This keeps `functions/api/chat.js` at the Pages project root so Cloudflare Pages Functions are detected correctly.
 
 ## Required secret
 In Cloudflare Pages → Settings → Variables and Secrets, add:
