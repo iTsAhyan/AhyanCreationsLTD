@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Seher AI — your personal AI assistant.">
+  <title>Seher AI</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Seher AI home">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span><strong>seher</strong><small>PERSONAL AI</small></span>
+      </a>
+      <div class="top-actions">
+        <span class="status"><i></i> <span id="statusText">Ready</span></span>
+        <button class="icon-button" id="installBtn" aria-label="Install app" title="Install app" hidden>↓</button>
+        <button class="icon-button" id="clearBtn" aria-label="New chat" title="New chat">＋</button>
+      </div>
+    </header>
+
+    <section class="welcome" id="welcome">
+      <div class="orb"><div class="orb-core"></div><div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div></div>
+      <p class="eyebrow">YOUR SPACE TO THINK</p>
+      <h1>Hello, I'm <span>Seher.</span></h1>
+      <p class="welcome-copy">একসাথে ভাবি, শিখি এবং নতুন কিছু তৈরি করি।<br>What would you like to explore today?</p>
+      <div class="suggestions">
+        <button class="suggestion" data-prompt="আমাকে একটি নতুন প্রজেক্টের পরিকল্পনা করতে সাহায্য করো।"><b>✦</b><span>Plan a project</span></button>
+        <button class="suggestion" data-prompt="এই বিষয়টি সহজ বাংলায় বুঝিয়ে দাও: "><b>⌘</b><span>Learn something</span></button>
+        <button class="suggestion" data-prompt="আমার জন্য একটি সুন্দর ওয়েবসাইটের আইডিয়া দাও।"><b>◇</b><span>Create something</span></button>
+      </div>
+    </section>
+
+    <section class="conversation" id="conversation" aria-live="polite" aria-label="Conversation"></section>
+
+    <footer class="composer-wrap">
+      <form class="composer" id="chatForm">
+        <textarea id="prompt" rows="1" maxlength="8000" placeholder="Message Seher..." aria-label="Message Seher"></textarea>
+        <div class="composer-bottom">
+          <span class="hint">Seher can make mistakes. Check important information.</span>
+          <button class="send-button" id="sendBtn" type="submit" aria-label="Send message"><span>↑</span></button>
+        </div>
+      </form>
+      <p class="footer-note">Made with purpose · Seher AI</p>
+    </footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
