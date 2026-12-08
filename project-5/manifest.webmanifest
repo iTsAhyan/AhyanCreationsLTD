@@ -1,0 +1,13 @@
+{
+  "id": "/",
+  "name": "Seher AI — Personal Assistant",
+  "short_name": "Seher AI",
+  "description": "Your personal AI assistant.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090d18",
+  "theme_color": "#090d18",
+  "icons": [{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
