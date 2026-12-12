@@ -1,0 +1,68 @@
+{
+  "alternatives": [
+    {
+      "name": "Adobe Color",
+      "note": "Adobe's colour tool with harmony rules and accessibility checking, better if you already work inside Creative Cloud applications."
+    },
+    {
+      "name": "Color Hunt",
+      "note": "A simple curated palette gallery, better when you want ready-made combinations to browse rather than a generator to refine."
+    },
+    {
+      "name": "Paletton",
+      "note": "A colour-wheel tool based on traditional harmony relationships, useful for learning why combinations work, though less modern in feel."
+    }
+  ],
+  "category": "Design & Media",
+  "cons": [
+    "Free saving is restrictive for professionals: 10 palettes, one project, one collection and five favourite colours fill quickly across clients.",
+    "Important workflow tools, including palette contrast checking, image picking and advanced export, require Pro rather than being part of the free core.",
+    "The licence is not ownership of the palette library: reselling, redistributing, template use, NFT use and trademark registration are expressly prohibited.",
+    "A generated palette still needs human judgement for accessibility, brand meaning and cultural context; attractive swatches do not guarantee a usable interface."
+  ],
+  "features": [
+    "Fast palette generator built around the classic five-colour format, with locking and adjustment so you can keep one favourite shade while exploring new companions for it.",
+    "Large library of ready-made colour schemes to browse by mood and style; Pro expands access to more than ten million user-created schemes, according to Coolors.",
+    "Palette Visualizer and related previews help you judge colours in layouts rather than as isolated swatches, which matters for buttons, headings and backgrounds.",
+    "Colour information, variations and harmonies help you move from a base palette towards shades, tones and accessible combinations for real interface work.",
+    "Pro adds palettes of up to ten colours, Coolors AI, collages, colour libraries, saving images, gradients and fonts, and a private or customised Pro profile.",
+    "Pro also adds picking colours from an image, checking palette contrast against WCAG standards, advanced export options and custom logos on exported PDFs."
+  ],
+  "free_limits": [
+    "Verified December 13, 2026 against Coolors' official pricing page and terms of service: the free account can save up to 10 palettes, with only 1 project and 1 collection.",
+    "Free users can save up to 5 colours to favourites, and the classic generated palette is five colours; Pro expands generated palettes to up to 10 colours.",
+    "Ads remain on the free experience, while Pro removes ads and unlocks unlimited saved palettes, projects, collections and colours, plus Coolors AI and all future updates.",
+    "Palette contrast checking, picking colours from images, collages, colour libraries, advanced export and custom-logo PDF export are listed by Coolors as Pro features.",
+    "Pro pricing was widely listed in December 2026 at $3 per month billed yearly ($36 per year) or $5 billed monthly; confirm the current price at checkout before subscribing.",
+    "Licence: Coolors says palettes may be used in your own commercial and non-commercial print and digital products with no attribution required, but you may not sell, lease, licence or redistribute palettes standalone or as a compilation, put them on stock sites or in design templates or template creators, use them in NFTs, train AI systems with them, or register them as your logo or trademark."
+  ],
+  "how_to_use": [
+    "Open Coolors and start generating palettes; you can use the service without registering, although the terms warn that some features may be limited without an account.",
+    "Lock any colour that already fits your brand or image, then keep generating around it until the overall balance feels right for your project.",
+    "Adjust individual shades, copy the colour codes into your design tool or stylesheet, and preview the palette in a layout before deciding.",
+    "Check text and background pairs for contrast rather than trusting appearance alone, especially for body text, buttons, links and small interface labels.",
+    "Create a free account if you want to save palettes, then organise your best options into your project and collection before the free saving limits fill up."
+  ],
+  "intro": [
+    "Coolors is a colour palette generator for designers, developers, creators and anyone choosing colours for a website, brand, presentation or social post. Instead of staring at a blank colour wheel, you generate combinations, lock the shades you like, adjust the rest and quickly see whether a palette feels calm, bold, warm or professional. It is especially useful at the start of a project, when you need direction before committing to a full design system.",
+    "This coolors review: features and free limits explains where the free version is genuinely enough and where Pro starts to matter. You can explore and generate classic five-colour palettes without paying, but a free account can save only a small library, and tools such as palette contrast checking, image colour picking, advanced export and an ad-free workspace sit behind Pro. That makes the free plan excellent for occasional projects and tighter for ongoing client work.",
+    "Coolors suits beginners who want attractive combinations fast and experienced designers who need a quick starting point. It is less suitable if you need a complete brand-guideline system, team governance or unlimited organised libraries for free. Used honestly, though, it removes much of the guesswork from colour choice and gives you codes you can take straight into your design or code."
+  ],
+  "meta_description": "Coolors review: features and free limits for palette generation, saved palette caps, Pro pricing, contrast tools, licence terms and alternatives.",
+  "official_url": "https://coolors.co",
+  "pros": [
+    "Extremely fast to learn: generating, locking and refining combinations takes minutes, even if colour theory is not your strength.",
+    "The free plan covers the core job of finding a five-colour palette, so occasional users may never need to pay.",
+    "Commercial use in your own print and digital products is allowed without attribution, which is clearer than many free design resources.",
+    "Pro is comparatively inexpensive and removes the main frustrations: ads, saving caps, five-colour palettes and missing accessibility checks."
+  ],
+  "related": [
+    "google-fonts",
+    "iconify",
+    "canva"
+  ],
+  "slug": "coolors",
+  "status": "published",
+  "title": "Coolors Review: Features and Free Limits for Colour Palettes",
+  "tool_name": "Coolors"
+}

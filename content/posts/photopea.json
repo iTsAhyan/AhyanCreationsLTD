@@ -1,0 +1,71 @@
+{
+  "slug": "photopea",
+  "title": "Photopea Review: Features and Free Limits in Your Browser",
+  "meta_description": "Photopea review: features and free limits, PSD support, ads, Premium price, Peadrive storage, privacy, pros, cons and free alternatives.",
+  "category": "Design & Media",
+  "tool_name": "Photopea",
+  "official_url": "https://www.photopea.com",
+  "status": "published",
+  "intro": [
+    "Photopea is a free, Photoshop-style image editor that runs entirely in your web browser, with no installation and no account needed to start. It opens layered PSD files, lets you edit with familiar tools, panels and shortcuts, and saves back to PSD or exports common image formats. For many people it is the quickest way to edit a design file on a borrowed, school or work computer.",
+    "This photopea review: features and free limits explains an unusually simple deal: the full editor is free and supported by ads, while an optional Premium pass removes ads and adds storage and AI credits. There is no feature paywall on normal editing, which makes the free limits mostly about comfort rather than capability.",
+    "Photopea suits students, freelancers, Linux and Chromebook users, and anyone who occasionally receives PSD, XCF or Sketch files without owning Photoshop. It is less ideal if you need Adobe's newest generative tools, heavy print colour workflows or a polished supported product. As a free editor, it is remarkably complete. It also works well as a converter when a client sends an unfamiliar format and you simply need a usable PNG, JPG or PDF quickly."
+  ],
+  "features": [
+    "Layer-based editing with masks, adjustment layers, layer styles, smart objects, channels, paths, text and vector shapes.",
+    "PSD is the main format, with opening and saving that preserves layers, plus support for XCF, Sketch, XD, AI, INDD, Affinity, Figma and many other formats.",
+    "Opens RAW camera files and everyday formats including PNG, JPG, WebP, HEIC, TIFF, SVG and PDF, then exports to the format you need.",
+    "Retouching and filter tools including healing, clone stamp, liquify, blur gallery and vanishing point, familiar to Photoshop users.",
+    "AI tools such as one-click background removal and Magic Replace, paid for with Premium AI credits or by watching an ad.",
+    "Optional account with settings sync, teams and Peadrive cloud storage, plus connections to Google Drive, Dropbox and OneDrive."
+  ],
+  "how_to_use": [
+    "Open the official Photopea website in a modern browser; the editor loads without installation or sign-up.",
+    "Drag a PSD, photo or other supported file onto the window, or use File and Open to load it from your device or cloud storage.",
+    "Edit with layers and masks rather than flattening your image, so text, effects and adjustments stay changeable later.",
+    "Use adjustment layers for colour and exposure, retouch on separate layers, and check the result at full size before exporting.",
+    "Save a layered PSD as your master file, then export a PNG, JPG, WebP, SVG or PDF copy for sharing or publishing."
+  ],
+  "free_limits": [
+    "Verified December 13, 2026 against Photopea's official accounts page and privacy and terms page. Photopea publishes no standalone pricing page: official pages say prices are shown in the Account Window inside the editor, so Premium figures below are recent consistent reports of that window from November 2026 and should be confirmed there before paying.",
+    "The editor is free for anyone for any purpose, including commercial work, and the free version shows advertisements. Logging in is optional and mainly syncs settings; it is required only for Premium.",
+    "Premium is a one-time payment, not a subscription: reported at 8 EUR for 30 days, 15 EUR for 90 days or 50 EUR for 365 days for one user. When the days run out, the account returns to free with ads.",
+    "Reported Premium benefits are no ads, 5GB of Peadrive storage instead of 0.5GB on free, twice as many history steps and 3,000 AI credits a month. Free users can reportedly watch a short ad to use a Premium AI feature once.",
+    "Photopea's terms say all your work belongs to you, you may sell it without giving Photopea a share, and you do not have to credit Photopea. Third-party fonts and stock inside a design keep their own licences.",
+    "Official privacy terms say opened files are never sent anywhere and are processed inside your device, so unsaved work is lost if you close the tab. Save masters locally rather than relying only on Peadrive."
+  ],
+  "pros": [
+    "The complete editor is free, including layers, masks, smart objects and PSD saving, with no account required.",
+    "Exceptional format support makes it a universal opener for PSD, XCF, Sketch, RAW and many other design files.",
+    "Files are processed locally on your device according to official terms, which is good for privacy and speed.",
+    "Commercial use is clearly allowed, your work belongs to you, and Premium is a one-time pass rather than a subscription."
+  ],
+  "cons": [
+    "Ads sit beside the canvas on the free version and can distract or slow down older computers.",
+    "The dense Photoshop-like interface has a learning curve for complete beginners who only need simple graphics.",
+    "AI features need Premium credits or ad views, and official privacy terms do not clearly cover external AI processing.",
+    "Support is lean compared with Adobe, and very large files depend entirely on your device's memory and processor."
+  ],
+  "alternatives": [
+    {
+      "name": "Canva",
+      "note": "Template-first design tool with a generous free plan, much easier for social posts, flyers and presentations.",
+      "slug": "canva"
+    },
+    {
+      "name": "Figma",
+      "note": "Collaborative interface design platform with unlimited free drafts, better for websites, apps and prototypes.",
+      "slug": "figma"
+    },
+    {
+      "name": "Pixelcut",
+      "note": "AI photo editor focused on background removal and product cutouts when you do not need a full layered photo editor.",
+      "slug": "pixelcut"
+    }
+  ],
+  "related": [
+    "adobe-express",
+    "pixelcut",
+    "tinypng"
+  ]
+}

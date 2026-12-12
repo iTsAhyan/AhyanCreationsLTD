@@ -78,10 +78,10 @@ number,category,tool,target_keyword,slug,internal_link_1,internal_link_2,interna
 77,Web Development Tools,Netlify,netlify review: features and free limits,netlify,vercel,github-copilot,cursor
 78,Web Development Tools,Vercel,vercel review: features and free limits,vercel,github-copilot,cursor,replit
 79,Design & Media,Canva,canva review: features and free limits,canva,figma,photopea,adobe-express
-80,Design & Media,Figma,figma review: features and free limits,figma,photopea,adobe-express,remove-bg
-81,Design & Media,Photopea,photopea review: features and free limits,photopea,adobe-express,remove-bg,tinypng
-82,Design & Media,Adobe Express,adobe express review: features and free limits,adobe-express,remove-bg,tinypng,squoosh
-83,Design & Media,remove.bg,remove.bg review: features and free limits,remove-bg,tinypng,squoosh,unsplash
+80,Design & Media,Figma,figma review: features and free limits,figma,photopea,adobe-express,pixelcut
+81,Design & Media,Photopea,photopea review: features and free limits,photopea,adobe-express,pixelcut,tinypng
+82,Design & Media,Adobe Express,adobe express review: features and free limits,adobe-express,pixelcut,tinypng,squoosh
+83,Design & Media,Pixelcut,pixelcut review: features and free limits,pixelcut,tinypng,squoosh,unsplash
 84,Design & Media,TinyPNG,tinypng review: features and free limits,tinypng,squoosh,unsplash,pexels
 85,Design & Media,Squoosh,squoosh review: features and free limits,squoosh,unsplash,pexels,coolors
 86,Design & Media,Unsplash,unsplash review: features and free limits,unsplash,pexels,coolors,google-fonts

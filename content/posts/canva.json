@@ -1,62 +1,71 @@
 {
   "slug": "canva",
-  "title": "Canva Review: Key Features, Free Limits and Alternatives",
-  "meta_description": "A draft guide to Canva covering key design features, how beginners can get started, free-plan limits to verify, pros, cons and three alternatives.",
+  "title": "Canva Review: Features and Free Limits for Beginners",
+  "meta_description": "Canva review: features and free limits, templates, storage, watermarks, AI allowance, licence rules, pros, cons and free alternatives compared.",
   "category": "Design & Media",
   "tool_name": "Canva",
   "official_url": "https://www.canva.com",
-  "status": "draft",
+  "status": "published",
   "intro": [
-    "DRAFT SAMPLE — replace this text with a researched introduction before publishing. This placeholder shows where an overview of browser-based design tools for non-designers will go.",
-    "In the final version, explain what kinds of graphics readers can make, and where the free version stops being enough."
+    "Canva is a browser and app based design tool for people who need polished graphics without learning professional design software first. You start from a template sized for a social post, presentation, poster, flyer, resume, video or document, then swap in your own text, photos, colours and logo. Drag and drop editing, a large stock library and ready made layouts do most of the hard visual work for you.",
+    "This canva review: features and free limits explains where the genuinely useful free plan ends and where Canva Pro begins. The dividing lines are premium templates and elements, background removal and other AI tools, Brand Kits, storage and scheduling. Free designs made only with free content export cleanly, while premium elements stay watermarked until you license them or subscribe.",
+    "Canva suits creators, small businesses, students, teachers and marketers who publish visual content often and value speed over fine control. It is less suited to detailed photo retouching, complex vector illustration or print work that needs exact colour management. For everyday graphics, though, the free plan is strong enough that many people never need to pay."
   ],
   "features": [
-    "Templates for social posts, presentations, posters and documents.",
-    "Drag-and-drop editor that runs in the browser.",
-    "Stock photos, icons and fonts, some free and some paid — verify.",
-    "AI-assisted design features may be available — verify current terms."
+    "Huge template library for social media, presentations, posters, documents, videos, websites and whiteboards, searchable by format, style and topic.",
+    "Drag-and-drop editor with text effects, grids, frames, stickers, charts and animations that works in a browser and in mobile and desktop apps.",
+    "Large free library of photos, videos, graphics, audio and fonts, with a much larger premium library unlocked on paid plans.",
+    "Real-time collaboration, comments and share links, so a teammate or client can review or edit a design without exchanging files.",
+    "AI tools under the Magic Studio and Canva AI names, including image generation, background generation, Magic Eraser, Translate and Magic Resize on paid plans.",
+    "Brand Kit tools for storing logos, colours and fonts, plus a social content planner for scheduling posts on paid plans."
   ],
   "how_to_use": [
-    "Open the official website and create a free account.",
-    "Pick a template sized for where the design will be used.",
-    "Replace the text and images with your own content.",
-    "Download the finished design in the format you need."
+    "Go to the official Canva website, create a free account, and choose a design type or search templates for the exact size you need.",
+    "Pick a free template, then replace its headline, body text and images with your own content, keeping alignment and spacing from the original layout.",
+    "Use the elements and uploads panels to add photos, icons and shapes, and check whether each item is marked free or Pro before you rely on it.",
+    "Adjust colours and fonts to match your brand, preview the design at the size your audience will see, and share a view link for feedback.",
+    "Download in PNG or JPG for images, PDF for documents and print, or MP4 and GIF for motion, then check the export for watermarks before publishing."
   ],
   "free_limits": [
-    "DRAFT SAMPLE: check the current free plan on the official pricing page before publishing; limits change often.",
-    "Note exactly which features are free, which need an account, and which need a paid plan.",
-    "Record the date you verified the limits so the post can be refreshed later."
+    "Verified December 13, 2026 against Canva's official Pro and help pages; Canva's pricing page is region-routed and not fully machine-readable, so plan figures below are the US figures consistently reported from that page in October to December 2026 and may differ in your country and currency.",
+    "Canva Free costs US$0 for one person and is a permanent plan, not a trial. It includes the editor, 1.6M+ templates, 4.7M+ free photos, videos, graphics and audio, one Brand Kit limited to three colours, and 5GB of cloud storage.",
+    "Premium templates and elements are watermarked for free users. Canva's help pages say you can remove a watermark by buying a licence for that content in that design, reported at $1 per item, or by subscribing to Pro.",
+    "AI use on Free is limited each month; recent pricing-page reports put it at up to 20 Standard or Premium AI uses, while Pro is described as giving about ten times the free allowance. Background Remover, Magic Resize and most Magic Studio tools are Pro features.",
+    "Canva Pro is reported at US$144 a year or US$18 month to month for one person before tax, with 3.6M+ templates, 141M+ premium assets, five Brand Kits, 100GB storage and social scheduling. Business is reported at US$250 per person a year. Confirm your local price before paying.",
+    "Licence: free and Pro content may be used commercially inside a design, including merchandise and client work, but you may not resell templates or stock elements as-is or use standalone content on products for sale. Each Pro licence covers one design."
   ],
   "pros": [
-    "Beginner-friendly; no design software to install.",
-    "Templates make consistent social graphics quick to produce.",
-    "A free plan exists for testing — verify current limits."
+    "Fastest route from blank page to publishable graphic, because templates, sizing and stock content are already handled for you.",
+    "Generous free plan with a real editor, millions of free assets and clean exports when you stick to free elements.",
+    "Works across web, phone and desktop with collaboration built in, so designs are easy to share and revise.",
+    "Pro adds genuinely time-saving tools, especially background removal, Magic Resize, premium stock and Brand Kits."
   ],
   "cons": [
-    "Popular templates and assets may require a paid plan — verify.",
-    "Designs can look generic if templates are used unchanged.",
-    "Free export options may be limited — verify current terms."
+    "Premium elements and templates are mixed into search results, so free users must watch for watermarks and crown icons.",
+    "Only 5GB of free storage, one limited Brand Kit and a small monthly AI allowance on the free plan.",
+    "Template-based designs can look generic, and other businesses may use the same popular layouts and stock photos.",
+    "Licence rules need care: standalone stock, reselling elements and trademark use of template logos are restricted."
   ],
   "alternatives": [
     {
       "name": "Figma",
-      "slug": "figma",
-      "note": "Professional interface design tool with a free tier to compare."
+      "note": "Professional interface and product design tool with unlimited free drafts, better for apps, websites and design systems than social graphics.",
+      "slug": "figma"
     },
     {
       "name": "Photopea",
-      "slug": "photopea",
-      "note": "Free browser photo editor similar in spirit to Photoshop."
+      "note": "Free Photoshop-style editor in the browser with layers and PSD support, better for detailed photo editing than templates.",
+      "slug": "photopea"
     },
     {
       "name": "Adobe Express",
-      "slug": "adobe-express",
-      "note": "Adobe's simplified design tool; compare free features."
+      "note": "Adobe's simplified template design tool, a close Canva rival worth comparing for its free assets and Adobe font access.",
+      "slug": "adobe-express"
     }
   ],
   "related": [
-    "chatgpt",
-    "perplexity-ai",
-    "remove-bg"
+    "figma",
+    "photopea",
+    "adobe-express"
   ]
 }

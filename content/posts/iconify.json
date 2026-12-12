@@ -1,0 +1,68 @@
+{
+  "alternatives": [
+    {
+      "name": "Font Awesome",
+      "note": "A familiar icon library with free and Pro sets, better for one consistent style if you accept its licence and attribution terms."
+    },
+    {
+      "name": "Lucide",
+      "note": "A clean, consistent open-source interface icon set, better when visual uniformity matters more than Iconify's huge breadth."
+    },
+    {
+      "name": "Heroicons",
+      "note": "A smaller polished set from the Tailwind team, useful for simple interfaces that need fewer, carefully matched symbols."
+    }
+  ],
+  "category": "Design & Media",
+  "cons": [
+    "Licences vary by set, so careless mixing can create attribution, non-commercial or share-alike obligations inside an otherwise commercial product.",
+    "Visual consistency is your responsibility; icons from different sets may clash in stroke, corner radius, grid and level of detail.",
+    "The public API is a free shared service with fair-use limits and no promise that it should carry unlimited production traffic.",
+    "Brand icons remain trademarks, and using a logo merely because its file is available can still breach brand rules or imply endorsement."
+  ],
+  "features": [
+    "One catalogue across more than 200 open-source icon sets and over 300,000 icons on the public API, according to Iconify's official API documentation.",
+    "Consistent icon names and data format across sets, making it easier to mix a missing symbol into a project without changing your whole workflow.",
+    "Components and tooling for web development, including ways to load icons on demand, generate SVG or CSS, and bundle icon data for offline use.",
+    "A public API that can render SVG, return icon data, generate CSS for background or mask images and power search inside icon pickers.",
+    "Design-tool access through official plug-ins for Figma, Penpot and Sketch, plus copy-and-paste SVG for other design applications.",
+    "Each icon set page shows its author and licence, such as MIT with no attribution required or CC BY 4.0 with attribution required and commercial use allowed."
+  ],
+  "free_limits": [
+    "Verified December 13, 2026 against Iconify's official API and designer documentation: the public API hosts over 300,000 icons from more than 200 open-source sets and its servers are free to use.",
+    "The public API has fair-use and anti-abuse limits, although Iconify does not publish a simple numeric cap in the documentation checked; hosting your own open-source Iconify API is the route to an API without those public limits.",
+    "There is no Iconify subscription required for the framework, public API or design plug-ins, but the project asks users who rely on the public servers to consider supporting infrastructure and maintenance costs.",
+    "Licence accuracy matters: Iconify does not relicense third-party sets under one blanket permission, so MIT and Apache 2.0 sets generally allow commercial use without visible attribution, CC BY sets require attribution, and any CC BY-NC, share-alike or otherwise restricted set must be followed on its own terms or avoided for commercial work.",
+    "Brand and trademark icons need extra caution because an open copyright licence for artwork does not grant trademark rights or imply endorsement by the company whose logo is depicted.",
+    "Self-hosting the API or bundling icon data avoids dependence on the public service, but you then own updates, availability and licence records for every set you include."
+  ],
+  "how_to_use": [
+    "Search the Iconify icon sets catalogue for the concept you need, then compare style, grid, stroke weight and available variants before choosing.",
+    "Open the set page and record its author and licence in your project notes before using any icon in client or commercial work.",
+    "For design work, install the Figma, Penpot or Sketch plug-in, or copy the SVG and paste it into your design tool at the required size and colour.",
+    "For development, use an Iconify component, generated CSS or SVG, or bundle the icon data locally if your product must work offline or avoid third-party requests.",
+    "Keep your icon set choices consistent where possible, test small sizes for legibility, and add attribution wherever the chosen set's licence requires it."
+  ],
+  "intro": [
+    "Iconify is an open-source icon framework that brings hundreds of thousands of icons from many independent sets into one searchable system. Instead of installing a different package and learning a different naming scheme for every library, designers and developers can find an icon, copy its SVG or component code, and use a consistent prefix-and-name format across projects. It is particularly helpful when one set lacks a rare symbol another set already provides.",
+    "This iconify review: features and free limits explains the crucial distinction between the free framework and the icons themselves. Iconify's public API and tooling are free to use, but each icon set keeps its own licence. Many sets use MIT or Apache 2.0 and require no visible attribution, while others use Creative Commons licences that require credit, restrict commercial use or impose share-alike conditions, so checking the set is not optional.",
+    "Iconify suits developers, interface designers and small teams who want breadth without paying for a commercial icon subscription. It is less suitable if you want one perfectly consistent visual style, a single licence covering everything, or legal certainty without auditing assets. With a short licence check for each set you adopt, it can save substantial design and development time."
+  ],
+  "meta_description": "Iconify review: features and free limits, 300k open-source icons, per-set licences, attribution, public API, Figma plugin and alternatives.",
+  "official_url": "https://iconify.design",
+  "pros": [
+    "Enormous choice in one place, which is valuable for dashboards, niche industries and products needing symbols beyond a basic interface set.",
+    "Free framework, public API and design plug-ins remove subscription cost while still fitting professional Figma and development workflows.",
+    "Licence information is shown per set, making it possible to standardise on permissive MIT or Apache sets for commercial products.",
+    "Self-hosting and offline bundling options reduce reliance on a third-party API when reliability, privacy or performance requirements are strict."
+  ],
+  "related": [
+    "canva",
+    "figma",
+    "photopea"
+  ],
+  "slug": "iconify",
+  "status": "published",
+  "title": "Iconify Review: Features and Free Limits for Open-Source Icons",
+  "tool_name": "Iconify"
+}

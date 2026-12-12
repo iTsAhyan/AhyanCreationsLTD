@@ -111,10 +111,10 @@ Before writing each post, verify the tool still exists, its current free limits 
 | # | Tool / Topic | Target keyword | Slug | Internal links (3) |
 |---|--------------|----------------|------|--------------------|
 | 79 | Canva | canva review: features and free limits | `canva` | `figma`, `photopea`, `adobe-express` |
-| 80 | Figma | figma review: features and free limits | `figma` | `photopea`, `adobe-express`, `remove-bg` |
-| 81 | Photopea | photopea review: features and free limits | `photopea` | `adobe-express`, `remove-bg`, `tinypng` |
-| 82 | Adobe Express | adobe express review: features and free limits | `adobe-express` | `remove-bg`, `tinypng`, `squoosh` |
-| 83 | remove.bg | remove.bg review: features and free limits | `remove-bg` | `tinypng`, `squoosh`, `unsplash` |
+| 80 | Figma | figma review: features and free limits | `figma` | `photopea`, `adobe-express`, `pixelcut` |
+| 81 | Photopea | photopea review: features and free limits | `photopea` | `adobe-express`, `pixelcut`, `tinypng` |
+| 82 | Adobe Express | adobe express review: features and free limits | `adobe-express` | `pixelcut`, `tinypng`, `squoosh` |
+| 83 | Pixelcut | pixelcut review: features and free limits | `pixelcut` | `tinypng`, `squoosh`, `unsplash` |
 | 84 | TinyPNG | tinypng review: features and free limits | `tinypng` | `squoosh`, `unsplash`, `pexels` |
 | 85 | Squoosh | squoosh review: features and free limits | `squoosh` | `unsplash`, `pexels`, `coolors` |
 | 86 | Unsplash | unsplash review: features and free limits | `unsplash` | `pexels`, `coolors`, `google-fonts` |
@@ -122,6 +122,8 @@ Before writing each post, verify the tool still exists, its current free limits 
 | 88 | Coolors | coolors review: features and free limits | `coolors` | `google-fonts`, `iconify`, `canva` |
 | 89 | Google Fonts | google fonts review: features and free limits | `google-fonts` | `iconify`, `canva`, `figma` |
 | 90 | Iconify | iconify review: features and free limits | `iconify` | `canva`, `figma`, `photopea` |
+> Swap note (Dec 13, 2026): slot 83 was remove.bg; the standalone site closed December 1, 2026 and redirects to Canva, so Pixelcut replaces it in the same cluster. References updated.
+
 ## File & Utility Tools
 
 | # | Tool / Topic | Target keyword | Slug | Internal links (3) |

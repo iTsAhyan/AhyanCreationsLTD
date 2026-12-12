@@ -1,0 +1,71 @@
+{
+  "slug": "figma",
+  "title": "Figma Review: Features and Free Limits for Design Teams",
+  "meta_description": "Figma review: features and free limits on the Starter plan, files, version history, AI credits, seat pricing, pros, cons and alternatives.",
+  "category": "Design & Media",
+  "tool_name": "Figma",
+  "official_url": "https://www.figma.com",
+  "status": "published",
+  "intro": [
+    "Figma is a collaborative design platform best known for designing websites, apps and product interfaces in the browser. Designers build screens from frames, components and styles, link them into clickable prototypes, and share one live file instead of emailing versions back and forth. Developers and stakeholders can open the same link to comment, inspect measurements and export assets.",
+    "This figma review: features and free limits explains the free Starter plan and the seat-based pricing that replaced the old single editor price. Starter is generous for learning and personal work, with unlimited drafts, but shared team files, pages, version history and Dev Mode are where the limits bite.",
+    "Figma suits product designers, UI and UX teams, freelancers handing work to developers, and anyone who needs FigJam whiteboards or Figma Slides beside their design files. It is more tool than most people need for a single social graphic, where a template editor is faster. For interface work, it remains the default choice. Because files live online, a shared link always shows the latest version, which removes the confusion of renamed attachments and outdated exports that slows many small teams down during reviews, approvals and developer handoff each week."
+  ],
+  "features": [
+    "Figma Design with vector editing, auto layout, components, variants, variables and styles for building reusable interface design systems.",
+    "Interactive prototyping with links, overlays and animations, so stakeholders can click through flows before any code is written.",
+    "Real-time multiplayer editing and comments, with share links that let unlimited viewers review and comment on files.",
+    "FigJam whiteboards for brainstorming and workshops, and Figma Slides for presentations, included across seat types.",
+    "Dev Mode on paid seats for developer handoff, inspection, measurements and code snippets, plus an MCP server on higher plans.",
+    "Growing product family including Figma Make, Draw, Sites, Buzz, Motion and Specs, with AI features powered by monthly credits."
+  ],
+  "how_to_use": [
+    "Go to the official Figma website, create a free account, and start a design file in your drafts or from a UI kit or template.",
+    "Add frames for each screen size, then build with shapes, text, images and components, using auto layout so elements resize sensibly.",
+    "Create reusable components and styles for buttons, colours and typography so changes update everywhere they are used.",
+    "Switch to prototype mode, link frames together, and share a presentation link so others can click through and comment.",
+    "Invite collaborators as viewers or editors, export PNG, JPG, SVG or PDF assets, and let developers inspect spacing and properties."
+  ],
+  "free_limits": [
+    "Verified December 13, 2026 against Figma's official pricing page, pricing FAQ and Starter plan help article. Prices are in US dollars per seat per month.",
+    "The Starter plan is free. It includes unlimited drafts, UI kits and templates, and access to Figma Design, FigJam, Figma Slides, Draw, Sites, Buzz and Make, but Dev Mode is not available on Starter.",
+    "Shared team space is limited to one folder containing 3 total Figma Design and Figma Sites files, 3 FigJam files and 3 Figma Slides files, with a limit of 3 pages per file. You can co-edit with unlimited users on those files and share drafts with unlimited viewers, but draft collaborators get view access only.",
+    "Starter has only 30 days of version history, no team libraries, no Sites publishing, no template publishing and no AI image tools. AI credits are 150 per day, up to 500 per month.",
+    "Professional costs $16 per Full seat, $12 per Dev seat and $3 per Collab seat per month billed annually, or $20, $15 and $5 billed monthly. It adds unlimited files and projects, team libraries and advanced Dev Mode.",
+    "Organization is $55 Full, $25 Dev and $5 Collab per seat monthly billed annually, and Enterprise is $90, $35 and $5 billed annually. View and comment access is free on paid plans. Full seats include 3,000 to 4,250 AI credits monthly depending on plan."
+  ],
+  "pros": [
+    "Best-in-class real-time collaboration: designers, developers and clients work from one live file with comments in context. for everyone involved in the project.",
+    "Unlimited free drafts make Starter excellent for learning, portfolios, personal projects and evaluating the tool properly.",
+    "Components, variables and libraries scale from one landing page to a full product design system.",
+    "FigJam, Slides and prototyping sit beside design files, reducing the number of separate tools a team needs."
+  ],
+  "cons": [
+    "Only three shared design files, three pages per file and 30 days of version history on the free Starter plan.",
+    "No Dev Mode, team libraries or Sites publishing for free, so serious team handoff usually means paying.",
+    "Seat pricing is confusing: plan, seat type, billing period and AI credits all affect the final bill.",
+    "Large files and many collaborators can feel heavy, and offline work is far more limited than desktop tools."
+  ],
+  "alternatives": [
+    {
+      "name": "Canva",
+      "note": "Template-first design tool with a generous free plan, far faster for social posts, flyers and presentations than Figma.",
+      "slug": "canva"
+    },
+    {
+      "name": "Photopea",
+      "note": "Free browser photo editor with layers and PSD support, better for raster image work than interface design.",
+      "slug": "photopea"
+    },
+    {
+      "name": "Adobe Express",
+      "note": "Adobe's simplified design tool for quick branded graphics, useful when marketing assets matter more than product screens.",
+      "slug": "adobe-express"
+    }
+  ],
+  "related": [
+    "photopea",
+    "adobe-express",
+    "pixelcut"
+  ]
+}

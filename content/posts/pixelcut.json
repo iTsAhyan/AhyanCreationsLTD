@@ -1,0 +1,72 @@
+{
+  "slug": "pixelcut",
+  "title": "Pixelcut Review: Background Remover Features and Free Limits",
+  "meta_description": "Pixelcut review: features and free limits for background removal, HD downloads without a watermark, Pro pricing, pros, cons and alternatives.",
+  "category": "Design & Media",
+  "tool_name": "Pixelcut",
+  "official_url": "https://www.pixelcut.ai",
+  "status": "published",
+  "intro": [
+    "Pixelcut is an AI photo editor built around a job sellers and creators repeat weekly: cutting a subject out of its background and turning it into a clean product image, listing photo or social post. It works in the browser and in iOS and Android apps, so you can photograph a product, remove the background, place it on white or a generated scene, and export it without full design software.",
+    "This Pixelcut review: features and free limits focuses on what you can genuinely do for free, because the answer is generous but not unlimited. Free exports carry no watermark, yet full-resolution downloads are capped each day, generative tools are rationed, and the AI credits used by advanced image and video models sit on paid plans.",
+    "Pixelcut is also timely for anyone displaced by remove.bg, whose standalone website and self-service API closed on December 1, 2026, sending website users to Canva and developers to Leonardo.Ai. Pixelcut briefly used the Pixa name during 2026 before returning to Pixelcut at pixelcut.ai, so older guides may still say Pixa. It suits sellers and small teams needing fast cutouts, and is less ideal for precise manual retouching."
+  ],
+  "features": [
+    "Automatic background removal for product photos and portraits, with a Refine brush for edges around hair, fur, jewellery and other fine detail.",
+    "Transparent, white, coloured, photographic and AI-generated backgrounds, turning one cutout into a marketplace listing, advert or lifestyle product scene.",
+    "Magic Eraser, Generative Fill and Expand Image for removing clutter, filling missing areas and reshaping a photo for different placements.",
+    "Image upscaling for small listing photos, plus AI product photography tools that restyle a plain product shot.",
+    "Batch background removal with consistent sizing, padding and backgrounds, downloaded as a ZIP keeping the original file names.",
+    "Advanced third-party AI image and video models on paid plans, plus video background removal, inside the same editor."
+  ],
+  "how_to_use": [
+    "Open the background remover in your browser and upload a JPG, PNG, WEBP, HEIC or AVIF image; Pixelcut lists a 50 MB maximum for this tool.",
+    "Let the AI remove the background, then zoom in and use Refine on tricky edges such as hair, transparent materials or thin product parts.",
+    "Choose a transparent PNG or plain white background, or keep editing with a new background, shadow, upscale or generative fill.",
+    "Download the free HD result without a watermark, or sign in free for the full-resolution version if daily downloads remain.",
+    "Check the export at full size before publishing, especially edges and text, then compress it if the PNG is larger than necessary."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Pixelcut's official pricing, background remover, remove.bg alternative and help pages: Free costs $0 with limited background removal, limited upscaling and exports without a watermark.",
+    "No account is needed to try the web remover, but free downloads differ by device: a preview on a computer, or 2 full-resolution downloads a day in a phone browser. A free sign-in gives 3 full-resolution downloads a day.",
+    "Pixelcut's help centre says free users typically get 3 uses a day of powerful generative tools such as Generative Fill and Expand Image. AI Backgrounds and Pro Eraser are paid, and no AI credits are listed for Free.",
+    "Pro costs $10 a month billed monthly or $8 a month billed yearly: unlimited background removal and upscaling, 600 AI credits a month, a 3-person team, 1,000 batch exports a month and a commercial licence.",
+    "Business costs $30 a month billed monthly or $24 a month billed yearly, with 3,600 AI credits a month, a 10-person team, 2,000 batch exports a month and a commercial licence.",
+    "Credits pay for advanced partner image and video models, with the cost varying by model and shown before you generate. Pixelcut's own generative tools use no credits but have soft daily limits, estimated at 300 a day on Pro.",
+    "The developer API is priced separately: background removal from $0.05 per image, API plans from $10 a month for 1,000 credits, and 100 free credits for eligible accounts."
+  ],
+  "pros": [
+    "Free exports have no watermark, so the free plan produces usable images rather than a branded preview you must replace.",
+    "The workflow is fast for product photos: upload, automatic cutout, white or generated background, then export, without learning layers or masks.",
+    "Pro is comparatively cheap for unlimited background removal and upscaling, and includes a 3-person team rather than charging per seat.",
+    "Batch editing, marketplace presets and a separate API make Pixelcut credible for a whole catalogue, not only one-off images."
+  ],
+  "cons": [
+    "Free full-resolution downloads stop at 3 a day even with sign-in, so catalogue work hits the ceiling almost immediately.",
+    "Limits are layered and confusing: daily download caps, soft generative limits, monthly batch exports and model credits each govern different tools.",
+    "Pixelcut advertises batches of up to 10,000 images on Pro, yet pricing caps batch exports at 1,000 a month; plan around the monthly figure.",
+    "A commercial licence is listed only on paid plans, although help pages say you keep ownership of uploaded images you hold rights to."
+  ],
+  "alternatives": [
+    {
+      "name": "Canva",
+      "note": "A full design suite with its own background remover, better if the cutout goes straight into posters, presentations and social designs.",
+      "slug": "canva"
+    },
+    {
+      "name": "Photopea",
+      "note": "A free browser photo editor with layers and masks, better when you want manual control over difficult edges instead of automation.",
+      "slug": "photopea"
+    },
+    {
+      "name": "Adobe Express",
+      "note": "Adobe's quick design tool for social posts and marketing graphics, useful if templates matter as much as the background removal itself.",
+      "slug": "adobe-express"
+    }
+  ],
+  "related": [
+    "tinypng",
+    "squoosh",
+    "unsplash"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "alternatives": [
+    {
+      "name": "Fontsource",
+      "note": "Self-hosted open-source font packages for web projects, better when you want npm-style installation and no Google-hosted requests."
+    },
+    {
+      "name": "Adobe Fonts",
+      "note": "A large commercial library included with Creative Cloud plans, better for premium families, but not free outside that subscription."
+    },
+    {
+      "name": "Fontshare",
+      "note": "Free families from Indian Type Foundry with its own licence terms, useful for a less familiar look if you check redistribution rules first."
+    }
+  ],
+  "category": "Design & Media",
+  "cons": [
+    "Licence duties still exist when you modify, bundle or redistribute font files, and they differ between OFL, Apache and Ubuntu-licensed families.",
+    "Hosted fonts create a third-party request from every visitor's browser, which can matter for privacy law, consent design and strict performance budgets.",
+    "Popular families can make unrelated brands look similar, and the catalogue cannot provide the exclusivity of a commissioned or commercial typeface.",
+    "Loading too many families, weights or icon files will slow pages; free licensing does not remove the need for typographic restraint."
+  ],
+  "features": [
+    "A large searchable catalogue of serif, sans-serif, display, handwriting and monospace families, with previews for comparing tone.",
+    "Simple web embedding: add the generated stylesheet link to your page, then name the family in CSS, while Google serves browser-appropriate font files.",
+    "Downloadable font files for desktop design, print work, apps and self-hosting, for use beyond the browser.",
+    "Variable fonts in many families, allowing weight and sometimes other axes to be adjusted smoothly instead of loading many separate static files.",
+    "Material Symbols and Icons are included through Google Fonts, with a variable icon font file and Apache License 2.0 terms stated on the official icons page.",
+    "A Developer API provides metadata about available families, styles, subsets and files for querying the catalogue programmatically."
+  ],
+  "free_limits": [
+    "Verified December 13, 2026 against Google's official developer and privacy pages: all catalogue fonts are open source, free of cost and usable in non-commercial or commercial projects, including products that are sold.",
+    "There is no paid Google Fonts plan for the catalogue or the hosted CSS service, and the Web API is unauthenticated; the separate Developer API for metadata requires an API key with each request, and Google does not publish a simple quota figure in its Developer API documentation.",
+    "Licence conditions are per family: most use the SIL Open Font License, some use Apache License 2.0 and the Ubuntu family uses the Ubuntu Font Licence, so check the exact family before modifying or redistributing files.",
+    "Under the SIL Open Font License you may use, embed, modify and bundle fonts with software, but you may not sell the font files by themselves, modified versions must stay under the same licence with copyright and licence notices included, and a modified version may not use a Reserved Font Name without the copyright holder's written permission; documents you create with the font are not forced under the licence.",
+    "Hosted embedding sends each visitor's IP address, requested URL, user agent and referer to Google, although Google says the API sets and logs no cookies and does not use the data for profiles or targeted advertising; self-hosting avoids sending visit data to Google but makes file size, browser compatibility and updates your responsibility.",
+    "Fonts outside the catalogue are not covered by these terms, so a Google-owned typeface you have merely seen in Google branding must not be assumed free to use."
+  ],
+  "how_to_use": [
+    "Browse Google Fonts, type a realistic headline or paragraph into the preview, and filter by category, language support and the styles your project actually needs.",
+    "Choose only the weights and styles you will use; every extra file adds loading cost, even when the licence itself costs nothing.",
+    "For a website, copy the generated embed code into your page and apply the family in CSS, or download the files if you plan to self-host them.",
+    "Before commercial release, open the chosen family's licence information and keep a copy with your project records, especially if you bundle or redistribute font files.",
+    "Test real content on mobile and desktop for readability, language coverage, fallback behaviour and loading shift before treating the typography as finished."
+  ],
+  "intro": [
+    "Google Fonts is Google's catalogue of open-source typefaces for websites, apps, documents, logos and print. You browse families by style, language and appearance, preview your own words, then either add a stylesheet link to a web page or download the files for local use. For many sites, it removes licensing cost and technical friction at once.",
+    "This google fonts review: features and free limits focuses on the part people most often misunderstand: free does not mean one identical licence for every family. Google states that all fonts in the catalogue are released under open-source licences and can be used in commercial projects, but each family carries its own licence, most commonly the SIL Open Font License, with some families under Apache 2.0 or the Ubuntu Font Licence.",
+    "Google Fonts suits website owners, developers, designers and creators who need dependable typography without buying a licence for every project. It is less suitable if you need an exclusive brand typeface, a very specific commercial family, or complete control without checking files and licences yourself. For open, practical typography, however, it is one of the strongest free resources available."
+  ],
+  "meta_description": "Google Fonts review: features and free limits, open-source licences, commercial use, web embedding, self-hosting, privacy, API keys and alternatives.",
+  "official_url": "https://fonts.google.com",
+  "pros": [
+    "Genuinely free for commercial websites, apps, logos, print and sold products, with no per-pageview font licence bill to manage.",
+    "Fast to implement through hosted CSS, with Google optimising delivery and serving suitable formats for different browsers automatically.",
+    "Self-hosting is permitted under the family licences, giving privacy-conscious sites a lawful way to avoid visitor requests to Google.",
+    "Variable fonts and Material Symbols extend the catalogue beyond static text faces into flexible typography and interface icons."
+  ],
+  "related": [
+    "iconify",
+    "canva",
+    "figma"
+  ],
+  "slug": "google-fonts",
+  "status": "published",
+  "title": "Google Fonts Review: Features and Free Limits for Web Typography",
+  "tool_name": "Google Fonts"
+}
