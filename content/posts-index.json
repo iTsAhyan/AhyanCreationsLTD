@@ -3,8 +3,8 @@
   "site": "Ahyan Creations — AI & Web Tools",
   "origin": "https://ahyancreations.top",
   "base_path": "/",
-  "total_posts": 100,
-  "published_count": 100,
+  "total_posts": 120,
+  "published_count": 120,
   "draft_count": 0,
   "categories": [
     {
@@ -62,6 +62,15 @@
       "canonical_url": "https://ahyancreations.top/category/file-utility-tools"
     },
     {
+      "name": "Guides & How-Tos",
+      "slug": "guides-how-tos",
+      "count": 20,
+      "published_count": 20,
+      "draft_count": 0,
+      "path": "/category/guides-how-tos",
+      "canonical_url": "https://ahyancreations.top/category/guides-how-tos"
+    },
+    {
       "name": "SEO & Marketing",
       "slug": "seo-marketing",
       "count": 12,
@@ -113,6 +122,7 @@
           "slug": "microsoft-copilot"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -148,6 +158,7 @@
           "slug": "perplexity-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -183,6 +194,7 @@
           "slug": "grammarly"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -218,6 +230,7 @@
           "slug": "grok"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -253,6 +266,7 @@
           "slug": "microsoft-copilot"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -288,6 +302,7 @@
           "slug": "copy-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -323,6 +338,7 @@
           "slug": "poe"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -358,6 +374,7 @@
           "slug": "rytr"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -393,6 +410,7 @@
           "slug": "perplexity-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -428,6 +446,7 @@
           "slug": "claude"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -463,6 +482,7 @@
           "slug": "grok"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -498,6 +518,7 @@
           "slug": "writesonic"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -533,6 +554,7 @@
           "slug": "grammarly"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -568,6 +590,7 @@
           "slug": "google-gemini"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -603,6 +626,7 @@
           "slug": "rytr"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -638,6 +662,7 @@
           "slug": "freepik-ai-image-generator"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -673,6 +698,7 @@
           "slug": "krea-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -708,6 +734,7 @@
           "slug": "playground-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -743,6 +770,7 @@
           "slug": "playground-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -778,6 +806,7 @@
           "slug": "recraft"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -813,6 +842,7 @@
           "slug": "flux-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -848,6 +878,7 @@
           "slug": "recraft"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -883,6 +914,7 @@
           "slug": "flux-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -918,6 +950,7 @@
           "slug": "stable-diffusion"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -953,6 +986,7 @@
           "slug": "flux-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -988,6 +1022,7 @@
           "slug": "microsoft-designer-image-creator"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1023,6 +1058,7 @@
           "slug": "canva-magic-media"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1058,6 +1094,7 @@
           "slug": "napkin-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1093,6 +1130,7 @@
           "slug": "claude"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1128,6 +1166,7 @@
           "slug": "perplexity-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1163,6 +1202,7 @@
           "slug": "perplexity-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1198,6 +1238,7 @@
           "slug": "descript"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1233,6 +1274,7 @@
           "slug": "claude"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1268,6 +1310,7 @@
           "slug": "consensus"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1303,6 +1346,7 @@
           "slug": "capacities"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1338,6 +1382,7 @@
           "slug": "canva"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1373,6 +1418,7 @@
           "slug": "capacities"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1408,6 +1454,7 @@
           "slug": "google-notebooklm"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1443,6 +1490,7 @@
           "slug": "microsoft-copilot"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1478,6 +1526,7 @@
           "slug": "runway"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1513,6 +1562,7 @@
           "slug": "heygen"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1548,6 +1598,7 @@
           "slug": "descript"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1583,6 +1634,7 @@
           "slug": "pika"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1618,6 +1670,7 @@
           "slug": "capcut"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1653,6 +1706,7 @@
           "slug": "pika"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1688,6 +1742,7 @@
           "slug": "capcut"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1723,6 +1778,7 @@
           "slug": "descript"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1758,6 +1814,7 @@
           "slug": "hailuo-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1793,6 +1850,7 @@
           "slug": "kling-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1828,6 +1886,7 @@
           "slug": "murf-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1863,6 +1922,7 @@
           "slug": "murf-ai"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1898,6 +1958,7 @@
           "slug": "photopea"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1933,6 +1994,7 @@
           "slug": "adobe-express"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -1968,6 +2030,7 @@
           "slug": null
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2003,6 +2066,7 @@
           "slug": "adobe-express"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2038,6 +2102,7 @@
           "slug": null
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2073,6 +2138,7 @@
           "slug": null
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2108,6 +2174,7 @@
           "slug": "google-fonts"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2143,6 +2210,7 @@
           "slug": "pixelcut"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2178,6 +2246,7 @@
           "slug": "adobe-express"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2213,6 +2282,7 @@
           "slug": "pexels"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2248,6 +2318,7 @@
           "slug": "canva"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2283,6 +2354,7 @@
           "slug": "google-fonts"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2318,6 +2390,7 @@
           "slug": "pdf24-tools"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2353,6 +2426,7 @@
           "slug": "sejda"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2388,6 +2462,7 @@
           "slug": "gtmetrix"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2423,6 +2498,7 @@
           "slug": "pdf24-tools"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2458,6 +2534,7 @@
           "slug": "sejda"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2493,6 +2570,7 @@
           "slug": "pdf24-tools"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2528,6 +2606,7 @@
           "slug": "pdf24-tools"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2563,6 +2642,7 @@
           "slug": "wolframalpha"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2598,6 +2678,7 @@
           "slug": "chatgpt"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2631,6 +2712,977 @@
         {
           "name": "Perplexity AI",
           "slug": "perplexity-ai"
+        }
+      ],
+      "tools": [],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-ai-image-generators",
+      "title": "Best Free AI Image Generators with Generous Free Tiers",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-image-generators-with-generous-free-tiers.html",
+      "path": "/best-free-ai-image-generators-with-generous-free-tiers",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-image-generators-with-generous-free-tiers",
+      "meta_description": "Compare AI image generators with genuinely generous free tiers, including daily allowances and licence limits checked in December 2026.",
+      "word_count": 865,
+      "official_url": null,
+      "related": [
+        "leonardo-ai",
+        "guide-background-removers",
+        "microsoft-designer-image-creator"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Leonardo AI",
+          "slug": "leonardo-ai",
+          "official_url": "https://leonardo.ai"
+        },
+        {
+          "name": "Krea AI",
+          "slug": "krea-ai",
+          "official_url": "https://www.krea.ai"
+        },
+        {
+          "name": "Magnific (formerly Freepik) AI Image Generator",
+          "slug": "freepik-ai-image-generator",
+          "official_url": "https://www.magnific.com/ai/image-generator"
+        },
+        {
+          "name": "Playground AI",
+          "slug": "playground-ai",
+          "official_url": "https://playgroundai.com"
+        },
+        {
+          "name": "Adobe Firefly",
+          "slug": "adobe-firefly",
+          "official_url": "https://firefly.adobe.com"
+        },
+        {
+          "name": "Microsoft Designer Image Creator",
+          "slug": "microsoft-designer-image-creator",
+          "official_url": "https://designer.microsoft.com"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-background-removers",
+      "title": "Best Free AI Background Removers for Clean Product Photos",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-background-removers-for-clean-product-photos.html",
+      "path": "/best-free-ai-background-removers-for-clean-product-photos",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-background-removers-for-clean-product-photos",
+      "meta_description": "Compare free AI background removers for product photos, with honest download limits, watermarks and Pro-only catches checked on December 13, 2026.",
+      "word_count": 876,
+      "official_url": null,
+      "related": [
+        "guide-remove-watermarks-objects",
+        "pixelcut",
+        "guide-image-resizers-converters"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Pixelcut",
+          "slug": "pixelcut",
+          "official_url": "https://www.pixelcut.ai"
+        },
+        {
+          "name": "Photoroom",
+          "slug": null,
+          "official_url": "https://www.photoroom.com"
+        },
+        {
+          "name": "Photopea",
+          "slug": "photopea",
+          "official_url": "https://www.photopea.com"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "official_url": "https://www.canva.com"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-chatgpt-plus-alternatives",
+      "title": "Best Free Alternatives to ChatGPT Plus for Daily Tasks",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-alternatives-to-chatgpt-plus-for-daily-tasks.html",
+      "path": "/best-free-alternatives-to-chatgpt-plus-for-daily-tasks",
+      "canonical_url": "https://ahyancreations.top/best-free-alternatives-to-chatgpt-plus-for-daily-tasks",
+      "meta_description": "Free alternatives to ChatGPT Plus compared honestly: Claude, Gemini, DeepSeek, Copilot, Perplexity and Poe, with caps and who should still pay.",
+      "word_count": 869,
+      "official_url": null,
+      "related": [
+        "claude",
+        "guide-writing-paraphrasing",
+        "chatgpt"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "official_url": "https://claude.ai"
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "google-gemini",
+          "official_url": "https://gemini.google.com"
+        },
+        {
+          "name": "DeepSeek",
+          "slug": "deepseek",
+          "official_url": "https://chat.deepseek.com"
+        },
+        {
+          "name": "Microsoft Copilot",
+          "slug": "microsoft-copilot",
+          "official_url": "https://copilot.microsoft.com"
+        },
+        {
+          "name": "Perplexity AI",
+          "slug": "perplexity-ai",
+          "official_url": "https://www.perplexity.ai"
+        },
+        {
+          "name": "Poe",
+          "slug": "poe",
+          "official_url": "https://poe.com"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-code-assistants",
+      "title": "Best Free AI Code Assistants and Debugging Helpers",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-code-assistants-and-debugging-helpers.html",
+      "path": "/best-free-ai-code-assistants-and-debugging-helpers",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-code-assistants-and-debugging-helpers",
+      "meta_description": "Compare free AI code assistants for completions, chat, and debugging, with honest monthly and quota limits checked in December 2026.",
+      "word_count": 849,
+      "official_url": null,
+      "related": [
+        "github-copilot",
+        "guide-chatgpt-plus-alternatives",
+        "cursor"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Muse",
+          "slug": "github-copilot",
+          "official_url": "https://github.com/features/copilot"
+        },
+        {
+          "name": "Cursor (now Grok Build)",
+          "slug": "cursor",
+          "official_url": "https://cursor.com"
+        },
+        {
+          "name": "Windsurf (now Devin Desktop)",
+          "slug": "windsurf",
+          "official_url": "https://devin.ai"
+        },
+        {
+          "name": "DeepSeek",
+          "slug": "deepseek",
+          "official_url": "https://chat.deepseek.com"
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "official_url": "https://chatgpt.com"
+        },
+        {
+          "name": "CodePen",
+          "slug": "codepen",
+          "official_url": "https://codepen.io"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-convert-audio-video",
+      "title": "Free Web Tools to Convert Audio and Video Formats Fast",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "free-web-tools-to-convert-audio-and-video-formats-fast.html",
+      "path": "/free-web-tools-to-convert-audio-and-video-formats-fast",
+      "canonical_url": "https://ahyancreations.top/free-web-tools-to-convert-audio-and-video-formats-fast",
+      "meta_description": "Convert audio and video online for free with CloudConvert, Convertio, CapCut and Clideo, comparing daily credits, file sizes and watermark limits.",
+      "word_count": 856,
+      "official_url": null,
+      "related": [
+        "cloudconvert",
+        "guide-trim-crop-compress-mp4",
+        "convertio"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "CloudConvert",
+          "slug": "cloudconvert",
+          "official_url": "https://cloudconvert.com"
+        },
+        {
+          "name": "Convertio",
+          "slug": "convertio",
+          "official_url": "https://convertio.co"
+        },
+        {
+          "name": "CapCut",
+          "slug": "capcut",
+          "official_url": "https://www.capcut.com"
+        },
+        {
+          "name": "Clideo",
+          "slug": null,
+          "official_url": "https://clideo.com/"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-image-resizers-converters",
+      "title": "Top Free Online Image Resizers and Format Converters",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "top-free-online-image-resizers-and-format-converters.html",
+      "path": "/top-free-online-image-resizers-and-format-converters",
+      "canonical_url": "https://ahyancreations.top/top-free-online-image-resizers-and-format-converters",
+      "meta_description": "Resize, compress and convert images free with TinyPNG, Squoosh, iLoveIMG, CloudConvert and Convertio, compared by batch, size and privacy limits.",
+      "word_count": 864,
+      "official_url": null,
+      "related": [
+        "tinypng",
+        "guide-background-removers",
+        "squoosh"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "TinyPNG",
+          "slug": "tinypng",
+          "official_url": "https://tinypng.com"
+        },
+        {
+          "name": "Squoosh",
+          "slug": "squoosh",
+          "official_url": "https://squoosh.app"
+        },
+        {
+          "name": "iLoveIMG",
+          "slug": null,
+          "official_url": "https://www.iloveimg.com"
+        },
+        {
+          "name": "CloudConvert",
+          "slug": "cloudconvert",
+          "official_url": "https://cloudconvert.com"
+        },
+        {
+          "name": "Convertio",
+          "slug": "convertio",
+          "official_url": "https://convertio.co"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-logo-generators",
+      "title": "Best Free AI Logo and Brand Identity Generators",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-logo-and-brand-identity-generators.html",
+      "path": "/best-free-ai-logo-and-brand-identity-generators",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-logo-and-brand-identity-generators",
+      "meta_description": "Compare free AI logo generators for a usable download: Hatchful, Canva, Adobe Express and Recraft, with commercial-use and watermark limits explained.",
+      "word_count": 934,
+      "official_url": null,
+      "related": [
+        "canva",
+        "guide-presentation-makers",
+        "recraft"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Shopify Logo Maker (Hatchful)",
+          "slug": null,
+          "official_url": "https://Hatchful.com/"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "official_url": "https://www.canva.com"
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express",
+          "official_url": "https://www.adobe.com/express/"
+        },
+        {
+          "name": "Recraft",
+          "slug": "recraft",
+          "official_url": "https://www.recraft.ai"
+        },
+        {
+          "name": "Ideogram",
+          "slug": "ideogram",
+          "official_url": "https://ideogram.ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-notion-alternatives",
+      "title": "Best Free Alternatives to Notion for Notes and Task Lists",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-alternatives-to-notion-for-notes-and-task-lists.html",
+      "path": "/best-free-alternatives-to-notion-for-notes-and-task-lists",
+      "canonical_url": "https://ahyancreations.top/best-free-alternatives-to-notion-for-notes-and-task-lists",
+      "meta_description": "Free Notion alternatives for notes and tasks compared honestly: Capacities, Obsidian, Joplin and Reclaim, with limits checked on December 13, 2026.",
+      "word_count": 911,
+      "official_url": null,
+      "related": [
+        "capacities",
+        "guide-research-study-assistants",
+        "notion-ai"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Capacities",
+          "slug": "capacities",
+          "official_url": "https://capacities.io"
+        },
+        {
+          "name": "Obsidian",
+          "slug": null,
+          "official_url": "https://obsidian.md"
+        },
+        {
+          "name": "Joplin",
+          "slug": null,
+          "official_url": "https://joplinapp.org"
+        },
+        {
+          "name": "Reclaim.ai",
+          "slug": "reclaim-ai",
+          "official_url": "https://www.reclaim.ai"
+        },
+        {
+          "name": "Notion AI",
+          "slug": "notion-ai",
+          "official_url": "https://www.notion.com"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-ocr-tools",
+      "title": "Free Online OCR Tools to Extract Text from Scanned Images",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "free-online-ocr-tools-to-extract-text-from-scanned-images.html",
+      "path": "/free-online-ocr-tools-to-extract-text-from-scanned-images",
+      "canonical_url": "https://ahyancreations.top/free-online-ocr-tools-to-extract-text-from-scanned-images",
+      "meta_description": "Extract editable text from scans and photos with free online OCR tools, comparing page, file-size, and hourly limits checked in December 2026.",
+      "word_count": 844,
+      "official_url": null,
+      "related": [
+        "ilovepdf",
+        "guide-summarize-pdfs",
+        "sejda"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "PDF24 Tools",
+          "slug": "pdf24-tools",
+          "official_url": "https://tools.pdf24.org"
+        },
+        {
+          "name": "Sejda",
+          "slug": "sejda",
+          "official_url": "https://www.sejda.com"
+        },
+        {
+          "name": "iLovePDF",
+          "slug": "ilovepdf",
+          "official_url": "https://www.ilovepdf.com"
+        },
+        {
+          "name": "OnlineOCR",
+          "slug": null,
+          "official_url": "https://www.onlineocr.net"
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "official_url": "https://chatgpt.com"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-pdf-merge-split-compress",
+      "title": "Free Browser Tools to Merge, Split, and Compress PDFs Online",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "free-browser-tools-to-merge-split-and-compress-pdfs-online.html",
+      "path": "/free-browser-tools-to-merge-split-and-compress-pdfs-online",
+      "canonical_url": "https://ahyancreations.top/free-browser-tools-to-merge-split-and-compress-pdfs-online",
+      "meta_description": "Merge, split and compress PDFs free in your browser with iLovePDF, Smallpdf, Sejda and PDF24, with real limits checked on December 13, 2026.",
+      "word_count": 882,
+      "official_url": null,
+      "related": [
+        "ilovepdf",
+        "guide-summarize-pdfs",
+        "smallpdf"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "iLovePDF",
+          "slug": "ilovepdf",
+          "official_url": "https://www.ilovepdf.com"
+        },
+        {
+          "name": "Smallpdf",
+          "slug": "smallpdf",
+          "official_url": "https://smallpdf.com"
+        },
+        {
+          "name": "Sejda",
+          "slug": "sejda",
+          "official_url": "https://www.sejda.com"
+        },
+        {
+          "name": "PDF24 Tools",
+          "slug": "pdf24-tools",
+          "official_url": "https://tools.pdf24.org"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-photoshop-alternatives",
+      "title": "Best Free Alternatives to Photoshop for Quick Photo Edits",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-alternatives-to-photoshop-for-quick-photo-edits.html",
+      "path": "/best-free-alternatives-to-photoshop-for-quick-photo-edits",
+      "canonical_url": "https://ahyancreations.top/best-free-alternatives-to-photoshop-for-quick-photo-edits",
+      "meta_description": "Edit photos free without Photoshop using Photopea, Canva, Adobe Express, Figma and Pixelcut, comparing layers, watermarks and daily download limits.",
+      "word_count": 885,
+      "official_url": null,
+      "related": [
+        "photopea",
+        "guide-background-removers",
+        "canva"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Photopea",
+          "slug": "photopea",
+          "official_url": "https://www.photopea.com"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "official_url": "https://www.canva.com"
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express",
+          "official_url": "https://www.adobe.com/express/"
+        },
+        {
+          "name": "Figma",
+          "slug": "figma",
+          "official_url": "https://www.figma.com"
+        },
+        {
+          "name": "Pixelcut",
+          "slug": "pixelcut",
+          "official_url": "https://www.pixelcut.ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-presentation-makers",
+      "title": "Best Free AI Presentation Makers for Fast Slide Decks",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-presentation-makers-for-fast-slide-decks.html",
+      "path": "/best-free-ai-presentation-makers-for-fast-slide-decks",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-presentation-makers-for-fast-slide-decks",
+      "meta_description": "Compare free AI presentation makers Gamma, Canva and Napkin AI, plus Beautiful.ai's trial, with honest credit, branding and export limits.",
+      "word_count": 852,
+      "official_url": null,
+      "related": [
+        "gamma",
+        "guide-logo-generators",
+        "beautiful-ai"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Gamma",
+          "slug": "gamma",
+          "official_url": "https://gamma.app"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "official_url": "https://www.canva.com"
+        },
+        {
+          "name": "Napkin AI",
+          "slug": "napkin-ai",
+          "official_url": "https://www.napkin.ai"
+        },
+        {
+          "name": "Beautiful.ai",
+          "slug": "beautiful-ai",
+          "official_url": "https://www.beautiful.ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-qr-codes-short-links",
+      "title": "How to Create QR Codes and Short Links Free Without Signups",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "how-to-create-qr-codes-and-short-links-free-without-signups.html",
+      "path": "/how-to-create-qr-codes-and-short-links-free-without-signups",
+      "canonical_url": "https://ahyancreations.top/how-to-create-qr-codes-and-short-links-free-without-signups",
+      "meta_description": "Create free QR codes and short links without signup using QRCode Monkey and TinyURL, plus Canva, Adobe Express and Buffer, with static-code limits.",
+      "word_count": 949,
+      "official_url": null,
+      "related": [
+        "canva",
+        "guide-ocr-tools",
+        "adobe-express"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "QRCode Monkey",
+          "slug": null,
+          "official_url": "https://www.qrcode-monkey.com/"
+        },
+        {
+          "name": "TinyURL",
+          "slug": null,
+          "official_url": "https://tinyurl.com"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "official_url": "https://www.canva.com"
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express",
+          "official_url": "https://www.adobe.com/express/"
+        },
+        {
+          "name": "Buffer",
+          "slug": "buffer",
+          "official_url": "https://buffer.com"
+        },
+        {
+          "name": "Bitly",
+          "slug": null,
+          "official_url": "https://bitly.com"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-remove-watermarks-objects",
+      "title": "How to Remove Watermarks or Unwanted Objects from Images Free",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "how-to-remove-watermarks-or-unwanted-objects-from-images-free.html",
+      "path": "/how-to-remove-watermarks-or-unwanted-objects-from-images-free",
+      "canonical_url": "https://ahyancreations.top/how-to-remove-watermarks-or-unwanted-objects-from-images-free",
+      "meta_description": "Remove unwanted objects, people or your own watermark from photos you own, free. Compare Pixelcut, Photopea, Canva and Adobe Express limits.",
+      "word_count": 897,
+      "official_url": null,
+      "related": [
+        "pixelcut",
+        "guide-background-removers",
+        "canva"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Pixelcut",
+          "slug": "pixelcut",
+          "official_url": "https://www.pixelcut.ai"
+        },
+        {
+          "name": "Photopea",
+          "slug": "photopea",
+          "official_url": "https://www.photopea.com"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "official_url": "https://www.canva.com"
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express",
+          "official_url": "https://www.adobe.com/express/"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-research-study-assistants",
+      "title": "Top Free AI Research and Study Assistants for Students",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "top-free-ai-research-and-study-assistants-for-students.html",
+      "path": "/top-free-ai-research-and-study-assistants-for-students",
+      "canonical_url": "https://ahyancreations.top/top-free-ai-research-and-study-assistants-for-students",
+      "meta_description": "Compare free AI research assistants for students, from cited paper search to notebook chat, with honest free limits checked in December 2026.",
+      "word_count": 851,
+      "official_url": null,
+      "related": [
+        "perplexity-ai",
+        "guide-summarize-pdfs",
+        "consensus"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Perplexity AI",
+          "slug": "perplexity-ai",
+          "official_url": "https://www.perplexity.ai"
+        },
+        {
+          "name": "Consensus",
+          "slug": "consensus",
+          "official_url": "https://consensus.app"
+        },
+        {
+          "name": "Elicit",
+          "slug": "elicit",
+          "official_url": "https://elicit.com"
+        },
+        {
+          "name": "Google NotebookLM",
+          "slug": "google-notebooklm",
+          "official_url": "https://notebook.google.com"
+        },
+        {
+          "name": "WolframAlpha",
+          "slug": "wolframalpha",
+          "official_url": "https://www.wolframalpha.com"
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "official_url": "https://chatgpt.com"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-summarize-pdfs",
+      "title": "How to Summarize Long PDFs Free Using AI Tools",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "how-to-summarize-long-pdfs-free-using-ai-tools.html",
+      "path": "/how-to-summarize-long-pdfs-free-using-ai-tools",
+      "canonical_url": "https://ahyancreations.top/how-to-summarize-long-pdfs-free-using-ai-tools",
+      "meta_description": "Summarize long PDFs free with NotebookLM, ChatGPT, Claude or Smallpdf, with upload limits and a step-by-step method checked on December 13, 2026.",
+      "word_count": 858,
+      "official_url": null,
+      "related": [
+        "ilovepdf",
+        "guide-pdf-merge-split-compress",
+        "google-notebooklm"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Google NotebookLM",
+          "slug": "google-notebooklm",
+          "official_url": "https://notebook.google.com"
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "official_url": "https://chatgpt.com"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "official_url": "https://claude.ai"
+        },
+        {
+          "name": "Smallpdf",
+          "slug": "smallpdf",
+          "official_url": "https://smallpdf.com"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-transcribe-audio-video",
+      "title": "How to Transcribe Audio and Video to Text Free Online",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "how-to-transcribe-audio-and-video-to-text-free-online.html",
+      "path": "/how-to-transcribe-audio-and-video-to-text-free-online",
+      "canonical_url": "https://ahyancreations.top/how-to-transcribe-audio-and-video-to-text-free-online",
+      "meta_description": "Transcribe audio and video to text free with TurboScribe, Otter.ai, Fireflies, Descript and CapCut, compared by minutes, exports and privacy.",
+      "word_count": 863,
+      "official_url": null,
+      "related": [
+        "otter-ai",
+        "guide-voice-text-to-speech",
+        "descript"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "TurboScribe",
+          "slug": null,
+          "official_url": "https://turboscribe.ai"
+        },
+        {
+          "name": "Otter.ai",
+          "slug": "otter-ai",
+          "official_url": "https://otter.ai"
+        },
+        {
+          "name": "Fireflies.ai",
+          "slug": "fireflies-ai",
+          "official_url": "https://fireflies.ai"
+        },
+        {
+          "name": "Descript",
+          "slug": "descript",
+          "official_url": "https://www.descript.com"
+        },
+        {
+          "name": "CapCut",
+          "slug": "capcut",
+          "official_url": "https://www.capcut.com"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-trim-crop-compress-mp4",
+      "title": "How to Trim, Crop, and Compress MP4 Videos in Your Browser",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "how-to-trim-crop-and-compress-mp4-videos-in-your-browser.html",
+      "path": "/how-to-trim-crop-and-compress-mp4-videos-in-your-browser",
+      "canonical_url": "https://ahyancreations.top/how-to-trim-crop-and-compress-mp4-videos-in-your-browser",
+      "meta_description": "Trim, crop, and compress MP4 videos in your browser with free tools, comparing watermark, resolution, and credit limits checked in December 2026.",
+      "word_count": 840,
+      "official_url": null,
+      "related": [
+        "capcut",
+        "guide-convert-audio-video",
+        "cloudconvert"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "CapCut",
+          "slug": "capcut",
+          "official_url": "https://www.capcut.com"
+        },
+        {
+          "name": "Clideo",
+          "slug": null,
+          "official_url": "https://clideo.com/"
+        },
+        {
+          "name": "Descript",
+          "slug": "descript",
+          "official_url": "https://www.descript.com"
+        },
+        {
+          "name": "CloudConvert",
+          "slug": "cloudconvert",
+          "official_url": "https://cloudconvert.com"
+        },
+        {
+          "name": "Convertio",
+          "slug": "convertio",
+          "official_url": "https://convertio.co"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-voice-text-to-speech",
+      "title": "Best Free AI Voice and Text-to-Speech Tools in 2026",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-voice-and-text-to-speech-tools-in-2026.html",
+      "path": "/best-free-ai-voice-and-text-to-speech-tools-in-2026",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-voice-and-text-to-speech-tools-in-2026",
+      "meta_description": "Best free AI voice and text-to-speech tools in 2026, with honest character caps, attribution and commercial limits checked on December 13, 2026.",
+      "word_count": 864,
+      "official_url": null,
+      "related": [
+        "elevenlabs",
+        "guide-transcribe-audio-video",
+        "murf-ai"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "ElevenLabs",
+          "slug": "elevenlabs",
+          "official_url": "https://elevenlabs.io"
+        },
+        {
+          "name": "CapCut",
+          "slug": "capcut",
+          "official_url": "https://www.capcut.com"
+        },
+        {
+          "name": "Murf AI",
+          "slug": "murf-ai",
+          "official_url": "https://murf.ai"
+        },
+        {
+          "name": "Descript",
+          "slug": "descript",
+          "official_url": "https://www.descript.com"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-writing-paraphrasing",
+      "title": "Best Free AI Writing and Paraphrasing Tools for Beginners",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-writing-and-paraphrasing-tools-for-beginners.html",
+      "path": "/best-free-ai-writing-and-paraphrasing-tools-for-beginners",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-writing-and-paraphrasing-tools-for-beginners",
+      "meta_description": "Start AI writing and paraphrasing for free with Grammarly, QuillBot, ChatGPT and Claude, comparing word limits, prompts and honest free-plan rules.",
+      "word_count": 885,
+      "official_url": null,
+      "related": [
+        "grammarly",
+        "guide-chatgpt-plus-alternatives",
+        "quillbot"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Grammarly",
+          "slug": "grammarly",
+          "official_url": "https://www.grammarly.com"
+        },
+        {
+          "name": "QuillBot",
+          "slug": "quillbot",
+          "official_url": "https://quillbot.com"
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "official_url": "https://chatgpt.com"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "official_url": "https://claude.ai"
+        },
+        {
+          "name": "Rytr",
+          "slug": "rytr",
+          "official_url": "https://rytr.me"
         }
       ],
       "date_published": "2026-12-13",
@@ -2668,6 +3720,7 @@
           "slug": "google-keyword-planner"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2703,6 +3756,7 @@
           "slug": "ubersuggest"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2738,6 +3792,7 @@
           "slug": "mangools"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2773,6 +3828,7 @@
           "slug": "ubersuggest"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2808,6 +3864,7 @@
           "slug": "semrush"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2843,6 +3900,7 @@
           "slug": "answerthepublic"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2878,6 +3936,7 @@
           "slug": "frase"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2913,6 +3972,7 @@
           "slug": "semrush"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2948,6 +4008,7 @@
           "slug": "mangools"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -2983,6 +4044,7 @@
           "slug": "screaming-frog"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3018,6 +4080,7 @@
           "slug": "semrush"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3053,6 +4116,7 @@
           "slug": "alsoasked"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3088,6 +4152,7 @@
           "slug": "replit"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3123,6 +4188,7 @@
           "slug": "codepen"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3158,6 +4224,7 @@
           "slug": "lovable"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3193,6 +4260,7 @@
           "slug": "bolt-new"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3228,6 +4296,7 @@
           "slug": "codepen"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3263,6 +4332,7 @@
           "slug": "lighthouse"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3298,6 +4368,7 @@
           "slug": "bolt-new"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3333,6 +4404,7 @@
           "slug": "replit"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3368,6 +4440,7 @@
           "slug": "codepen"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3403,6 +4476,7 @@
           "slug": "lighthouse"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3438,6 +4512,7 @@
           "slug": "replit"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3473,6 +4548,7 @@
           "slug": "v0-by-vercel"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3508,6 +4584,7 @@
           "slug": "replit"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3543,6 +4620,7 @@
           "slug": "replit"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     },
@@ -3578,6 +4656,7 @@
           "slug": "replit"
         }
       ],
+      "tools": [],
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
     }

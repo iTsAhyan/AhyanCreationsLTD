@@ -3,50 +3,52 @@
 - **Date:** 2026-12-13
 - **Origin:** https://ahyancreations.top
 - **Result:** PASS — 0 error(s), 0 warning(s)
-- **Posts checked:** 100 published
-- **HTML pages in repo root:** 110
-- **Sitemap URLs:** 109
-- **Feed items:** 100
-- **Structure:** every post is a separate committed .html file in the repo root named from its full title (`<title-slug>.html`, e.g. `chatgpt-review-features-and-free-limits-explained.html`), served by Cloudflare Pages at the extensionless canonical `https://ahyancreations.top/<title-slug>`; categories are `category/<category>.html` files at `/category/<category>`; home is `index.html` at `/`.
+- **Posts checked:** 120 published
+- **HTML pages in repo root:** 131
+- **Sitemap URLs:** 130
+- **Feed items:** 120
+- **Structure:** every post is a separate committed .html file in the repo root named from its full title (`<title-slug>.html`, e.g. `chatgpt-review-features-and-free-limits-explained.html`), served by Cloudflare Pages at the extensionless canonical `https://ahyancreations.top/<title-slug>` (100 tool-guide reviews + 20 Guides & How-Tos listicle/how-to guides, HowTo schema on the How-to guides); categories are `category/<category>.html` files at `/category/<category>`; home is `index.html` at `/`.
 
 ## Check summary
 
 | Check | Passed | Total | Result |
 | --- | ---: | ---: | --- |
-| Post page exists (title-named file) | 100 | 100 | PASS |
-| Page filename from full title | 100 | 100 | PASS |
-| Exactly one H1 (= title) | 100 | 100 | PASS |
-| Canonical self-referencing (extensionless) | 100 | 100 | PASS |
-| Meta description 100-170 chars | 100 | 100 | PASS |
-| OpenGraph meta | 100 | 100 | PASS |
-| Twitter meta | 100 | 100 | PASS |
-| Meta robots index,follow | 100 | 100 | PASS |
-| JSON-LD Article+BreadcrumbList+FAQPage | 100 | 100 | PASS |
-| JSON-LD URLs extensionless | 100 | 100 | PASS |
-| Internal links extensionless, no old slugs | 100 | 100 | PASS |
-| FAQ visible in HTML | 100 | 100 | PASS |
-| Exactly 3 related links resolving | 100 | 100 | PASS |
-| Alternatives table (caption + 3 rows) | 100 | 100 | PASS |
-| Official link rel=nofollow | 100 | 100 | PASS |
-| Visible publish date | 100 | 100 | PASS |
-| Word count 750-1000 | 100 | 100 | PASS |
+| Post page exists (title-named file) | 120 | 120 | PASS |
+| Page filename from full title | 120 | 120 | PASS |
+| Exactly one H1 (= title) | 120 | 120 | PASS |
+| Canonical self-referencing (extensionless) | 120 | 120 | PASS |
+| Meta description 100-170 chars | 120 | 120 | PASS |
+| OpenGraph meta | 120 | 120 | PASS |
+| Twitter meta | 120 | 120 | PASS |
+| Meta robots index,follow | 120 | 120 | PASS |
+| JSON-LD Article+BreadcrumbList+FAQPage | 120 | 120 | PASS |
+| JSON-LD URLs extensionless | 120 | 120 | PASS |
+| Internal links extensionless, no old slugs | 120 | 120 | PASS |
+| FAQ visible in HTML | 120 | 120 | PASS |
+| Exactly 3 related links resolving | 120 | 120 | PASS |
+| Alternatives/comparison table (caption + rows) | 120 | 120 | PASS |
+| Official link rel=nofollow | 120 | 120 | PASS |
+| Visible publish date | 120 | 120 | PASS |
+| Word count 750-1000 | 120 | 120 | PASS |
+| Guide internal tool links >= 3 | 20 | 20 | PASS |
+| HowTo schema on How-to guides | 5 | 5 | PASS |
 | Titles unique across site | 1 | 1 | PASS |
 | Meta descriptions unique across site | 1 | 1 | PASS |
 | Canonicals unique across site | 1 | 1 | PASS |
 | Home JSON-LD WebSite+Organization | 1 | 1 | PASS |
-| Category JSON-LD CollectionPage+BreadcrumbList+ItemList | 8 | 8 | PASS |
+| Category JSON-LD CollectionPage+BreadcrumbList+ItemList | 9 | 9 | PASS |
 | Sitemap exact URL set | 1 | 1 | PASS |
-| Sitemap lastmod on every URL | 109 | 109 | PASS |
+| Sitemap lastmod on every URL | 130 | 130 | PASS |
 | robots.txt Sitemap line | 1 | 1 | PASS |
 | posts.json counts | 1 | 1 | PASS |
-| posts.json entries match content | 100 | 100 | PASS |
+| posts.json entries match content | 120 | 120 | PASS |
 | content/posts-index.json matches posts.json | 1 | 1 | PASS |
 | feed.xml links extensionless title URLs | 1 | 1 | PASS |
 | feed.xml items | 1 | 1 | PASS |
 | _headers exists | 1 | 1 | PASS |
 | _redirects old short slugs -> title URLs (no loop rules) | 1 | 1 | PASS |
 | assets/favicon.svg exists | 1 | 1 | PASS |
-| No popunder/redirect patterns | 116 | 116 | PASS |
+| No popunder/redirect patterns | 137 | 137 | PASS |
 
 ## Failures
 

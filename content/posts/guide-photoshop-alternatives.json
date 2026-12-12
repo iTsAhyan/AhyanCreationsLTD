@@ -1,0 +1,89 @@
+{
+  "slug": "guide-photoshop-alternatives",
+  "type": "guide",
+  "title": "Best Free Alternatives to Photoshop for Quick Photo Edits",
+  "meta_description": "Edit photos free without Photoshop using Photopea, Canva, Adobe Express, Figma and Pixelcut, comparing layers, watermarks and daily download limits.",
+  "category": "Guides & How-Tos",
+  "breadcrumb_label": "Photoshop Alternatives",
+  "status": "published",
+  "intro": [
+    "Most quick photo edits do not need Photoshop: crop a product shot, remove a background, add text for a post, or fix a scanned image before sending it. The right free alternative depends on whether you need real layers and masks, a template that does the layout for you, or one AI button that finishes a single job.",
+    "We checked the free limits on December 13, 2026. The tools below cover those three styles, and each note says where the free plan stops, because a watermarked export or a daily download cap matters more than a long feature list when a deadline is close."
+  ],
+  "quick_picks": [
+    "Closest to Photoshop in a browser: Photopea, free with ads and no install.",
+    "Best template-based edits: Canva, for posts, flyers and simple photo layouts.",
+    "Best Adobe-style quick designs: Adobe Express, with free templates and stock.",
+    "Best for interface and layout work: Figma Starter, within its file limits.",
+    "Best one-click background removal: Pixelcut, with limited free full-resolution downloads."
+  ],
+  "tools": [
+    {
+      "name": "Photopea",
+      "slug": "photopea",
+      "official_url": "https://www.photopea.com",
+      "best_for": "Layer-based editing that feels familiar to Photoshop users, including opening PSD-style work in the browser. It is the pick for masks, adjustments and precise crops without installing software or creating an account.",
+      "free_limits": "The editor is free for anyone for any purpose, including commercial work, and the free version shows advertisements; logging in is optional. Your work belongs to you and may be sold without crediting Photopea, while Premium mainly removes ads and adds storage, history steps and AI credits."
+    },
+    {
+      "name": "Canva",
+      "slug": "canva",
+      "official_url": "https://www.canva.com",
+      "best_for": "Turning a photo into a finished post, flyer, thumbnail or presentation slide with templates and drag-and-drop text. It is faster than a layer editor when the layout matters more than pixel-level retouching.",
+      "free_limits": "Canva Free is permanent for one person with 1.6M+ templates, 4.7M+ free assets and 5GB storage. Premium elements are watermarked for free users, AI use is limited monthly, and Background Remover, Magic Resize and most Magic Studio tools are Pro features."
+    },
+    {
+      "name": "Adobe Express",
+      "slug": "adobe-express",
+      "official_url": "https://www.adobe.com/express/",
+      "best_for": "Quick branded graphics and photo posts inside Adobe's ecosystem, with templates, stock and fonts ready to use. It suits social content and simple documents more than detailed photo restoration.",
+      "free_limits": "Free costs US$0 with no credit card, 5GB storage, 345,000+ templates and 1M+ royalty-free stock assets, and exports include transparent PNG. Premium templates and assets need Premium, generative AI is limited free daily use, and brand kits, Resize and Erase are Premium features."
+    },
+    {
+      "name": "Figma",
+      "slug": "figma",
+      "official_url": "https://www.figma.com",
+      "best_for": "Laying out app screens, web graphics and multi-size marketing assets where photos sit inside a design system. It is less a photo retoucher and more the place to assemble polished layouts with other people.",
+      "free_limits": "The Starter plan is free with unlimited drafts, but shared team space is limited to one folder with 3 Figma Design and Sites files, 3 FigJam files and 3 Slides files, 3 pages per file and 30 days of version history. There are no team libraries or AI image tools on Starter."
+    },
+    {
+      "name": "Pixelcut",
+      "slug": "pixelcut",
+      "official_url": "https://www.pixelcut.ai",
+      "best_for": "Removing a background, upscaling or cleaning up a product photo with AI in a few clicks. It is the fastest option here when the whole job is one clean cut-out for a shop listing or profile.",
+      "free_limits": "Free costs $0 with limited background removal and upscaling and exports without a watermark. Downloads differ by device: a preview on a computer, 2 full-resolution downloads a day in a phone browser, or 3 a day with a free sign-in, and powerful generative tools are typically limited to 3 uses a day."
+    }
+  ],
+  "steps": [
+    "Name the job first: retouch with layers, design a layout, or remove a background in one click.",
+    "Open a copy of the photo, never your only original, and crop to the final shape before adding effects.",
+    "Make the main edit, then zoom in to check edges, especially hair, glass and product outlines.",
+    "Add text last, keeping it away from busy parts of the photo so it stays readable on a phone.",
+    "Export PNG for graphics with text or transparency, JPG for photographs, and keep an editable master file."
+  ],
+  "choosing_tips": [
+    "If you need layers, masks and familiar shortcuts, start with Photopea; if you need a finished layout fast, start with a template editor.",
+    "Check whether background removal is free before designing around it, because it is a paid feature in some editors and a daily-limited one in others.",
+    "Free stock and template licences still have rules: use assets inside your design and do not resell them as standalone files.",
+    "Save masters locally. Browser editors can lose unsaved work if a tab closes, and free cloud storage fills quickly."
+  ],
+  "faqs": [
+    {
+      "q": "Which free alternative is most like Photoshop?",
+      "a": "Photopea is the closest match for layer-based editing in a browser, and it is free for commercial work with ads. Canva and Adobe Express are easier for template layouts, but they do not replace detailed retouching with masks and adjustment layers."
+    },
+    {
+      "q": "Can I remove a photo background for free?",
+      "a": "Yes, with limits. Pixelcut offers watermark-free free exports with a small number of full-resolution downloads a day, while Canva's Background Remover is a Pro feature. Check the download size before you rely on a free result for print."
+    },
+    {
+      "q": "Are free edits safe for commercial use?",
+      "a": "Often, but it depends on the tool and the assets inside the design. Photopea says your work belongs to you, while template and stock licences in Canva and Adobe Express restrict reselling assets as-is, so read the licence for client and merchandise work."
+    }
+  ],
+  "related": [
+    "photopea",
+    "guide-background-removers",
+    "canva"
+  ]
+}

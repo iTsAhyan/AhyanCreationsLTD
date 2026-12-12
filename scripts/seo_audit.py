@@ -37,7 +37,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from build import load_posts, post_file, title_slug, word_count  # noqa: E402
+from build import load_posts, post_file, post_type, title_slug, word_count  # noqa: E402
 
 try:
     from build import WORD_TARGET
@@ -45,7 +45,7 @@ except ImportError:  # pragma: no cover - build.py defines it
     WORD_TARGET = (750, 1000)
 
 AUDIT_DATE = "2026-12-13"
-EXPECTED_TOTAL_POSTS = 100
+EXPECTED_TOTAL_POSTS = 120
 META_MIN, META_MAX = 100, 170
 OG_REQUIRED = ("og:title", "og:description", "og:url", "og:type")
 TWITTER_REQUIRED = ("twitter:card", "twitter:title", "twitter:description")
@@ -58,7 +58,7 @@ BANNED = re.compile(r"popunder|pop-under|window\.open\s*\(|location\.replace|"
 BANNED_SUFFIXES = (".html", ".css", ".js", ".txt", ".xml", ".json")
 CONTAINER_TAGS = {"section", "div", "article", "main", "aside", "nav",
                   "header", "footer", "ul", "ol", "li", "figure"}
-CONTEXT_IDS = {"related", "alternatives", "faq", "official"}
+CONTEXT_IDS = {"related", "alternatives", "faq", "official", "comparison", "recommended-tools"}
 
 
 def category_slug(category):
@@ -361,7 +361,7 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url,
                      "JSON-LD Article+BreadcrumbList+FAQPage",
                      "FAQ visible in HTML",
                      "Exactly 3 related links resolving",
-                     "Alternatives table (caption + 3 rows)",
+                     "Alternatives/comparison table (caption + rows)",
                      "Official link rel=nofollow", "Visible publish date"):
             audit.record(name, False, f"{slug}: page missing")
     else:
@@ -415,8 +415,10 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url,
                   if u.split("?")[0].endswith(".html")]
         audit.record("JSON-LD URLs extensionless", not bad_ld,
                      f"{slug}: JSON-LD .html URL(s) {bad_ld[:3]}")
-        old_hrefs = {f"{base_path}{old}" for old in (by_slug or {})}
-        old_hrefs |= {f"{base_path}{old}/" for old in (by_slug or {})}
+        old_slugs = [o for o, p in (by_slug or {}).items()
+                     if post_type(p) != "guide"]
+        old_hrefs = {f"{base_path}{old}" for old in old_slugs}
+        old_hrefs |= {f"{base_path}{old}/" for old in old_slugs}
         bad_links = [href for href, _r, _c in page.links
                      if href.startswith("/")
                      and (href.split("#")[0].endswith(".html")
@@ -473,27 +475,59 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url,
             f"{slug}: {len(related)} related internal link(s) "
             f"{related}, unresolved: {unresolved or 'none'}")
 
+        is_guide = post_type(post) == "guide"
+        table_ctx = "comparison" if is_guide else "alternatives"
+        expected_rows = len(post.get("tools", [])) if is_guide else 3
         table = next((t for t in page.tables
-                      if t["context"] == "alternatives"), None)
+                      if t["context"] == table_ctx), None)
         if table is None and page.tables:
             table = page.tables[0]
         audit.record(
-            "Alternatives table (caption + 3 rows)",
+            "Alternatives/comparison table (caption + rows)",
             table is not None and bool(table["caption"])
-            and table["data_rows"] == 3,
-            f"{slug}: alternatives table "
+            and table["data_rows"] == expected_rows,
+            f"{slug}: table "
             + ("missing" if table is None else
                f"caption={table['caption']!r}, "
-               f"data rows={table['data_rows']}, expected caption + 3 rows"))
+               f"data rows={table['data_rows']}, expected caption + "
+               f"{expected_rows} rows"))
 
-        official = [rel for href, rel, _ctx in page.links
-                    if href == post.get("official_url")]
-        audit.record(
-            "Official link rel=nofollow",
-            bool(official)
-            and any("nofollow" in rel.split() for rel in official),
-            f"{slug}: official link {post.get('official_url')} "
-            f"missing or without rel=nofollow (found rels: {official})")
+        if is_guide:
+            bad_official = []
+            for tool in post.get("tools", []):
+                rels = [rel for href, rel, _ctx in page.links
+                        if href == tool["official_url"]]
+                if not rels or not any("nofollow" in r.split() for r in rels):
+                    bad_official.append(tool["name"])
+            audit.record(
+                "Official link rel=nofollow", not bad_official,
+                f"{slug}: official link(s) missing/nofollow for "
+                f"{bad_official}")
+            hrefs_all = {href for href, _r, _c in page.links}
+            linked = [t for t in post.get("tools", []) if t.get("slug")
+                      and by_slug and t["slug"] in by_slug
+                      and f"{base_path}{title_slug(by_slug[t['slug']])}"
+                      in hrefs_all]
+            audit.record(
+                "Guide internal tool links >= 3", len(linked) >= 3,
+                f"{slug}: {len(linked)} internal tool-guide links")
+            if post["title"].startswith("How to"):
+                types_found = set()
+                for b in blocks:
+                    types_found |= schema_types(b)
+                audit.record(
+                    "HowTo schema on How-to guides",
+                    "HowTo" in types_found,
+                    f"{slug}: HowTo JSON-LD missing")
+        else:
+            official = [rel for href, rel, _ctx in page.links
+                        if href == post.get("official_url")]
+            audit.record(
+                "Official link rel=nofollow",
+                bool(official)
+                and any("nofollow" in rel.split() for rel in official),
+                f"{slug}: official link {post.get('official_url')} "
+                f"missing or without rel=nofollow (found rels: {official})")
 
         audit.record(
             "Visible publish date",
@@ -677,6 +711,9 @@ def audit_site(audit, out, base_path, origin, published, categories,
                             f"{base_path}{title_slug(post)!r}")
                     if "status" in entry and entry["status"] != "published":
                         problems.append(f"status {entry['status']!r}")
+                    if entry.get("type") != post_type(post):
+                        problems.append(
+                            f"type {entry.get('type')!r} != {post_type(post)!r}")
                     audit.record("posts.json entries match content",
                                  not problems,
                                  f"posts.json {post['slug']}: "
@@ -758,11 +795,12 @@ def audit_site(audit, out, base_path, origin, published, categories,
                           redirects_file.read_text(
                               encoding="utf-8", errors="replace").splitlines()
                           if line.strip() and not line.strip().startswith("#")]
+    tool_posts = [p for p in published if post_type(p) != "guide"]
     expected_redirects = (
         {(f"{base_path}{p['slug']}", f"{base_path}{title_slug(p)}")
-         for p in published} |
+         for p in tool_posts} |
         {(f"{base_path}{p['slug']}/", f"{base_path}{title_slug(p)}")
-         for p in published} |
+         for p in tool_posts} |
         {(f"{base_path}category/{category_slug(c)}/",
           f"{base_path}category/{category_slug(c)}")
          for c in categories})
@@ -781,8 +819,8 @@ def audit_site(audit, out, base_path, origin, published, categories,
                 for parts in redirect_lines),
         "_redirects missing" if not redirects_file.exists() else
         f"_redirects has {len(redirect_lines)} rules, expected "
-        f"{len(expected_redirects)} 301s (100 posts x bare+slash, "
-        f"8 category folder forms); loop rules: {loop_rules or 'none'}; "
+        f"{len(expected_redirects)} 301s (tool-guide posts x bare+slash, "
+        f"category folder forms); loop rules: {loop_rules or 'none'}; "
         f"missing: {sorted(expected_redirects - actual_redirects)[:3]}; "
         f"extra: {sorted(actual_redirects - expected_redirects)[:3]}")
     audit.record("assets/favicon.svg exists",
@@ -840,7 +878,9 @@ def write_report(audit, stats, origin):
         "(`<title-slug>.html`, e.g. "
         "`chatgpt-review-features-and-free-limits-explained.html`), "
         "served by Cloudflare Pages at the extensionless canonical "
-        "`https://ahyancreations.top/<title-slug>`; categories are "
+        "`https://ahyancreations.top/<title-slug>` (100 tool-guide "
+        "reviews + 20 Guides & How-Tos listicle/how-to guides, "
+        "HowTo schema on the How-to guides); categories are "
         "`category/<category>.html` files at `/category/<category>`; "
         "home is `index.html` at `/`.",
         "",

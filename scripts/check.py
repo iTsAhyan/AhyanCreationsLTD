@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from build import load_posts, post_file, title_slug, word_count, WORD_TARGET  # noqa: E402
+from build import load_posts, post_file, post_type, title_slug, word_count, WORD_TARGET  # noqa: E402
 
 
 class Page(HTMLParser):
@@ -54,7 +54,7 @@ class Page(HTMLParser):
             self.canonical = a.get("href")
         elif tag == "section" and a.get("aria-labelledby") == "related":
             self._in_related = True
-        elif tag == "section" and a.get("aria-labelledby") == "alternatives":
+        elif tag == "section" and a.get("aria-labelledby") in ("alternatives", "comparison"):
             self._in_alt_table = True
         elif tag == "tr" and self._in_alt_table:
             self.alt_rows += 1
@@ -181,17 +181,40 @@ def main():
             errors.append(f"{post['slug']}: canonical {page.canonical} "
                           f"!= {expected_canonical}")
         raw = page_file.read_text(encoding="utf-8")
-        for section in ("Introduction", "Key Features", "How to Use", "Free Limits",
-                        "Pros and Cons", "Free Alternatives", "Official Link",
-                        "Related Posts"):
-            if section not in raw:
-                errors.append(f"{post['slug']}: missing section '{section}'")
-        if page.alt_rows != 4:  # header row + exactly 3 alternatives
-            errors.append(f"{post['slug']}: alternatives table has "
-                          f"{page.alt_rows - 1} data rows, expected 3")
-        official = [rel for href, rel in page.links if href == post["official_url"]]
-        if not official or "nofollow" not in official[0]:
-            errors.append(f"{post['slug']}: official link missing rel=nofollow")
+        if post_type(post) == "guide":
+            for section in ("Introduction", "Quick Picks", "Recommended Tools",
+                            "Comparison Table", "Choosing Tips",
+                            "Frequently Asked Questions", "Related Posts"):
+                if section not in raw:
+                    errors.append(f"{post['slug']}: missing section '{section}'")
+            if page.alt_rows != len(post["tools"]) + 1:
+                errors.append(f"{post['slug']}: comparison table has "
+                              f"{page.alt_rows - 1} data rows, "
+                              f"expected {len(post['tools'])}")
+            for tool in post["tools"]:
+                rels = [rel for href, rel in page.links
+                        if href == tool["official_url"]]
+                if not rels or not any("nofollow" in r for r in rels):
+                    errors.append(f"{post['slug']}: official link for "
+                                  f"{tool['name']} missing rel=nofollow")
+            hrefs_all = {href for href, _rel in page.links}
+            linked = [t for t in post["tools"] if t.get("slug")
+                      and f"{base_path}{title_slug(by_slug[t['slug']])}" in hrefs_all]
+            if len(linked) < 3:
+                errors.append(f"{post['slug']}: only {len(linked)} internal "
+                              f"tool-guide links, expected at least 3")
+        else:
+            for section in ("Introduction", "Key Features", "How to Use", "Free Limits",
+                            "Pros and Cons", "Free Alternatives", "Official Link",
+                            "Related Posts"):
+                if section not in raw:
+                    errors.append(f"{post['slug']}: missing section '{section}'")
+            if page.alt_rows != 4:  # header row + exactly 3 alternatives
+                errors.append(f"{post['slug']}: alternatives table has "
+                              f"{page.alt_rows - 1} data rows, expected 3")
+            official = [rel for href, rel in page.links if href == post["official_url"]]
+            if not official or "nofollow" not in official[0]:
+                errors.append(f"{post['slug']}: official link missing rel=nofollow")
         if page.related_links != 3:
             errors.append(f"{post['slug']}: {page.related_links} related-post "
                           f"links, expected exactly 3")
@@ -201,9 +224,10 @@ def main():
             if expected_href not in hrefs:
                 errors.append(f"{post['slug']}: related link "
                               f"{expected_href} missing")
-        for old_href in (f"{base_path}{post['slug']}",
+        for old_href in ((f"{base_path}{post['slug']}",
                          f"{base_path}{post['slug']}/",
-                         f"{base_path}{post['slug']}.html"):
+                         f"{base_path}{post['slug']}.html")
+                         if post_type(post) != "guide" else ()):
             if old_href in hrefs:
                 errors.append(f"{post['slug']}: stale old-slug link "
                               f"{old_href} still present")

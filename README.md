@@ -9,7 +9,9 @@ GitHub and connecting Cloudflare Pages are separate, later steps.
 - **Stack:** Static HTML/CSS (no JS needed) + Python stdlib generator +
   GitHub + Cloudflare Pages
 - **Category:** AI & Web Tools
-- **Content:** 100 published SEO posts (750–1000 words each, 8 categories),
+- **Content:** 120 published SEO posts (750–1000 words each, 9 categories:
+  100 single-tool reviews + 20 listicle/how-to guides in
+  **Guides & How-Tos**),
   each as its own separate `.html` file in the repo root named from its
   full title (`<title-slug>.html`, e.g.
   `chatgpt-review-features-and-free-limits-explained.html`), served at
@@ -33,9 +35,9 @@ GitHub and connecting Cloudflare Pages are separate, later steps.
 
 ```
 index.html                   ← generated home page (committed)
-<title-slug>.html  (×100)    ← generated post pages, filename = slugified
+<title-slug>.html  (×120)    ← generated post pages, filename = slugified
                                full post title, one .html file per post
-category/<category>.html (×8)← generated category pages
+category/<category>.html (×9)← generated category pages
 404.html, sitemap.xml, robots.txt, feed.xml, posts.json,
 _headers, _redirects         ← generated site files (committed)
 config.json                  ← origin + base_path + ad slots (edit this)
@@ -44,7 +46,7 @@ assets/style.css             ← stylesheet source (hashed copy generated beside
 assets/favicon.svg           ← site icon
 content/posts/*.json         ← one JSON file per post (source of truth)
 content/posts-index.json     ← generated inventory of every post (see below)
-content-plan.md / .csv       ← 100-topic plan (keyword, slug, 3 internal links each)
+content-plan.md / .csv       ← 120-topic plan (keyword, slug, 3 internal links each)
 scripts/make_content_plan.py ← regenerates the content plan
 scripts/check.py             ← validates root .html site (links, meta, structure)
 scripts/seo_audit.py         ← full SEO audit of root site; writes SEO-AUDIT.md
@@ -89,6 +91,16 @@ python3 -m http.server 8000   # optional local preview of the repo root
    filename/URL derive from the title, so changing a published title
    renames its page — add a 301 from the old title URL in that case.
 
+**Guide posts** (`type: "guide"`, category `Guides & How-Tos`, slug
+`guide-<short-id>`) use a listicle/how-to schema instead: `intro`,
+`quick_picks`, `tools` (4–6 entries with name, optional internal
+`slug` linking to that tool's review, official URL, `best_for`,
+honest `free_limits`), `steps`, `choosing_tips`, explicit `faqs`
+(exactly 3) and `related` (exactly 3). At least 3 recommended tools
+must link to existing tool-guide pages. Titles are exact
+Best/How-to titles (Ahyan's list); the filename is the slugified
+full title as with every post.
+
 
 ## Posts index (JSON)
 
@@ -101,9 +113,10 @@ clear exactly which posts exist and what type they are:
 Each contains the generated date, origin, total/published/draft counts,
 categories with counts, and a `posts[]` list (sorted by category, then
 slug) with slug (internal ID), title, tool name, category,
-`type: "tool-guide"`, status, `file` (the title-named .html file),
+`type` (`"tool-guide"` or `"guide"`), status, `file` (the title-named .html file),
 extensionless path, canonical URL, meta description, word count,
-official URL, related slugs, alternatives (names + slugs) and
+official URL, related slugs, alternatives (names + slugs; guides list
+their recommended `tools` instead) and
 published/modified dates.
 
 **Page names come from post titles** (Ahyan's instruction): the title
@@ -119,7 +132,8 @@ only correct canonical form, while the `.html` file stays in the repo.
 Categories follow the same rule (`category/<category>.html` file at
 `/category/<category>`). Old short-slug URLs (`/chatgpt` and
 `/chatgpt/`) 301-redirect to the title URL via the generated
-`_redirects` (208 rules); no rule points extensionless → `.html`,
+`_redirects` (209 rules: 100 tool posts × bare+slash + 9 category folder forms;
+guides are new and need no old-slug redirect); no rule points extensionless → `.html`,
 which would loop against Pages' own redirect.
 
 ## SEO features
@@ -132,14 +146,15 @@ Implemented legitimate on-page/technical SEO throughout:
   (drafts and 404 stay `noindex`)
 - JSON-LD structured data describing visible content only: `Article` +
   `BreadcrumbList` + `FAQPage` on posts, `WebSite` + `Organization` on
-  the home page, `CollectionPage` + `BreadcrumbList` + `ItemList` on
+  the home page (plus `HowTo` on How-to guides, steps matching the
+  visible list exactly), `CollectionPage` + `BreadcrumbList` + `ItemList` on
   category pages. No fake ratings or reviews — ever.
 - A visible 3-question FAQ on every post, generated from that post's own
   verified data, matching its `FAQPage` schema exactly
 - Header/footer category navigation, breadcrumbs, exactly 3 related-post
   internal links per post, skip-to-content link, table captions
 - `sitemap.xml` with `<lastmod>`, `robots.txt`, RSS at `/feed.xml`
-  (100 items), favicon, theme-color
+  (120 items), favicon, theme-color
 - Content-hashed CSS filename with 1-year immutable cache via the
   generated Cloudflare `_headers` file (plus security headers; deliberately
   no strict CSP, which would break future ad banner code)
@@ -183,8 +198,8 @@ patterns appear in the output.
 3. Attach the root domain `ahyancreations.top` to this Pages project in
    Cloudflare. This replaces the previous homepage at the root.
 4. After deploy, verify the domain in Google Search Console and submit
-   `https://ahyancreations.top/sitemap.xml` (109 URLs: home + 8
-   categories + 100 posts, each with `<lastmod>`).
+   `https://ahyancreations.top/sitemap.xml` (130 URLs: home + 9
+   categories + 120 posts, each with `<lastmod>`).
 
 ## What Ahyan must supply
 

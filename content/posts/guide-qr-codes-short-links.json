@@ -1,0 +1,96 @@
+{
+  "slug": "guide-qr-codes-short-links",
+  "type": "guide",
+  "title": "How to Create QR Codes and Short Links Free Without Signups",
+  "meta_description": "Create free QR codes and short links without signup using QRCode Monkey and TinyURL, plus Canva, Adobe Express and Buffer, with static-code limits.",
+  "category": "Guides & How-Tos",
+  "breadcrumb_label": "QR Codes & Short Links",
+  "status": "published",
+  "intro": [
+    "A QR code on a poster and a short link in a message solve the same problem: nobody wants to type a long web address. The catch is that many free generators create trial codes that stop working, or charge later for editing the destination after printing.",
+    "We checked the free limits on December 13, 2026. The safest free route is a static QR code, which stores the address inside the pattern and cannot expire, or a short link from a service whose free links never expire. Dynamic codes you can edit and track are usually the paid part, so decide before you print."
+  ],
+  "quick_picks": [
+    "Best no-signup QR code: QRCode Monkey, for static codes with a logo and vector downloads.",
+    "Best no-signup short link: TinyURL, with permanent redirects and a QR code for each link.",
+    "Best QR code inside a design: Canva, with static codes and dynamic codes on free plans.",
+    "Best simple branded code: Adobe Express, for static URL codes that never expire.",
+    "Best if you schedule posts: Buffer, which shortens links inside your queue."
+  ],
+  "tools": [
+    {
+      "name": "QRCode Monkey",
+      "slug": null,
+      "official_url": "https://www.qrcode-monkey.com/",
+      "best_for": "A standalone QR code for print, with colours, custom shapes and your logo in the middle. Choose it when the destination will not change, such as a menu, review page or business-card link.",
+      "free_limits": "QRCode Monkey's site says static codes are 100% free, work forever with unlimited scans, and can be used commercially, with PNG, SVG, PDF and EPS downloads and no account. Scan statistics and editable destinations are paid, so a printed code cannot be corrected."
+    },
+    {
+      "name": "TinyURL",
+      "slug": null,
+      "official_url": "https://tinyurl.com",
+      "best_for": "Shortening a long address quickly for messages, print and social posts, with a custom alias when the name you want is available. Each shortened link also comes with a QR code for offline sharing.",
+      "free_limits": "TinyURL's free-plan page says links use the tinyurl.com domain, custom aliases are supported, each link gets an automatic QR code, and permanent redirects mean free links never expire. Editing, analytics and branded domains are paid upgrades, so check the destination carefully before sharing."
+    },
+    {
+      "name": "Canva",
+      "slug": "canva",
+      "official_url": "https://www.canva.com",
+      "best_for": "Adding a QR code directly to a flyer, menu or business card you are already designing. Canva offers static codes for a fixed link and dynamic codes whose destination you can update later.",
+      "free_limits": "Canva Free is permanent, and its help pages describe static codes with no Canva logo or scan tracking, plus dynamic codes you can update and track. Dynamic codes on Free include the Canva logo by default; removing it needs Business or Enterprise."
+    },
+    {
+      "name": "Adobe Express",
+      "slug": "adobe-express",
+      "official_url": "https://www.adobe.com/express/",
+      "best_for": "A styled QR code inside an Adobe Express poster, flyer or social design, using Quick actions to generate the code and drop it into a template.",
+      "free_limits": "Adobe's official pages call the generator free, say codes never expire, and offer PNG, JPEG or PDF downloads. The codes are static and currently for URLs only, so WiFi or contact-card codes need a dedicated tool, and the destination cannot be edited after printing."
+    },
+    {
+      "name": "Buffer",
+      "slug": "buffer",
+      "official_url": "https://buffer.com",
+      "best_for": "Shortening links as part of scheduling social posts, rather than as a standalone shortener. It fits creators who want the shortened link, queue and calendar in one place.",
+      "free_limits": "Buffer Free is free forever for 1 user, up to 3 channels and 10 scheduled posts per channel at a time, with link shortening inside posts. It is not a QR generator, and free Insights history covers 30 days."
+    },
+    {
+      "name": "Bitly",
+      "slug": null,
+      "official_url": "https://bitly.com",
+      "best_for": "A managed link and QR account when you expect to need analytics later and can accept a small free allowance now. It is a signup option, not a no-signup one.",
+      "free_limits": "Bitly's free-plan guide lists 5 short links a month, 2 QR codes a month, 2 landing pages and 3 custom back-halves, with unlimited clicks and scans and no credit card. That small monthly allowance is the limit to plan around."
+    }
+  ],
+  "steps": [
+    "Decide whether the destination may change. If it might, use a short link or dynamic code; if it never will, a static code is simplest.",
+    "For no signup, open QRCode Monkey, choose URL, paste the full address, and double-check every character before generating.",
+    "Add colours or a logo only if contrast stays strong, then download PNG for screen or SVG, PDF or EPS for print.",
+    "For a short link, paste the address into TinyURL, add a readable alias if available, and copy the result.",
+    "Test before you share or print: scan the code with a phone camera and open the short link in a private browser window."
+  ],
+  "choosing_tips": [
+    "Static codes cannot expire because the address lives in the pattern, but they also cannot be edited; a typo means reprinting.",
+    "Dynamic codes and tracked short links depend on a company's redirect server, so check what happens when a trial or plan ends.",
+    "Keep printed codes at least about 2 by 2 centimetres, with a clear margin, and avoid pale colours on white.",
+    "Use a readable alias for links people may type, and never shorten a link you would not trust from someone else."
+  ],
+  "faqs": [
+    {
+      "q": "Can I create a QR code without signing up?",
+      "a": "Yes. QRCode Monkey creates static codes with no account step, and TinyURL gives each shortened link a QR code. Canva and Adobe Express also make codes inside their editors, but those routes use your existing design account."
+    },
+    {
+      "q": "Will a free QR code expire?",
+      "a": "A static code will not expire, because it contains the address itself. Trial dynamic codes can be deactivated when the trial ends, which is the usual trap, so read whether the code is static or dynamic before printing it on anything permanent."
+    },
+    {
+      "q": "What is the difference between a QR code and a short link?",
+      "a": "A QR code is scanned by a camera and suits posters and menus. A short link is typed or tapped and suits messages and social posts. Using both covers people who prefer each method."
+    }
+  ],
+  "related": [
+    "canva",
+    "guide-ocr-tools",
+    "adobe-express"
+  ]
+}

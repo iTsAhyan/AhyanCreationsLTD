@@ -124,14 +124,30 @@ def load_posts():
     return posts
 
 
+def post_type(post):
+    """'guide' for listicle/how-to guides, 'tool-guide' (default) for
+    single-tool reviews. Existing posts carry no type field."""
+    return post.get("type", "tool-guide")
+
+
 def word_count(post):
     parts = []
-    for key in ("intro", "features", "how_to_use", "free_limits", "pros", "cons"):
-        value = post.get(key, [])
-        parts.extend(value if isinstance(value, list) else [value])
-    for alt in post.get("alternatives", []):
-        parts.append(alt.get("name", ""))
-        parts.append(alt.get("note", ""))
+    if post_type(post) == "guide":
+        for key in ("intro", "quick_picks", "steps", "choosing_tips"):
+            value = post.get(key, [])
+            parts.extend(value if isinstance(value, list) else [value])
+        for tool in post.get("tools", []):
+            parts.extend([tool.get("name", ""), tool.get("best_for", ""),
+                          tool.get("free_limits", "")])
+        for faq in post.get("faqs", []):
+            parts.extend([faq.get("q", ""), faq.get("a", "")])
+    else:
+        for key in ("intro", "features", "how_to_use", "free_limits", "pros", "cons"):
+            value = post.get(key, [])
+            parts.extend(value if isinstance(value, list) else [value])
+        for alt in post.get("alternatives", []):
+            parts.append(alt.get("name", ""))
+            parts.append(alt.get("note", ""))
     return len(re.findall(r"\S+", " ".join(str(p) for p in parts)))
 
 
@@ -161,22 +177,65 @@ def validate(posts):
                           f"collides with another post's old short slug "
                           f"(would hijack its redirect)")
     titles, metas = set(), set()
+    types_by_slug = {p.get("slug"): post_type(p) for p in posts}
     for post in posts:
         label = post.get("_file", post.get("slug", "?"))
-        for field in ("slug", "title", "meta_description", "category", "tool_name",
-                      "official_url", "status", "intro", "features", "how_to_use",
-                      "free_limits", "pros", "cons", "alternatives", "related"):
+        is_guide = post_type(post) == "guide"
+        if post_type(post) not in ("tool-guide", "guide"):
+            errors.append(f"{label}: type must be 'tool-guide' or 'guide'")
+        fields = ("slug", "title", "meta_description", "category", "status",
+                  "intro", "related") + (
+            ("quick_picks", "tools", "steps", "choosing_tips", "faqs")
+            if is_guide else
+            ("tool_name", "official_url", "features", "how_to_use",
+             "free_limits", "pros", "cons", "alternatives"))
+        for field in fields:
             if not post.get(field):
                 errors.append(f"{label}: missing/empty field '{field}'")
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", post.get("slug", "")):
             errors.append(f"{label}: slug must be lowercase-hyphenated")
         if post.get("status") not in ("draft", "published"):
             errors.append(f"{label}: status must be 'draft' or 'published'")
-        if not str(post.get("official_url", "")).startswith("https://"):
-            errors.append(f"{label}: official_url must be https://")
-        if len(post.get("alternatives", [])) != 3:
-            errors.append(f"{label}: exactly 3 alternatives required, "
-                          f"found {len(post.get('alternatives', []))}")
+        if is_guide:
+            if post.get("category") != "Guides & How-Tos":
+                errors.append(f"{label}: guides belong in 'Guides & How-Tos'")
+            tools = post.get("tools", [])
+            if not (4 <= len(tools) <= 6):
+                errors.append(f"{label}: guides need 4-6 tools, found {len(tools)}")
+            linked = 0
+            for tool in tools:
+                for field in ("name", "official_url", "best_for", "free_limits"):
+                    if not tool.get(field):
+                        errors.append(f"{label}: tool missing '{field}'")
+                if not str(tool.get("official_url", "")).startswith("https://"):
+                    errors.append(f"{label}: tool official_url must be https://")
+                slug = tool.get("slug")
+                if slug:
+                    linked += 1
+                    if slug not in known:
+                        errors.append(f"{label}: tool slug '{slug}' has no post")
+                    elif types_by_slug.get(slug) != "tool-guide":
+                        errors.append(f"{label}: tool slug '{slug}' is not a tool-guide")
+            if linked < 3:
+                errors.append(f"{label}: at least 3 tools must link to existing "
+                              f"tool-guide pages, found {linked}")
+            if len(post.get("faqs", [])) != 3:
+                errors.append(f"{label}: exactly 3 faqs required")
+            for faq in post.get("faqs", []):
+                if not faq.get("q") or not faq.get("a"):
+                    errors.append(f"{label}: faq needs q and a")
+            if len(post.get("steps", [])) < 4:
+                errors.append(f"{label}: guides need at least 4 steps")
+            if not (3 <= len(post.get("quick_picks", [])) <= 5):
+                errors.append(f"{label}: quick_picks must be 3-5 items")
+            if not (3 <= len(post.get("choosing_tips", [])) <= 5):
+                errors.append(f"{label}: choosing_tips must be 3-5 items")
+        else:
+            if not str(post.get("official_url", "")).startswith("https://"):
+                errors.append(f"{label}: official_url must be https://")
+            if len(post.get("alternatives", [])) != 3:
+                errors.append(f"{label}: exactly 3 alternatives required, "
+                              f"found {len(post.get('alternatives', []))}")
         related = post.get("related", [])
         if len(related) != 3:
             errors.append(f"{label}: exactly 3 related posts required, found {len(related)}")
@@ -335,7 +394,7 @@ def render_home(site, posts, categories):
 <ul class="category-list">
 {cat_links}
 </ul></section>
-<section aria-labelledby="latest"><h2 id="latest">Tool guides</h2>
+<section aria-labelledby="latest"><h2 id="latest">Latest guides</h2>
 <div class="grid">
 {cards}
 </div></section>"""
@@ -359,7 +418,10 @@ def render_category(site, category, posts):
 {cards}
 </div>"""
     cat_path = category_path(category)
-    description = (f"Guides to {category.lower()} tools: features, how to use them, "
+    description = (f"Best free tools and how-to guides: honest free limits, "
+                   f"step-by-step instructions, comparisons and alternatives."
+                   if category == "Guides & How-Tos" else
+                   f"Guides to {category.lower()} tools: features, how to use them, "
                    f"free limits, pros and cons, and free alternatives.")
     published = [p for p in posts if p["status"] == "published"]
     structured = [
@@ -370,7 +432,7 @@ def render_category(site, category, posts):
                       "url": site.absolute("")}},
         breadcrumb_ld(site, [("Home", ""), (category, cat_path)]),
         {"@context": "https://schema.org", "@type": "ItemList",
-         "name": f"{category} tool guides",
+         "name": f"{category} guides",
          "numberOfItems": len(published),
          "itemListElement": [
              {"@type": "ListItem", "position": i + 1, "name": p["title"],
@@ -389,6 +451,8 @@ def bullet_list(items):
 def post_faqs(post):
     """3 visible Q&As built only from the post's own verified data.
     The same strings are rendered on the page and in FAQPage JSON-LD."""
+    if post_type(post) == "guide":
+        return [(f["q"], f["a"]) for f in post["faqs"]]
     tool = post["tool_name"]
     steps = post["how_to_use"][:2]
     start_answer = " ".join(s.strip() for s in steps)
@@ -408,6 +472,8 @@ def post_faqs(post):
 
 
 def render_post(site, post, by_slug):
+    if post_type(post) == "guide":
+        return render_guide(site, post, by_slug)
     ads = site.config.get("ads", {})
     in_content_ad = ad_slot(site, "in-content-banner",
                             ads.get("a_ads", {}).get("in_content_banner_html", ""))
@@ -503,6 +569,113 @@ Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
                   structured_data=structured, article_section=post["category"])
 
 
+
+def render_guide(site, post, by_slug):
+    """Listicle/how-to guide: intro, quick picks, recommended tools with
+    honest free limits + internal review links + nofollow official links,
+    steps, comparison table, choosing tips, FAQ, related posts."""
+    ads = site.config.get("ads", {})
+    in_content_ad = ad_slot(site, "in-content-banner",
+                            ads.get("a_ads", {}).get("in_content_banner_html", ""))
+    native_ad = ad_slot(site, "native-banner",
+                        ads.get("adsterra", {}).get("native_banner_html", ""))
+    intro = "\n".join(f"<p>{esc(p)}</p>" for p in post["intro"])
+    tool_blocks, rows = [], []
+    for tool in post["tools"]:
+        links = []
+        if tool.get("slug") in by_slug:
+            links.append(f'<a href="{esc(site.url(post_path(by_slug[tool["slug"]])))}">'
+                         f'Read our {esc(tool["name"])} review</a>')
+        links.append(f'<a href="{esc(tool["official_url"])}" rel="nofollow noopener" '
+                     f'target="_blank">Official {esc(tool["name"])} website</a>')
+        tool_blocks.append(
+            f"<h3>{esc(tool['name'])}</h3>\n<p>{esc(tool['best_for'])}</p>\n"
+            f"<p><strong>Free limits:</strong> {esc(tool['free_limits'])}</p>\n"
+            f"<p>{' · '.join(links)}</p>")
+        name = esc(tool["name"])
+        if tool.get("slug") in by_slug:
+            name = f'<a href="{esc(site.url(post_path(by_slug[tool["slug"]])))}">{name}</a>'
+        rows.append(f'<tr><th scope="row">{name}</th><td>{esc(tool["best_for"])}</td>'
+                    f'<td>{esc(tool["free_limits"])}</td></tr>')
+    steps = "<ol>\n" + "\n".join(f"<li>{esc(x)}</li>" for x in post["steps"]) + "\n</ol>"
+    related_cards = "\n".join(post_card(site, by_slug[slug]) for slug in post["related"])
+    faqs = post_faqs(post)
+    faq_html = "\n".join(f"<h3>{esc(q)}</h3>\n<p>{esc(a)}</p>" for q, a in faqs)
+    steps_heading = "Step by Step" if post["title"].startswith("How to") else "How to Choose and Use Them"
+    label = post.get("breadcrumb_label") or post["title"]
+    body = f"""<nav aria-label="Breadcrumb"><a href="{esc(site.url())}">Home</a> /
+<a href="{esc(site.url(category_path(post['category'])))}">{esc(post['category'])}</a> /
+{esc(label)}</nav>
+<article>
+<h1>{esc(post['title'])}</h1>
+<p class="meta">Published <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
+Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
+<a href="{esc(site.url(category_path(post['category'])))}">{esc(post['category'])}</a></p>
+<section aria-labelledby="intro"><h2 id="intro">Introduction</h2>
+{intro}
+</section>
+<section aria-labelledby="quick-picks"><h2 id="quick-picks">Quick Picks</h2>
+{bullet_list(post['quick_picks'])}
+</section>
+{in_content_ad}
+<section aria-labelledby="recommended-tools"><h2 id="recommended-tools">Recommended Tools</h2>
+{chr(10).join(tool_blocks)}
+</section>
+<section aria-labelledby="steps"><h2 id="steps">{steps_heading}</h2>
+{steps}
+</section>
+{native_ad}
+<section aria-labelledby="comparison"><h2 id="comparison">Comparison Table</h2>
+<div class="table-wrap"><table>
+<caption>Recommended tools compared: best use and free limits (verified {PUBLISH_DATE_HUMAN})</caption>
+<thead><tr><th scope="col">Tool</th><th scope="col">Best for</th><th scope="col">Free limits</th></tr></thead>
+<tbody>
+{chr(10).join(rows)}
+</tbody></table></div>
+</section>
+<section aria-labelledby="choosing-tips"><h2 id="choosing-tips">Choosing Tips</h2>
+{bullet_list(post['choosing_tips'])}
+</section>
+<section aria-labelledby="faq"><h2 id="faq">Frequently Asked Questions</h2>
+{faq_html}
+</section>
+<section aria-labelledby="related"><h2 id="related">Related Posts</h2>
+<div class="grid">
+{related_cards}
+</div>
+</section>
+</article>"""
+    canonical = site.absolute(post_path(post))
+    structured = [
+        {"@context": "https://schema.org", "@type": "Article",
+         "headline": post["title"], "description": post["meta_description"],
+         "author": organization(site), "publisher": organization(site),
+         "datePublished": PUBLISH_DATE, "dateModified": PUBLISH_DATE,
+         "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
+         "articleSection": post["category"], "inLanguage": "en"},
+        breadcrumb_ld(site, [("Home", ""),
+                             (post["category"], category_path(post["category"])),
+                             (label, post_path(post))]),
+        {"@context": "https://schema.org", "@type": "FAQPage",
+         "mainEntity": [{"@type": "Question", "name": q,
+                         "acceptedAnswer": {"@type": "Answer", "text": a}}
+                        for q, a in faqs]},
+    ]
+    if post["title"].startswith("How to"):
+        # HowTo only where the visible steps genuinely are the procedure;
+        # step text matches the visible list exactly.
+        structured.append(
+            {"@context": "https://schema.org", "@type": "HowTo",
+             "name": post["title"], "description": post["meta_description"],
+             "step": [{"@type": "HowToStep", "position": i + 1, "text": step}
+                      for i, step in enumerate(post["steps"])]})
+    return layout(site, title=post["title"],
+                  meta_description=post["meta_description"],
+                  path=post_path(post), body=body,
+                  noindex=(post["status"] == "draft"), og_type="article",
+                  structured_data=structured, article_section=post["category"])
+
+
 def render_404(site):
     body = f"""<h1>Page not found</h1>
 <p>The page you are looking for does not exist. <a href="{esc(site.url())}">Go to the homepage</a>.</p>"""
@@ -538,17 +711,20 @@ def posts_index(site, posts, categories):
         "categories": cat_entries,
         "posts": [{
             "slug": p["slug"], "title": p["title"],
-            "tool_name": p["tool_name"], "category": p["category"],
-            "type": "tool-guide", "status": p["status"],
+            "tool_name": p.get("tool_name"), "category": p["category"],
+            "type": post_type(p), "status": p["status"],
             "file": post_file(p),
             "path": site.url(post_path(p)),
             "canonical_url": site.absolute(post_path(p)),
             "meta_description": p["meta_description"],
             "word_count": word_count(p),
-            "official_url": p["official_url"],
+            "official_url": p.get("official_url"),
             "related": list(p["related"]),
             "alternatives": [{"name": a["name"], "slug": a.get("slug")}
-                             for a in p["alternatives"]],
+                             for a in p.get("alternatives", [])],
+            "tools": [{"name": t["name"], "slug": t.get("slug"),
+                       "official_url": t["official_url"]}
+                      for t in p.get("tools", [])],
             "date_published": PUBLISH_DATE,
             "date_modified": PUBLISH_DATE,
         } for p in ordered],
@@ -625,7 +801,8 @@ def render_redirects(site, posts, categories):
     for category in categories:
         old = site.url(f"category/{category_slug(category)}/")
         lines.append(f"{old} {site.url(category_path(category))} 301")
-    for post in sorted(posts, key=lambda p: p["slug"]):
+    for post in sorted((p for p in posts if post_type(p) != "guide"),
+                       key=lambda p: p["slug"]):
         target = site.url(post_path(post))
         lines.append(f"{site.url(post['slug'])} {target} 301")
         lines.append(f"{site.url(post['slug'] + '/')} {target} 301")

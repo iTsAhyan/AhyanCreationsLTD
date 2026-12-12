@@ -1,6 +1,6 @@
-# Content Plan — 100 AI & Web Tools Posts
+# Content Plan — 120 AI & Web Tools Posts
 
-Goal: 100 SEO posts (750–1000 words each) before submitting sitemap.xml. Every post follows the fixed structure: Intro → Key Features → How to Use → Free Limits → Pros/Cons → 3 Free Alternatives table → Official Link (nofollow) → Related Posts (exactly the 3 internal links listed here).
+Goal: 120 SEO posts (100 tool reviews + 20 guides) (750–1000 words each) before submitting sitemap.xml. Every post follows the fixed structure: Intro → Key Features → How to Use → Free Limits → Pros/Cons → 3 Free Alternatives table → Official Link (nofollow) → Related Posts (exactly the 3 internal links listed here).
 
 Before writing each post, verify the tool still exists, its current free limits and pricing on the official site — never copy limits from memory or other blogs. Mark the verification date in the post data. If a tool has shut down, swap in a replacement topic in the same subcategory and update this plan.
 
@@ -138,3 +138,30 @@ Before writing each post, verify the tool still exists, its current free limits 
 | 98 | WolframAlpha | wolframalpha review: features and free limits | `wolframalpha` | `speedtest-by-ookla`, `have-i-been-pwned`, `ilovepdf` |
 | 99 | Speedtest by Ookla | speedtest by ookla review: features and free limits | `speedtest-by-ookla` | `have-i-been-pwned`, `ilovepdf`, `smallpdf` |
 | 100 | Have I Been Pwned | have i been pwned review: features and free limits | `have-i-been-pwned` | `ilovepdf`, `smallpdf`, `sejda` |
+
+## Guides & How-Tos
+
+Listicle/how-to guides (`type: "guide"`), titles exactly as given by Ahyan. Structure: Intro → Quick Picks → Recommended Tools (honest free limits, internal review links, nofollow official links) → Steps → Comparison Table → Choosing Tips → FAQ → Related Posts.
+
+| # | Guide title | Slug | Internal links (3 related) |
+|---|-------------|------|----------------------------|
+| 101 | Best Free AI Background Removers for Clean Product Photos | `guide-background-removers` | `guide-remove-watermarks-objects`, `pixelcut`, `guide-image-resizers-converters` |
+| 102 | How to Summarize Long PDFs Free Using AI Tools | `guide-summarize-pdfs` | `ilovepdf`, `guide-pdf-merge-split-compress`, `google-notebooklm` |
+| 103 | Best Free Alternatives to Notion for Notes and Task Lists | `guide-notion-alternatives` | `capacities`, `guide-research-study-assistants`, `notion-ai` |
+| 104 | Free Browser Tools to Merge, Split, and Compress PDFs Online | `guide-pdf-merge-split-compress` | `ilovepdf`, `guide-summarize-pdfs`, `smallpdf` |
+| 105 | Best Free AI Voice and Text-to-Speech Tools in 2026 | `guide-voice-text-to-speech` | `elevenlabs`, `guide-transcribe-audio-video`, `murf-ai` |
+| 106 | How to Remove Watermarks or Unwanted Objects from Images Free | `guide-remove-watermarks-objects` | `pixelcut`, `guide-background-removers`, `canva` |
+| 107 | Best Free AI Presentation Makers for Fast Slide Decks | `guide-presentation-makers` | `gamma`, `guide-logo-generators`, `beautiful-ai` |
+| 108 | Top Free Online Image Resizers and Format Converters | `guide-image-resizers-converters` | `tinypng`, `guide-background-removers`, `squoosh` |
+| 109 | Best Free Alternatives to ChatGPT Plus for Daily Tasks | `guide-chatgpt-plus-alternatives` | `claude`, `guide-writing-paraphrasing`, `chatgpt` |
+| 110 | How to Transcribe Audio and Video to Text Free Online | `guide-transcribe-audio-video` | `otter-ai`, `guide-voice-text-to-speech`, `descript` |
+| 111 | Best Free AI Logo and Brand Identity Generators | `guide-logo-generators` | `canva`, `guide-presentation-makers`, `recraft` |
+| 112 | Free Web Tools to Convert Audio and Video Formats Fast | `guide-convert-audio-video` | `cloudconvert`, `guide-trim-crop-compress-mp4`, `convertio` |
+| 113 | Best Free AI Writing and Paraphrasing Tools for Beginners | `guide-writing-paraphrasing` | `grammarly`, `guide-chatgpt-plus-alternatives`, `quillbot` |
+| 114 | How to Create QR Codes and Short Links Free Without Signups | `guide-qr-codes-short-links` | `canva`, `guide-ocr-tools`, `adobe-express` |
+| 115 | Best Free Alternatives to Photoshop for Quick Photo Edits | `guide-photoshop-alternatives` | `photopea`, `guide-background-removers`, `canva` |
+| 116 | Top Free AI Research and Study Assistants for Students | `guide-research-study-assistants` | `perplexity-ai`, `guide-summarize-pdfs`, `consensus` |
+| 117 | Free Online OCR Tools to Extract Text from Scanned Images | `guide-ocr-tools` | `ilovepdf`, `guide-summarize-pdfs`, `sejda` |
+| 118 | Best Free AI Code Assistants and Debugging Helpers | `guide-code-assistants` | `github-copilot`, `guide-chatgpt-plus-alternatives`, `cursor` |
+| 119 | How to Trim, Crop, and Compress MP4 Videos in Your Browser | `guide-trim-crop-compress-mp4` | `capcut`, `guide-convert-audio-video`, `cloudconvert` |
+| 120 | Best Free AI Image Generators with Generous Free Tiers | `guide-ai-image-generators` | `leonardo-ai`, `guide-background-removers`, `microsoft-designer-image-creator` |

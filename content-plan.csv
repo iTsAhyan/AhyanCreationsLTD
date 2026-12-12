@@ -99,3 +99,23 @@ number,category,tool,target_keyword,slug,internal_link_1,internal_link_2,interna
 98,File & Utility Tools,WolframAlpha,wolframalpha review: features and free limits,wolframalpha,speedtest-by-ookla,have-i-been-pwned,ilovepdf
 99,File & Utility Tools,Speedtest by Ookla,speedtest by ookla review: features and free limits,speedtest-by-ookla,have-i-been-pwned,ilovepdf,smallpdf
 100,File & Utility Tools,Have I Been Pwned,have i been pwned review: features and free limits,have-i-been-pwned,ilovepdf,smallpdf,sejda
+101,Guides & How-Tos,Best Free AI Background Removers for Clean Product Photos,best free ai background removers for clean product photos,guide-background-removers,guide-remove-watermarks-objects,pixelcut,guide-image-resizers-converters
+102,Guides & How-Tos,How to Summarize Long PDFs Free Using AI Tools,how to summarize long pdfs free using ai tools,guide-summarize-pdfs,ilovepdf,guide-pdf-merge-split-compress,google-notebooklm
+103,Guides & How-Tos,Best Free Alternatives to Notion for Notes and Task Lists,best free alternatives to notion for notes and task lists,guide-notion-alternatives,capacities,guide-research-study-assistants,notion-ai
+104,Guides & How-Tos,"Free Browser Tools to Merge, Split, and Compress PDFs Online","free browser tools to merge, split, and compress pdfs online",guide-pdf-merge-split-compress,ilovepdf,guide-summarize-pdfs,smallpdf
+105,Guides & How-Tos,Best Free AI Voice and Text-to-Speech Tools in 2026,best free ai voice and text-to-speech tools in 2026,guide-voice-text-to-speech,elevenlabs,guide-transcribe-audio-video,murf-ai
+106,Guides & How-Tos,How to Remove Watermarks or Unwanted Objects from Images Free,how to remove watermarks or unwanted objects from images free,guide-remove-watermarks-objects,pixelcut,guide-background-removers,canva
+107,Guides & How-Tos,Best Free AI Presentation Makers for Fast Slide Decks,best free ai presentation makers for fast slide decks,guide-presentation-makers,gamma,guide-logo-generators,beautiful-ai
+108,Guides & How-Tos,Top Free Online Image Resizers and Format Converters,top free online image resizers and format converters,guide-image-resizers-converters,tinypng,guide-background-removers,squoosh
+109,Guides & How-Tos,Best Free Alternatives to ChatGPT Plus for Daily Tasks,best free alternatives to chatgpt plus for daily tasks,guide-chatgpt-plus-alternatives,claude,guide-writing-paraphrasing,chatgpt
+110,Guides & How-Tos,How to Transcribe Audio and Video to Text Free Online,how to transcribe audio and video to text free online,guide-transcribe-audio-video,otter-ai,guide-voice-text-to-speech,descript
+111,Guides & How-Tos,Best Free AI Logo and Brand Identity Generators,best free ai logo and brand identity generators,guide-logo-generators,canva,guide-presentation-makers,recraft
+112,Guides & How-Tos,Free Web Tools to Convert Audio and Video Formats Fast,free web tools to convert audio and video formats fast,guide-convert-audio-video,cloudconvert,guide-trim-crop-compress-mp4,convertio
+113,Guides & How-Tos,Best Free AI Writing and Paraphrasing Tools for Beginners,best free ai writing and paraphrasing tools for beginners,guide-writing-paraphrasing,grammarly,guide-chatgpt-plus-alternatives,quillbot
+114,Guides & How-Tos,How to Create QR Codes and Short Links Free Without Signups,how to create qr codes and short links free without signups,guide-qr-codes-short-links,canva,guide-ocr-tools,adobe-express
+115,Guides & How-Tos,Best Free Alternatives to Photoshop for Quick Photo Edits,best free alternatives to photoshop for quick photo edits,guide-photoshop-alternatives,photopea,guide-background-removers,canva
+116,Guides & How-Tos,Top Free AI Research and Study Assistants for Students,top free ai research and study assistants for students,guide-research-study-assistants,perplexity-ai,guide-summarize-pdfs,consensus
+117,Guides & How-Tos,Free Online OCR Tools to Extract Text from Scanned Images,free online ocr tools to extract text from scanned images,guide-ocr-tools,ilovepdf,guide-summarize-pdfs,sejda
+118,Guides & How-Tos,Best Free AI Code Assistants and Debugging Helpers,best free ai code assistants and debugging helpers,guide-code-assistants,github-copilot,guide-chatgpt-plus-alternatives,cursor
+119,Guides & How-Tos,"How to Trim, Crop, and Compress MP4 Videos in Your Browser","how to trim, crop, and compress mp4 videos in your browser",guide-trim-crop-compress-mp4,capcut,guide-convert-audio-video,cloudconvert
+120,Guides & How-Tos,Best Free AI Image Generators with Generous Free Tiers,best free ai image generators with generous free tiers,guide-ai-image-generators,leonardo-ai,guide-background-removers,microsoft-designer-image-creator

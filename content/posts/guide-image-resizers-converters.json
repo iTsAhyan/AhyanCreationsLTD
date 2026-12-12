@@ -1,0 +1,89 @@
+{
+  "slug": "guide-image-resizers-converters",
+  "type": "guide",
+  "title": "Top Free Online Image Resizers and Format Converters",
+  "meta_description": "Resize, compress and convert images free with TinyPNG, Squoosh, iLoveIMG, CloudConvert and Convertio, compared by batch, size and privacy limits.",
+  "category": "Guides & How-Tos",
+  "breadcrumb_label": "Image Resizers & Converters",
+  "status": "published",
+  "intro": [
+    "Resizing and converting sound like one job, but the best free tool depends on whether you have one important image, a batch of product photos, or an unusual format nothing else will open. Some tools process locally in your browser, which is better for private images, while others upload your files and cap how many you can handle.",
+    "This guide separates careful single-image work from fast batch jobs and broad format conversion. Free limits were checked on December 13, 2026. Always keep your original: shrinking an image throws away detail, converting a JPEG repeatedly can add artefacts, and a smaller file is not helpful if text or faces turn fuzzy.",
+    "For a website, resize to the dimensions the page actually displays, then compress and choose a modern format your audience's browsers support. That order usually saves more weight than compression alone. A quick visual check at the final display size is essential, particularly for screenshots, diagrams and images containing small text. File size alone does not tell you whether the result is acceptable, and the smallest possible file is rarely the right goal."
+  ],
+  "quick_picks": [
+    "Best batch compression: TinyPNG for up to 20 images a session without an account.",
+    "Best private single image: Squoosh, because processing happens locally on your device.",
+    "Best simple batch resizing: iLoveIMG for resizing and converting many everyday images at once.",
+    "Best unusual formats: CloudConvert or Convertio when an image format is only part of a bigger conversion job."
+  ],
+  "tools": [
+    {
+      "name": "TinyPNG",
+      "slug": "tinypng",
+      "official_url": "https://tinypng.com",
+      "best_for": "Compressing a batch of PNG, JPEG, WebP and similar web images quickly, with conversion between common formats and a ZIP download when the batch is done.",
+      "free_limits": "Web Free needs no account and compresses up to 20 images per session at 5 MB each, with ads. Format conversion is tighter, at up to three conversions per session."
+    },
+    {
+      "name": "Squoosh",
+      "slug": "squoosh",
+      "official_url": "https://squoosh.app",
+      "best_for": "One image you want to resize and compress carefully, comparing before and after side by side while you adjust quality, dimensions and codec settings yourself.",
+      "free_limits": "Squoosh is free and open source with no paid tier and no account, and images are processed locally rather than uploaded. It handles one image manually at a time, so batches are slow."
+    },
+    {
+      "name": "iLoveIMG",
+      "slug": null,
+      "official_url": "https://www.iloveimg.com",
+      "best_for": "Everyday batch jobs in one place, such as resizing a set of photos to the same width or converting JPG and PNG files without learning a full editor.",
+      "free_limits": "Its official pricing page lists free resize, compress and convert tasks at up to 30 images and 200 MB per task, with ads and much tighter limits on AI tools. Files are uploaded for processing."
+    },
+    {
+      "name": "CloudConvert",
+      "slug": "cloudconvert",
+      "official_url": "https://cloudconvert.com",
+      "best_for": "Converting images as part of a wider file workflow across more than 200 formats, with per-conversion options for quality, resolution and similar settings.",
+      "free_limits": "Free gives 10 conversion credits a day, files up to 1 GB and low processing priority. Credits are not always one per file, since complex conversions and extra minutes can cost more."
+    },
+    {
+      "name": "Convertio",
+      "slug": "convertio",
+      "official_url": "https://convertio.co",
+      "best_for": "Browser-based conversion across a very large format list, including importing from Google Drive or Dropbox when the file is already in cloud storage.",
+      "free_limits": "Free allows files up to 1 GB and about 10 conversion credits or minutes per 24 hours, and larger or complex jobs may use extra credits. Output files are deleted after 24 hours."
+    }
+  ],
+  "steps": [
+    "Keep the original untouched and decide the target first: exact pixel dimensions, output format and the largest file size you can accept.",
+    "For one private or important image, open it in Squoosh, set the dimensions, then compare quality settings at full size before downloading.",
+    "For a batch of similar photos, use iLoveIMG to resize them together or TinyPNG to compress them, checking that no image is enlarged beyond its original.",
+    "For an unusual format, try CloudConvert or Convertio, and confirm the output opens correctly before deleting anything.",
+    "Rename the finished files clearly, upload them where they will be used, and view them on a phone as well as a desktop. Batch tools reward consistent source files, so group images by orientation and purpose before processing rather than forcing portraits, screenshots and product photos through identical settings."
+  ],
+  "choosing_tips": [
+    "Resize before compressing; sending a 4000-pixel photo to a 800-pixel slot wastes bandwidth even after compression.",
+    "Use Squoosh or another local tool for sensitive images, and read upload deletion rules before sending private files anywhere.",
+    "Watch whether a limit is per session, per task or per day, because those caps behave very differently in a batch.",
+    "Choose WebP or AVIF for web weight when supported, but keep a JPEG or PNG fallback for older software."
+  ],
+  "faqs": [
+    {
+      "q": "Which tool is best for resizing many images at once?",
+      "a": "iLoveIMG is the simplest batch resizer here, while TinyPNG suits compressing a batch. Squoosh gives the finest control but works on one image at a time, so it is slow for a whole folder."
+    },
+    {
+      "q": "Does converting PNG to JPG always make the file smaller?",
+      "a": "Usually for photographs, yes, but JPG cannot keep transparency and can blur sharp text or logos. For graphics with flat colours, PNG or WebP may look cleaner and sometimes be smaller."
+    },
+    {
+      "q": "Are my images uploaded to these tools?",
+      "a": "Squoosh processes locally in your browser. TinyPNG, iLoveIMG, CloudConvert and Convertio upload files for processing, although they publish deletion rules. For private images, prefer a local tool."
+    }
+  ],
+  "related": [
+    "tinypng",
+    "guide-background-removers",
+    "squoosh"
+  ]
+}

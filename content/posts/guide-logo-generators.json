@@ -1,0 +1,89 @@
+{
+  "slug": "guide-logo-generators",
+  "type": "guide",
+  "title": "Best Free AI Logo and Brand Identity Generators",
+  "meta_description": "Compare free AI logo generators for a usable download: Hatchful, Canva, Adobe Express and Recraft, with commercial-use and watermark limits explained.",
+  "category": "Guides & How-Tos",
+  "breadcrumb_label": "Logo Generators",
+  "status": "published",
+  "intro": [
+    "A free logo generator is only useful if you can actually download a clean file and use it for your business. Many tools let you design for free, then charge at the download step, add a watermark, or keep the rights to what you made. That is why this guide separates a free preview from a free logo you can put on a website, social profile or shop sign today.",
+    "We checked the free limits on December 13, 2026, including commercial use and whether you get a vector file or only a PNG. Start with a tool that gives a real download, then build matching posts and banners around the same colours and fonts."
+  ],
+  "quick_picks": [
+    "Best truly free download: Shopify Logo Maker (formerly Hatchful), for a high-resolution PNG.",
+    "Best all-round brand kit on a free plan: Canva, using only free elements.",
+    "Best for editable vector ideas: Recraft, but free images are public and not for commercial use.",
+    "Best Adobe-based option: Adobe Express, with a large free template and stock library.",
+    "Skip for now if you are new: Ideogram, because new accounts start with zero free credits."
+  ],
+  "tools": [
+    {
+      "name": "Shopify Logo Maker (Hatchful)",
+      "slug": null,
+      "official_url": "https://Hatchful.com/",
+      "best_for": "Beginners who need a finished logo file today without paying. Enter your brand name, pick an AI-generated option, describe changes in plain words, and download the result for a store header or social profile.",
+      "free_limits": "Shopify says the maker is completely free, with no fees or hidden paywall. You enter an email address and receive a high-resolution PNG in a zip file; no vector file is offered, and similar AI logos may appear for other people, so check before trademarking."
+    },
+    {
+      "name": "Canva",
+      "slug": "canva",
+      "official_url": "https://www.canva.com",
+      "best_for": "Building a simple logo plus matching posts, flyers and presentations in one editor. Templates, free photos and graphics, and one small Brand Kit make it easy to keep colours consistent across everything you publish.",
+      "free_limits": "Canva Free is a permanent plan for one person with 1.6M+ templates, 4.7M+ free assets, one Brand Kit limited to three colours and 5GB storage. Premium templates and elements are watermarked for free users, AI use is limited monthly, and Background Remover and most Magic Studio tools are Pro features."
+    },
+    {
+      "name": "Adobe Express",
+      "slug": "adobe-express",
+      "official_url": "https://www.adobe.com/express/",
+      "best_for": "A logo inside a wider set of branded graphics, especially if you already use Adobe tools. Its free templates, stock and fonts suit social posts, flyers and simple brand documents as well as the mark itself.",
+      "free_limits": "The Free plan costs US$0 with no credit card, 5GB storage, 345,000+ templates and 1M+ royalty-free stock assets. Premium templates and assets need Premium, generative AI is only limited free daily use with no exact number published, and brand kits and one-click Resize are Premium features."
+    },
+    {
+      "name": "Recraft",
+      "slug": "recraft",
+      "official_url": "https://www.recraft.ai",
+      "best_for": "Exploring logo, icon and illustration ideas as editable vectors rather than flat pictures. It is the strongest pick here for SVG-style brand assets and consistent icon sets, if you later pay for commercial rights.",
+      "free_limits": "Free gives 100 credits a month, paced at 30 credits a day. Images generated on Free are owned by Recraft, publicly visible in the community gallery and not licensed for commercial use, so do not put a free Recraft logo on a product or client project."
+    },
+    {
+      "name": "Ideogram",
+      "slug": "ideogram",
+      "official_url": "https://ideogram.ai",
+      "best_for": "Logo ideas with readable text in the image, once you have credits. It can be useful for wordmark concepts, but it is not a free starting point for a brand-new account right now.",
+      "free_limits": "Flagged, not recommended as free: new accounts without a creator badge start with zero free credits. Older eligible accounts keep a weekly allowance, while new users must buy pay-as-you-go credits or subscribe, so budget for payment before relying on it."
+    }
+  ],
+  "steps": [
+    "Write your business name, tagline and two or three words for the style you want, such as calm, bold or handmade.",
+    "Generate a first batch in Shopify Logo Maker and save the two or three options that still read clearly at a small size.",
+    "Check each option on light and dark backgrounds, and search the name and symbol to avoid copying an existing brand.",
+    "Rebuild or refine the winner in Canva or Adobe Express using only free elements, then export a PNG for web use.",
+    "Save the logo, colours and font names together so every future post, invoice and banner matches."
+  ],
+  "choosing_tips": [
+    "Ask what file you get before you fall in love with a design: PNG suits web use, while print and signage usually need SVG, EPS or PDF vectors.",
+    "Read the commercial-use line, not just the price. A free download you cannot use for business is not a free business logo.",
+    "Keep the mark simple enough to read as a tiny profile picture; fine lines and long taglines disappear at small sizes.",
+    "If a generator charges only at download, treat it as paid software and compare the full package price before spending time editing."
+  ],
+  "faqs": [
+    {
+      "q": "Can I really download a logo for free?",
+      "a": "Yes. Shopify Logo Maker sends a high-resolution PNG at no cost, and Canva and Adobe Express let you export designs made with free elements. The catch is format and rights: free files are often PNG only, and some AI tools do not allow commercial use on free plans."
+    },
+    {
+      "q": "Do I need a vector logo file?",
+      "a": "For a website and social profiles, a large PNG is usually enough. For printing, packaging, embroidery or a shop sign, a vector SVG, EPS or PDF scales without blurring, so plan to recreate the design or pay for a package that includes vectors."
+    },
+    {
+      "q": "Can I trademark an AI-generated logo?",
+      "a": "Be careful. Similar AI designs can be generated for other people, and free-plan rights vary by tool. Search existing marks in your market and get professional advice before spending money on trademark registration or printed packaging."
+    }
+  ],
+  "related": [
+    "canva",
+    "guide-presentation-makers",
+    "recraft"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "guide-transcribe-audio-video",
+  "type": "guide",
+  "title": "How to Transcribe Audio and Video to Text Free Online",
+  "meta_description": "Transcribe audio and video to text free with TurboScribe, Otter.ai, Fireflies, Descript and CapCut, compared by minutes, exports and privacy.",
+  "category": "Guides & How-Tos",
+  "breadcrumb_label": "Transcribe Audio & Video",
+  "status": "published",
+  "intro": [
+    "Free transcription is now good enough for interviews, lectures, meetings and video captions, as long as you pick the right kind of tool. A file transcriber suits a recording you already have, a meeting notetaker joins live calls, and a video editor turns speech into captions you can style and burn in.",
+    "This guide compares those routes with their real free caps, because minutes, file imports and exports are where free plans usually bite. Free limits were checked on December 13, 2026. Always get consent before recording or transcribing other people, and check names, numbers and technical terms yourself; even accurate tools mishear quiet or overlapping speech.",
+    "Clear audio beats a clever model. Record close to the speaker, reduce background noise, and split very long files before uploading if your chosen free plan has a per-file cap. If the transcript will become subtitles, keep sentences short and check line breaks on screen, since readable captions need timing and punctuation fixes that plain notes do not. If it will become an article or report, speaker labels and timestamps will save you far more time later."
+  ],
+  "quick_picks": [
+    "Best free file transcription: TurboScribe, with three files a day of up to 30 minutes each.",
+    "Best live meeting notes: Otter.ai or Fireflies.ai, within their free minute and storage limits.",
+    "Best editing by transcript: Descript, although free exports are watermarked and capped at 720p.",
+    "Best free video captions: CapCut, for turning speech into editable subtitles inside a video project."
+  ],
+  "tools": [
+    {
+      "name": "TurboScribe",
+      "slug": null,
+      "official_url": "https://turboscribe.ai",
+      "best_for": "Turning an existing audio or video file into text with a Whisper-based transcriber, when you want a straightforward upload, transcript and download workflow.",
+      "free_limits": "Its official pricing lists three free transcripts a day, each file up to 30 minutes, one upload at a time and lower priority. Longer recordings need splitting or the paid Unlimited plan."
+    },
+    {
+      "name": "Otter.ai",
+      "slug": "otter-ai",
+      "official_url": "https://otter.ai",
+      "best_for": "Live meetings and short recordings with speaker labels, searchable text, summaries and action items shared with participants afterwards.",
+      "free_limits": "Basic includes 300 minutes a month, but each conversation is capped at 30 minutes and only three file imports are allowed for the lifetime of the account. Free exports are limited to mp3 and txt."
+    },
+    {
+      "name": "Fireflies.ai",
+      "slug": "fireflies-ai",
+      "official_url": "https://fireflies.ai",
+      "best_for": "Automatic meeting capture across Zoom, Google Meet and Teams, with transcription in many languages and AI summaries after the call.",
+      "free_limits": "Free includes 400 storage minutes per team and limited AI summaries. For newer accounts, unlimited transcription depends on auto-join and sending recaps to all invitees, and transcript downloads are a Pro feature."
+    },
+    {
+      "name": "Descript",
+      "slug": "descript",
+      "official_url": "https://www.descript.com",
+      "best_for": "Editing a podcast or video by editing its transcript, deleting words to cut the matching audio and video, with speaker labels included.",
+      "free_limits": "Free includes one media hour a month and 100 AI credits one time, not monthly. Video exports are capped at 720p and carry a Descript watermark until you upgrade."
+    },
+    {
+      "name": "CapCut",
+      "slug": "capcut",
+      "official_url": "https://www.capcut.com",
+      "best_for": "Adding auto captions to short videos you are already editing, then restyling the subtitles for social platforms without a separate transcription step.",
+      "free_limits": "Free includes basic editing tools and templates, but no monthly AI credit allowance is listed for Free. Watermark-free export is conditional, since templates and premium assets can add branding or prompts."
+    }
+  ],
+  "steps": [
+    "Get consent from everyone recorded, then choose by job: TurboScribe for a file, Otter or Fireflies for a live meeting, CapCut for captions.",
+    "Prepare the recording by trimming silence, raising quiet speech if you can, and splitting files that exceed your plan's per-file cap.",
+    "Upload the file or invite the notetaker, select the correct language, and enable speaker labels if more than one person talks.",
+    "Read the transcript against the audio, fixing names, numbers, technical terms and any place where speakers overlapped.",
+    "Export in the format you need, such as txt for notes or a subtitle file for video, and store the original recording with the transcript. Naming speakers consistently at the start also makes later searching, quoting and summarising much easier, especially when several people sound similar on a compressed recording."
+  ],
+  "choosing_tips": [
+    "Check the export format before transcribing; a free plan that will not download your transcript is a trap.",
+    "Mind privacy conditions, such as recaps sent to every invitee, before using a free meeting tool for sensitive calls.",
+    "Split long recordings at natural pauses rather than mid-sentence, so each part transcribes cleanly.",
+    "Budget proofreading time for accents, jargon and quiet speakers, however accurate a tool claims to be. For multilingual recordings, test a short sample in the actual language first, because accuracy varies far more between languages than headline claims suggest."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best free way to transcribe a 30-minute interview?",
+      "a": "TurboScribe fits that job well, with three free files a day of up to 30 minutes each. Otter can also work, but its free file imports are limited to three for the lifetime of the account."
+    },
+    {
+      "q": "Can I transcribe a two-hour recording free?",
+      "a": "Usually by splitting it into shorter parts that fit a free per-file cap, or by using a meeting tool within its monthly minutes. Check export limits first, and keep the parts clearly named in order."
+    },
+    {
+      "q": "Do I need permission to transcribe a meeting?",
+      "a": "Yes, treat consent as essential. Recording laws vary by place and some require every participant to be notified and agree, so announce the recording, respect objections and share transcripts only as agreed."
+    }
+  ],
+  "related": [
+    "otter-ai",
+    "guide-voice-text-to-speech",
+    "descript"
+  ]
+}
