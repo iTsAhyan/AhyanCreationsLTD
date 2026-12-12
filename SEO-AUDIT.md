@@ -30,6 +30,7 @@
 | Official link rel=nofollow | 120 | 120 | PASS |
 | Visible publish date | 120 | 120 | PASS |
 | Byline + author credit (Ahyan / Ahyan Creations LTD) | 120 | 120 | PASS |
+| Header menu (9 categories + About/Privacy/Terms/Contact) | 120 | 120 | PASS |
 | Footer company links + copyright credit | 120 | 120 | PASS |
 | Real-time view counter (placeholder + script, no fake count) | 120 | 120 | PASS |
 | Thumbnail hero image + og:image/twitter:image | 120 | 120 | PASS |
@@ -41,7 +42,7 @@
 | Canonicals unique across site | 1 | 1 | PASS |
 | Home JSON-LD WebSite+Organization | 1 | 1 | PASS |
 | Organization founder + contact email | 1 | 1 | PASS |
-| Homepage all posts + search/filter + SearchAction | 1 | 1 | PASS |
+| Homepage all posts + search/filter/pager + SearchAction | 1 | 1 | PASS |
 | Company pages (About/Contact/Privacy/Terms) | 4 | 4 | PASS |
 | Contact form opens Gmail compose (Subject/Message/Send) | 1 | 1 | PASS |
 | Category JSON-LD CollectionPage+BreadcrumbList+ItemList | 9 | 9 | PASS |

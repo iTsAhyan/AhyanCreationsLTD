@@ -118,6 +118,8 @@ class Site:
             base += "/"
         self.base_path = base
         self.categories = []          # filled in main() before rendering
+        self.category_counts = {}     # category -> published count (menu/footer)
+        self.footer_guides = []       # [(title, path)] popular guides (footer)
         self.css_path = "assets/style.css"  # replaced with hashed name in main()
         self.thumbnails = {}  # slug -> external image dict, filled in main()
 
@@ -476,6 +478,65 @@ def faq_items(faqs):
 
 
 
+MENU_SCRIPT = """<script>
+(function () {
+  var menu = document.querySelector('.site-menu');
+  if (!menu) return;
+  var button = menu.querySelector('.menu-button');
+  function sync() {
+    if (button) button.setAttribute('aria-expanded',
+      menu.open ? 'true' : 'false');
+  }
+  menu.addEventListener('toggle', sync);
+  sync();
+  document.addEventListener('click', function (ev) {
+    if (menu.open && !menu.contains(ev.target)) menu.open = false;
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && menu.open) {
+      menu.open = false;
+      if (button) button.focus();
+    }
+  });
+  menu.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () { menu.open = false; });
+  });
+})();
+</script>
+"""
+
+
+def site_menu(site):
+    """Header Menu Bar (right): native <details> so every link is
+    reachable without JS; the inline script only adds Esc /
+    click-outside / aria-expanded polish."""
+    counts = site.category_counts or {}
+    cat_items = "\n".join(
+        f'<li><a class="menu-link" href="{esc(site.url(category_path(c)))}" '
+        f'style="--cat:{CATEGORY_STYLE.get(c, ("#4338ca",))[0]}">'
+        f'{category_icon(c)}<span class="menu-link-text">{esc(c)}</span>'
+        f'<span class="menu-count">{counts.get(c, "")}</span></a></li>'
+        for c in site.categories)
+    return f"""<details class="site-menu">
+<summary class="menu-button" aria-expanded="false" aria-controls="site-menu-panel" aria-label="Open menu"><span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="menu-label">Menu</span></summary>
+<nav class="menu-panel" id="site-menu-panel" aria-label="Menu">
+<p class="menu-heading">Categories</p>
+<ul class="menu-list menu-list--categories">
+<li><a class="menu-link menu-link--home" href="{esc(site.url())}"><span class="menu-link-text">Home</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
+{cat_items}
+</ul>
+<hr class="menu-divider">
+<p class="menu-heading">Company</p>
+<ul class="menu-list menu-list--company">
+<li><a class="menu-link" href="{esc(site.url('about-us'))}"><span class="menu-link-text">About Us</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
+<li><a class="menu-link" href="{esc(site.url('privacy-policy'))}"><span class="menu-link-text">Privacy Policy</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
+<li><a class="menu-link" href="{esc(site.url('terms-of-service'))}"><span class="menu-link-text">Terms and Conditions</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
+<li><a class="menu-link menu-link--cta" href="{esc(site.url('contact-us'))}"><span class="menu-link-text">Contact Us</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
+</ul>
+</nav>
+</details>"""
+
+
 def layout(site, *, title, meta_description, path, body, noindex=False,
            og_type="website", structured_data=(), article_section=None,
            body_class="", body_end="", og_image=None):
@@ -510,9 +571,14 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
     ld_blocks = "\n".join(json_ld(obj) for obj in structured_data)
     if ld_blocks:
         ld_blocks += "\n"
+    counts = site.category_counts or {}
     cat_nav = "\n".join(
         f'<li><a href="{esc(site.url(category_path(c)))}">'
-        f'{esc(c)}</a></li>' for c in site.categories)
+        f'{esc(c)}<span class="footer-count">{counts.get(c, "")}</span>'
+        f'</a></li>' for c in site.categories)
+    popular_nav = "\n".join(
+        f'<li><a href="{esc(site.url(path))}">{esc(title)}</a></li>'
+        for title, path in site.footer_guides)
     return f"""<!DOCTYPE html>
 <html lang="{esc(site.config.get('language', 'en'))}">
 <head>
@@ -542,15 +608,8 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 <header class="site-header">
 <div class="header-inner">
 {brand_lockup(site)}
-<nav class="utility-nav" aria-label="Company"><ul>
-<li><a href="{esc(site.url('about-us'))}">About Us</a></li>
-<li><a class="utility-cta" href="{esc(site.url('contact-us'))}">Contact Us</a></li>
-</ul></nav>
+{site_menu(site)}
 </div>
-<nav class="category-nav" aria-label="Primary"><div class="category-nav-inner"><ul class="nav-list">
-<li><a href="{esc(site.url())}">Home</a></li>
-{cat_nav}
-</ul></div></nav>
 </header>
 <div class="ad-wrap">{header_ad}</div>
 <main id="main" class="site-main">
@@ -562,18 +621,28 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 <div class="footer-grid">
 <div class="footer-brand">
 {brand_lockup(site)}
-<p>{esc(site.config['site_name'])} — guides to AI &amp; web tools, their free limits and alternatives.</p>
+<p class="footer-tagline">Clear, honest guides to AI &amp; web tools — what each free plan really includes, checked against official pages before you pay.</p>
+<p class="footer-email"><a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a></p>
+<ul class="footer-stats">
+<li><strong>{sum(counts.values()) or 120}</strong><span>guides</span></li>
+<li><strong>{len(site.categories) or 9}</strong><span>categories</span></li>
+<li><strong>Free limits</strong><span>verified {PUBLISH_DATE_HUMAN}</span></li>
+</ul>
 </div>
 <nav class="footer-col" aria-label="Categories"><h2>Categories</h2><ul class="footer-list">
 {cat_nav}
 </ul></nav>
+<nav class="footer-col footer-col--popular" aria-label="Popular guides"><h2>Popular guides</h2><ul class="footer-list">
+{popular_nav}
+</ul></nav>
 <nav class="footer-col" aria-label="Company"><h2>Company</h2><ul class="footer-list">
 <li><a href="{esc(site.url('about-us'))}">About Us</a></li>
-<li><a href="{esc(site.url('contact-us'))}">Contact Us</a></li>
 <li><a href="{esc(site.url('privacy-policy'))}">Privacy Policy</a></li>
-<li><a href="{esc(site.url('terms-of-service'))}">Terms of Service</a></li>
+<li><a href="{esc(site.url('terms-of-service'))}">Terms and Conditions</a></li>
+<li><a href="{esc(site.url('contact-us'))}">Contact Us</a></li>
 </ul></nav>
 <div class="footer-col"><h2>Explore</h2><ul class="footer-list">
+<li><a href="{esc(site.url())}#all-posts">Search all guides</a></li>
 <li><a href="{esc(site.url('sitemap.xml'))}">Sitemap</a></li>
 <li><a href="{esc(site.url('feed.xml'))}">RSS feed</a></li>
 <li><a href="{esc(site.url('posts.json'))}">Posts index (JSON)</a></li>
@@ -581,10 +650,11 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 </div>
 <div class="footer-bottom">
 <p>© 2026 {ORGANIZATION}. All rights reserved. Founded by {AUTHOR}.</p>
+<p class="footer-bottom-mail"><a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a></p>
 </div>
 </div>
 </footer>
-{body_end}</body>
+{MENU_SCRIPT}{body_end}</body>
 </html>
 """
 
@@ -651,9 +721,14 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
 
 
 def home_search_script(total):
-    """Live homepage search + category filter. Progressive enhancement:
-    without JS every card stays visible and the form submits ?q=…,
-    which this script also reads on load (SearchAction target)."""
+    """Live homepage search + category filter + 10-per-page pager.
+
+    Progressive enhancement: without JS every card stays visible and
+    the form submits ?q=…, which this script also reads on load
+    (SearchAction target). With JS, exactly 10 cards show at a time;
+    "Load More" moves to the next 10 and "Previous" back 10 (pager
+    style, per Ahyan's instruction). Filtering resets to page 1 and
+    pagination applies to the filtered, relevance-ranked results."""
     return """<script>
 (function () {
   var input = document.getElementById('site-search');
@@ -667,8 +742,17 @@ def home_search_script(total):
   var heroCount = document.getElementById('search-count');
   var clearBtn = document.getElementById('clear-filters');
   var empty = document.getElementById('no-results');
+  var pager = document.getElementById('posts-pager');
+  var prevBtn = document.getElementById('prev-page');
+  var nextBtn = document.getElementById('next-page');
+  var pageStatus = document.getElementById('page-status');
   var total = cards.length;
+  var PER_PAGE = 10;
   var activeCategory = 'All';
+  var matches = cards.slice();
+  var page = 1;
+  var reduced = window.matchMedia &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   cards.forEach(function (card, i) {
     card._index = i;
     card._search = card.getAttribute('data-search') || '';
@@ -676,46 +760,66 @@ def home_search_script(total):
     card._title = h ? h.textContent.toLowerCase() : '';
     card._haystack = (card._search + ' ' + card.textContent).toLowerCase();
   });
+  function renderPage() {
+    var pages = Math.max(1, Math.ceil(matches.length / PER_PAGE));
+    if (page > pages) page = pages;
+    if (page < 1) page = 1;
+    var start = (page - 1) * PER_PAGE;
+    var slice = matches.slice(start, start + PER_PAGE);
+    cards.forEach(function (card) { card.hidden = true; card.style.order = ''; });
+    slice.forEach(function (card, i) {
+      card.hidden = false;
+      card.style.order = String(i);
+      card.classList.add('in');
+    });
+    var label = 'Showing ' + matches.length + ' of ' + total + ' guides';
+    if (count) count.textContent = label;
+    var filtering = input.value.trim() || activeCategory !== 'All';
+    if (heroCount) heroCount.textContent = filtering ? label : '';
+    if (empty) empty.hidden = matches.length !== 0;
+    if (clearBtn) clearBtn.hidden = !filtering;
+    if (pager) pager.hidden = matches.length === 0;
+    if (pageStatus) {
+      pageStatus.textContent = matches.length === 0 ? '' :
+        'Page ' + page + ' of ' + pages + ' \u00b7 Showing ' +
+        (start + 1) + '\u2013' + (start + slice.length) + ' of ' +
+        matches.length + ' guides';
+    }
+    if (prevBtn) prevBtn.disabled = page <= 1;
+    if (nextBtn) nextBtn.disabled = page >= pages;
+  }
   function apply() {
     var query = input.value.trim().toLowerCase();
     var terms = query.split(/\\s+/).filter(Boolean);
-    var shown = 0;
-    cards.forEach(function (card) {
+    matches = cards.filter(function (card) {
       var okCat = activeCategory === 'All' ||
         card.getAttribute('data-category') === activeCategory;
       var okText = terms.every(function (t) {
         return card._haystack.indexOf(t) !== -1;
       });
-      var show = okCat && okText;
-      card.hidden = !show;
-      if (show) {
-        shown++;
-        card.classList.add('in');
-        /* Relevance: title matches first, then tool/alternative
-           mentions, then excerpt-only matches. */
+      return okCat && okText;
+    });
+    if (terms.length) {
+      /* Relevance: title matches first, then tool/alternative
+         mentions, then excerpt-only matches. */
+      matches.forEach(function (card) {
         var score = 0;
-        if (query && card._title.indexOf(query) !== -1) score += 50;
+        if (card._title.indexOf(query) !== -1) score += 50;
         terms.forEach(function (t) {
           if (card._title.indexOf(t) !== -1) score += 10;
           else if (card._search.indexOf(t) !== -1) score += 4;
           else score += 1;
         });
-        card.style.order = terms.length
-          ? String(card._index - score * 1000) : '';
-      } else {
-        card.style.order = '';
-      }
-    });
-    var label = 'Showing ' + shown + ' of ' + total + ' guides';
-    if (count) count.textContent = label;
-    if (heroCount) {
-      heroCount.textContent = (terms.length || activeCategory !== 'All')
-        ? label : '';
+        card._score = score;
+      });
+      matches.sort(function (a, b) {
+        return (b._score - a._score) || (a._index - b._index);
+      });
+    } else {
+      matches.sort(function (a, b) { return a._index - b._index; });
     }
-    if (empty) empty.hidden = shown !== 0;
-    if (clearBtn) {
-      clearBtn.hidden = !(terms.length || activeCategory !== 'All');
-    }
+    page = 1;
+    renderPage();
     try {
       var url = new URL(window.location.href);
       if (input.value.trim()) url.searchParams.set('q', input.value.trim());
@@ -723,12 +827,22 @@ def home_search_script(total):
       window.history.replaceState(null, '', url);
     } catch (e) { /* file:// preview */ }
   }
+  function scrollToGrid() {
+    var section = document.getElementById('all-posts');
+    if (section) section.scrollIntoView({
+      behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+  }
+  if (nextBtn) nextBtn.addEventListener('click', function () {
+    page += 1; renderPage(); scrollToGrid();
+  });
+  if (prevBtn) prevBtn.addEventListener('click', function () {
+    page -= 1; renderPage(); scrollToGrid();
+  });
   input.addEventListener('input', apply);
   if (form) form.addEventListener('submit', function (ev) {
     ev.preventDefault();
     apply();
-    var section = document.getElementById('all-posts');
-    if (section) section.scrollIntoView({ behavior: 'smooth' });
+    scrollToGrid();
   });
   pills.forEach(function (pill) {
     pill.addEventListener('click', function () {
@@ -755,16 +869,11 @@ def home_search_script(total):
   var q = '';
   try { q = new URLSearchParams(window.location.search).get('q') || ''; }
   catch (e) { q = ''; }
-  if (q) {
-    input.value = q;
-    apply();
-    var section = document.getElementById('all-posts');
-    if (section) section.scrollIntoView();
-  }
+  if (q) input.value = q;
+  apply();
+  if (q) scrollToGrid();
   /* Reveal-on-scroll (content is visible without JS; reduced-motion
      users and old browsers simply never get the .reveal class). */
-  var reduced = window.matchMedia &&
-    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!reduced && 'IntersectionObserver' in window) {
     var targets = document.querySelectorAll(
       '.home-section .section-head, .category-card, .cta-band');
@@ -784,7 +893,6 @@ def home_search_script(total):
 })();
 </script>
 """
-
 
 def render_home(site, posts, categories):
     published = [p for p in posts if p["status"] == "published"]
@@ -806,7 +914,7 @@ def render_home(site, posts, categories):
         f'<span aria-hidden="true">\u2192</span></span></a></li>'
         for c in categories)
     all_cards = "\n".join(
-        post_card(site, p, eager=(i < 3)) for i, p in enumerate(ordered))
+        post_card(site, p, eager=(i < 10)) for i, p in enumerate(ordered))
     pills = "\n".join(
         [f'<button type="button" class="filter-pill is-active" '
          f'data-filter="All" aria-pressed="true">All '
@@ -872,6 +980,11 @@ aria-describedby="search-hint">
 <div class="grid" id="all-posts-grid">
 {all_cards}
 </div>
+<nav class="pager" id="posts-pager" aria-label="Posts pages" hidden>
+<button type="button" class="btn btn-ghost pager-btn pager-prev" id="prev-page" disabled>Previous</button>
+<p class="pager-status" id="page-status" aria-live="polite">Page 1 of 12 \u00b7 Showing 1\u201310 of {total} guides</p>
+<button type="button" class="btn btn-primary pager-btn pager-next" id="next-page">Load More</button>
+</nav>
 <div class="no-results" id="no-results" hidden>
 <h3>No guides match that search</h3>
 <p>Try a shorter word, a tool name like \u201cCanva\u201d, or clear the filters to see all {total} guides again.</p>
@@ -1720,6 +1833,14 @@ def main():
     by_slug = {p["slug"]: p for p in posts}
     categories = sorted({p["category"] for p in posts})
     site.categories = categories
+    site.category_counts = dict(Counter(
+        p["category"] for p in posts if p["status"] == "published"))
+    popular_slugs = ("guide-background-removers", "guide-summarize-pdfs",
+                     "guide-chatgpt-plus-alternatives",
+                     "guide-ai-image-generators",
+                     "guide-transcribe-audio-video")
+    site.footer_guides = [(by_slug[slug]["title"], post_path(by_slug[slug]))
+                          for slug in popular_slugs if slug in by_slug]
 
     css_bytes = (ROOT / "assets" / "style.css").read_bytes()
     css_hash = hashlib.sha256(css_bytes).hexdigest()[:10]

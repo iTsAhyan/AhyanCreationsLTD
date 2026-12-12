@@ -303,19 +303,27 @@ collects and stores nothing.
 
 ## Performance notes
 
-Premium editorial design in one stylesheet (~29 KB, content-hashed copy in
+Premium editorial design in one stylesheet (~33 KB, content-hashed copy in
 `assets/`): navy/indigo brand identity with logo lockup, sticky blurred
-header with pill category nav, hero homepage with a glass search card
-(live search over all 120 posts — title, tool name, category and the
-tools named inside each post, relevance-ranked, combinable with category
-filter pills, `?q=` deep links + SearchAction schema), category showcase
-with per-category icons/colours, and an "All guides & reviews" grid
-listing every published post (guides first, then reviews by category;
-thumbnails lazy-loaded, first row eager). Card grids are 1 column phone /
-2 tablet / 3 desktop; readable article column with byline, numbered
-sections, pros/cons cards, comparison tables and FAQ cards, multi-column
-footer. System fonts, no JavaScript except the tiny inline view-counter
-script on article pages and the homepage search/filter script, zero
+header with the site logo on the left and a Menu Bar on the right
+(native `<details>` dropdown — all 9 categories with counts, About Us,
+Privacy Policy, Terms and Conditions, Contact Us; Esc/click-outside
+close, links reachable without JS), hero homepage with a glass search
+card (live search over all 120 posts — title, tool name, category and
+the tools named inside each post, relevance-ranked, combinable with
+category filter pills, `?q=` deep links + SearchAction schema),
+category showcase with per-category icons/colours, and an "All guides &
+reviews" grid carrying every published post in the HTML (guides first,
+then reviews by category) shown 10 at a time with Load More / Previous
+pagination that also applies to filtered results (thumbnails
+lazy-loaded, first page eager; without JS all 120 stay visible). Card
+grids are 1 column phone / 2 tablet / 3 desktop; readable article
+column with byline, numbered sections, pros/cons cards, comparison
+tables and FAQ cards; premium multi-column footer (brand + stats,
+categories with counts, popular guides, company, explore, support
+email, copyright/founder credit). System fonts, no JavaScript except
+the tiny inline menu script, view-counter script on article pages and
+the homepage search/filter/pager script, zero
 external assets, semantic HTML, responsive tables, dark-mode support
 (`prefers-color-scheme`), AA contrast, 44px touch targets and
 reduced-motion respect. That covers the basics for a 95+ mobile PageSpeed
