@@ -1,0 +1,65 @@
+# SEO Audit — Ahyan Creations (ahyancreations.top)
+
+- **Date:** 2026-12-13
+- **Origin:** https://ahyancreations.top
+- **Result:** PASS — 0 error(s), 0 warning(s)
+- **Posts checked:** 100 published
+- **HTML pages in dist/:** 110
+- **Sitemap URLs:** 109
+- **Feed items:** 100
+
+## Check summary
+
+| Check | Passed | Total | Result |
+| --- | ---: | ---: | --- |
+| Post page exists | 100 | 100 | PASS |
+| Exactly one H1 | 100 | 100 | PASS |
+| Canonical self-referencing | 100 | 100 | PASS |
+| Meta description 100-170 chars | 100 | 100 | PASS |
+| OpenGraph meta | 100 | 100 | PASS |
+| Twitter meta | 100 | 100 | PASS |
+| Meta robots index,follow | 100 | 100 | PASS |
+| JSON-LD Article+BreadcrumbList+FAQPage | 100 | 100 | PASS |
+| FAQ visible in HTML | 100 | 100 | PASS |
+| Exactly 3 related links resolving | 100 | 100 | PASS |
+| Alternatives table (caption + 3 rows) | 100 | 100 | PASS |
+| Official link rel=nofollow | 100 | 100 | PASS |
+| Visible publish date | 100 | 100 | PASS |
+| Word count 750-1000 | 100 | 100 | PASS |
+| Titles unique across site | 1 | 1 | PASS |
+| Meta descriptions unique across site | 1 | 1 | PASS |
+| Canonicals unique across site | 1 | 1 | PASS |
+| Home JSON-LD WebSite+Organization | 1 | 1 | PASS |
+| Category JSON-LD CollectionPage+BreadcrumbList+ItemList | 8 | 8 | PASS |
+| Sitemap exact URL set | 1 | 1 | PASS |
+| Sitemap lastmod on every URL | 109 | 109 | PASS |
+| robots.txt Sitemap line | 1 | 1 | PASS |
+| dist/posts.json counts | 1 | 1 | PASS |
+| dist/posts.json entries match content | 100 | 100 | PASS |
+| content/posts-index.json matches dist/posts.json | 1 | 1 | PASS |
+| feed.xml items | 1 | 1 | PASS |
+| _headers exists | 1 | 1 | PASS |
+| assets/favicon.svg exists | 1 | 1 | PASS |
+| No popunder/redirect patterns | 115 | 115 | PASS |
+
+## Failures
+
+None. Every check passed.
+## Warnings
+
+None.
+
+## Honest note on rankings
+
+No one can guarantee a #1 ranking on Google or any other search engine. What is implemented here is the legitimate on-page and technical SEO within the site owner's control: unique titles and meta descriptions, self-referencing canonicals, OpenGraph/Twitter cards, Article/BreadcrumbList/FAQPage structured data with the FAQ visible on the page, internal linking, a sitemap with lastmod dates, robots.txt, an RSS feed, fast static pages and clean URLs. Actual ranking also depends on factors outside this codebase: the strength of competing pages, backlinks from other sites, whether Search Console has indexed the pages, how fresh and accurate the content stays (especially free-limit facts), and user signals such as click-through rate and engagement. Treat a passing audit as "the technical foundation is correct", not as a promise of position.
+
+## Post-deploy checklist
+
+- [ ] Verify the domain in Google Search Console (and Bing Webmaster Tools) and submit `https://ahyancreations.top/sitemap.xml`.
+- [ ] Run PageSpeed Insights on the home page and a few post pages; fix any Core Web Vitals regressions.
+- [ ] Earn backlinks: share guides where they genuinely help (communities, directories, guest posts) — no link schemes.
+- [ ] Update/refresh free-limit facts periodically; tool pricing and free tiers change often, and stale facts hurt trust and rankings.
+- [ ] Monitor impressions, CTR and queries in Search Console; rewrite titles/meta descriptions that get impressions but few clicks.
+- [ ] After enabling A-ADS/Adsterra display/native banners, watch ad placement for layout shift (CLS) and reserve space for banner slots.
+- [ ] Check the canonical/domain redirect: www vs apex must resolve to one host (`https://ahyancreations.top`) with a permanent redirect, matching the canonical tags.
+- [ ] `feed.xml` and `posts.json` are informational only — submit them nowhere; the sitemap is the one file search engines need.

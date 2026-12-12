@@ -9,7 +9,8 @@ GitHub and connecting Cloudflare Pages are separate, later steps.
 - **Stack:** Static HTML/CSS (no JS needed) + Python stdlib generator +
   GitHub + Cloudflare Pages
 - **Category:** AI & Web Tools
-- **Goal:** 100 SEO posts, 750–1000 words each, before sitemap submission
+- **Content:** 100 published SEO posts (750–1000 words each, 8 categories),
+  each on its own page at `/<slug>/`
 - **Monetization:** A-ADS & Adsterra display/native banners ONLY.
   No popunders, redirects, pop-ups or push ads — ever.
 
@@ -29,19 +30,24 @@ GitHub and connecting Cloudflare Pages are separate, later steps.
 ```
 config.json                  ← origin + base_path + ad slots (edit this)
 build.py                     ← generator (Python stdlib only)
-assets/style.css             ← one small stylesheet, system fonts
-content/posts/*.json         ← one JSON file per post
+assets/style.css             ← one small stylesheet (hashed filename in dist/)
+assets/favicon.svg           ← site icon
+content/posts/*.json         ← one JSON file per post (source of truth)
+content/posts-index.json     ← generated inventory of every post (see below)
 content-plan.md / .csv       ← 100-topic plan (keyword, slug, 3 internal links each)
 scripts/make_content_plan.py ← regenerates the content plan
 scripts/check.py             ← validates dist/ (links, meta, structure, word counts)
+scripts/seo_audit.py         ← full SEO audit of dist/; writes SEO-AUDIT.md
+SEO-AUDIT.md                 ← latest audit report + post-deploy checklist
 dist/                        ← generated site (git-ignored, do not edit)
 ```
 
 ## Build & check
 
 ```bash
-python3 build.py            # renders dist/, prints a word-count report
+python3 build.py            # renders dist/ + posts index, prints word counts
 python3 scripts/check.py    # validates links/meta/structure; exit 1 on errors
+python3 scripts/seo_audit.py  # SEO audit; writes SEO-AUDIT.md, exit 1 on failure
 python3 -m http.server -d dist 8000   # optional local preview
 ```
 
@@ -64,9 +70,50 @@ python3 -m http.server -d dist 8000   # optional local preview
    point `related` at existing posts and fix it when the planned ones land.
 6. Set `status: "published"`, rebuild, run the checker.
 
-The 4 posts currently in `content/posts/` (ChatGPT, Perplexity AI,
-Canva, remove.bg) are **draft samples** with generic placeholder text to
-prove the pipeline. Rewrite them fully before publishing.
+
+## Posts index (JSON)
+
+`python3 build.py` regenerates two identical inventories so it is always
+clear exactly which posts exist and what type they are:
+
+- `content/posts-index.json` — committed in the repo
+- `dist/posts.json` — public copy at `/posts.json`
+
+Each contains the generated date, origin, total/published/draft counts,
+categories with counts, and a `posts[]` list (sorted by category, then
+slug) with slug, title, tool name, category, `type: "tool-guide"`,
+status, path, canonical URL, meta description, word count, official URL,
+related slugs, alternatives (names + slugs) and published/modified dates.
+Every post also has its own page at `/<slug>/index.html` in `dist/`.
+
+## SEO features
+
+Implemented legitimate on-page/technical SEO throughout:
+
+- Unique title/meta/canonical per page; canonicals are self-referencing
+- OpenGraph + Twitter cards, `og:locale`, article published/modified/section
+- Meta robots `index,follow,max-image-preview:large,max-snippet:-1`
+  (drafts and 404 stay `noindex`)
+- JSON-LD structured data describing visible content only: `Article` +
+  `BreadcrumbList` + `FAQPage` on posts, `WebSite` + `Organization` on
+  the home page, `CollectionPage` + `BreadcrumbList` + `ItemList` on
+  category pages. No fake ratings or reviews — ever.
+- A visible 3-question FAQ on every post, generated from that post's own
+  verified data, matching its `FAQPage` schema exactly
+- Header/footer category navigation, breadcrumbs, exactly 3 related-post
+  internal links per post, skip-to-content link, table captions
+- `sitemap.xml` with `<lastmod>`, `robots.txt`, RSS at `/feed.xml`
+  (100 items), favicon, theme-color
+- Content-hashed CSS filename with 1-year immutable cache via the
+  generated Cloudflare `_headers` file (plus security headers; deliberately
+  no strict CSP, which would break future ad banner code)
+
+**Honest ranking note:** nobody can guarantee a #1 search ranking. This
+setup covers the on-page and technical factors under our control; ranking
+also depends on competition, backlinks, indexing, content freshness and
+user signals. See `SEO-AUDIT.md` for the audit results and the
+post-deploy checklist (Search Console, PageSpeed, backlinks, CTR
+monitoring, periodic free-limit refreshes, ad CLS watch).
 
 ## Ads (A-ADS / Adsterra)
 
@@ -88,9 +135,9 @@ patterns appear in the output.
    - No framework preset, no environment variables needed.
 3. Attach the root domain `ahyancreations.top` to this Pages project in
    Cloudflare. This replaces the previous homepage at the root.
-4. Only after **100 posts are live**, submit `sitemap.xml` in Google
-   Search Console. The sitemap is generated on every build, but
-   submitting it early is against the blueprint.
+4. After deploy, verify the domain in Google Search Console and submit
+   `https://ahyancreations.top/sitemap.xml` (109 URLs: home + 8
+   categories + 100 posts, each with `<lastmod>`).
 
 ## What Ahyan must supply
 
@@ -101,7 +148,7 @@ patterns appear in the output.
 
 ## Performance notes
 
-One ~2.4 KB stylesheet, system fonts, zero JavaScript, zero external
+One small stylesheet (content-hashed in `dist/`), system fonts, zero JavaScript, zero external
 assets, semantic HTML, responsive tables and dark-mode support. That
 covers the basics for a 95+ mobile PageSpeed score; re-measure after ads
 are enabled, since third-party banner code is the usual score killer.

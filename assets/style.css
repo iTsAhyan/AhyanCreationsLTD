@@ -34,3 +34,10 @@ border-radius:.5rem;padding:1.4rem 1rem;font-size:.85rem;letter-spacing:.05em;te
 .draft-note{border-left:4px solid var(--accent);background:var(--card);padding:.7rem 1rem}
 .site-footer{border-top:1px solid var(--border);color:var(--muted);
 font-size:.92rem;padding-block:1.2rem;margin-top:2.5rem}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.5rem 1rem;z-index:10}
+.skip-link:focus{left:0}
+.site-header{flex-wrap:wrap}
+.nav-list{display:flex;flex-wrap:wrap;gap:.4rem 1rem;list-style:none;margin:0;padding:0}
+.nav-list a{text-decoration:none}
+caption{text-align:left;font-weight:600;padding-block:.4rem}
+.site-footer .nav-list{margin-block:.6rem}

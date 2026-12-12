@@ -12,15 +12,25 @@ entry is derived from those two values.
 Usage:  python3 build.py [--out dist]
 """
 import argparse
+import hashlib
 import html
 import json
 import re
 import shutil
 import sys
+from collections import Counter
+from datetime import datetime, timezone
+from email.utils import format_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 WORD_TARGET = (750, 1000)
+# All 100 posts were researched/verified and published on this date; it is
+# used for datePublished/dateModified, sitemap <lastmod>, RSS pubDate and
+# the posts index. Bump per-post in the data if a post is later refreshed.
+PUBLISH_DATE = "2026-12-13"
+PUBLISH_DATE_HUMAN = "13 December 2026"
+ORGANIZATION = "Ahyan Creations LTD"
 
 
 def esc(value):
@@ -37,6 +47,8 @@ class Site:
         if not base.endswith("/"):
             base += "/"
         self.base_path = base
+        self.categories = []          # filled in main() before rendering
+        self.css_path = "assets/style.css"  # replaced with hashed name in main()
 
     def url(self, path=""):
         """Site-relative URL including base_path, e.g. /ai-tools/chatgpt/."""
@@ -130,14 +142,52 @@ def ad_slot(site, slot_name, code):
             f'aria-hidden="true">Advertisement</aside>')
 
 
-def layout(site, *, title, meta_description, path, body, noindex=False, og_type="website"):
+def json_ld(obj):
+    """One <script type=application/ld+json> block. Structured data must
+    describe visible, true content only — no fake ratings/reviews."""
+    payload = json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{payload}</script>'
+
+
+def organization(site):
+    return {"@type": "Organization", "name": ORGANIZATION,
+            "url": site.absolute(""),
+            "logo": site.absolute("assets/favicon.svg")}
+
+
+def breadcrumb_ld(site, trail):
+    """trail: [(name, path), ...] last item is the current page."""
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "name": name,
+                 "item": site.absolute(path)}
+                for i, (name, path) in enumerate(trail)]}
+
+
+def layout(site, *, title, meta_description, path, body, noindex=False,
+           og_type="website", structured_data=(), article_section=None):
     canonical = site.absolute(path)
-    robots = '<meta name="robots" content="noindex,follow">\n' if noindex else ""
+    robots = ("noindex,follow" if noindex else
+              "index,follow,max-image-preview:large,max-snippet:-1")
     ads = site.config.get("ads", {})
     header_ad = ad_slot(site, "header-banner",
                         ads.get("a_ads", {}).get("header_banner_html", ""))
     footer_ad = ad_slot(site, "footer-banner",
                         ads.get("adsterra", {}).get("footer_banner_html", ""))
+    article_meta = ""
+    if og_type == "article":
+        article_meta = (
+            f'<meta property="article:published_time" '
+            f'content="{PUBLISH_DATE}T00:00:00+00:00">\n'
+            f'<meta property="article:modified_time" '
+            f'content="{PUBLISH_DATE}T00:00:00+00:00">\n'
+            f'<meta property="article:section" content="{esc(article_section or "")}">\n')
+    ld_blocks = "\n".join(json_ld(obj) for obj in structured_data)
+    if ld_blocks:
+        ld_blocks += "\n"
+    cat_nav = "\n".join(
+        f'<li><a href="{esc(site.url("category/" + category_slug(c) + "/"))}">'
+        f'{esc(c)}</a></li>' for c in site.categories)
     return f"""<!DOCTYPE html>
 <html lang="{esc(site.config.get('language', 'en'))}">
 <head>
@@ -145,27 +195,44 @@ def layout(site, *, title, meta_description, path, body, noindex=False, og_type=
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(meta_description)}">
-{robots}<link rel="canonical" href="{esc(canonical)}">
+<meta name="robots" content="{robots}">
+<link rel="canonical" href="{esc(canonical)}">
 <meta property="og:type" content="{esc(og_type)}">
 <meta property="og:site_name" content="{esc(site.config['site_name'])}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(meta_description)}">
 <meta property="og:url" content="{esc(canonical)}">
-<meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="{esc(site.url('assets/style.css'))}">
-</head>
+<meta property="og:locale" content="en_US">
+{article_meta}<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(meta_description)}">
+<meta name="theme-color" content="#0b5cad">
+<link rel="icon" href="{esc(site.url('assets/favicon.svg'))}" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{esc(site.config['site_name'])} — latest tool guides" href="{esc(site.url('feed.xml'))}">
+<link rel="stylesheet" href="{esc(site.url(site.css_path))}">
+{ld_blocks}</head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
 <a class="brand" href="{esc(site.url())}">{esc(site.config['site_name'])}</a>
-<nav aria-label="Primary"><a href="{esc(site.url())}">Home</a></nav>
+<nav aria-label="Primary"><ul class="nav-list">
+<li><a href="{esc(site.url())}">Home</a></li>
+{cat_nav}
+</ul></nav>
 </header>
 {header_ad}
-<main>
+<main id="main">
 {body}
 </main>
 {footer_ad}
 <footer class="site-footer">
 <p>{esc(site.config['site_name'])} — guides to AI &amp; web tools, their free limits and alternatives.</p>
+<nav aria-label="Categories"><ul class="nav-list">
+{cat_nav}
+</ul></nav>
+<p><a href="{esc(site.url('sitemap.xml'))}">Sitemap</a> ·
+<a href="{esc(site.url('feed.xml'))}">RSS feed</a> ·
+<a href="{esc(site.url('posts.json'))}">Posts index (JSON)</a></p>
 </footer>
 </body>
 </html>
@@ -200,8 +267,16 @@ def render_home(site, posts, categories):
 <div class="grid">
 {cards}
 </div></section>"""
+    structured = [
+        {"@context": "https://schema.org", "@type": "WebSite",
+         "name": site.config["site_name"], "url": site.absolute(""),
+         "description": site.config["site_description"], "inLanguage": "en",
+         "publisher": organization(site)},
+        {"@context": "https://schema.org", **organization(site)},
+    ]
     return layout(site, title=f"{site.config['site_name']} | AI & Web Tool Guides",
-                  meta_description=site.config["site_description"], path="", body=body)
+                  meta_description=site.config["site_description"], path="", body=body,
+                  structured_data=structured)
 
 
 def render_category(site, category, posts):
@@ -211,14 +286,53 @@ def render_category(site, category, posts):
 <div class="grid">
 {cards}
 </div>"""
+    cat_path = f"category/{category_slug(category)}/"
+    description = (f"Guides to {category.lower()} tools: features, how to use them, "
+                   f"free limits, pros and cons, and free alternatives.")
+    published = [p for p in posts if p["status"] == "published"]
+    structured = [
+        {"@context": "https://schema.org", "@type": "CollectionPage",
+         "name": f"{category} Tools & Guides", "description": description,
+         "url": site.absolute(cat_path), "inLanguage": "en",
+         "isPartOf": {"@type": "WebSite", "name": site.config["site_name"],
+                      "url": site.absolute("")}},
+        breadcrumb_ld(site, [("Home", ""), (category, cat_path)]),
+        {"@context": "https://schema.org", "@type": "ItemList",
+         "name": f"{category} tool guides",
+         "numberOfItems": len(published),
+         "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "name": p["title"],
+              "url": site.absolute(p["slug"] + "/")}
+             for i, p in enumerate(published)]},
+    ]
     return layout(site, title=f"{category} Tools & Guides | {site.config['site_name']}",
-                  meta_description=f"Guides to {category.lower()} tools: features, how to use them, "
-                                   f"free limits, pros and cons, and free alternatives.",
-                  path=f"category/{category_slug(category)}/", body=body)
+                  meta_description=description, path=cat_path, body=body,
+                  structured_data=structured)
 
 
 def bullet_list(items):
     return "<ul>\n" + "\n".join(f"<li>{esc(i)}</li>" for i in items) + "\n</ul>"
+
+
+def post_faqs(post):
+    """3 visible Q&As built only from the post's own verified data.
+    The same strings are rendered on the page and in FAQPage JSON-LD."""
+    tool = post["tool_name"]
+    steps = post["how_to_use"][:2]
+    start_answer = " ".join(s.strip() for s in steps)
+    limits_answer = " ".join(s.strip() for s in post["free_limits"][:2])
+    alt_names = [a["name"] for a in post["alternatives"]]
+    alt_answer = (
+        f"The three alternatives compared in this guide are "
+        f"{alt_names[0]}, {alt_names[1]} and {alt_names[2]}. " +
+        " ".join(f"{a['name']}: {a.get('note', '').strip()}"
+                 for a in post["alternatives"]))
+    return [
+        (f"How do I get started with {tool}?", start_answer),
+        (f"What should I check about {tool}'s free limits before paying?",
+         limits_answer),
+        (f"Which free alternatives to {tool} should I compare?", alt_answer),
+    ]
 
 
 def render_post(site, post, by_slug):
@@ -239,6 +353,9 @@ def render_post(site, post, by_slug):
     draft_note = ('<p class="draft-note"><strong>Draft sample.</strong> Verify every fact, '
                   'price and free limit against the official site before publishing.</p>\n'
                   if post["status"] == "draft" else "")
+    faqs = post_faqs(post)
+    faq_html = "\n".join(
+        f"<h3>{esc(q)}</h3>\n<p>{esc(a)}</p>" for q, a in faqs)
     # Section order is fixed by the blueprint:
     # Intro -> Key Features -> How to Use -> Free Limits -> Pros/Cons ->
     # 3 Free Alternatives table -> Official Link (nofollow) -> Related Posts.
@@ -247,6 +364,9 @@ def render_post(site, post, by_slug):
 {esc(post['tool_name'])}</nav>
 <article>
 <h1>{esc(post['title'])}</h1>
+<p class="meta">Published <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
+Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
+<a href="{esc(site.url('category/' + category_slug(post['category']) + '/'))}">{esc(post['category'])}</a></p>
 {draft_note}<section aria-labelledby="intro"><h2 id="intro">Introduction</h2>
 {intro}
 </section>
@@ -269,6 +389,7 @@ def render_post(site, post, by_slug):
 {native_ad}
 <section aria-labelledby="alternatives"><h2 id="alternatives">3 Free Alternatives to {esc(post['tool_name'])}</h2>
 <div class="table-wrap"><table>
+<caption>Three free alternatives to {esc(post['tool_name'])} compared</caption>
 <thead><tr><th scope="col">Alternative</th><th scope="col">Why consider it</th></tr></thead>
 <tbody>
 {chr(10).join(alt_rows)}
@@ -277,15 +398,37 @@ def render_post(site, post, by_slug):
 <section aria-labelledby="official"><h2 id="official">Official Link</h2>
 <p><a href="{esc(post['official_url'])}" rel="nofollow noopener" target="_blank">Visit the official {esc(post['tool_name'])} website</a></p>
 </section>
+<section aria-labelledby="faq"><h2 id="faq">Frequently Asked Questions</h2>
+{faq_html}
+</section>
 <section aria-labelledby="related"><h2 id="related">Related Posts</h2>
 <div class="grid">
 {related_cards}
 </div>
 </section>
 </article>"""
+    canonical = site.absolute(post["slug"] + "/")
+    structured = [
+        {"@context": "https://schema.org", "@type": "Article",
+         "headline": post["title"], "description": post["meta_description"],
+         "author": organization(site), "publisher": organization(site),
+         "datePublished": PUBLISH_DATE, "dateModified": PUBLISH_DATE,
+         "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
+         "articleSection": post["category"], "inLanguage": "en"},
+        breadcrumb_ld(site, [("Home", ""),
+                             (post["category"],
+                              f"category/{category_slug(post['category'])}/"),
+                             (post["tool_name"], post["slug"] + "/")]),
+        {"@context": "https://schema.org", "@type": "FAQPage",
+         "mainEntity": [
+             {"@type": "Question", "name": q,
+              "acceptedAnswer": {"@type": "Answer", "text": a}}
+             for q, a in faqs]},
+    ]
     return layout(site, title=post["title"], meta_description=post["meta_description"],
                   path=post["slug"] + "/", body=body,
-                  noindex=(post["status"] == "draft"), og_type="article")
+                  noindex=(post["status"] == "draft"), og_type="article",
+                  structured_data=structured, article_section=post["category"])
 
 
 def render_404(site):
@@ -294,6 +437,99 @@ def render_404(site):
     return layout(site, title=f"Page Not Found | {site.config['site_name']}",
                   meta_description="The page you are looking for does not exist.",
                   path="404.html", body=body, noindex=True)
+
+
+def posts_index(site, posts, categories):
+    """Machine-readable inventory: exactly which posts exist and what type.
+    Written to content/posts-index.json (committed) and dist/posts.json."""
+    ordered = sorted(posts, key=lambda p: (p["category"], p["slug"]))
+    status_counts = Counter(p["status"] for p in posts)
+    cat_entries = []
+    for category in categories:
+        in_cat = [p for p in posts if p["category"] == category]
+        cat_entries.append({
+            "name": category, "slug": category_slug(category),
+            "count": len(in_cat),
+            "published_count": sum(p["status"] == "published" for p in in_cat),
+            "draft_count": sum(p["status"] == "draft" for p in in_cat),
+            "path": site.url(f"category/{category_slug(category)}/"),
+            "canonical_url": site.absolute(
+                f"category/{category_slug(category)}/"),
+        })
+    return {
+        "generated_date": PUBLISH_DATE,
+        "site": site.config["site_name"],
+        "origin": site.origin,
+        "base_path": site.base_path,
+        "total_posts": len(posts),
+        "published_count": status_counts.get("published", 0),
+        "draft_count": status_counts.get("draft", 0),
+        "categories": cat_entries,
+        "posts": [{
+            "slug": p["slug"], "title": p["title"],
+            "tool_name": p["tool_name"], "category": p["category"],
+            "type": "tool-guide", "status": p["status"],
+            "path": site.url(p["slug"] + "/"),
+            "canonical_url": site.absolute(p["slug"] + "/"),
+            "meta_description": p["meta_description"],
+            "word_count": word_count(p),
+            "official_url": p["official_url"],
+            "related": list(p["related"]),
+            "alternatives": [{"name": a["name"], "slug": a.get("slug")}
+                             for a in p["alternatives"]],
+            "date_published": PUBLISH_DATE,
+            "date_modified": PUBLISH_DATE,
+        } for p in ordered],
+    }
+
+
+def render_feed(site, posts):
+    published = sorted((p for p in posts if p["status"] == "published"),
+                       key=lambda p: (p["category"], p["slug"]))
+    pub_date = format_datetime(
+        datetime(2026, 12, 13, tzinfo=timezone.utc))
+    items = []
+    for p in published:
+        link = site.absolute(p["slug"] + "/")
+        items.append(
+            "  <item>\n"
+            f"    <title>{esc(p['title'])}</title>\n"
+            f"    <link>{esc(link)}</link>\n"
+            f'    <guid isPermaLink="true">{esc(link)}</guid>\n'
+            f"    <description>{esc(p['meta_description'])}</description>\n"
+            f"    <category>{esc(p['category'])}</category>\n"
+            f"    <pubDate>{pub_date}</pubDate>\n"
+            "  </item>")
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<rss version="2.0" '
+            'xmlns:atom="http://www.w3.org/2005/Atom">\n'
+            "<channel>\n"
+            f"  <title>{esc(site.config['site_name'])}</title>\n"
+            f"  <link>{esc(site.absolute(''))}</link>\n"
+            f"  <description>{esc(site.config['site_description'])}</description>\n"
+            "  <language>en</language>\n"
+            f"  <lastBuildDate>{pub_date}</lastBuildDate>\n"
+            f'  <atom:link href="{esc(site.absolute("feed.xml"))}" '
+            'rel="self" type="application/rss+xml"/>\n'
+            + "\n".join(items) + "\n</channel>\n</rss>\n")
+
+
+def render_headers():
+    """Cloudflare Pages _headers. Deliberately NO Content-Security-Policy:
+    a strict CSP would break future A-ADS/Adsterra banner code. Hashed CSS
+    gets a 1-year immutable cache; everything else revalidates normally."""
+    return """/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/assets/*.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/favicon.svg
+  Cache-Control: public, max-age=86400
+"""
 
 
 def main():
@@ -316,10 +552,17 @@ def main():
     if out.exists():
         shutil.rmtree(out)
     (out / "assets").mkdir(parents=True)
-    shutil.copyfile(ROOT / "assets" / "style.css", out / "assets" / "style.css")
+    css_bytes = (ROOT / "assets" / "style.css").read_bytes()
+    css_hash = hashlib.sha256(css_bytes).hexdigest()[:10]
+    site.css_path = f"assets/style.{css_hash}.css"
+    (out / site.css_path).write_bytes(css_bytes)
+    shutil.copyfile(ROOT / "assets" / "favicon.svg",
+                    out / "assets" / "favicon.svg")
+    shutil.copyfile(ROOT / "assets" / "favicon.svg", out / "favicon.svg")
 
     by_slug = {p["slug"]: p for p in posts}
     categories = sorted({p["category"] for p in posts})
+    site.categories = categories
 
     (out / "index.html").write_text(render_home(site, posts, categories), encoding="utf-8")
     for category in categories:
@@ -347,11 +590,24 @@ def main():
     urls = [site.absolute("")]
     urls += [site.absolute(f"category/{category_slug(c)}/") for c in categories]
     urls += [site.absolute(p["slug"] + "/") for p in posts if p["status"] == "published"]
-    entries = "\n".join(f"  <url><loc>{esc(u)}</loc></url>" for u in urls)
+    entries = "\n".join(
+        f"  <url><loc>{esc(u)}</loc><lastmod>{PUBLISH_DATE}</lastmod></url>"
+        for u in urls)
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f"{entries}\n</urlset>\n", encoding="utf-8")
+
+    # Posts index: committed copy in content/ (so the repo shows exactly
+    # which posts exist and of what type) + public copy at /posts.json.
+    index_json = json.dumps(posts_index(site, posts, categories),
+                            ensure_ascii=False, indent=2) + "\n"
+    (ROOT / "content" / "posts-index.json").write_text(
+        index_json, encoding="utf-8")
+    (out / "posts.json").write_text(index_json, encoding="utf-8")
+
+    (out / "feed.xml").write_text(render_feed(site, posts), encoding="utf-8")
+    (out / "_headers").write_text(render_headers(), encoding="utf-8")
 
     print(f"Built {len(posts)} post(s), {len(categories)} categor"
           f"{'y' if len(categories) == 1 else 'ies'} -> {out}")
@@ -359,7 +615,7 @@ def main():
     print("Word-count report (target 750-1000):")
     for post in posts:
         print(f"  {post['slug']:<40} {word_count(post):>5} words  [{post['status']}]")
-    print("Reminder: do not submit sitemap.xml until 100 posts are live.")
+    print("Reminder: submit sitemap.xml in Search Console only after deploy.")
     return 0
 
 
