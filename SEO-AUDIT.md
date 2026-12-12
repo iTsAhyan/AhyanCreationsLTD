@@ -4,22 +4,26 @@
 - **Origin:** https://ahyancreations.top
 - **Result:** PASS — 0 error(s), 0 warning(s)
 - **Posts checked:** 100 published
-- **HTML pages in dist/:** 110
+- **HTML pages in repo root:** 110
 - **Sitemap URLs:** 109
 - **Feed items:** 100
+- **Structure:** every post is a separate committed .html file in the repo root named from its full title (`<title-slug>.html`, e.g. `chatgpt-review-features-and-free-limits-explained.html`), served by Cloudflare Pages at the extensionless canonical `https://ahyancreations.top/<title-slug>`; categories are `category/<category>.html` files at `/category/<category>`; home is `index.html` at `/`.
 
 ## Check summary
 
 | Check | Passed | Total | Result |
 | --- | ---: | ---: | --- |
-| Post page exists | 100 | 100 | PASS |
-| Exactly one H1 | 100 | 100 | PASS |
-| Canonical self-referencing | 100 | 100 | PASS |
+| Post page exists (title-named file) | 100 | 100 | PASS |
+| Page filename from full title | 100 | 100 | PASS |
+| Exactly one H1 (= title) | 100 | 100 | PASS |
+| Canonical self-referencing (extensionless) | 100 | 100 | PASS |
 | Meta description 100-170 chars | 100 | 100 | PASS |
 | OpenGraph meta | 100 | 100 | PASS |
 | Twitter meta | 100 | 100 | PASS |
 | Meta robots index,follow | 100 | 100 | PASS |
 | JSON-LD Article+BreadcrumbList+FAQPage | 100 | 100 | PASS |
+| JSON-LD URLs extensionless | 100 | 100 | PASS |
+| Internal links extensionless, no old slugs | 100 | 100 | PASS |
 | FAQ visible in HTML | 100 | 100 | PASS |
 | Exactly 3 related links resolving | 100 | 100 | PASS |
 | Alternatives table (caption + 3 rows) | 100 | 100 | PASS |
@@ -34,13 +38,15 @@
 | Sitemap exact URL set | 1 | 1 | PASS |
 | Sitemap lastmod on every URL | 109 | 109 | PASS |
 | robots.txt Sitemap line | 1 | 1 | PASS |
-| dist/posts.json counts | 1 | 1 | PASS |
-| dist/posts.json entries match content | 100 | 100 | PASS |
-| content/posts-index.json matches dist/posts.json | 1 | 1 | PASS |
+| posts.json counts | 1 | 1 | PASS |
+| posts.json entries match content | 100 | 100 | PASS |
+| content/posts-index.json matches posts.json | 1 | 1 | PASS |
+| feed.xml links extensionless title URLs | 1 | 1 | PASS |
 | feed.xml items | 1 | 1 | PASS |
 | _headers exists | 1 | 1 | PASS |
+| _redirects old short slugs -> title URLs (no loop rules) | 1 | 1 | PASS |
 | assets/favicon.svg exists | 1 | 1 | PASS |
-| No popunder/redirect patterns | 115 | 115 | PASS |
+| No popunder/redirect patterns | 116 | 116 | PASS |
 
 ## Failures
 
@@ -61,5 +67,6 @@ No one can guarantee a #1 ranking on Google or any other search engine. What is 
 - [ ] Update/refresh free-limit facts periodically; tool pricing and free tiers change often, and stale facts hurt trust and rankings.
 - [ ] Monitor impressions, CTR and queries in Search Console; rewrite titles/meta descriptions that get impressions but few clicks.
 - [ ] After enabling A-ADS/Adsterra display/native banners, watch ad placement for layout shift (CLS) and reserve space for banner slots.
+- [ ] Cloudflare Pages settings: no build command needed (generated .html files are committed in the repo root), build output directory `/` (repo root). Pages redirects `/page.html` to the extensionless `/page` by default (official Serving Pages behaviour), which is exactly why canonicals, sitemap, feed and internal links here are extensionless while the files on disk keep their .html names. After deploy, spot-check that a title URL returns 200 and its .html form 301s to it, and that an old short slug (e.g. `/chatgpt`) 301s to the title URL.
 - [ ] Check the canonical/domain redirect: www vs apex must resolve to one host (`https://ahyancreations.top`) with a permanent redirect, matching the canonical tags.
 - [ ] `feed.xml` and `posts.json` are informational only — submit them nowhere; the sitemap is the one file search engines need.

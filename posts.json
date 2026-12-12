@@ -1,0 +1,3585 @@
+{
+  "generated_date": "2026-12-13",
+  "site": "Ahyan Creations — AI & Web Tools",
+  "origin": "https://ahyancreations.top",
+  "base_path": "/",
+  "total_posts": 100,
+  "published_count": 100,
+  "draft_count": 0,
+  "categories": [
+    {
+      "name": "AI Chat & Writing",
+      "slug": "ai-chat-writing",
+      "count": 15,
+      "published_count": 15,
+      "draft_count": 0,
+      "path": "/category/ai-chat-writing",
+      "canonical_url": "https://ahyancreations.top/category/ai-chat-writing"
+    },
+    {
+      "name": "AI Image Generation",
+      "slug": "ai-image-generation",
+      "count": 12,
+      "published_count": 12,
+      "draft_count": 0,
+      "path": "/category/ai-image-generation",
+      "canonical_url": "https://ahyancreations.top/category/ai-image-generation"
+    },
+    {
+      "name": "AI Productivity & Research",
+      "slug": "ai-productivity-research",
+      "count": 12,
+      "published_count": 12,
+      "draft_count": 0,
+      "path": "/category/ai-productivity-research",
+      "canonical_url": "https://ahyancreations.top/category/ai-productivity-research"
+    },
+    {
+      "name": "AI Video & Audio",
+      "slug": "ai-video-audio",
+      "count": 12,
+      "published_count": 12,
+      "draft_count": 0,
+      "path": "/category/ai-video-audio",
+      "canonical_url": "https://ahyancreations.top/category/ai-video-audio"
+    },
+    {
+      "name": "Design & Media",
+      "slug": "design-media",
+      "count": 12,
+      "published_count": 12,
+      "draft_count": 0,
+      "path": "/category/design-media",
+      "canonical_url": "https://ahyancreations.top/category/design-media"
+    },
+    {
+      "name": "File & Utility Tools",
+      "slug": "file-utility-tools",
+      "count": 10,
+      "published_count": 10,
+      "draft_count": 0,
+      "path": "/category/file-utility-tools",
+      "canonical_url": "https://ahyancreations.top/category/file-utility-tools"
+    },
+    {
+      "name": "SEO & Marketing",
+      "slug": "seo-marketing",
+      "count": 12,
+      "published_count": 12,
+      "draft_count": 0,
+      "path": "/category/seo-marketing",
+      "canonical_url": "https://ahyancreations.top/category/seo-marketing"
+    },
+    {
+      "name": "Web Development Tools",
+      "slug": "web-development-tools",
+      "count": 15,
+      "published_count": 15,
+      "draft_count": 0,
+      "path": "/category/web-development-tools",
+      "canonical_url": "https://ahyancreations.top/category/web-development-tools"
+    }
+  ],
+  "posts": [
+    {
+      "slug": "chatgpt",
+      "title": "ChatGPT Review: Features and Free Limits Explained",
+      "tool_name": "ChatGPT",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "chatgpt-review-features-and-free-limits-explained.html",
+      "path": "/chatgpt-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/chatgpt-review-features-and-free-limits-explained",
+      "meta_description": "ChatGPT review: features and free limits, how to use it for writing and study, honest pros and cons, and three free alternatives to compare.",
+      "word_count": 895,
+      "official_url": "https://chatgpt.com",
+      "related": [
+        "claude",
+        "google-gemini",
+        "microsoft-copilot"
+      ],
+      "alternatives": [
+        {
+          "name": "Claude",
+          "slug": "claude"
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "google-gemini"
+        },
+        {
+          "name": "Microsoft Copilot",
+          "slug": "microsoft-copilot"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "claude",
+      "title": "Claude Review: Features and Free Limits Explained",
+      "tool_name": "Claude",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "claude-review-features-and-free-limits-explained.html",
+      "path": "/claude-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/claude-review-features-and-free-limits-explained",
+      "meta_description": "Claude review: features and free limits from Anthropic, how to use it for writing and documents, honest pros and cons, and free alternatives.",
+      "word_count": 840,
+      "official_url": "https://claude.ai",
+      "related": [
+        "google-gemini",
+        "microsoft-copilot",
+        "perplexity-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "google-gemini"
+        },
+        {
+          "name": "Perplexity AI",
+          "slug": "perplexity-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "copy-ai",
+      "title": "Copy.ai Review: Features and Free Limits for GTM Teams",
+      "tool_name": "Copy.ai",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "copy-ai-review-features-and-free-limits-for-gtm-teams.html",
+      "path": "/copy-ai-review-features-and-free-limits-for-gtm-teams",
+      "canonical_url": "https://ahyancreations.top/copy-ai-review-features-and-free-limits-for-gtm-teams",
+      "meta_description": "This copy.ai review: features and free limits explained, including why there is no free plan now, GTM workflows, pros, cons and free alternatives.",
+      "word_count": 812,
+      "official_url": "https://www.copy.ai",
+      "related": [
+        "writesonic",
+        "rytr",
+        "sudowrite"
+      ],
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        },
+        {
+          "name": "Rytr",
+          "slug": "rytr"
+        },
+        {
+          "name": "Grammarly",
+          "slug": "grammarly"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "deepseek",
+      "title": "DeepSeek Review: Features and Free Limits Explained",
+      "tool_name": "DeepSeek",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "deepseek-review-features-and-free-limits-explained.html",
+      "path": "/deepseek-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/deepseek-review-features-and-free-limits-explained",
+      "meta_description": "DeepSeek review: features and free limits, including DeepThink, Instant and Expert modes, web search, pros, cons and three alternatives to compare.",
+      "word_count": 880,
+      "official_url": "https://chat.deepseek.com",
+      "related": [
+        "grok",
+        "poe",
+        "grammarly"
+      ],
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude"
+        },
+        {
+          "name": "Grok",
+          "slug": "grok"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "google-gemini",
+      "title": "Google Gemini Review: Features and Free Limits",
+      "tool_name": "Google Gemini",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "google-gemini-review-features-and-free-limits.html",
+      "path": "/google-gemini-review-features-and-free-limits",
+      "canonical_url": "https://ahyancreations.top/google-gemini-review-features-and-free-limits",
+      "meta_description": "Google Gemini review: features and free limits, how to use it with a Google Account, honest pros and cons, and three free alternatives.",
+      "word_count": 843,
+      "official_url": "https://gemini.google.com",
+      "related": [
+        "microsoft-copilot",
+        "perplexity-ai",
+        "deepseek"
+      ],
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude"
+        },
+        {
+          "name": "Microsoft Copilot",
+          "slug": "microsoft-copilot"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "grammarly",
+      "title": "Grammarly Review: Features and Free Limits for Everyday Writing",
+      "tool_name": "Grammarly",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "grammarly-review-features-and-free-limits-for-everyday-writing.html",
+      "path": "/grammarly-review-features-and-free-limits-for-everyday-writing",
+      "canonical_url": "https://ahyancreations.top/grammarly-review-features-and-free-limits-for-everyday-writing",
+      "meta_description": "Grammarly review: features and free limits, including $0 Free, 100 AI prompts a month, tone detection, Pro pricing, pros, cons and alternatives.",
+      "word_count": 787,
+      "official_url": "https://www.grammarly.com",
+      "related": [
+        "quillbot",
+        "jasper-ai",
+        "copy-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "QuillBot",
+          "slug": "quillbot"
+        },
+        {
+          "name": "Jasper AI",
+          "slug": "jasper-ai"
+        },
+        {
+          "name": "Copy.ai",
+          "slug": "copy-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "grok",
+      "title": "Grok Review: Features and Free Limits on the X Subscription",
+      "tool_name": "Grok",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "grok-review-features-and-free-limits-on-the-x-subscription.html",
+      "path": "/grok-review-features-and-free-limits-on-the-x-subscription",
+      "canonical_url": "https://ahyancreations.top/grok-review-features-and-free-limits-on-the-x-subscription",
+      "meta_description": "Grok review: features and free limits, including the $0 limited plan, Plus at $8 a month, chat, voice, image and video tools, pros and cons.",
+      "word_count": 879,
+      "official_url": "https://grok.com",
+      "related": [
+        "poe",
+        "grammarly",
+        "quillbot"
+      ],
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        },
+        {
+          "name": "DeepSeek",
+          "slug": "deepseek"
+        },
+        {
+          "name": "Poe",
+          "slug": "poe"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "jasper-ai",
+      "title": "Jasper AI Review: Features and Free Limits for Marketing Teams",
+      "tool_name": "Jasper AI",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "jasper-ai-review-features-and-free-limits-for-marketing-teams.html",
+      "path": "/jasper-ai-review-features-and-free-limits-for-marketing-teams",
+      "canonical_url": "https://ahyancreations.top/jasper-ai-review-features-and-free-limits-for-marketing-teams",
+      "meta_description": "This jasper ai review: features and free limits explained, including the 7-day Pro trial, Brand Voice tools, pricing, pros, cons and alternatives.",
+      "word_count": 841,
+      "official_url": "https://www.jasper.ai",
+      "related": [
+        "copy-ai",
+        "writesonic",
+        "rytr"
+      ],
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude"
+        },
+        {
+          "name": "Rytr",
+          "slug": "rytr"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "microsoft-copilot",
+      "title": "Microsoft Copilot Review: Features and Free Limits",
+      "tool_name": "Microsoft Copilot",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "microsoft-copilot-review-features-and-free-limits.html",
+      "path": "/microsoft-copilot-review-features-and-free-limits",
+      "canonical_url": "https://ahyancreations.top/microsoft-copilot-review-features-and-free-limits",
+      "meta_description": "Microsoft Copilot review: features and free limits, how to use the free version, honest pros and cons, and three free alternatives to try.",
+      "word_count": 832,
+      "official_url": "https://copilot.microsoft.com",
+      "related": [
+        "perplexity-ai",
+        "deepseek",
+        "grok"
+      ],
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "google-gemini"
+        },
+        {
+          "name": "Perplexity AI",
+          "slug": "perplexity-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "perplexity-ai",
+      "title": "Perplexity AI Review: Features and Free Limits",
+      "tool_name": "Perplexity AI",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "perplexity-ai-review-features-and-free-limits.html",
+      "path": "/perplexity-ai-review-features-and-free-limits",
+      "canonical_url": "https://ahyancreations.top/perplexity-ai-review-features-and-free-limits",
+      "meta_description": "Perplexity AI review: features and free limits, how to use cited AI search, honest pros and cons, and three free alternatives to compare.",
+      "word_count": 813,
+      "official_url": "https://www.perplexity.ai",
+      "related": [
+        "deepseek",
+        "grok",
+        "poe"
+      ],
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "google-gemini"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "poe",
+      "title": "Poe Review: Features and Free Limits for Multi-Model Chat",
+      "tool_name": "Poe",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "poe-review-features-and-free-limits-for-multi-model-chat.html",
+      "path": "/poe-review-features-and-free-limits-for-multi-model-chat",
+      "canonical_url": "https://ahyancreations.top/poe-review-features-and-free-limits-for-multi-model-chat",
+      "meta_description": "Poe review: features and free limits, including daily compute points, many AI bots in one app, subscriptions from $4.99 a month, pros and cons.",
+      "word_count": 846,
+      "official_url": "https://poe.com",
+      "related": [
+        "grammarly",
+        "quillbot",
+        "jasper-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude"
+        },
+        {
+          "name": "Grok",
+          "slug": "grok"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "quillbot",
+      "title": "QuillBot Review: Features and Free Limits for Paraphrasing",
+      "tool_name": "QuillBot",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "quillbot-review-features-and-free-limits-for-paraphrasing.html",
+      "path": "/quillbot-review-features-and-free-limits-for-paraphrasing",
+      "canonical_url": "https://ahyancreations.top/quillbot-review-features-and-free-limits-for-paraphrasing",
+      "meta_description": "QuillBot review: features and free limits, including 125-word free paraphrasing, two modes, summariser limits, Premium pricing, pros and cons.",
+      "word_count": 806,
+      "official_url": "https://quillbot.com",
+      "related": [
+        "jasper-ai",
+        "copy-ai",
+        "writesonic"
+      ],
+      "alternatives": [
+        {
+          "name": "Grammarly",
+          "slug": "grammarly"
+        },
+        {
+          "name": "Jasper AI",
+          "slug": "jasper-ai"
+        },
+        {
+          "name": "Writesonic",
+          "slug": "writesonic"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "rytr",
+      "title": "Rytr Review: Features and Free Limits for Follow-Ups",
+      "tool_name": "Rytr",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "rytr-review-features-and-free-limits-for-follow-ups.html",
+      "path": "/rytr-review-features-and-free-limits-for-follow-ups",
+      "canonical_url": "https://ahyancreations.top/rytr-review-features-and-free-limits-for-follow-ups",
+      "meta_description": "This rytr review: features and free limits explained, including the free plan, Engage follow-up tools, paid tiers, pros, cons and alternatives.",
+      "word_count": 776,
+      "official_url": "https://rytr.me",
+      "related": [
+        "sudowrite",
+        "chatgpt",
+        "claude"
+      ],
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude"
+        },
+        {
+          "name": "Grammarly",
+          "slug": "grammarly"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "sudowrite",
+      "title": "Sudowrite Review: Features and Free Limits for Fiction",
+      "tool_name": "Sudowrite",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "sudowrite-review-features-and-free-limits-for-fiction.html",
+      "path": "/sudowrite-review-features-and-free-limits-for-fiction",
+      "canonical_url": "https://ahyancreations.top/sudowrite-review-features-and-free-limits-for-fiction",
+      "meta_description": "This sudowrite review: features and free limits explained, including the 10,000-credit trial, Story Bible, fiction tools, pros, cons and alternatives.",
+      "word_count": 776,
+      "official_url": "https://sudowrite.com",
+      "related": [
+        "chatgpt",
+        "claude",
+        "google-gemini"
+      ],
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude"
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "google-gemini"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "writesonic",
+      "title": "Writesonic Review: Features and Free Limits for AI Search",
+      "tool_name": "Writesonic",
+      "category": "AI Chat & Writing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "writesonic-review-features-and-free-limits-for-ai-search.html",
+      "path": "/writesonic-review-features-and-free-limits-for-ai-search",
+      "canonical_url": "https://ahyancreations.top/writesonic-review-features-and-free-limits-for-ai-search",
+      "meta_description": "This writesonic review: features and free limits explained, including its AI search visibility pivot, 7-day trial, pricing, pros, cons and alternatives.",
+      "word_count": 805,
+      "official_url": "https://writesonic.com",
+      "related": [
+        "rytr",
+        "sudowrite",
+        "chatgpt"
+      ],
+      "alternatives": [
+        {
+          "name": "Perplexity AI",
+          "slug": "perplexity-ai"
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        },
+        {
+          "name": "Rytr",
+          "slug": "rytr"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "adobe-firefly",
+      "title": "Adobe Firefly Review: Features and Free Limits Explained",
+      "tool_name": "Adobe Firefly",
+      "category": "AI Image Generation",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "adobe-firefly-review-features-and-free-limits-explained.html",
+      "path": "/adobe-firefly-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/adobe-firefly-review-features-and-free-limits-explained",
+      "meta_description": "Adobe Firefly review: features and free limits, daily free generations, generative credits, commercial use, honest pros and cons, and alternatives.",
+      "word_count": 897,
+      "official_url": "https://firefly.adobe.com",
+      "related": [
+        "stable-diffusion",
+        "recraft",
+        "freepik-ai-image-generator"
+      ],
+      "alternatives": [
+        {
+          "name": "Stable Diffusion",
+          "slug": "stable-diffusion"
+        },
+        {
+          "name": "Recraft",
+          "slug": "recraft"
+        },
+        {
+          "name": "Freepik AI Image Generator",
+          "slug": "freepik-ai-image-generator"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "canva-magic-media",
+      "title": "Canva Magic Media Review: Features and Free Limits Explained",
+      "tool_name": "Canva Magic Media",
+      "category": "AI Image Generation",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "canva-magic-media-review-features-and-free-limits-explained.html",
+      "path": "/canva-magic-media-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/canva-magic-media-review-features-and-free-limits-explained",
+      "meta_description": "Canva Magic Media review: features and free limits for AI images inside Canva, how the shared AI allowance works, pros, cons and alternatives.",
+      "word_count": 814,
+      "official_url": "https://www.canva.com",
+      "related": [
+        "microsoft-designer-image-creator",
+        "playground-ai",
+        "krea-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "Microsoft Designer Image Creator",
+          "slug": "microsoft-designer-image-creator"
+        },
+        {
+          "name": "Playground AI",
+          "slug": "playground-ai"
+        },
+        {
+          "name": "Krea AI",
+          "slug": "krea-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "flux-ai",
+      "title": "Flux AI Review: Features and Free Limits Explained",
+      "tool_name": "Flux AI",
+      "category": "AI Image Generation",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "flux-ai-review-features-and-free-limits-explained.html",
+      "path": "/flux-ai-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/flux-ai-review-features-and-free-limits-explained",
+      "meta_description": "Flux AI review: features and free limits for Black Forest Labs' FLUX models, open weights, API pricing, pros, cons and alternatives.",
+      "word_count": 841,
+      "official_url": "https://bfl.ai",
+      "related": [
+        "midjourney",
+        "leonardo-ai",
+        "ideogram"
+      ],
+      "alternatives": [
+        {
+          "name": "Krea AI",
+          "slug": "krea-ai"
+        },
+        {
+          "name": "Leonardo AI",
+          "slug": "leonardo-ai"
+        },
+        {
+          "name": "Playground AI",
+          "slug": "playground-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "freepik-ai-image-generator",
+      "title": "Freepik AI Image Generator Review: Features and Free Limits Explained",
+      "tool_name": "Freepik AI Image Generator",
+      "category": "AI Image Generation",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "freepik-ai-image-generator-review-features-and-free-limits-explained.html",
+      "path": "/freepik-ai-image-generator-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/freepik-ai-image-generator-review-features-and-free-limits-explained",
+      "meta_description": "Freepik AI image generator review: features and free limits, now under Magnific, with 20 free images a day, honest pros, cons and alternatives.",
+      "word_count": 825,
+      "official_url": "https://www.magnific.com/ai/image-generator",
+      "related": [
+        "canva-magic-media",
+        "microsoft-designer-image-creator",
+        "playground-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "Canva Magic Media",
+          "slug": "canva-magic-media"
+        },
+        {
+          "name": "Microsoft Designer Image Creator",
+          "slug": "microsoft-designer-image-creator"
+        },
+        {
+          "name": "Playground AI",
+          "slug": "playground-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "ideogram",
+      "title": "Ideogram Review: Features and Free Limits Explained",
+      "tool_name": "Ideogram",
+      "category": "AI Image Generation",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "ideogram-review-features-and-free-limits-explained.html",
+      "path": "/ideogram-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/ideogram-review-features-and-free-limits-explained",
+      "meta_description": "Ideogram review: features and free limits for new and older accounts, text in images, paid credits, honest pros and cons, and free alternatives.",
+      "word_count": 847,
+      "official_url": "https://ideogram.ai",
+      "related": [
+        "adobe-firefly",
+        "stable-diffusion",
+        "recraft"
+      ],
+      "alternatives": [
+        {
+          "name": "Leonardo AI",
+          "slug": "leonardo-ai"
+        },
+        {
+          "name": "Adobe Firefly",
+          "slug": "adobe-firefly"
+        },
+        {
+          "name": "Recraft",
+          "slug": "recraft"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "krea-ai",
+      "title": "Krea AI Review: Features and Free Limits Explained",
+      "tool_name": "Krea AI",
+      "category": "AI Image Generation",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "krea-ai-review-features-and-free-limits-explained.html",
+      "path": "/krea-ai-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/krea-ai-review-features-and-free-limits-explained",
+      "meta_description": "Krea AI review: features and free limits for real-time generation, Krea 3 and upscaling, plus honest pros, cons and free alternatives.",
+      "word_count": 844,
+      "official_url": "https://www.krea.ai",
+      "related": [
+        "flux-ai",
+        "midjourney",
+        "leonardo-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "Playground AI",
+          "slug": "playground-ai"
+        },
+        {
+          "name": "Leonardo AI",
+          "slug": "leonardo-ai"
+        },
+        {
+          "name": "Flux AI",
+          "slug": "flux-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "leonardo-ai",
+      "title": "Leonardo AI Review: Features and Free Limits Explained",
+      "tool_name": "Leonardo AI",
+      "category": "AI Image Generation",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "leonardo-ai-review-features-and-free-limits-explained.html",
+      "path": "/leonardo-ai-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/leonardo-ai-review-features-and-free-limits-explained",
+      "meta_description": "Leonardo AI review: features and free limits, including 150 daily tokens, image and video tools, honest pros and cons, and free alternatives.",
+      "word_count": 849,
+      "official_url": "https://leonardo.ai",
+      "related": [
+        "ideogram",
+        "adobe-firefly",
+        "stable-diffusion"
+      ],
+      "alternatives": [
+        {
+          "name": "Adobe Firefly",
+          "slug": "adobe-firefly"
+        },
+        {
+          "name": "Stable Diffusion",
+          "slug": "stable-diffusion"
+        },
+        {
+          "name": "Recraft",
+          "slug": "recraft"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "microsoft-designer-image-creator",
+      "title": "Microsoft Designer Image Creator Review: Features and Free Limits Explained",
+      "tool_name": "Microsoft Designer Image Creator",
+      "category": "AI Image Generation",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "microsoft-designer-image-creator-review-features-and-free-limits-explained.html",
+      "path": "/microsoft-designer-image-creator-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/microsoft-designer-image-creator-review-features-and-free-limits-explained",
+      "meta_description": "Microsoft Designer Image Creator review: features and free limits, how Designer and Copilot image creation work, pros, cons and alternatives.",
+      "word_count": 849,
+      "official_url": "https://designer.microsoft.com",
+      "related": [
+        "playground-ai",
+        "krea-ai",
+        "flux-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "Playground AI",
+          "slug": "playground-ai"
+        },
+        {
+          "name": "Krea AI",
+          "slug": "krea-ai"
+        },
+        {
+          "name": "Flux AI",
+          "slug": "flux-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "midjourney",
+      "title": "Midjourney Review: Features and Free Limits Explained",
+      "tool_name": "Midjourney",
+      "category": "AI Image Generation",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "midjourney-review-features-and-free-limits-explained.html",
+      "path": "/midjourney-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/midjourney-review-features-and-free-limits-explained",
+      "meta_description": "Midjourney review: features and free limits, paid plans from Basic, how to use it on web and Discord, honest pros and cons, and free alternatives.",
+      "word_count": 886,
+      "official_url": "https://midjourney.com",
+      "related": [
+        "leonardo-ai",
+        "ideogram",
+        "adobe-firefly"
+      ],
+      "alternatives": [
+        {
+          "name": "Leonardo AI",
+          "slug": "leonardo-ai"
+        },
+        {
+          "name": "Adobe Firefly",
+          "slug": "adobe-firefly"
+        },
+        {
+          "name": "Stable Diffusion",
+          "slug": "stable-diffusion"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "playground-ai",
+      "title": "Playground AI Review: Features and Free Limits Explained",
+      "tool_name": "Playground AI",
+      "category": "AI Image Generation",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "playground-ai-review-features-and-free-limits-explained.html",
+      "path": "/playground-ai-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/playground-ai-review-features-and-free-limits-explained",
+      "meta_description": "Playground AI review: features and free limits for its design editor, templates and mockups, plus honest pros, cons and free alternatives.",
+      "word_count": 859,
+      "official_url": "https://playgroundai.com",
+      "related": [
+        "krea-ai",
+        "flux-ai",
+        "midjourney"
+      ],
+      "alternatives": [
+        {
+          "name": "Krea AI",
+          "slug": "krea-ai"
+        },
+        {
+          "name": "Leonardo AI",
+          "slug": "leonardo-ai"
+        },
+        {
+          "name": "Flux AI",
+          "slug": "flux-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "recraft",
+      "title": "Recraft Review: Features and Free Limits Explained",
+      "tool_name": "Recraft",
+      "category": "AI Image Generation",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "recraft-review-features-and-free-limits-explained.html",
+      "path": "/recraft-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/recraft-review-features-and-free-limits-explained",
+      "meta_description": "Recraft review: features and free limits, free credits, editable vector generation, commercial rights on paid plans, pros, cons and alternatives.",
+      "word_count": 857,
+      "official_url": "https://www.recraft.ai",
+      "related": [
+        "freepik-ai-image-generator",
+        "canva-magic-media",
+        "microsoft-designer-image-creator"
+      ],
+      "alternatives": [
+        {
+          "name": "Freepik AI Image Generator",
+          "slug": "freepik-ai-image-generator"
+        },
+        {
+          "name": "Canva Magic Media",
+          "slug": "canva-magic-media"
+        },
+        {
+          "name": "Microsoft Designer Image Creator",
+          "slug": "microsoft-designer-image-creator"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "stable-diffusion",
+      "title": "Stable Diffusion Review: Features and Free Limits Explained",
+      "tool_name": "Stable Diffusion",
+      "category": "AI Image Generation",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "stable-diffusion-review-features-and-free-limits-explained.html",
+      "path": "/stable-diffusion-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/stable-diffusion-review-features-and-free-limits-explained",
+      "meta_description": "Stable Diffusion review: features and free limits of Stability AI's open-weight models, local running, hardware needs, licence terms and alternatives.",
+      "word_count": 901,
+      "official_url": "https://stability.ai/stable-image",
+      "related": [
+        "recraft",
+        "freepik-ai-image-generator",
+        "canva-magic-media"
+      ],
+      "alternatives": [
+        {
+          "name": "Recraft",
+          "slug": "recraft"
+        },
+        {
+          "name": "Freepik AI Image Generator",
+          "slug": "freepik-ai-image-generator"
+        },
+        {
+          "name": "Canva Magic Media",
+          "slug": "canva-magic-media"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "beautiful-ai",
+      "title": "Beautiful.ai Review: Features and Free Limits Explained",
+      "tool_name": "Beautiful.ai",
+      "category": "AI Productivity & Research",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "beautiful-ai-review-features-and-free-limits-explained.html",
+      "path": "/beautiful-ai-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/beautiful-ai-review-features-and-free-limits-explained",
+      "meta_description": "Beautiful.ai review: features and free limits, including no free plan, the 14-day card-required trial, pricing, pros, cons and alternatives.",
+      "word_count": 760,
+      "official_url": "https://www.beautiful.ai",
+      "related": [
+        "elicit",
+        "consensus",
+        "motion"
+      ],
+      "alternatives": [
+        {
+          "name": "Gamma",
+          "slug": "gamma"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva"
+        },
+        {
+          "name": "Napkin AI",
+          "slug": "napkin-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "capacities",
+      "title": "Capacities Review: Features and Free Limits for Notes",
+      "tool_name": "Capacities",
+      "category": "AI Productivity & Research",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "capacities-review-features-and-free-limits-for-notes.html",
+      "path": "/capacities-review-features-and-free-limits-for-notes",
+      "canonical_url": "https://ahyancreations.top/capacities-review-features-and-free-limits-for-notes",
+      "meta_description": "Capacities review: features and free limits, unlimited objects on Basic, the 5 GB media cap, Pro-only AI, honest pros and cons, and alternatives.",
+      "word_count": 895,
+      "official_url": "https://capacities.io",
+      "related": [
+        "napkin-ai",
+        "notion-ai",
+        "google-notebooklm"
+      ],
+      "alternatives": [
+        {
+          "name": "Notion AI",
+          "slug": "notion-ai"
+        },
+        {
+          "name": "Google NotebookLM",
+          "slug": "google-notebooklm"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "consensus",
+      "title": "Consensus Review: Features and Free Limits Explained",
+      "tool_name": "Consensus",
+      "category": "AI Productivity & Research",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "consensus-review-features-and-free-limits-explained.html",
+      "path": "/consensus-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/consensus-review-features-and-free-limits-explained",
+      "meta_description": "Consensus review: features and free limits for AI paper search, including unlimited searches, capped AI usage, pros, cons and free alternatives.",
+      "word_count": 869,
+      "official_url": "https://consensus.app",
+      "related": [
+        "motion",
+        "reclaim-ai",
+        "capacities"
+      ],
+      "alternatives": [
+        {
+          "name": "Elicit",
+          "slug": "elicit"
+        },
+        {
+          "name": "Google NotebookLM",
+          "slug": "google-notebooklm"
+        },
+        {
+          "name": "Perplexity AI",
+          "slug": "perplexity-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "elicit",
+      "title": "Elicit Review: Features and Free Limits for Research",
+      "tool_name": "Elicit",
+      "category": "AI Productivity & Research",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "elicit-review-features-and-free-limits-for-research.html",
+      "path": "/elicit-review-features-and-free-limits-for-research",
+      "canonical_url": "https://ahyancreations.top/elicit-review-features-and-free-limits-for-research",
+      "meta_description": "Elicit review: features and free limits, including unlimited paper search on Basic, capped Research Agent use, pros, cons and free alternatives.",
+      "word_count": 908,
+      "official_url": "https://elicit.com",
+      "related": [
+        "consensus",
+        "motion",
+        "reclaim-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "Consensus",
+          "slug": "consensus"
+        },
+        {
+          "name": "Google NotebookLM",
+          "slug": "google-notebooklm"
+        },
+        {
+          "name": "Perplexity AI",
+          "slug": "perplexity-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "fireflies-ai",
+      "title": "Fireflies.ai Review: Features and Free Limits Explained",
+      "tool_name": "Fireflies.ai",
+      "category": "AI Productivity & Research",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "fireflies-ai-review-features-and-free-limits-explained.html",
+      "path": "/fireflies-ai-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/fireflies-ai-review-features-and-free-limits-explained",
+      "meta_description": "Fireflies.ai review: features and free limits, including 400 storage minutes, auto-join conditions, consent notes, pros, cons and alternatives.",
+      "word_count": 822,
+      "official_url": "https://fireflies.ai",
+      "related": [
+        "gamma",
+        "beautiful-ai",
+        "elicit"
+      ],
+      "alternatives": [
+        {
+          "name": "Otter.ai",
+          "slug": "otter-ai"
+        },
+        {
+          "name": "Google NotebookLM",
+          "slug": "google-notebooklm"
+        },
+        {
+          "name": "Descript",
+          "slug": "descript"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "gamma",
+      "title": "Gamma Review: Features and Free Limits Explained",
+      "tool_name": "Gamma",
+      "category": "AI Productivity & Research",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "gamma-review-features-and-free-limits-explained.html",
+      "path": "/gamma-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/gamma-review-features-and-free-limits-explained",
+      "meta_description": "Gamma review: features and free limits, including 400 one-time credits, 10 slides per prompt, branding, exports, pros, cons and alternatives.",
+      "word_count": 819,
+      "official_url": "https://gamma.app",
+      "related": [
+        "beautiful-ai",
+        "elicit",
+        "consensus"
+      ],
+      "alternatives": [
+        {
+          "name": "Canva",
+          "slug": "canva"
+        },
+        {
+          "name": "Napkin AI",
+          "slug": "napkin-ai"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "google-notebooklm",
+      "title": "Google NotebookLM Review: Features and Free Limits",
+      "tool_name": "Google NotebookLM",
+      "category": "AI Productivity & Research",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "google-notebooklm-review-features-and-free-limits.html",
+      "path": "/google-notebooklm-review-features-and-free-limits",
+      "canonical_url": "https://ahyancreations.top/google-notebooklm-review-features-and-free-limits",
+      "meta_description": "Google NotebookLM review: features and free limits, including 100 notebooks, 50 sources each, Audio Overviews, pros, cons and free alternatives.",
+      "word_count": 863,
+      "official_url": "https://notebook.google.com",
+      "related": [
+        "otter-ai",
+        "fireflies-ai",
+        "gamma"
+      ],
+      "alternatives": [
+        {
+          "name": "Perplexity AI",
+          "slug": "perplexity-ai"
+        },
+        {
+          "name": "Elicit",
+          "slug": "elicit"
+        },
+        {
+          "name": "Consensus",
+          "slug": "consensus"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "motion",
+      "title": "Motion Review: Features and Free Limits, Trial Explained",
+      "tool_name": "Motion",
+      "category": "AI Productivity & Research",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "motion-review-features-and-free-limits-trial-explained.html",
+      "path": "/motion-review-features-and-free-limits-trial-explained",
+      "canonical_url": "https://ahyancreations.top/motion-review-features-and-free-limits-trial-explained",
+      "meta_description": "Motion review: features and free limits, why there is no free plan, how the card-backed trial works, pricing, pros, cons and free alternatives.",
+      "word_count": 919,
+      "official_url": "https://www.usemotion.com",
+      "related": [
+        "reclaim-ai",
+        "capacities",
+        "napkin-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "Reclaim.ai",
+          "slug": "reclaim-ai"
+        },
+        {
+          "name": "Notion AI",
+          "slug": "notion-ai"
+        },
+        {
+          "name": "Capacities",
+          "slug": "capacities"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "napkin-ai",
+      "title": "Napkin AI Review: Features and Free Limits Explained",
+      "tool_name": "Napkin AI",
+      "category": "AI Productivity & Research",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "napkin-ai-review-features-and-free-limits-explained.html",
+      "path": "/napkin-ai-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/napkin-ai-review-features-and-free-limits-explained",
+      "meta_description": "Napkin AI review: features and free limits, weekly credits, watermark and export rules, honest pros and cons, and free visual alternatives.",
+      "word_count": 786,
+      "official_url": "https://www.napkin.ai",
+      "related": [
+        "notion-ai",
+        "google-notebooklm",
+        "otter-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "Gamma",
+          "slug": "gamma"
+        },
+        {
+          "name": "Beautiful.ai",
+          "slug": "beautiful-ai"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "notion-ai",
+      "title": "Notion AI Review: Features and Free Limits Explained",
+      "tool_name": "Notion AI",
+      "category": "AI Productivity & Research",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "notion-ai-review-features-and-free-limits-explained.html",
+      "path": "/notion-ai-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/notion-ai-review-features-and-free-limits-explained",
+      "meta_description": "Notion AI review: features and free limits, why Free and Plus only get a trial, what Business includes, honest pros and cons, and free alternatives.",
+      "word_count": 940,
+      "official_url": "https://www.notion.com",
+      "related": [
+        "google-notebooklm",
+        "otter-ai",
+        "fireflies-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "Google NotebookLM",
+          "slug": "google-notebooklm"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude"
+        },
+        {
+          "name": "Capacities",
+          "slug": "capacities"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "otter-ai",
+      "title": "Otter.ai Review: Features and Free Limits Explained",
+      "tool_name": "Otter.ai",
+      "category": "AI Productivity & Research",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "otter-ai-review-features-and-free-limits-explained.html",
+      "path": "/otter-ai-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/otter-ai-review-features-and-free-limits-explained",
+      "meta_description": "Otter.ai review: features and free limits, including 300 free minutes a month, the 30-minute cap, consent caveats, pros, cons and alternatives.",
+      "word_count": 847,
+      "official_url": "https://otter.ai",
+      "related": [
+        "fireflies-ai",
+        "gamma",
+        "beautiful-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "Fireflies.ai",
+          "slug": "fireflies-ai"
+        },
+        {
+          "name": "Descript",
+          "slug": "descript"
+        },
+        {
+          "name": "Google NotebookLM",
+          "slug": "google-notebooklm"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "reclaim-ai",
+      "title": "Reclaim.ai Review: Features and Free Limits Explained",
+      "tool_name": "Reclaim.ai",
+      "category": "AI Productivity & Research",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "reclaim-ai-review-features-and-free-limits-explained.html",
+      "path": "/reclaim-ai-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/reclaim-ai-review-features-and-free-limits-explained",
+      "meta_description": "Reclaim.ai review: features and free limits of the Lite plan, AI calendar scheduling for focus time and habits, pros, cons and alternatives.",
+      "word_count": 854,
+      "official_url": "https://reclaim.ai",
+      "related": [
+        "capacities",
+        "napkin-ai",
+        "notion-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "Notion AI",
+          "slug": "notion-ai"
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "google-gemini"
+        },
+        {
+          "name": "Microsoft Copilot",
+          "slug": "microsoft-copilot"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "capcut",
+      "title": "CapCut Review: Features and Free Limits Explained",
+      "tool_name": "CapCut",
+      "category": "AI Video & Audio",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "capcut-review-features-and-free-limits-explained.html",
+      "path": "/capcut-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/capcut-review-features-and-free-limits-explained",
+      "meta_description": "CapCut review: features and free limits for video editing, AI credits, watermark rules, Pro pricing, honest pros and cons, and free alternatives.",
+      "word_count": 838,
+      "official_url": "https://www.capcut.com",
+      "related": [
+        "descript",
+        "elevenlabs",
+        "murf-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "Descript",
+          "slug": "descript"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva"
+        },
+        {
+          "name": "Runway",
+          "slug": "runway"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "descript",
+      "title": "Descript Review: Features and Free Limits Explained",
+      "tool_name": "Descript",
+      "category": "AI Video & Audio",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "descript-review-features-and-free-limits-explained.html",
+      "path": "/descript-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/descript-review-features-and-free-limits-explained",
+      "meta_description": "Descript review: features and free limits for text-based video editing, watermark and media hours explained, plus honest pros, cons and alternatives.",
+      "word_count": 847,
+      "official_url": "https://www.descript.com",
+      "related": [
+        "elevenlabs",
+        "murf-ai",
+        "suno"
+      ],
+      "alternatives": [
+        {
+          "name": "CapCut",
+          "slug": "capcut"
+        },
+        {
+          "name": "ElevenLabs",
+          "slug": "elevenlabs"
+        },
+        {
+          "name": "HeyGen",
+          "slug": "heygen"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "elevenlabs",
+      "title": "ElevenLabs Review: Features and Free Limits Explained",
+      "tool_name": "ElevenLabs",
+      "category": "AI Video & Audio",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "elevenlabs-review-features-and-free-limits-explained.html",
+      "path": "/elevenlabs-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/elevenlabs-review-features-and-free-limits-explained",
+      "meta_description": "ElevenLabs review: features and free limits, 10,000 monthly credits, attribution and non-commercial rules, voice cloning, pros, cons and alternatives.",
+      "word_count": 863,
+      "official_url": "https://elevenlabs.io",
+      "related": [
+        "murf-ai",
+        "suno",
+        "udio"
+      ],
+      "alternatives": [
+        {
+          "name": "Murf AI",
+          "slug": "murf-ai"
+        },
+        {
+          "name": "HeyGen",
+          "slug": "heygen"
+        },
+        {
+          "name": "Descript",
+          "slug": "descript"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "hailuo-ai",
+      "title": "Hailuo AI Review: Features and Free Limits Explained",
+      "tool_name": "Hailuo AI",
+      "category": "AI Video & Audio",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "hailuo-ai-review-features-and-free-limits-explained.html",
+      "path": "/hailuo-ai-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/hailuo-ai-review-features-and-free-limits-explained",
+      "meta_description": "Hailuo AI review: features and free limits from MiniMax, including welcome credits, watermark rules, Standard pricing, pros, cons and alternatives.",
+      "word_count": 848,
+      "official_url": "https://hailuoai.video",
+      "related": [
+        "capcut",
+        "descript",
+        "elevenlabs"
+      ],
+      "alternatives": [
+        {
+          "name": "Kling AI",
+          "slug": "kling-ai"
+        },
+        {
+          "name": "Runway",
+          "slug": "runway"
+        },
+        {
+          "name": "Pika",
+          "slug": "pika"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "heygen",
+      "title": "HeyGen Review: Features and Free Limits Explained",
+      "tool_name": "HeyGen",
+      "category": "AI Video & Audio",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "heygen-review-features-and-free-limits-explained.html",
+      "path": "/heygen-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/heygen-review-features-and-free-limits-explained",
+      "meta_description": "HeyGen review: features and free limits, 3 watermarked videos monthly, avatar and translation tools, Creator pricing, pros, cons and alternatives.",
+      "word_count": 834,
+      "official_url": "https://www.heygen.com",
+      "related": [
+        "runway",
+        "pika",
+        "luma-dream-machine"
+      ],
+      "alternatives": [
+        {
+          "name": "Descript",
+          "slug": "descript"
+        },
+        {
+          "name": "ElevenLabs",
+          "slug": "elevenlabs"
+        },
+        {
+          "name": "CapCut",
+          "slug": "capcut"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "kling-ai",
+      "title": "Kling AI Review: Features and Free Limits Explained",
+      "tool_name": "Kling AI",
+      "category": "AI Video & Audio",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "kling-ai-review-features-and-free-limits-explained.html",
+      "path": "/kling-ai-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/kling-ai-review-features-and-free-limits-explained",
+      "meta_description": "Kling AI review: features and free limits, including Basic credits, watermark and commercial-use rules, Standard pricing, pros, cons and alternatives.",
+      "word_count": 875,
+      "official_url": "https://kling.ai",
+      "related": [
+        "hailuo-ai",
+        "capcut",
+        "descript"
+      ],
+      "alternatives": [
+        {
+          "name": "Hailuo AI",
+          "slug": "hailuo-ai"
+        },
+        {
+          "name": "Runway",
+          "slug": "runway"
+        },
+        {
+          "name": "Pika",
+          "slug": "pika"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "luma-dream-machine",
+      "title": "Luma Dream Machine Review: Features and Free Limits Explained",
+      "tool_name": "Luma Dream Machine",
+      "category": "AI Video & Audio",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "luma-dream-machine-review-features-and-free-limits-explained.html",
+      "path": "/luma-dream-machine-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/luma-dream-machine-review-features-and-free-limits-explained",
+      "meta_description": "Luma Dream Machine review: features and free limits, its move to Luma and Ray, trial credits, paid pricing, commercial rules and alternatives.",
+      "word_count": 854,
+      "official_url": "https://lumalabs.ai",
+      "related": [
+        "kling-ai",
+        "hailuo-ai",
+        "capcut"
+      ],
+      "alternatives": [
+        {
+          "name": "Kling AI",
+          "slug": "kling-ai"
+        },
+        {
+          "name": "Hailuo AI",
+          "slug": "hailuo-ai"
+        },
+        {
+          "name": "CapCut",
+          "slug": "capcut"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "murf-ai",
+      "title": "Murf AI Review: Features and Free Limits Explained",
+      "tool_name": "Murf AI",
+      "category": "AI Video & Audio",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "murf-ai-review-features-and-free-limits-explained.html",
+      "path": "/murf-ai-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/murf-ai-review-features-and-free-limits-explained",
+      "meta_description": "Murf AI review: features and free limits, 10 free voice minutes with no downloads or commercial rights, paid prices, pros, cons and alternatives.",
+      "word_count": 845,
+      "official_url": "https://murf.ai",
+      "related": [
+        "suno",
+        "udio",
+        "heygen"
+      ],
+      "alternatives": [
+        {
+          "name": "ElevenLabs",
+          "slug": "elevenlabs"
+        },
+        {
+          "name": "HeyGen",
+          "slug": "heygen"
+        },
+        {
+          "name": "Descript",
+          "slug": "descript"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "pika",
+      "title": "Pika Review: Features and Free Limits Explained",
+      "tool_name": "Pika",
+      "category": "AI Video & Audio",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "pika-review-features-and-free-limits-explained.html",
+      "path": "/pika-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/pika-review-features-and-free-limits-explained",
+      "meta_description": "Pika review: features and free limits, including zero monthly free credits, no watermark, credit packs, commercial rules, pros and alternatives.",
+      "word_count": 862,
+      "official_url": "https://pika.art",
+      "related": [
+        "luma-dream-machine",
+        "kling-ai",
+        "hailuo-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "Luma Dream Machine",
+          "slug": "luma-dream-machine"
+        },
+        {
+          "name": "Kling AI",
+          "slug": "kling-ai"
+        },
+        {
+          "name": "Hailuo AI",
+          "slug": "hailuo-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "runway",
+      "title": "Runway Review: Features and Free Limits Explained",
+      "tool_name": "Runway",
+      "category": "AI Video & Audio",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "runway-review-features-and-free-limits-explained.html",
+      "path": "/runway-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/runway-review-features-and-free-limits-explained",
+      "meta_description": "Runway review: features and free limits, including 125 one-time credits, watermarked free videos, commercial rights, pros, cons and alternatives.",
+      "word_count": 897,
+      "official_url": "https://runwayml.com",
+      "related": [
+        "pika",
+        "luma-dream-machine",
+        "kling-ai"
+      ],
+      "alternatives": [
+        {
+          "name": "Pika",
+          "slug": "pika"
+        },
+        {
+          "name": "Luma Dream Machine",
+          "slug": "luma-dream-machine"
+        },
+        {
+          "name": "Kling AI",
+          "slug": "kling-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "suno",
+      "title": "Suno Review: Features and Free Limits Explained",
+      "tool_name": "Suno",
+      "category": "AI Video & Audio",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "suno-review-features-and-free-limits-explained.html",
+      "path": "/suno-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/suno-review-features-and-free-limits-explained",
+      "meta_description": "Suno review: features and free limits, 50 daily credits, no free downloads or commercial rights, paid download caps, pros, cons and alternatives.",
+      "word_count": 874,
+      "official_url": "https://suno.com",
+      "related": [
+        "udio",
+        "heygen",
+        "runway"
+      ],
+      "alternatives": [
+        {
+          "name": "Udio",
+          "slug": "udio"
+        },
+        {
+          "name": "ElevenLabs",
+          "slug": "elevenlabs"
+        },
+        {
+          "name": "Murf AI",
+          "slug": "murf-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "udio",
+      "title": "Udio Review: Features and Free Limits Explained",
+      "tool_name": "Udio",
+      "category": "AI Video & Audio",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "udio-review-features-and-free-limits-explained.html",
+      "path": "/udio-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/udio-review-features-and-free-limits-explained",
+      "meta_description": "Udio review: features and free limits, 10 daily credits, downloads disabled since its label deals, ownership rules, pros, cons and alternatives.",
+      "word_count": 839,
+      "official_url": "https://www.udio.com",
+      "related": [
+        "heygen",
+        "runway",
+        "pika"
+      ],
+      "alternatives": [
+        {
+          "name": "Suno",
+          "slug": "suno"
+        },
+        {
+          "name": "ElevenLabs",
+          "slug": "elevenlabs"
+        },
+        {
+          "name": "Murf AI",
+          "slug": "murf-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "adobe-express",
+      "title": "Adobe Express Review: Features and Free Limits Explained",
+      "tool_name": "Adobe Express",
+      "category": "Design & Media",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "adobe-express-review-features-and-free-limits-explained.html",
+      "path": "/adobe-express-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/adobe-express-review-features-and-free-limits-explained",
+      "meta_description": "Adobe Express review: features and free limits, templates, fonts, AI credits, storage, Premium pricing, pros, cons and free alternatives.",
+      "word_count": 918,
+      "official_url": "https://www.adobe.com/express/",
+      "related": [
+        "pixelcut",
+        "tinypng",
+        "squoosh"
+      ],
+      "alternatives": [
+        {
+          "name": "Canva",
+          "slug": "canva"
+        },
+        {
+          "name": "Figma",
+          "slug": "figma"
+        },
+        {
+          "name": "Photopea",
+          "slug": "photopea"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "canva",
+      "title": "Canva Review: Features and Free Limits for Beginners",
+      "tool_name": "Canva",
+      "category": "Design & Media",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "canva-review-features-and-free-limits-for-beginners.html",
+      "path": "/canva-review-features-and-free-limits-for-beginners",
+      "canonical_url": "https://ahyancreations.top/canva-review-features-and-free-limits-for-beginners",
+      "meta_description": "Canva review: features and free limits, templates, storage, watermarks, AI allowance, licence rules, pros, cons and free alternatives compared.",
+      "word_count": 897,
+      "official_url": "https://www.canva.com",
+      "related": [
+        "figma",
+        "photopea",
+        "adobe-express"
+      ],
+      "alternatives": [
+        {
+          "name": "Figma",
+          "slug": "figma"
+        },
+        {
+          "name": "Photopea",
+          "slug": "photopea"
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "coolors",
+      "title": "Coolors Review: Features and Free Limits for Colour Palettes",
+      "tool_name": "Coolors",
+      "category": "Design & Media",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "coolors-review-features-and-free-limits-for-colour-palettes.html",
+      "path": "/coolors-review-features-and-free-limits-for-colour-palettes",
+      "canonical_url": "https://ahyancreations.top/coolors-review-features-and-free-limits-for-colour-palettes",
+      "meta_description": "Coolors review: features and free limits for palette generation, saved palette caps, Pro pricing, contrast tools, licence terms and alternatives.",
+      "word_count": 898,
+      "official_url": "https://coolors.co",
+      "related": [
+        "google-fonts",
+        "iconify",
+        "canva"
+      ],
+      "alternatives": [
+        {
+          "name": "Adobe Color",
+          "slug": null
+        },
+        {
+          "name": "Color Hunt",
+          "slug": null
+        },
+        {
+          "name": "Paletton",
+          "slug": null
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "figma",
+      "title": "Figma Review: Features and Free Limits for Design Teams",
+      "tool_name": "Figma",
+      "category": "Design & Media",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "figma-review-features-and-free-limits-for-design-teams.html",
+      "path": "/figma-review-features-and-free-limits-for-design-teams",
+      "canonical_url": "https://ahyancreations.top/figma-review-features-and-free-limits-for-design-teams",
+      "meta_description": "Figma review: features and free limits on the Starter plan, files, version history, AI credits, seat pricing, pros, cons and alternatives.",
+      "word_count": 832,
+      "official_url": "https://www.figma.com",
+      "related": [
+        "photopea",
+        "adobe-express",
+        "pixelcut"
+      ],
+      "alternatives": [
+        {
+          "name": "Canva",
+          "slug": "canva"
+        },
+        {
+          "name": "Photopea",
+          "slug": "photopea"
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "google-fonts",
+      "title": "Google Fonts Review: Features and Free Limits for Web Typography",
+      "tool_name": "Google Fonts",
+      "category": "Design & Media",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "google-fonts-review-features-and-free-limits-for-web-typography.html",
+      "path": "/google-fonts-review-features-and-free-limits-for-web-typography",
+      "canonical_url": "https://ahyancreations.top/google-fonts-review-features-and-free-limits-for-web-typography",
+      "meta_description": "Google Fonts review: features and free limits, open-source licences, commercial use, web embedding, self-hosting, privacy, API keys and alternatives.",
+      "word_count": 916,
+      "official_url": "https://fonts.google.com",
+      "related": [
+        "iconify",
+        "canva",
+        "figma"
+      ],
+      "alternatives": [
+        {
+          "name": "Fontsource",
+          "slug": null
+        },
+        {
+          "name": "Adobe Fonts",
+          "slug": null
+        },
+        {
+          "name": "Fontshare",
+          "slug": null
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "iconify",
+      "title": "Iconify Review: Features and Free Limits for Open-Source Icons",
+      "tool_name": "Iconify",
+      "category": "Design & Media",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "iconify-review-features-and-free-limits-for-open-source-icons.html",
+      "path": "/iconify-review-features-and-free-limits-for-open-source-icons",
+      "canonical_url": "https://ahyancreations.top/iconify-review-features-and-free-limits-for-open-source-icons",
+      "meta_description": "Iconify review: features and free limits, 300k open-source icons, per-set licences, attribution, public API, Figma plugin and alternatives.",
+      "word_count": 890,
+      "official_url": "https://iconify.design",
+      "related": [
+        "canva",
+        "figma",
+        "photopea"
+      ],
+      "alternatives": [
+        {
+          "name": "Font Awesome",
+          "slug": null
+        },
+        {
+          "name": "Lucide",
+          "slug": null
+        },
+        {
+          "name": "Heroicons",
+          "slug": null
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "pexels",
+      "title": "Pexels Review: Features and Free Limits Explained",
+      "tool_name": "Pexels",
+      "category": "Design & Media",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "pexels-review-features-and-free-limits-explained.html",
+      "path": "/pexels-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/pexels-review-features-and-free-limits-explained",
+      "meta_description": "Pexels review: features and free limits for free photos and videos, licence rules, API caps, pros, cons and alternatives.",
+      "word_count": 852,
+      "official_url": "https://www.pexels.com",
+      "related": [
+        "coolors",
+        "google-fonts",
+        "iconify"
+      ],
+      "alternatives": [
+        {
+          "name": "Unsplash",
+          "slug": "unsplash"
+        },
+        {
+          "name": "Coolors",
+          "slug": "coolors"
+        },
+        {
+          "name": "Google Fonts",
+          "slug": "google-fonts"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "photopea",
+      "title": "Photopea Review: Features and Free Limits in Your Browser",
+      "tool_name": "Photopea",
+      "category": "Design & Media",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "photopea-review-features-and-free-limits-in-your-browser.html",
+      "path": "/photopea-review-features-and-free-limits-in-your-browser",
+      "canonical_url": "https://ahyancreations.top/photopea-review-features-and-free-limits-in-your-browser",
+      "meta_description": "Photopea review: features and free limits, PSD support, ads, Premium price, Peadrive storage, privacy, pros, cons and free alternatives.",
+      "word_count": 853,
+      "official_url": "https://www.photopea.com",
+      "related": [
+        "adobe-express",
+        "pixelcut",
+        "tinypng"
+      ],
+      "alternatives": [
+        {
+          "name": "Canva",
+          "slug": "canva"
+        },
+        {
+          "name": "Figma",
+          "slug": "figma"
+        },
+        {
+          "name": "Pixelcut",
+          "slug": "pixelcut"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "pixelcut",
+      "title": "Pixelcut Review: Background Remover Features and Free Limits",
+      "tool_name": "Pixelcut",
+      "category": "Design & Media",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "pixelcut-review-background-remover-features-and-free-limits.html",
+      "path": "/pixelcut-review-background-remover-features-and-free-limits",
+      "canonical_url": "https://ahyancreations.top/pixelcut-review-background-remover-features-and-free-limits",
+      "meta_description": "Pixelcut review: features and free limits for background removal, HD downloads without a watermark, Pro pricing, pros, cons and alternatives.",
+      "word_count": 892,
+      "official_url": "https://www.pixelcut.ai",
+      "related": [
+        "tinypng",
+        "squoosh",
+        "unsplash"
+      ],
+      "alternatives": [
+        {
+          "name": "Canva",
+          "slug": "canva"
+        },
+        {
+          "name": "Photopea",
+          "slug": "photopea"
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "squoosh",
+      "title": "Squoosh Review: Features and Free Limits Explained",
+      "tool_name": "Squoosh",
+      "category": "Design & Media",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "squoosh-review-features-and-free-limits-explained.html",
+      "path": "/squoosh-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/squoosh-review-features-and-free-limits-explained",
+      "meta_description": "Squoosh review: features and free limits of the free local image compressor, its codecs, privacy, pros, cons and alternatives.",
+      "word_count": 865,
+      "official_url": "https://squoosh.app",
+      "related": [
+        "unsplash",
+        "pexels",
+        "coolors"
+      ],
+      "alternatives": [
+        {
+          "name": "TinyPNG",
+          "slug": "tinypng"
+        },
+        {
+          "name": "Unsplash",
+          "slug": "unsplash"
+        },
+        {
+          "name": "Pexels",
+          "slug": "pexels"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "tinypng",
+      "title": "TinyPNG Review: Features and Free Limits Explained",
+      "tool_name": "TinyPNG",
+      "category": "Design & Media",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "tinypng-review-features-and-free-limits-explained.html",
+      "path": "/tinypng-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/tinypng-review-features-and-free-limits-explained",
+      "meta_description": "TinyPNG review: features and free limits for image compression and conversion, Web Pro pricing, API costs, pros, cons and alternatives.",
+      "word_count": 903,
+      "official_url": "https://tinypng.com",
+      "related": [
+        "squoosh",
+        "unsplash",
+        "pexels"
+      ],
+      "alternatives": [
+        {
+          "name": "Squoosh",
+          "slug": "squoosh"
+        },
+        {
+          "name": "Photopea",
+          "slug": "photopea"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "unsplash",
+      "title": "Unsplash Review: Features and Free Limits Explained",
+      "tool_name": "Unsplash",
+      "category": "Design & Media",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "unsplash-review-features-and-free-limits-explained.html",
+      "path": "/unsplash-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/unsplash-review-features-and-free-limits-explained",
+      "meta_description": "Unsplash review: features and free limits, the Unsplash licence, Unsplash+ paid tier, API rules, pros, cons and alternatives.",
+      "word_count": 871,
+      "official_url": "https://unsplash.com",
+      "related": [
+        "pexels",
+        "coolors",
+        "google-fonts"
+      ],
+      "alternatives": [
+        {
+          "name": "Pexels",
+          "slug": "pexels"
+        },
+        {
+          "name": "Coolors",
+          "slug": "coolors"
+        },
+        {
+          "name": "Google Fonts",
+          "slug": "google-fonts"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "cloudconvert",
+      "title": "CloudConvert Review: Features and Free Limits Explained",
+      "tool_name": "CloudConvert",
+      "category": "File & Utility Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "cloudconvert-review-features-and-free-limits-explained.html",
+      "path": "/cloudconvert-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/cloudconvert-review-features-and-free-limits-explained",
+      "meta_description": "CloudConvert review: features and free limits for converting 200+ formats, with daily credits, 1 GB files, credit pricing, privacy and alternatives.",
+      "word_count": 874,
+      "official_url": "https://cloudconvert.com",
+      "related": [
+        "convertio",
+        "pdf24-tools",
+        "virustotal"
+      ],
+      "alternatives": [
+        {
+          "name": "Convertio",
+          "slug": "convertio"
+        },
+        {
+          "name": "iLovePDF",
+          "slug": "ilovepdf"
+        },
+        {
+          "name": "PDF24 Tools",
+          "slug": "pdf24-tools"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "convertio",
+      "title": "Convertio Review: Features and Free Limits for File Conversion",
+      "tool_name": "Convertio",
+      "category": "File & Utility Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "convertio-review-features-and-free-limits-for-file-conversion.html",
+      "path": "/convertio-review-features-and-free-limits-for-file-conversion",
+      "canonical_url": "https://ahyancreations.top/convertio-review-features-and-free-limits-for-file-conversion",
+      "meta_description": "Convertio review: features and free limits, including 1 GB files, daily credits, OCR and API tiers, privacy deletion rules, pros, cons and alternatives.",
+      "word_count": 857,
+      "official_url": "https://convertio.co",
+      "related": [
+        "pdf24-tools",
+        "virustotal",
+        "wolframalpha"
+      ],
+      "alternatives": [
+        {
+          "name": "CloudConvert",
+          "slug": "cloudconvert"
+        },
+        {
+          "name": "iLovePDF",
+          "slug": "ilovepdf"
+        },
+        {
+          "name": "Sejda",
+          "slug": "sejda"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "have-i-been-pwned",
+      "title": "Have I Been Pwned Review: Features and Free Limits Explained",
+      "tool_name": "Have I Been Pwned",
+      "category": "File & Utility Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "have-i-been-pwned-review-features-and-free-limits-explained.html",
+      "path": "/have-i-been-pwned-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/have-i-been-pwned-review-features-and-free-limits-explained",
+      "meta_description": "Have I Been Pwned review: features and free limits for breach search, alerts, Pwned Passwords, domain search, API pricing and alternatives.",
+      "word_count": 866,
+      "official_url": "https://haveibeenpwned.com",
+      "related": [
+        "ilovepdf",
+        "smallpdf",
+        "sejda"
+      ],
+      "alternatives": [
+        {
+          "name": "VirusTotal",
+          "slug": "virustotal"
+        },
+        {
+          "name": "WolframAlpha",
+          "slug": "wolframalpha"
+        },
+        {
+          "name": "GTmetrix",
+          "slug": "gtmetrix"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "ilovepdf",
+      "title": "iLovePDF Review: Features and Free Limits Explained",
+      "tool_name": "iLovePDF",
+      "category": "File & Utility Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "ilovepdf-review-features-and-free-limits-explained.html",
+      "path": "/ilovepdf-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/ilovepdf-review-features-and-free-limits-explained",
+      "meta_description": "iLovePDF review: features and free limits per tool, file-size caps, privacy and deletion, honest pros and cons, and free alternatives.",
+      "word_count": 841,
+      "official_url": "https://www.ilovepdf.com",
+      "related": [
+        "smallpdf",
+        "sejda",
+        "cloudconvert"
+      ],
+      "alternatives": [
+        {
+          "name": "Smallpdf",
+          "slug": "smallpdf"
+        },
+        {
+          "name": "Sejda",
+          "slug": "sejda"
+        },
+        {
+          "name": "PDF24 Tools",
+          "slug": "pdf24-tools"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "pdf24-tools",
+      "title": "PDF24 Tools Review: Features and Free Limits Without a Paywall",
+      "tool_name": "PDF24 Tools",
+      "category": "File & Utility Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "pdf24-tools-review-features-and-free-limits-without-a-paywall.html",
+      "path": "/pdf24-tools-review-features-and-free-limits-without-a-paywall",
+      "canonical_url": "https://ahyancreations.top/pdf24-tools-review-features-and-free-limits-without-a-paywall",
+      "meta_description": "PDF24 Tools review: features and free limits, ad-supported online PDF tools, the free offline Windows Creator app, file deletion, pros, cons and alternatives.",
+      "word_count": 834,
+      "official_url": "https://tools.pdf24.org",
+      "related": [
+        "virustotal",
+        "wolframalpha",
+        "speedtest-by-ookla"
+      ],
+      "alternatives": [
+        {
+          "name": "iLovePDF",
+          "slug": "ilovepdf"
+        },
+        {
+          "name": "Smallpdf",
+          "slug": "smallpdf"
+        },
+        {
+          "name": "Sejda",
+          "slug": "sejda"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "sejda",
+      "title": "Sejda Review: Features and Free Limits for PDF Tasks",
+      "tool_name": "Sejda",
+      "category": "File & Utility Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "sejda-review-features-and-free-limits-for-pdf-tasks.html",
+      "path": "/sejda-review-features-and-free-limits-for-pdf-tasks",
+      "canonical_url": "https://ahyancreations.top/sejda-review-features-and-free-limits-for-pdf-tasks",
+      "meta_description": "Sejda review: features and free limits for editing, merging, compressing and signing PDFs, with hourly caps, pricing, file deletion and alternatives.",
+      "word_count": 837,
+      "official_url": "https://www.sejda.com",
+      "related": [
+        "cloudconvert",
+        "convertio",
+        "pdf24-tools"
+      ],
+      "alternatives": [
+        {
+          "name": "iLovePDF",
+          "slug": "ilovepdf"
+        },
+        {
+          "name": "Smallpdf",
+          "slug": "smallpdf"
+        },
+        {
+          "name": "PDF24 Tools",
+          "slug": "pdf24-tools"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "smallpdf",
+      "title": "Smallpdf Review: Features and Free Limits Explained",
+      "tool_name": "Smallpdf",
+      "category": "File & Utility Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "smallpdf-review-features-and-free-limits-explained.html",
+      "path": "/smallpdf-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/smallpdf-review-features-and-free-limits-explained",
+      "meta_description": "Smallpdf review: features and free limits, daily download caps, AI and Sign.com limits, privacy, pros, cons and free alternatives.",
+      "word_count": 843,
+      "official_url": "https://smallpdf.com",
+      "related": [
+        "sejda",
+        "cloudconvert",
+        "convertio"
+      ],
+      "alternatives": [
+        {
+          "name": "iLovePDF",
+          "slug": "ilovepdf"
+        },
+        {
+          "name": "Sejda",
+          "slug": "sejda"
+        },
+        {
+          "name": "PDF24 Tools",
+          "slug": "pdf24-tools"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "speedtest-by-ookla",
+      "title": "Speedtest by Ookla Review: Features and Free Limits Explained",
+      "tool_name": "Speedtest by Ookla",
+      "category": "File & Utility Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "speedtest-by-ookla-review-features-and-free-limits-explained.html",
+      "path": "/speedtest-by-ookla-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/speedtest-by-ookla-review-features-and-free-limits-explained",
+      "meta_description": "Speedtest by Ookla review: features and free limits for download, upload and ping tests, apps, VPN data, ads, pros, cons and alternatives.",
+      "word_count": 906,
+      "official_url": "https://www.speedtest.net",
+      "related": [
+        "have-i-been-pwned",
+        "ilovepdf",
+        "smallpdf"
+      ],
+      "alternatives": [
+        {
+          "name": "GTmetrix",
+          "slug": "gtmetrix"
+        },
+        {
+          "name": "PageSpeed Insights",
+          "slug": "pagespeed-insights"
+        },
+        {
+          "name": "WolframAlpha",
+          "slug": "wolframalpha"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "virustotal",
+      "title": "VirusTotal Review: Features and Free Limits Explained",
+      "tool_name": "VirusTotal",
+      "category": "File & Utility Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "virustotal-review-features-and-free-limits-explained.html",
+      "path": "/virustotal-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/virustotal-review-features-and-free-limits-explained",
+      "meta_description": "VirusTotal review: features and free limits for scanning files and URLs with 70+ engines, public API quotas, file size caps and the privacy warning.",
+      "word_count": 905,
+      "official_url": "https://www.virustotal.com",
+      "related": [
+        "wolframalpha",
+        "speedtest-by-ookla",
+        "have-i-been-pwned"
+      ],
+      "alternatives": [
+        {
+          "name": "Have I Been Pwned",
+          "slug": "have-i-been-pwned"
+        },
+        {
+          "name": "Perplexity AI",
+          "slug": "perplexity-ai"
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "wolframalpha",
+      "title": "WolframAlpha Review: Features and Free Limits Explained",
+      "tool_name": "WolframAlpha",
+      "category": "File & Utility Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "wolframalpha-review-features-and-free-limits-explained.html",
+      "path": "/wolframalpha-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/wolframalpha-review-features-and-free-limits-explained",
+      "meta_description": "WolframAlpha review: features and free limits for maths and science answers, what Pro adds with step-by-step solutions, and separate API pricing.",
+      "word_count": 838,
+      "official_url": "https://www.wolframalpha.com",
+      "related": [
+        "speedtest-by-ookla",
+        "have-i-been-pwned",
+        "ilovepdf"
+      ],
+      "alternatives": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt"
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "google-gemini"
+        },
+        {
+          "name": "Perplexity AI",
+          "slug": "perplexity-ai"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "ahrefs",
+      "title": "Ahrefs Review: Features and Free Limits Explained",
+      "tool_name": "Ahrefs",
+      "category": "SEO & Marketing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "ahrefs-review-features-and-free-limits-explained.html",
+      "path": "/ahrefs-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/ahrefs-review-features-and-free-limits-explained",
+      "meta_description": "Ahrefs review: features and free limits, what Ahrefs Free covers on verified sites, why there is no trial, paid plan prices, pros, cons and cheaper alternatives.",
+      "word_count": 919,
+      "official_url": "https://ahrefs.com",
+      "related": [
+        "semrush",
+        "ubersuggest",
+        "mangools"
+      ],
+      "alternatives": [
+        {
+          "name": "Ubersuggest",
+          "slug": "ubersuggest"
+        },
+        {
+          "name": "Mangools",
+          "slug": "mangools"
+        },
+        {
+          "name": "Google Keyword Planner",
+          "slug": "google-keyword-planner"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "alsoasked",
+      "title": "AlsoAsked Review: Features and Free Limits for PAA Research",
+      "tool_name": "AlsoAsked",
+      "category": "SEO & Marketing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "alsoasked-review-features-and-free-limits-for-paa-research.html",
+      "path": "/alsoasked-review-features-and-free-limits-for-paa-research",
+      "canonical_url": "https://ahyancreations.top/alsoasked-review-features-and-free-limits-for-paa-research",
+      "meta_description": "AlsoAsked review: features and free limits, including 3 free searches a day, credit-based plans, deep search costs, pros, cons and alternatives.",
+      "word_count": 831,
+      "official_url": "https://alsoasked.com",
+      "related": [
+        "screaming-frog",
+        "surfer-seo",
+        "frase"
+      ],
+      "alternatives": [
+        {
+          "name": "AnswerThePublic",
+          "slug": "answerthepublic"
+        },
+        {
+          "name": "Google Keyword Planner",
+          "slug": "google-keyword-planner"
+        },
+        {
+          "name": "Ubersuggest",
+          "slug": "ubersuggest"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "answerthepublic",
+      "title": "AnswerThePublic Review: Features and Free Limits Explained",
+      "tool_name": "AnswerThePublic",
+      "category": "SEO & Marketing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "answerthepublic-review-features-and-free-limits-explained.html",
+      "path": "/answerthepublic-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/answerthepublic-review-features-and-free-limits-explained",
+      "meta_description": "AnswerThePublic review: features and free limits, 3 free searches a day, NP Digital ownership, paid plan prices, honest pros, cons and free alternatives.",
+      "word_count": 831,
+      "official_url": "https://answerthepublic.com",
+      "related": [
+        "alsoasked",
+        "screaming-frog",
+        "surfer-seo"
+      ],
+      "alternatives": [
+        {
+          "name": "AlsoAsked",
+          "slug": "alsoasked"
+        },
+        {
+          "name": "Ubersuggest",
+          "slug": "ubersuggest"
+        },
+        {
+          "name": "Mangools",
+          "slug": "mangools"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "buffer",
+      "title": "Buffer Review: Features and Free Limits for Social Media",
+      "tool_name": "Buffer",
+      "category": "SEO & Marketing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "buffer-review-features-and-free-limits-for-social-media.html",
+      "path": "/buffer-review-features-and-free-limits-for-social-media",
+      "canonical_url": "https://ahyancreations.top/buffer-review-features-and-free-limits-for-social-media",
+      "meta_description": "Buffer review: features and free limits, three free channels, ten queued posts each, per-channel pricing, honest pros and cons, and alternatives.",
+      "word_count": 841,
+      "official_url": "https://buffer.com",
+      "related": [
+        "ahrefs",
+        "semrush",
+        "ubersuggest"
+      ],
+      "alternatives": [
+        {
+          "name": "Mailchimp",
+          "slug": "mailchimp"
+        },
+        {
+          "name": "Semrush",
+          "slug": "semrush"
+        },
+        {
+          "name": "Ubersuggest",
+          "slug": "ubersuggest"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "frase",
+      "title": "Frase Review: Features and Free Limits for SEO Content",
+      "tool_name": "Frase",
+      "category": "SEO & Marketing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "frase-review-features-and-free-limits-for-seo-content.html",
+      "path": "/frase-review-features-and-free-limits-for-seo-content",
+      "canonical_url": "https://ahyancreations.top/frase-review-features-and-free-limits-for-seo-content",
+      "meta_description": "Frase review: features and free limits, its 7-day trial, article and audit caps, current pricing, honest pros and cons, and free alternatives.",
+      "word_count": 914,
+      "official_url": "https://www.frase.io",
+      "related": [
+        "mailchimp",
+        "buffer",
+        "ahrefs"
+      ],
+      "alternatives": [
+        {
+          "name": "Surfer SEO",
+          "slug": "surfer-seo"
+        },
+        {
+          "name": "Ahrefs",
+          "slug": "ahrefs"
+        },
+        {
+          "name": "Semrush",
+          "slug": "semrush"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "google-keyword-planner",
+      "title": "Google Keyword Planner Review: Features and Free Limits",
+      "tool_name": "Google Keyword Planner",
+      "category": "SEO & Marketing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "google-keyword-planner-review-features-and-free-limits.html",
+      "path": "/google-keyword-planner-review-features-and-free-limits",
+      "canonical_url": "https://ahyancreations.top/google-keyword-planner-review-features-and-free-limits",
+      "meta_description": "Google Keyword Planner review: features and free limits, why a Google Ads account and billing setup are needed, volume ranges, pros, cons and alternatives.",
+      "word_count": 833,
+      "official_url": "https://ads.google.com/home/tools/keyword-planner/",
+      "related": [
+        "answerthepublic",
+        "alsoasked",
+        "screaming-frog"
+      ],
+      "alternatives": [
+        {
+          "name": "Mangools",
+          "slug": "mangools"
+        },
+        {
+          "name": "Ubersuggest",
+          "slug": "ubersuggest"
+        },
+        {
+          "name": "AnswerThePublic",
+          "slug": "answerthepublic"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "mailchimp",
+      "title": "Mailchimp Review: Features and Free Limits for Email",
+      "tool_name": "Mailchimp",
+      "category": "SEO & Marketing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "mailchimp-review-features-and-free-limits-for-email.html",
+      "path": "/mailchimp-review-features-and-free-limits-for-email",
+      "canonical_url": "https://ahyancreations.top/mailchimp-review-features-and-free-limits-for-email",
+      "meta_description": "Mailchimp review: features and free limits, the 250-contact free plan, branding rules, paid pricing, honest pros and cons, and alternatives.",
+      "word_count": 858,
+      "official_url": "https://mailchimp.com",
+      "related": [
+        "buffer",
+        "ahrefs",
+        "semrush"
+      ],
+      "alternatives": [
+        {
+          "name": "Buffer",
+          "slug": "buffer"
+        },
+        {
+          "name": "Semrush",
+          "slug": "semrush"
+        },
+        {
+          "name": "Frase",
+          "slug": "frase"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "mangools",
+      "title": "Mangools Review: Features and Free Limits Explained",
+      "tool_name": "Mangools",
+      "category": "SEO & Marketing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "mangools-review-features-and-free-limits-explained.html",
+      "path": "/mangools-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/mangools-review-features-and-free-limits-explained",
+      "meta_description": "Mangools review: features and free limits, the no-card Free and Free+ plans, KWFinder and rank tracking, paid prices, pros, cons and alternatives.",
+      "word_count": 916,
+      "official_url": "https://mangools.com",
+      "related": [
+        "google-keyword-planner",
+        "answerthepublic",
+        "alsoasked"
+      ],
+      "alternatives": [
+        {
+          "name": "Ubersuggest",
+          "slug": "ubersuggest"
+        },
+        {
+          "name": "Ahrefs",
+          "slug": "ahrefs"
+        },
+        {
+          "name": "Semrush",
+          "slug": "semrush"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "screaming-frog",
+      "title": "Screaming Frog Review: Features and Free Limits of the SEO Spider",
+      "tool_name": "Screaming Frog SEO Spider",
+      "category": "SEO & Marketing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "screaming-frog-review-features-and-free-limits-of-the-seo-spider.html",
+      "path": "/screaming-frog-review-features-and-free-limits-of-the-seo-spider",
+      "canonical_url": "https://ahyancreations.top/screaming-frog-review-features-and-free-limits-of-the-seo-spider",
+      "meta_description": "Screaming Frog review: features and free limits, including the 500-URL free crawl cap, annual licence price, pros, cons and alternatives.",
+      "word_count": 830,
+      "official_url": "https://www.screamingfrog.co.uk/seo-spider/",
+      "related": [
+        "surfer-seo",
+        "frase",
+        "mailchimp"
+      ],
+      "alternatives": [
+        {
+          "name": "Ahrefs",
+          "slug": "ahrefs"
+        },
+        {
+          "name": "Semrush",
+          "slug": "semrush"
+        },
+        {
+          "name": "Mangools",
+          "slug": "mangools"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "semrush",
+      "title": "Semrush Review: Features and Free Limits Explained",
+      "tool_name": "Semrush",
+      "category": "SEO & Marketing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "semrush-review-features-and-free-limits-explained.html",
+      "path": "/semrush-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/semrush-review-features-and-free-limits-explained",
+      "meta_description": "Semrush review: features and free limits, the 10-reports-a-day free plan, the 7-day card-required trial, current plan prices, pros, cons and cheaper alternatives.",
+      "word_count": 919,
+      "official_url": "https://www.semrush.com",
+      "related": [
+        "ubersuggest",
+        "mangools",
+        "google-keyword-planner"
+      ],
+      "alternatives": [
+        {
+          "name": "Ubersuggest",
+          "slug": "ubersuggest"
+        },
+        {
+          "name": "Mangools",
+          "slug": "mangools"
+        },
+        {
+          "name": "Screaming Frog",
+          "slug": "screaming-frog"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "surfer-seo",
+      "title": "Surfer SEO Review: Features and Free Limits Before You Pay",
+      "tool_name": "Surfer SEO",
+      "category": "SEO & Marketing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "surfer-seo-review-features-and-free-limits-before-you-pay.html",
+      "path": "/surfer-seo-review-features-and-free-limits-before-you-pay",
+      "canonical_url": "https://ahyancreations.top/surfer-seo-review-features-and-free-limits-before-you-pay",
+      "meta_description": "Surfer SEO review: features and free limits, including the 7-day Pro trial, no free plan, document caps, pricing, pros, cons and alternatives.",
+      "word_count": 849,
+      "official_url": "https://surfer.ai",
+      "related": [
+        "frase",
+        "mailchimp",
+        "buffer"
+      ],
+      "alternatives": [
+        {
+          "name": "Frase",
+          "slug": "frase"
+        },
+        {
+          "name": "Ahrefs",
+          "slug": "ahrefs"
+        },
+        {
+          "name": "Semrush",
+          "slug": "semrush"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "ubersuggest",
+      "title": "Ubersuggest Review: Features and Free Limits Explained",
+      "tool_name": "Ubersuggest",
+      "category": "SEO & Marketing",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "ubersuggest-review-features-and-free-limits-explained.html",
+      "path": "/ubersuggest-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/ubersuggest-review-features-and-free-limits-explained",
+      "meta_description": "Ubersuggest review: features and free limits, the 3-searches-a-day free account, the 7-day trial, Individual to Enterprise prices, pros, cons and free alternatives.",
+      "word_count": 919,
+      "official_url": "https://ubersuggest.com",
+      "related": [
+        "mangools",
+        "google-keyword-planner",
+        "answerthepublic"
+      ],
+      "alternatives": [
+        {
+          "name": "Google Keyword Planner",
+          "slug": "google-keyword-planner"
+        },
+        {
+          "name": "Mangools",
+          "slug": "mangools"
+        },
+        {
+          "name": "AlsoAsked",
+          "slug": "alsoasked"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "bolt-new",
+      "title": "Bolt.new Review: Features and Free Limits Explained",
+      "tool_name": "Bolt.new",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "bolt-new-review-features-and-free-limits-explained.html",
+      "path": "/bolt-new-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/bolt-new-review-features-and-free-limits-explained",
+      "meta_description": "Bolt.new review: features and free limits, including 1M monthly tokens, the 300K daily cap, public free sites, hosting, pros, cons and alternatives.",
+      "word_count": 905,
+      "official_url": "https://bolt.new",
+      "related": [
+        "lovable",
+        "codepen",
+        "jsfiddle"
+      ],
+      "alternatives": [
+        {
+          "name": "Lovable",
+          "slug": "lovable"
+        },
+        {
+          "name": "v0 by Vercel",
+          "slug": "v0-by-vercel"
+        },
+        {
+          "name": "Replit",
+          "slug": "replit"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "cloudflare-pages",
+      "title": "Cloudflare Pages Review: Features and Free Limits Explained",
+      "tool_name": "Cloudflare Pages",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "cloudflare-pages-review-features-and-free-limits-explained.html",
+      "path": "/cloudflare-pages-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/cloudflare-pages-review-features-and-free-limits-explained",
+      "meta_description": "Cloudflare Pages review: features and free limits, including unlimited static bandwidth, 500 monthly builds, Functions caps, pros, cons and alternatives.",
+      "word_count": 887,
+      "official_url": "https://www.cloudflare.com/en-ca/products/pages/",
+      "related": [
+        "netlify",
+        "vercel",
+        "github-copilot"
+      ],
+      "alternatives": [
+        {
+          "name": "Netlify",
+          "slug": "netlify"
+        },
+        {
+          "name": "Vercel",
+          "slug": "vercel"
+        },
+        {
+          "name": "CodePen",
+          "slug": "codepen"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "codepen",
+      "title": "CodePen Review: Features and Free Limits Explained",
+      "tool_name": "CodePen",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "codepen-review-features-and-free-limits-explained.html",
+      "path": "/codepen-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/codepen-review-features-and-free-limits-explained",
+      "meta_description": "CodePen review: features and free limits for public Pens, PRO privacy and asset hosting, embeds, licensing, pros, cons and alternatives.",
+      "word_count": 854,
+      "official_url": "https://codepen.io",
+      "related": [
+        "jsfiddle",
+        "regex101",
+        "pagespeed-insights"
+      ],
+      "alternatives": [
+        {
+          "name": "JSFiddle",
+          "slug": "jsfiddle"
+        },
+        {
+          "name": "Replit",
+          "slug": "replit"
+        },
+        {
+          "name": "Lovable",
+          "slug": "lovable"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "cursor",
+      "title": "Cursor Review: Features and Free Limits After Grok Build Rename",
+      "tool_name": "Cursor",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "cursor-review-features-and-free-limits-after-grok-build-rename.html",
+      "path": "/cursor-review-features-and-free-limits-after-grok-build-rename",
+      "canonical_url": "https://ahyancreations.top/cursor-review-features-and-free-limits-after-grok-build-rename",
+      "meta_description": "Cursor review: features and free limits after the Grok Build rename, including limited free Agent and Chat, paid plans, pros and cons.",
+      "word_count": 890,
+      "official_url": "https://cursor.com",
+      "related": [
+        "replit",
+        "windsurf",
+        "v0-by-vercel"
+      ],
+      "alternatives": [
+        {
+          "name": "Muse",
+          "slug": "github-copilot"
+        },
+        {
+          "name": "Windsurf",
+          "slug": "windsurf"
+        },
+        {
+          "name": "Bolt.new",
+          "slug": "bolt-new"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "github-copilot",
+      "title": "Muse Review: Features and Free Limits Explained",
+      "tool_name": "Muse",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "muse-review-features-and-free-limits-explained.html",
+      "path": "/muse-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/muse-review-features-and-free-limits-explained",
+      "meta_description": "Muse review: features and free limits, including 2,000 monthly completions, AI credits, student access, pros, cons and alternatives.",
+      "word_count": 866,
+      "official_url": "https://github.com/features/copilot",
+      "related": [
+        "cursor",
+        "replit",
+        "windsurf"
+      ],
+      "alternatives": [
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "Windsurf",
+          "slug": "windsurf"
+        },
+        {
+          "name": "CodePen",
+          "slug": "codepen"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "gtmetrix",
+      "title": "GTmetrix Review: Features and Free Limits Explained",
+      "tool_name": "GTmetrix",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "gtmetrix-review-features-and-free-limits-explained.html",
+      "path": "/gtmetrix-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/gtmetrix-review-features-and-free-limits-explained",
+      "meta_description": "GTmetrix review: features and free limits, account and test allowances, locations, retention, PRO pricing, pros, cons and alternatives.",
+      "word_count": 883,
+      "official_url": "https://gtmetrix.com",
+      "related": [
+        "cloudflare-pages",
+        "netlify",
+        "vercel"
+      ],
+      "alternatives": [
+        {
+          "name": "PageSpeed Insights",
+          "slug": "pagespeed-insights"
+        },
+        {
+          "name": "WebPageTest",
+          "slug": "webpagetest"
+        },
+        {
+          "name": "Lighthouse",
+          "slug": "lighthouse"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "jsfiddle",
+      "title": "JSFiddle Review: Features and Free Limits Explained",
+      "tool_name": "JSFiddle",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "jsfiddle-review-features-and-free-limits-explained.html",
+      "path": "/jsfiddle-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/jsfiddle-review-features-and-free-limits-explained",
+      "meta_description": "JSFiddle review: features and free limits for anonymous and account use, private fiddles on PRO, ads, pros, cons and free alternatives.",
+      "word_count": 867,
+      "official_url": "https://jsfiddle.net",
+      "related": [
+        "regex101",
+        "pagespeed-insights",
+        "gtmetrix"
+      ],
+      "alternatives": [
+        {
+          "name": "CodePen",
+          "slug": "codepen"
+        },
+        {
+          "name": "Replit",
+          "slug": "replit"
+        },
+        {
+          "name": "Bolt",
+          "slug": "bolt-new"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "lovable",
+      "title": "Lovable Review: Features and Free Limits Explained",
+      "tool_name": "Lovable",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "lovable-review-features-and-free-limits-explained.html",
+      "path": "/lovable-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/lovable-review-features-and-free-limits-explained",
+      "meta_description": "Lovable review: features and free limits, daily build credits, publishing rules, code export, honest pros and cons, and free alternatives.",
+      "word_count": 902,
+      "official_url": "https://lovable.dev",
+      "related": [
+        "codepen",
+        "jsfiddle",
+        "regex101"
+      ],
+      "alternatives": [
+        {
+          "name": "Bolt",
+          "slug": "bolt-new"
+        },
+        {
+          "name": "v0 by Vercel",
+          "slug": "v0-by-vercel"
+        },
+        {
+          "name": "Replit",
+          "slug": "replit"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "netlify",
+      "title": "Netlify Review: Features and Free Limits Explained",
+      "tool_name": "Netlify",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "netlify-review-features-and-free-limits-explained.html",
+      "path": "/netlify-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/netlify-review-features-and-free-limits-explained",
+      "meta_description": "Netlify review: features and free limits explained, including its 300 monthly credits, deploy and bandwidth costs, pausing rules, pros and alternatives.",
+      "word_count": 871,
+      "official_url": "https://www.netlify.com/",
+      "related": [
+        "vercel",
+        "github-copilot",
+        "cursor"
+      ],
+      "alternatives": [
+        {
+          "name": "Cloudflare Pages",
+          "slug": "cloudflare-pages"
+        },
+        {
+          "name": "Vercel",
+          "slug": "vercel"
+        },
+        {
+          "name": "CodePen",
+          "slug": "codepen"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "pagespeed-insights",
+      "title": "PageSpeed Insights Review: Features and Free Limits Explained",
+      "tool_name": "PageSpeed Insights",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "pagespeed-insights-review-features-and-free-limits-explained.html",
+      "path": "/pagespeed-insights-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/pagespeed-insights-review-features-and-free-limits-explained",
+      "meta_description": "PageSpeed Insights review: features and free limits, lab versus CrUX field data, API key notes, pros, cons and free alternatives explained.",
+      "word_count": 888,
+      "official_url": "https://pagespeed.web.dev",
+      "related": [
+        "gtmetrix",
+        "cloudflare-pages",
+        "netlify"
+      ],
+      "alternatives": [
+        {
+          "name": "GTmetrix",
+          "slug": "gtmetrix"
+        },
+        {
+          "name": "WebPageTest",
+          "slug": "webpagetest"
+        },
+        {
+          "name": "Lighthouse",
+          "slug": "lighthouse"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "regex101",
+      "title": "Regex101 Review: Features and Free Limits Explained",
+      "tool_name": "Regex101",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "regex101-review-features-and-free-limits-explained.html",
+      "path": "/regex101-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/regex101-review-features-and-free-limits-explained",
+      "meta_description": "Regex101 review: features and free limits for testing regular expressions, saved workspaces, Pro limits, pros, cons and free alternatives.",
+      "word_count": 832,
+      "official_url": "https://regex101.com",
+      "related": [
+        "pagespeed-insights",
+        "gtmetrix",
+        "cloudflare-pages"
+      ],
+      "alternatives": [
+        {
+          "name": "CodePen",
+          "slug": "codepen"
+        },
+        {
+          "name": "JSFiddle",
+          "slug": "jsfiddle"
+        },
+        {
+          "name": "Replit",
+          "slug": "replit"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "replit",
+      "title": "Replit Review: Features and Free Limits for New Builders",
+      "tool_name": "Replit",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "replit-review-features-and-free-limits-for-new-builders.html",
+      "path": "/replit-review-features-and-free-limits-for-new-builders",
+      "canonical_url": "https://ahyancreations.top/replit-review-features-and-free-limits-for-new-builders",
+      "meta_description": "Replit review: features and free limits, including the closed Starter plan, 3-day Core trial, credits, publishing rules, pros and cons.",
+      "word_count": 841,
+      "official_url": "https://replit.com",
+      "related": [
+        "windsurf",
+        "v0-by-vercel",
+        "bolt-new"
+      ],
+      "alternatives": [
+        {
+          "name": "Bolt.new",
+          "slug": "bolt-new"
+        },
+        {
+          "name": "Lovable",
+          "slug": "lovable"
+        },
+        {
+          "name": "v0 by Vercel",
+          "slug": "v0-by-vercel"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "v0-by-vercel",
+      "title": "v0 by Vercel Review: Features and Free Limits Explained",
+      "tool_name": "v0 by Vercel",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "v0-by-vercel-review-features-and-free-limits-explained.html",
+      "path": "/v0-by-vercel-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/v0-by-vercel-review-features-and-free-limits-explained",
+      "meta_description": "v0 by Vercel review: features and free limits, including 7 messages a day, $5 one-time credits, GitHub sync, deployment, pros, cons and alternatives.",
+      "word_count": 881,
+      "official_url": "https://v0.app",
+      "related": [
+        "bolt-new",
+        "lovable",
+        "codepen"
+      ],
+      "alternatives": [
+        {
+          "name": "Bolt.new",
+          "slug": "bolt-new"
+        },
+        {
+          "name": "Lovable",
+          "slug": "lovable"
+        },
+        {
+          "name": "Replit",
+          "slug": "replit"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "vercel",
+      "title": "Vercel Review: Features and Free Limits Explained",
+      "tool_name": "Vercel",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "vercel-review-features-and-free-limits-explained.html",
+      "path": "/vercel-review-features-and-free-limits-explained",
+      "canonical_url": "https://ahyancreations.top/vercel-review-features-and-free-limits-explained",
+      "meta_description": "Vercel review: features and free limits on the Hobby plan, including 100 GB transfer, function caps, non-commercial rules, pros, cons and alternatives.",
+      "word_count": 844,
+      "official_url": "https://vercel.com/",
+      "related": [
+        "github-copilot",
+        "cursor",
+        "replit"
+      ],
+      "alternatives": [
+        {
+          "name": "Cloudflare Pages",
+          "slug": "cloudflare-pages"
+        },
+        {
+          "name": "Netlify",
+          "slug": "netlify"
+        },
+        {
+          "name": "Replit",
+          "slug": "replit"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "windsurf",
+      "title": "Windsurf Review: Features and Free Limits (Now Devin Desktop)",
+      "tool_name": "Windsurf",
+      "category": "Web Development Tools",
+      "type": "tool-guide",
+      "status": "published",
+      "file": "windsurf-review-features-and-free-limits-now-devin-desktop.html",
+      "path": "/windsurf-review-features-and-free-limits-now-devin-desktop",
+      "canonical_url": "https://ahyancreations.top/windsurf-review-features-and-free-limits-now-devin-desktop",
+      "meta_description": "Windsurf review: features and free limits after its rename to Devin Desktop, including the light agent quota, unlimited Tab, pros, cons and alternatives.",
+      "word_count": 918,
+      "official_url": "https://devin.ai",
+      "related": [
+        "v0-by-vercel",
+        "bolt-new",
+        "lovable"
+      ],
+      "alternatives": [
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "GitHub Copilot",
+          "slug": "github-copilot"
+        },
+        {
+          "name": "Replit",
+          "slug": "replit"
+        }
+      ],
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    }
+  ]
+}

@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
-"""Validate the built site in dist/.
+"""Validate the built .html site in the repo root.
 
-Checks: generated HTML exists; every internal link resolves to a file in
-the output; title/meta description/canonical/OpenGraph present and unique;
-post pages carry the required sections, a 3-row alternatives table, a
-nofollow official link and exactly 3 related-post links; drafts are
+Every post is a separate committed .html file named from its full
+title (<title-slug>.html); canonical/internal URLs are extensionless
+because Cloudflare Pages redirects /page.html to /page.
+
+Checks: title-named HTML exists; every internal link is extensionless
+(never .html, never an old short slug) and resolves to a file in the
+output; title/meta description/canonical/OpenGraph present and unique,
+canonicals extensionless and self-referencing; post pages carry the
+required sections, a 3-row alternatives table, a nofollow official
+link and exactly 3 related-post links to the title URLs; drafts are
 noindex and absent from sitemap.xml; word counts against the 750-1000
 target (published posts must be in range, drafts only warn); no popunder
 or redirect ad code anywhere.
 
-Run after build.py:  python3 scripts/check.py [--out dist]
+Run after build.py:  python3 scripts/check.py [--out .]
 """
 import argparse
 import json
@@ -20,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from build import load_posts, word_count, WORD_TARGET  # noqa: E402
+from build import load_posts, post_file, title_slug, word_count, WORD_TARGET  # noqa: E402
 
 
 class Page(HTMLParser):
@@ -78,15 +84,18 @@ def resolve(out, base_path, href):
     if base_path != "/" and path.startswith(base_path):
         path = "/" + path[len(base_path):]
     rel = path.lstrip("/")
-    candidate = out / rel
-    if path.endswith("/") or rel == "":
-        candidate = candidate / "index.html"
-    return candidate
+    if rel == "":
+        return out / "index.html"
+    if "." not in rel.rsplit("/", 1)[-1]:
+        # Extensionless clean URL -> the committed .html file Pages
+        # serves there (post title page or category page).
+        return out / (rel + ".html")
+    return out / rel
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out", default="dist")
+    parser.add_argument("--out", default=".")
     args = parser.parse_args()
     out = (ROOT / args.out).resolve()
     config = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
@@ -101,7 +110,10 @@ def main():
         return 1
 
     pages = {}
-    for html_file in sorted(out.rglob("*.html")):
+    html_files = sorted(out.glob("*.html")) + \
+        sorted((out / "category").glob("*.html")) \
+        if (out / "category").is_dir() else sorted(out.glob("*.html"))
+    for html_file in html_files:
         page = Page()
         page.feed(html_file.read_text(encoding="utf-8"))
         pages[html_file] = page
@@ -115,10 +127,17 @@ def main():
         elif not page.canonical.startswith(config["origin"].rstrip("/") + base_path):
             errors.append(f"{label}: canonical {page.canonical} does not match "
                           f"configured origin+base_path")
+        elif page.canonical.endswith(".html"):
+            errors.append(f"{label}: canonical {page.canonical} must be "
+                          f"extensionless (Cloudflare Pages redirects "
+                          f".html to the clean URL)")
         for prop in ("og:title", "og:description", "og:url"):
             if not page.metas.get(prop):
                 errors.append(f"{label}: missing {prop}")
         for href, _rel in page.links:
+            if href.startswith("/") and href.split("#")[0].endswith(".html"):
+                errors.append(f"{label}: internal link {href} must be "
+                              f"extensionless, not .html")
             target = resolve(out, base_path, href)
             if target is not None and not target.exists():
                 errors.append(f"{label}: internal link {href} -> missing {target}")
@@ -136,7 +155,11 @@ def main():
         errors.append("sitemap.xml missing")
     if not (out / "robots.txt").exists():
         errors.append("robots.txt missing")
+    if not (out / "_redirects").exists():
+        errors.append("_redirects missing")
 
+    by_slug = {p["slug"]: p for p in posts}
+    origin = config["origin"].rstrip("/")
     lo, hi = WORD_TARGET
     print("Word-count report (target 750-1000):")
     for post in posts:
@@ -147,11 +170,16 @@ def main():
             msg = f"{post['slug']}: {count} words, target {lo}-{hi}"
             (errors if post["status"] == "published" else warnings).append(msg)
 
-        page_file = out / post["slug"] / "index.html"
+        page_file = out / post_file(post)
         if not page_file.exists():
-            errors.append(f"{post['slug']}: generated page missing")
+            errors.append(f"{post['slug']}: title-named page "
+                          f"{post_file(post)} missing")
             continue
         page = pages[page_file]
+        expected_canonical = f"{origin}{base_path}{title_slug(post)}"
+        if page.canonical != expected_canonical:
+            errors.append(f"{post['slug']}: canonical {page.canonical} "
+                          f"!= {expected_canonical}")
         raw = page_file.read_text(encoding="utf-8")
         for section in ("Introduction", "Key Features", "How to Use", "Free Limits",
                         "Pros and Cons", "Free Alternatives", "Official Link",
@@ -167,7 +195,19 @@ def main():
         if page.related_links != 3:
             errors.append(f"{post['slug']}: {page.related_links} related-post "
                           f"links, expected exactly 3")
-        in_sitemap = f"/{post['slug']}/" in sitemap
+        hrefs = {href for href, _rel in page.links}
+        for rel_slug in post["related"]:
+            expected_href = f"{base_path}{title_slug(by_slug[rel_slug])}"
+            if expected_href not in hrefs:
+                errors.append(f"{post['slug']}: related link "
+                              f"{expected_href} missing")
+        for old_href in (f"{base_path}{post['slug']}",
+                         f"{base_path}{post['slug']}/",
+                         f"{base_path}{post['slug']}.html"):
+            if old_href in hrefs:
+                errors.append(f"{post['slug']}: stale old-slug link "
+                              f"{old_href} still present")
+        in_sitemap = f"/{title_slug(post)}</loc>" in sitemap
         if post["status"] == "draft":
             if in_sitemap:
                 errors.append(f"{post['slug']}: draft must not be in sitemap.xml")
@@ -178,8 +218,13 @@ def main():
 
     banned = re.compile(r"popunder|pop-under|window\.open\s*\(|location\.replace|"
                         r"adsterra.*pop|push-notification", re.IGNORECASE)
-    for path in out.rglob("*"):
-        if path.is_file() and path.suffix in (".html", ".css", ".js", ".txt", ".xml"):
+    scan_files = html_files + [out / name for name in
+                               ("sitemap.xml", "robots.txt", "feed.xml",
+                                "_headers", "_redirects", "posts.json")]
+    scan_files += sorted((out / "assets").glob("*.css")) \
+        if (out / "assets").is_dir() else []
+    for path in scan_files:
+        if path.is_file():
             # Placeholder comments state the policy ("No popunders/redirects");
             # strip HTML comments before scanning for actual code.
             text = re.sub(r"<!--.*?-->", "", path.read_text(encoding="utf-8"),

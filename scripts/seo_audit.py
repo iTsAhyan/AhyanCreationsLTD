@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
-"""SEO audit for the built site in dist/ (stdlib only).
+"""SEO audit for the built .html site in the repo root (stdlib only).
 
-Per published post: page exists, exactly one H1, self-referencing canonical,
+Every post is a separate committed .html file named from its full title
+(<title-slug>.html); canonical/internal URLs are extensionless because
+Cloudflare Pages redirects /page.html to /page.
+
+Per published post: title-named page exists, exactly one H1 equal to the
+title, self-referencing extensionless canonical,
 meta description 100-170 chars, OpenGraph + Twitter meta, meta robots
 index/follow, JSON-LD with Article + BreadcrumbList + FAQPage, the FAQ
 visible in the HTML (heading + the 3 schema questions, before Related
@@ -13,14 +18,14 @@ must be unique across the indexable pages (home, categories, posts).
 Site-level: home JSON-LD (WebSite + Organization), category JSON-LD
 (CollectionPage + BreadcrumbList + ItemList), sitemap.xml containing
 exactly home + category pages + published posts, each with <lastmod>,
-robots.txt Sitemap line, dist/posts.json, content/posts-index.json,
+robots.txt Sitemap line, posts.json, content/posts-index.json, _redirects,
 feed.xml with one <item> per published post, _headers, assets/favicon.svg,
-and no popunder/redirect ad patterns anywhere in dist/.
+and no popunder/redirect ad patterns in any generated file.
 
 Writes SEO-AUDIT.md at the project root on every run (pass or fail).
 Exit code is nonzero if any check fails.
 
-Run after build.py:  python3 scripts/seo_audit.py [--out dist]
+Run after build.py:  python3 scripts/seo_audit.py [--out .]
 """
 import argparse
 import json
@@ -32,7 +37,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from build import load_posts, word_count  # noqa: E402
+from build import load_posts, post_file, title_slug, word_count  # noqa: E402
 
 try:
     from build import WORD_TARGET
@@ -75,6 +80,9 @@ class Page(HTMLParser):
         self.metas = {}
         self.canonicals = []
         self.h1_count = 0
+        self.h1_texts = []
+        self._in_h1 = False
+        self._h1_chunks = []
         self.headings = []        # (level, text, context, heading_id)
         self._heading = None      # [level, chunks, context, id]
         self.links = []           # (href, rel, context)
@@ -115,6 +123,8 @@ class Page(HTMLParser):
             self.canonicals.append(a.get("href", ""))
         elif tag == "h1":
             self.h1_count += 1
+            self._in_h1 = True
+            self._h1_chunks = []
         elif tag in ("h2", "h3"):
             self._heading = [int(tag[1]), [], self.context, a.get("id", "")]
         elif tag == "a" and a.get("href"):
@@ -150,6 +160,9 @@ class Page(HTMLParser):
                     break
         if tag == "title":
             self._in_title = False
+        elif tag == "h1" and self._in_h1:
+            self.h1_texts.append(normalize_text("".join(self._h1_chunks)))
+            self._in_h1 = False
         elif tag in ("h2", "h3") and self._heading is not None:
             level, chunks, ctx, hid = self._heading
             self.headings.append((level, normalize_text("".join(chunks)),
@@ -190,6 +203,8 @@ class Page(HTMLParser):
     def handle_data(self, data):
         if self._in_title:
             self.title += data
+        if self._in_h1:
+            self._h1_chunks.append(data)
         if self._in_json_ld:
             self._json_ld_chunks.append(data)
         if self._heading is not None:
@@ -289,10 +304,12 @@ def resolve(out, base_path, href):
     if base_path != "/" and path.startswith(base_path):
         path = "/" + path[len(base_path):]
     rel = path.lstrip("/")
-    candidate = out / rel
-    if path.endswith("/") or rel == "":
-        candidate = candidate / "index.html"
-    return candidate
+    if rel == "":
+        return out / "index.html"
+    if "." not in rel.rsplit("/", 1)[-1]:
+        # Extensionless clean URL -> committed .html file Pages serves.
+        return out / (rel + ".html")
+    return out / rel
 
 
 def local_name(tag):
@@ -325,13 +342,20 @@ def check_schema(audit, name, label, page, required_types):
     return blocks
 
 
-def audit_post(audit, post, page, page_file, out, base_path, canonical_url):
+def audit_post(audit, post, page, page_file, out, base_path, canonical_url,
+               by_slug=None):
     slug = post["slug"]
     exists = page is not None
-    audit.record("Post page exists", exists,
+    audit.record("Post page exists (title-named file)", exists,
                  f"{slug}: {page_file} missing")
+    audit.record("Page filename from full title",
+                 page_file.name == post_file(post),
+                 f"{slug}: file {page_file.name} != {post_file(post)}")
     if not exists:
-        for name in ("Exactly one H1", "Canonical self-referencing",
+        for name in ("Exactly one H1 (= title)",
+                     "Canonical self-referencing (extensionless)",
+                     "JSON-LD URLs extensionless",
+                     "Internal links extensionless, no old slugs",
                      "Meta description 100-170 chars", "OpenGraph meta",
                      "Twitter meta", "Meta robots index,follow",
                      "JSON-LD Article+BreadcrumbList+FAQPage",
@@ -341,12 +365,16 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url):
                      "Official link rel=nofollow", "Visible publish date"):
             audit.record(name, False, f"{slug}: page missing")
     else:
-        audit.record("Exactly one H1", page.h1_count == 1,
-                     f"{slug}: {page.h1_count} <h1> elements, expected 1")
+        audit.record("Exactly one H1 (= title)",
+                     page.h1_count == 1
+                     and page.h1_texts == [normalize_text(post["title"])],
+                     f"{slug}: H1s {page.h1_texts}, expected exactly "
+                     f"[{post['title']!r}]")
 
         canonical_ok = page.canonicals == [canonical_url]
         audit.record(
-            "Canonical self-referencing", canonical_ok,
+            "Canonical self-referencing (extensionless)",
+            canonical_ok and not canonical_url.endswith(".html"),
             f"{slug}: canonical {page.canonicals or 'missing'}, "
             f"expected [{canonical_url}]")
 
@@ -373,6 +401,29 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url):
         blocks = check_schema(
             audit, "JSON-LD Article+BreadcrumbList+FAQPage", slug, page,
             POST_SCHEMA_TYPES)
+
+        def ld_urls(node):
+            if isinstance(node, dict):
+                for v in node.values():
+                    yield from ld_urls(v)
+            elif isinstance(node, list):
+                for v in node:
+                    yield from ld_urls(v)
+            elif isinstance(node, str) and node.startswith("http"):
+                yield node
+        bad_ld = [u for b in blocks for u in ld_urls(b)
+                  if u.split("?")[0].endswith(".html")]
+        audit.record("JSON-LD URLs extensionless", not bad_ld,
+                     f"{slug}: JSON-LD .html URL(s) {bad_ld[:3]}")
+        old_hrefs = {f"{base_path}{old}" for old in (by_slug or {})}
+        old_hrefs |= {f"{base_path}{old}/" for old in (by_slug or {})}
+        bad_links = [href for href, _r, _c in page.links
+                     if href.startswith("/")
+                     and (href.split("#")[0].endswith(".html")
+                          or href in old_hrefs)]
+        audit.record("Internal links extensionless, no old slugs",
+                     not bad_links,
+                     f"{slug}: bad internal link(s) {bad_links[:5]}")
 
         # FAQ must be visible, not only in schema, and before Related Posts.
         questions = faq_questions(blocks)
@@ -411,10 +462,14 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url):
                    and resolve(out, base_path, href) is not None]
         unresolved = [href for href in related
                       if not resolve(out, base_path, href).exists()]
+        expected_related = {
+            f"{base_path}{title_slug(by_slug[r])}"
+            for r in post["related"]} if by_slug else set()
         audit.record(
             "Exactly 3 related links resolving",
             len(related) == 3 and not unresolved
-            and len(set(related)) == len(related),
+            and len(set(related)) == len(related)
+            and set(related) == expected_related,
             f"{slug}: {len(related)} related internal link(s) "
             f"{related}, unresolved: {unresolved or 'none'}")
 
@@ -481,11 +536,11 @@ def audit_site(audit, out, base_path, origin, published, categories,
                      parse_page(home_file), HOME_SCHEMA_TYPES)
     else:
         audit.record("Home JSON-LD WebSite+Organization", False,
-                     "home: dist/index.html missing")
+                     "home: index.html missing")
 
     for category in categories:
         slug = category_slug(category)
-        cat_file = out / "category" / slug / "index.html"
+        cat_file = out / "category" / f"{slug}.html"
         if cat_file.exists():
             check_schema(audit, "Category JSON-LD CollectionPage+"
                          "BreadcrumbList+ItemList", f"category/{slug}",
@@ -497,9 +552,9 @@ def audit_site(audit, out, base_path, origin, published, categories,
 
     # --- sitemap.xml -----------------------------------------------------
     expected_urls = {prefix}
-    expected_urls |= {f"{prefix}category/{category_slug(c)}/"
+    expected_urls |= {f"{prefix}category/{category_slug(c)}"
                       for c in categories}
-    expected_urls |= {f"{prefix}{p['slug']}/" for p in published}
+    expected_urls |= {f"{prefix}{title_slug(p)}" for p in published}
     sitemap_urls = {}
     sitemap_file = out / "sitemap.xml"
     if not sitemap_file.exists():
@@ -558,21 +613,21 @@ def audit_site(audit, out, base_path, origin, published, categories,
                  f"robots.txt missing line {sitemap_line!r}"
                  if robots_file.exists() else "robots.txt missing")
 
-    # --- dist/posts.json -------------------------------------------------
+    # --- posts.json (repo root) ------------------------------------------
     posts_json_file = out / "posts.json"
     entries = None
     if not posts_json_file.exists():
-        audit.record("dist/posts.json counts", False, "dist/posts.json missing")
-        audit.record("dist/posts.json entries match content", False,
-                     "dist/posts.json missing")
+        audit.record("posts.json counts", False, "posts.json missing")
+        audit.record("posts.json entries match content", False,
+                     "posts.json missing")
     else:
         try:
             data = json.loads(posts_json_file.read_text(encoding="utf-8"))
         except json.JSONDecodeError as exc:
-            audit.record("dist/posts.json counts", False,
-                         f"dist/posts.json does not parse: {exc}")
-            audit.record("dist/posts.json entries match content", False,
-                         "dist/posts.json does not parse")
+            audit.record("posts.json counts", False,
+                         f"posts.json does not parse: {exc}")
+            audit.record("posts.json entries match content", False,
+                         "posts.json does not parse")
         else:
             entries = data.get("posts") if isinstance(data, dict) else None
             total = data.get("total_posts") if isinstance(data, dict) else None
@@ -581,8 +636,8 @@ def audit_site(audit, out, base_path, origin, published, categories,
                          and len(entries) == content_file_count
                          and len(entries) == len(published))
             audit.record(
-                "dist/posts.json counts", counts_ok,
-                f"dist/posts.json: total_posts={total!r} (expected "
+                "posts.json counts", counts_ok,
+                f"posts.json: total_posts={total!r} (expected "
                 f"{EXPECTED_TOTAL_POSTS}), posts list length="
                 f"{len(entries) if isinstance(entries, list) else 'n/a'} "
                 f"(content files: {content_file_count}, published: "
@@ -594,8 +649,8 @@ def audit_site(audit, out, base_path, origin, published, categories,
                 if set(entry_slugs) != set(by_slug) \
                         or len(entry_slugs) != len(set(entry_slugs)):
                     audit.record(
-                        "dist/posts.json entries match content", False,
-                        "dist/posts.json slug set does not match the "
+                        "posts.json entries match content", False,
+                        "posts.json slug set does not match the "
                         "published posts exactly")
                 for entry in entries:
                     if not isinstance(entry, dict) \
@@ -607,20 +662,28 @@ def audit_site(audit, out, base_path, origin, published, categories,
                         problems.append(
                             f"title {entry.get('title')!r} != content "
                             f"{post['title']!r}")
-                    expected_canonical = f"{prefix}{post['slug']}/"
+                    expected_canonical = f"{prefix}{title_slug(post)}"
                     if entry.get("canonical_url") != expected_canonical:
                         problems.append(
                             f"canonical_url {entry.get('canonical_url')!r} "
                             f"!= {expected_canonical!r}")
+                    if entry.get("file") != post_file(post):
+                        problems.append(
+                            f"file {entry.get('file')!r} "
+                            f"!= {post_file(post)!r}")
+                    if entry.get("path") != f"{base_path}{title_slug(post)}":
+                        problems.append(
+                            f"path {entry.get('path')!r} != "
+                            f"{base_path}{title_slug(post)!r}")
                     if "status" in entry and entry["status"] != "published":
                         problems.append(f"status {entry['status']!r}")
-                    audit.record("dist/posts.json entries match content",
+                    audit.record("posts.json entries match content",
                                  not problems,
                                  f"posts.json {post['slug']}: "
                                  + "; ".join(problems))
             else:
-                audit.record("dist/posts.json entries match content", False,
-                             "dist/posts.json has no posts list")
+                audit.record("posts.json entries match content", False,
+                             "posts.json has no posts list")
 
     # --- content/posts-index.json ---------------------------------------
     index_file = ROOT / "content" / "posts-index.json"
@@ -637,29 +700,45 @@ def audit_site(audit, out, base_path, origin, published, categories,
                     index_count = index_data["total_posts"]
         except json.JSONDecodeError:
             index_count = None
-    dist_count = len(entries) if isinstance(entries, list) else None
+    root_count = len(entries) if isinstance(entries, list) else None
     audit.record(
-        "content/posts-index.json matches dist/posts.json",
-        index_count is not None and dist_count is not None
-        and index_count == dist_count,
+        "content/posts-index.json matches posts.json",
+        index_count is not None and root_count is not None
+        and index_count == root_count,
         "content/posts-index.json missing or unparseable"
         if not index_file.exists() or index_count is None else
         f"content/posts-index.json count {index_count} != "
-        f"dist/posts.json count {dist_count}")
+        f"posts.json count {root_count}")
 
     # --- feed.xml ---------------------------------------------------------
     feed_file = out / "feed.xml"
     feed_items = 0
     if not feed_file.exists():
         audit.record("feed.xml items", False, "feed.xml missing")
+        audit.record("feed.xml links extensionless title URLs", False,
+                     "feed.xml missing")
     else:
         try:
             feed_root = ET.parse(feed_file).getroot()
             feed_items = sum(1 for el in feed_root.iter()
                              if local_name(el.tag) == "item")
+            feed_links = {(el.text or "").strip()
+                          for el in feed_root.iter()
+                          if local_name(el.tag) == "link"
+                          and (el.text or "").strip().startswith(prefix)
+                          and (el.text or "").strip() != prefix}
+            expected_feed = {f"{prefix}{title_slug(p)}"
+                             for p in published}
+            audit.record("feed.xml links extensionless title URLs",
+                         feed_links == expected_feed,
+                         f"feed.xml links differ: missing "
+                         f"{sorted(expected_feed - feed_links)[:3]}, extra "
+                         f"{sorted(feed_links - expected_feed)[:3]}")
         except ET.ParseError as exc:
             audit.record("feed.xml items", False,
                          f"feed.xml does not parse: {exc}")
+            audit.record("feed.xml links extensionless title URLs", False,
+                         "feed.xml does not parse")
         else:
             audit.record("feed.xml items", feed_items == len(published),
                          f"feed.xml has {feed_items} <item>s, expected "
@@ -668,18 +747,61 @@ def audit_site(audit, out, base_path, origin, published, categories,
     # --- _headers / favicon ----------------------------------------------
     headers_file = out / "_headers"
     audit.record("_headers exists", headers_file.exists(),
-                 "dist/_headers missing")
+                 "_headers missing")
     if headers_file.exists() and not headers_file.read_text(
             encoding="utf-8", errors="replace").strip():
-        audit.warnings.append("dist/_headers exists but is empty")
+        audit.warnings.append("_headers exists but is empty")
+    redirects_file = out / "_redirects"
+    redirect_lines = []
+    if redirects_file.exists():
+        redirect_lines = [line.split() for line in
+                          redirects_file.read_text(
+                              encoding="utf-8", errors="replace").splitlines()
+                          if line.strip() and not line.strip().startswith("#")]
+    expected_redirects = (
+        {(f"{base_path}{p['slug']}", f"{base_path}{title_slug(p)}")
+         for p in published} |
+        {(f"{base_path}{p['slug']}/", f"{base_path}{title_slug(p)}")
+         for p in published} |
+        {(f"{base_path}category/{category_slug(c)}/",
+          f"{base_path}category/{category_slug(c)}")
+         for c in categories})
+    actual_redirects = {(parts[0], parts[1]) for parts in redirect_lines
+                        if len(parts) >= 2}
+    # No rule may point extensionless -> .html (loops against Pages'
+    # own .html -> extensionless redirect) or at itself.
+    loop_rules = [parts for parts in redirect_lines
+                  if len(parts) >= 2
+                  and (parts[1].endswith(".html")
+                       or parts[0] == parts[1])]
+    audit.record(
+        "_redirects old short slugs -> title URLs (no loop rules)",
+        actual_redirects == expected_redirects and not loop_rules
+        and all(len(parts) == 3 and parts[2] == "301"
+                for parts in redirect_lines),
+        "_redirects missing" if not redirects_file.exists() else
+        f"_redirects has {len(redirect_lines)} rules, expected "
+        f"{len(expected_redirects)} 301s (100 posts x bare+slash, "
+        f"8 category folder forms); loop rules: {loop_rules or 'none'}; "
+        f"missing: {sorted(expected_redirects - actual_redirects)[:3]}; "
+        f"extra: {sorted(actual_redirects - expected_redirects)[:3]}")
     audit.record("assets/favicon.svg exists",
                  (out / "assets" / "favicon.svg").exists(),
-                 "dist/assets/favicon.svg missing")
+                 "assets/favicon.svg missing")
 
     # --- banned ad patterns ----------------------------------------------
     scanned = 0
     if out.exists():
-        for path in sorted(out.rglob("*")):
+        scan_files = (sorted(out.glob("*.html")) +
+                      sorted((out / "category").glob("*.html"))
+                      if (out / "category").is_dir()
+                      else sorted(out.glob("*.html")))
+        scan_files += [out / name for name in
+                       ("sitemap.xml", "robots.txt", "feed.xml",
+                        "_headers", "_redirects", "posts.json")]
+        if (out / "assets").is_dir():
+            scan_files += sorted((out / "assets").glob("*.css"))
+        for path in scan_files:
             if path.is_file() and path.suffix in BANNED_SUFFIXES:
                 scanned += 1
                 # Placeholder comments state the policy ("No popunders/
@@ -695,7 +817,7 @@ def audit_site(audit, out, base_path, origin, published, categories,
                     f"{path.relative_to(out)}: banned ad pattern found")
     if not scanned:
         audit.record("No popunder/redirect patterns", False,
-                     "no dist files scanned (dist/ missing or empty?)")
+                     "no generated files scanned (site not built?)")
 
     return len(sitemap_urls), feed_items
 
@@ -710,9 +832,17 @@ def write_report(audit, stats, origin):
         f"- **Result:** {'PASS' if passed else 'FAIL'} — "
         f"{stats['errors']} error(s), {stats['warnings']} warning(s)",
         f"- **Posts checked:** {stats['posts']} published",
-        f"- **HTML pages in dist/:** {stats['pages']}",
+        f"- **HTML pages in repo root:** {stats['pages']}",
         f"- **Sitemap URLs:** {stats['sitemap_urls']}",
         f"- **Feed items:** {stats['feed_items']}",
+        "- **Structure:** every post is a separate committed .html file "
+        "in the repo root named from its full title "
+        "(`<title-slug>.html`, e.g. "
+        "`chatgpt-review-features-and-free-limits-explained.html`), "
+        "served by Cloudflare Pages at the extensionless canonical "
+        "`https://ahyancreations.top/<title-slug>`; categories are "
+        "`category/<category>.html` files at `/category/<category>`; "
+        "home is `index.html` at `/`.",
         "",
         "## Check summary",
         "",
@@ -773,6 +903,16 @@ def write_report(audit, stats, origin):
         "- [ ] After enabling A-ADS/Adsterra display/native banners, "
         "watch ad placement for layout shift (CLS) and reserve space for "
         "banner slots.",
+        "- [ ] Cloudflare Pages settings: no build command needed "
+        "(generated .html files are committed in the repo root), "
+        "build output directory `/` (repo root). Pages redirects "
+        "`/page.html` to the extensionless `/page` by default "
+        "(official Serving Pages behaviour), which is exactly why "
+        "canonicals, sitemap, feed and internal links here are "
+        "extensionless while the files on disk keep their .html "
+        "names. After deploy, spot-check that a title URL returns "
+        "200 and its .html form 301s to it, and that an old short "
+        "slug (e.g. `/chatgpt`) 301s to the title URL.",
         "- [ ] Check the canonical/domain redirect: www vs apex must "
         "resolve to one host (`https://ahyancreations.top`) with a "
         "permanent redirect, matching the canonical tags.",
@@ -786,7 +926,7 @@ def write_report(audit, stats, origin):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out", default="dist")
+    parser.add_argument("--out", default=".")
     args = parser.parse_args()
     out = (ROOT / args.out).resolve()
     config = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
@@ -803,25 +943,30 @@ def main():
     content_file_count = len(list((ROOT / "content" / "posts").glob("*.json")))
 
     audit = Audit()
-    html_files = sorted(out.rglob("*.html")) if out.exists() else []
+    html_files = (sorted(out.glob("*.html")) +
+                  sorted((out / "category").glob("*.html"))
+                  if out.exists() and (out / "category").is_dir()
+                  else sorted(out.glob("*.html")) if out.exists() else [])
     indexable_pages = {}
 
     home_file = out / "index.html"
     if home_file.exists():
         indexable_pages["home"] = parse_page(home_file)
     for category in categories:
-        cat_file = out / "category" / category_slug(category) / "index.html"
+        cat_file = out / "category" / f"{category_slug(category)}.html"
         if cat_file.exists():
             indexable_pages[f"category/{category_slug(category)}"] = \
                 parse_page(cat_file)
 
+    by_slug = {p["slug"]: p for p in posts}
     for post in published:
-        page_file = out / post["slug"] / "index.html"
+        page_file = out / post_file(post)
         page = parse_page(page_file) if page_file.exists() else None
         if page is not None:
-            indexable_pages[post["slug"]] = page
+            indexable_pages[title_slug(post)] = page
         audit_post(audit, post, page, page_file, out, base_path,
-                   f"{origin}{base_path}{post['slug']}/")
+                   f"{origin}{base_path}{title_slug(post)}",
+                   by_slug=by_slug)
 
     sitemap_urls, feed_items = audit_site(
         audit, out, base_path, origin, published, categories,
@@ -833,7 +978,7 @@ def main():
     write_report(audit, stats, origin)
 
     print(f"SEO audit {AUDIT_DATE} — {origin}{base_path} "
-          f"(dist: {out})")
+          f"(site root: {out})")
     for name, check in audit.checks.items():
         status = "PASS" if check["passed"] == check["total"] else "FAIL"
         print(f"  [{status}] {name}: {check['passed']}/{check['total']}")

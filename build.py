@@ -1,15 +1,28 @@
 #!/usr/bin/env python3
 """Static site generator for ahyancreations.top — AI & Web Tools.
 
-Stdlib only. Renders content/posts/*.json + config.json into dist/.
+Stdlib only. Renders content/posts/*.json + config.json into separate
+.html files in the repo root by default: index.html, one
+<title-slug>.html file for every post (the filename is the slugified
+full post title, e.g. "ChatGPT Review: Features and Free Limits
+Explained" -> chatgpt-review-features-and-free-limits-explained.html),
+category/<category>.html, 404.html, sitemap.xml, robots.txt, feed.xml,
+posts.json, _headers and _redirects. The generated .html files are
+committed, so the repo root deploys directly as a static site (no build
+step required on the host).
 
-Placement (resolved by Ahyan: fresh root site) lives in ONE place
-(config.json): origin=https://ahyancreations.top, base_path=/.
-It stays configurable only so a future move is a one-line change.
-Every internal link, canonical, OpenGraph URL, robots.txt and sitemap.xml
-entry is derived from those two values.
+Canonical URLs are EXTENSIONLESS: https://ahyancreations.top/
+chatgpt-review-features-and-free-limits-explained and
+https://ahyancreations.top/category/<category>. The host is Cloudflare
+Pages, which 301-redirects /page.html to /page (official Serving Pages
+behaviour), so the extensionless form is the URL Pages actually serves
+with 200 and is therefore the only correct canonical/internal-link/
+sitemap form; the .html file still exists in the repo and Pages serves
+it at the clean URL. origin/base_path live in config.json; every
+internal link, canonical, OpenGraph URL, robots.txt and sitemap.xml
+entry derives from them.
 
-Usage:  python3 build.py [--out dist]
+Usage:  python3 build.py [--out .]   (--out preview-dir also works)
 """
 import argparse
 import hashlib
@@ -37,6 +50,48 @@ def esc(value):
     return html.escape(str(value), quote=True)
 
 
+def slugify(text):
+    """'Beautiful.ai Review: Features, Explained (Now X)' ->
+    'beautiful-ai-review-features-explained-now-x'. Lowercase, every
+    run of non-alphanumerics (punctuation, dots, spaces) becomes one
+    hyphen, repeats collapse, edges trimmed."""
+    return re.sub(r"[^a-z0-9]+", "-", str(text).lower()).strip("-")
+
+
+def title_slug(post):
+    """URL slug derived from the FULL post title (Ahyan's instruction:
+    the page name comes from the post title). The short content slug
+    (post["slug"]) stays as the internal ID for related/alternatives."""
+    return post.get("_title_slug") or slugify(post["title"])
+
+
+def post_file(post):
+    """Committed .html filename for a post, e.g.
+    chatgpt-review-features-and-free-limits-explained.html"""
+    return f"{title_slug(post)}.html"
+
+
+def post_path(post):
+    """Canonical extensionless path, e.g.
+    chatgpt-review-features-and-free-limits-explained (no .html:
+    Cloudflare Pages redirects .html to this form)."""
+    return title_slug(post)
+
+
+def category_slug(category):
+    return slugify(category)
+
+
+def category_path(category):
+    """Canonical extensionless category path, e.g. category/ai-chat-writing."""
+    return f"category/{category_slug(category)}"
+
+
+def category_file(category):
+    """Committed category .html filename."""
+    return f"category/{category_slug(category)}.html"
+
+
 class Site:
     def __init__(self, config):
         self.config = config
@@ -51,7 +106,8 @@ class Site:
         self.css_path = "assets/style.css"  # replaced with hashed name in main()
 
     def url(self, path=""):
-        """Site-relative URL including base_path, e.g. /ai-tools/chatgpt/."""
+        """Site-relative URL including base_path, e.g.
+        /chatgpt-review-features-and-free-limits-explained."""
         return self.base_path + path.lstrip("/")
 
     def absolute(self, path=""):
@@ -63,6 +119,7 @@ def load_posts():
     for path in sorted((ROOT / "content" / "posts").glob("*.json")):
         post = json.loads(path.read_text(encoding="utf-8"))
         post["_file"] = path.name
+        post["_title_slug"] = slugify(post.get("title", ""))
         posts.append(post)
     return posts
 
@@ -84,6 +141,25 @@ def validate(posts):
     if len(slugs) != len(set(slugs)):
         errors.append("Duplicate post slugs found.")
     known = set(slugs)
+    title_slugs = [title_slug(p) for p in posts]
+    if len(title_slugs) != len(set(title_slugs)):
+        dupes = sorted({t for t in title_slugs if title_slugs.count(t) > 1})
+        errors.append(f"Duplicate title-derived page names: {dupes}")
+    reserved = {"index", "404", "category", "assets", "feed", "sitemap",
+                "robots", "posts"}
+    for post, tslug in zip(posts, title_slugs):
+        if not tslug:
+            errors.append(f"{post.get('_file')}: title slugifies to empty")
+        if len(tslug) > 100:
+            errors.append(f"{post.get('_file')}: title page name is "
+                          f"{len(tslug)} chars, over the 100-char sanity cap")
+        if tslug in reserved:
+            errors.append(f"{post.get('_file')}: title page name "
+                          f"'{tslug}' collides with a reserved page")
+        if tslug in known and tslug != post.get("slug"):
+            errors.append(f"{post.get('_file')}: title page name '{tslug}' "
+                          f"collides with another post's old short slug "
+                          f"(would hijack its redirect)")
     titles, metas = set(), set()
     for post in posts:
         label = post.get("_file", post.get("slug", "?"))
@@ -186,7 +262,7 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
     if ld_blocks:
         ld_blocks += "\n"
     cat_nav = "\n".join(
-        f'<li><a href="{esc(site.url("category/" + category_slug(c) + "/"))}">'
+        f'<li><a href="{esc(site.url(category_path(c)))}">'
         f'{esc(c)}</a></li>' for c in site.categories)
     return f"""<!DOCTYPE html>
 <html lang="{esc(site.config.get('language', 'en'))}">
@@ -242,20 +318,16 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 def post_card(site, post):
     badge = ' <span class="badge">Draft sample</span>' if post["status"] == "draft" else ""
     return f"""<article class="card">
-<h3><a href="{esc(site.url(post['slug'] + '/'))}">{esc(post['title'])}</a>{badge}</h3>
+<h3><a href="{esc(site.url(post_path(post)))}">{esc(post['title'])}</a>{badge}</h3>
 <p>{esc(post['meta_description'])}</p>
 <p class="meta">{esc(post['category'])}</p>
 </article>"""
 
 
-def category_slug(category):
-    return re.sub(r"[^a-z0-9]+", "-", category.lower()).strip("-")
-
-
 def render_home(site, posts, categories):
     cards = "\n".join(post_card(site, p) for p in posts)
     cat_links = "\n".join(
-        f'<li><a href="{esc(site.url("category/" + category_slug(c) + "/"))}">{esc(c)}</a></li>'
+        f'<li><a href="{esc(site.url(category_path(c)))}">{esc(c)}</a></li>'
         for c in categories)
     body = f"""<h1>AI &amp; Web Tools, explained plainly</h1>
 <p>{esc(site.config['site_description'])}</p>
@@ -286,7 +358,7 @@ def render_category(site, category, posts):
 <div class="grid">
 {cards}
 </div>"""
-    cat_path = f"category/{category_slug(category)}/"
+    cat_path = category_path(category)
     description = (f"Guides to {category.lower()} tools: features, how to use them, "
                    f"free limits, pros and cons, and free alternatives.")
     published = [p for p in posts if p["status"] == "published"]
@@ -302,7 +374,7 @@ def render_category(site, category, posts):
          "numberOfItems": len(published),
          "itemListElement": [
              {"@type": "ListItem", "position": i + 1, "name": p["title"],
-              "url": site.absolute(p["slug"] + "/")}
+              "url": site.absolute(post_path(p))}
              for i, p in enumerate(published)]},
     ]
     return layout(site, title=f"{category} Tools & Guides | {site.config['site_name']}",
@@ -347,7 +419,7 @@ def render_post(site, post, by_slug):
     for alt in post["alternatives"]:
         name = esc(alt["name"])
         if alt.get("slug") in by_slug:
-            name = f'<a href="{esc(site.url(alt["slug"] + "/"))}">{name}</a>'
+            name = f'<a href="{esc(site.url(post_path(by_slug[alt["slug"]])))}">{name}</a>'
         alt_rows.append(f"<tr><th scope=\"row\">{name}</th><td>{esc(alt.get('note', ''))}</td></tr>")
     related_cards = "\n".join(post_card(site, by_slug[slug]) for slug in post["related"])
     draft_note = ('<p class="draft-note"><strong>Draft sample.</strong> Verify every fact, '
@@ -360,13 +432,13 @@ def render_post(site, post, by_slug):
     # Intro -> Key Features -> How to Use -> Free Limits -> Pros/Cons ->
     # 3 Free Alternatives table -> Official Link (nofollow) -> Related Posts.
     body = f"""<nav aria-label="Breadcrumb"><a href="{esc(site.url())}">Home</a> /
-<a href="{esc(site.url('category/' + category_slug(post['category']) + '/'))}">{esc(post['category'])}</a> /
+<a href="{esc(site.url(category_path(post['category'])))}">{esc(post['category'])}</a> /
 {esc(post['tool_name'])}</nav>
 <article>
 <h1>{esc(post['title'])}</h1>
 <p class="meta">Published <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
 Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
-<a href="{esc(site.url('category/' + category_slug(post['category']) + '/'))}">{esc(post['category'])}</a></p>
+<a href="{esc(site.url(category_path(post['category'])))}">{esc(post['category'])}</a></p>
 {draft_note}<section aria-labelledby="intro"><h2 id="intro">Introduction</h2>
 {intro}
 </section>
@@ -407,7 +479,7 @@ Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
 </div>
 </section>
 </article>"""
-    canonical = site.absolute(post["slug"] + "/")
+    canonical = site.absolute(post_path(post))
     structured = [
         {"@context": "https://schema.org", "@type": "Article",
          "headline": post["title"], "description": post["meta_description"],
@@ -417,8 +489,8 @@ Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
          "articleSection": post["category"], "inLanguage": "en"},
         breadcrumb_ld(site, [("Home", ""),
                              (post["category"],
-                              f"category/{category_slug(post['category'])}/"),
-                             (post["tool_name"], post["slug"] + "/")]),
+                              category_path(post["category"])),
+                             (post["tool_name"], post_path(post))]),
         {"@context": "https://schema.org", "@type": "FAQPage",
          "mainEntity": [
              {"@type": "Question", "name": q,
@@ -426,7 +498,7 @@ Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
              for q, a in faqs]},
     ]
     return layout(site, title=post["title"], meta_description=post["meta_description"],
-                  path=post["slug"] + "/", body=body,
+                  path=post_path(post), body=body,
                   noindex=(post["status"] == "draft"), og_type="article",
                   structured_data=structured, article_section=post["category"])
 
@@ -436,12 +508,12 @@ def render_404(site):
 <p>The page you are looking for does not exist. <a href="{esc(site.url())}">Go to the homepage</a>.</p>"""
     return layout(site, title=f"Page Not Found | {site.config['site_name']}",
                   meta_description="The page you are looking for does not exist.",
-                  path="404.html", body=body, noindex=True)
+                  path="404", body=body, noindex=True)
 
 
 def posts_index(site, posts, categories):
     """Machine-readable inventory: exactly which posts exist and what type.
-    Written to content/posts-index.json (committed) and dist/posts.json."""
+    Written to content/posts-index.json (committed) and posts.json in the output root."""
     ordered = sorted(posts, key=lambda p: (p["category"], p["slug"]))
     status_counts = Counter(p["status"] for p in posts)
     cat_entries = []
@@ -452,9 +524,8 @@ def posts_index(site, posts, categories):
             "count": len(in_cat),
             "published_count": sum(p["status"] == "published" for p in in_cat),
             "draft_count": sum(p["status"] == "draft" for p in in_cat),
-            "path": site.url(f"category/{category_slug(category)}/"),
-            "canonical_url": site.absolute(
-                f"category/{category_slug(category)}/"),
+            "path": site.url(category_path(category)),
+            "canonical_url": site.absolute(category_path(category)),
         })
     return {
         "generated_date": PUBLISH_DATE,
@@ -469,8 +540,9 @@ def posts_index(site, posts, categories):
             "slug": p["slug"], "title": p["title"],
             "tool_name": p["tool_name"], "category": p["category"],
             "type": "tool-guide", "status": p["status"],
-            "path": site.url(p["slug"] + "/"),
-            "canonical_url": site.absolute(p["slug"] + "/"),
+            "file": post_file(p),
+            "path": site.url(post_path(p)),
+            "canonical_url": site.absolute(post_path(p)),
             "meta_description": p["meta_description"],
             "word_count": word_count(p),
             "official_url": p["official_url"],
@@ -490,7 +562,7 @@ def render_feed(site, posts):
         datetime(2026, 12, 13, tzinfo=timezone.utc))
     items = []
     for p in published:
-        link = site.absolute(p["slug"] + "/")
+        link = site.absolute(post_path(p))
         items.append(
             "  <item>\n"
             f"    <title>{esc(p['title'])}</title>\n"
@@ -532,11 +604,99 @@ def render_headers():
 """
 
 
+def render_redirects(site, posts, categories):
+    """301s from old short-slug URLs to the title-derived clean URLs.
+
+    Each post used to live at /<short-slug> (and /<short-slug>/); its
+    page name now comes from the full title, so both old forms 301 to
+    the extensionless title URL that Cloudflare Pages serves with 200
+    (Pages itself redirects /<title-slug>.html -> /<title-slug>).
+    Category folder forms 301 to the extensionless category URL.
+    Explicit lines only (no splats). There is deliberately NO rule
+    pointing extensionless -> .html: that would loop against Pages'
+    own .html -> extensionless redirect.
+    """
+    lines = [
+        "# Old short-slug URLs -> title-derived clean URLs (301).",
+        "# Canonicals are extensionless: Cloudflare Pages redirects",
+        "# /page.html to /page, so .html is never the canonical form.",
+        "# No extensionless -> .html rules here: they would loop.",
+    ]
+    for category in categories:
+        old = site.url(f"category/{category_slug(category)}/")
+        lines.append(f"{old} {site.url(category_path(category))} 301")
+    for post in sorted(posts, key=lambda p: p["slug"]):
+        target = site.url(post_path(post))
+        lines.append(f"{site.url(post['slug'])} {target} 301")
+        lines.append(f"{site.url(post['slug'] + '/')} {target} 301")
+    return "\n".join(lines) + "\n"
+
+def clean_managed(out, posts, categories, css_path):
+    """Remove only stale files this generator manages.
+
+    The output directory is the repo root by default, so it must NEVER
+    be wiped: source files (build.py, config.json, content/, scripts/,
+    assets/style.css, README.md ...) live beside the generated .html.
+    Previous generated post files are read from the previous
+    content/posts-index.json ("file" field; older indexes without it
+    fall back to "<slug>.html" from the path/slug, which is how the
+    100 short-slug files are cleaned up on the title rename). Any
+    previous file not in the current generated set is removed, so
+    title changes/renames never leave stale pages behind. Stale
+    category pages and hashed CSS are handled the same way.
+    """
+    current_files = {post_file(p) for p in posts}
+    prev_files, prev_categories = set(), set()
+    index_file = ROOT / "content" / "posts-index.json"
+    if index_file.exists():
+        try:
+            prev = json.loads(index_file.read_text(encoding="utf-8"))
+            for entry in prev.get("posts", []):
+                name = entry.get("file")
+                if not name:
+                    path = str(entry.get("path", "")).strip("/")
+                    name = path if path.endswith(".html") else \
+                        f"{entry.get('slug', '')}.html"
+                if name:
+                    prev_files.add(Path(name).name)
+            prev_categories = {e.get("slug")
+                               for e in prev.get("categories", [])}
+        except (json.JSONDecodeError, AttributeError):
+            pass
+    for name in prev_files - current_files:
+        if re.fullmatch(r"[a-z0-9-]+\.html", name) \
+                and name not in ("index.html", "404.html"):
+            stale = out / name
+            if stale.is_file():
+                stale.unlink()
+    current_categories = {category_slug(c) for c in categories}
+    for slug in prev_categories - current_categories:
+        if slug and re.fullmatch(r"[a-z0-9-]+", slug):
+            stale = out / "category" / f"{slug}.html"
+            if stale.is_file():
+                stale.unlink()
+    assets_dir = out / "assets"
+    if assets_dir.is_dir():
+        for css in assets_dir.glob("style.*.css"):
+            if css.name != Path(css_path).name and re.fullmatch(
+                    r"style\.[0-9a-f]{10}\.css", css.name):
+                css.unlink()
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out", default="dist", help="output directory (default: dist)")
+    parser.add_argument(
+        "--out", default=".",
+        help="output directory (default: repo root, so every post is a "
+             "committed <title-slug>.html file; use e.g. --out preview for a "
+             "throwaway preview)")
     args = parser.parse_args()
     out = (ROOT / args.out).resolve()
+    forbidden = {ROOT / "content", ROOT / "scripts", ROOT / "assets"}
+    if out in forbidden or (out != ROOT and ROOT.is_relative_to(out)):
+        print(f"ERROR refusing to build into {out}: it would overwrite "
+              f"source files. Use the repo root (default) or a preview "
+              f"directory inside it.", file=sys.stderr)
+        return 1
     config = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
     site = Site(config)
     posts = load_posts()
@@ -549,47 +709,46 @@ def main():
         print("Build aborted: fix the errors above.", file=sys.stderr)
         return 1
 
-    if out.exists():
-        shutil.rmtree(out)
-    (out / "assets").mkdir(parents=True)
-    css_bytes = (ROOT / "assets" / "style.css").read_bytes()
-    css_hash = hashlib.sha256(css_bytes).hexdigest()[:10]
-    site.css_path = f"assets/style.{css_hash}.css"
-    (out / site.css_path).write_bytes(css_bytes)
-    shutil.copyfile(ROOT / "assets" / "favicon.svg",
-                    out / "assets" / "favicon.svg")
-    shutil.copyfile(ROOT / "assets" / "favicon.svg", out / "favicon.svg")
-
     by_slug = {p["slug"]: p for p in posts}
     categories = sorted({p["category"] for p in posts})
     site.categories = categories
 
-    (out / "index.html").write_text(render_home(site, posts, categories), encoding="utf-8")
+    css_bytes = (ROOT / "assets" / "style.css").read_bytes()
+    css_hash = hashlib.sha256(css_bytes).hexdigest()[:10]
+    site.css_path = f"assets/style.{css_hash}.css"
+
+    # Managed-files-only cleanup (never rmtree: out is the repo root).
+    clean_managed(out, posts, categories, site.css_path)
+    (out / "assets").mkdir(parents=True, exist_ok=True)
+    (out / "category").mkdir(parents=True, exist_ok=True)
+    (out / site.css_path).write_bytes(css_bytes)
+    for dest in (out / "assets" / "favicon.svg", out / "favicon.svg"):
+        src = ROOT / "assets" / "favicon.svg"
+        if dest.resolve() != src.resolve():
+            shutil.copyfile(src, dest)
+
+    (out / "index.html").write_text(
+        render_home(site, posts, categories), encoding="utf-8")
     for category in categories:
-        page_dir = out / "category" / category_slug(category)
-        page_dir.mkdir(parents=True)
         cat_posts = [p for p in posts if p["category"] == category]
-        (page_dir / "index.html").write_text(
+        (out / category_file(category)).write_text(
             render_category(site, category, cat_posts), encoding="utf-8")
     for post in posts:
-        page_dir = out / post["slug"]
-        page_dir.mkdir(parents=True)
-        (page_dir / "index.html").write_text(
+        (out / post_file(post)).write_text(
             render_post(site, post, by_slug), encoding="utf-8")
     (out / "404.html").write_text(render_404(site), encoding="utf-8")
 
-    # robots.txt — note: only honoured at a domain root. If base_path is a
-    # sub-path (e.g. /ai-tools/), the root robots.txt must carry the Sitemap
-    # line instead; see README.
     (out / "robots.txt").write_text(
         "User-agent: *\nAllow: /\n\n"
         f"Sitemap: {site.absolute('sitemap.xml')}\n", encoding="utf-8")
 
-    # sitemap.xml — published posts only; drafts/samples are excluded.
-    # Do NOT submit to Search Console until 100 posts are live (see README).
+    # sitemap.xml — home + categories + published posts (extensionless
+    # canonical URLs, the form Cloudflare Pages serves with 200),
+    # each with <lastmod>. Submit in Search Console only after deploy.
     urls = [site.absolute("")]
-    urls += [site.absolute(f"category/{category_slug(c)}/") for c in categories]
-    urls += [site.absolute(p["slug"] + "/") for p in posts if p["status"] == "published"]
+    urls += [site.absolute(category_path(c)) for c in categories]
+    urls += [site.absolute(post_path(p))
+             for p in posts if p["status"] == "published"]
     entries = "\n".join(
         f"  <url><loc>{esc(u)}</loc><lastmod>{PUBLISH_DATE}</lastmod></url>"
         for u in urls)
@@ -608,6 +767,8 @@ def main():
 
     (out / "feed.xml").write_text(render_feed(site, posts), encoding="utf-8")
     (out / "_headers").write_text(render_headers(), encoding="utf-8")
+    (out / "_redirects").write_text(
+        render_redirects(site, posts, categories), encoding="utf-8")
 
     print(f"Built {len(posts)} post(s), {len(categories)} categor"
           f"{'y' if len(categories) == 1 else 'ies'} -> {out}")

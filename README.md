@@ -10,7 +10,11 @@ GitHub and connecting Cloudflare Pages are separate, later steps.
   GitHub + Cloudflare Pages
 - **Category:** AI & Web Tools
 - **Content:** 100 published SEO posts (750–1000 words each, 8 categories),
-  each on its own page at `/<slug>/`
+  each as its own separate `.html` file in the repo root named from its
+  full title (`<title-slug>.html`, e.g.
+  `chatgpt-review-features-and-free-limits-explained.html`), served at
+  the extensionless canonical
+  `https://ahyancreations.top/chatgpt-review-features-and-free-limits-explained`
 - **Monetization:** A-ADS & Adsterra display/native banners ONLY.
   No popunders, redirects, pop-ups or push ads — ever.
 
@@ -28,27 +32,40 @@ GitHub and connecting Cloudflare Pages are separate, later steps.
 ## Project structure
 
 ```
+index.html                   ← generated home page (committed)
+<title-slug>.html  (×100)    ← generated post pages, filename = slugified
+                               full post title, one .html file per post
+category/<category>.html (×8)← generated category pages
+404.html, sitemap.xml, robots.txt, feed.xml, posts.json,
+_headers, _redirects         ← generated site files (committed)
 config.json                  ← origin + base_path + ad slots (edit this)
 build.py                     ← generator (Python stdlib only)
-assets/style.css             ← one small stylesheet (hashed filename in dist/)
+assets/style.css             ← stylesheet source (hashed copy generated beside it)
 assets/favicon.svg           ← site icon
 content/posts/*.json         ← one JSON file per post (source of truth)
 content/posts-index.json     ← generated inventory of every post (see below)
 content-plan.md / .csv       ← 100-topic plan (keyword, slug, 3 internal links each)
 scripts/make_content_plan.py ← regenerates the content plan
-scripts/check.py             ← validates dist/ (links, meta, structure, word counts)
-scripts/seo_audit.py         ← full SEO audit of dist/; writes SEO-AUDIT.md
+scripts/check.py             ← validates root .html site (links, meta, structure)
+scripts/seo_audit.py         ← full SEO audit of root site; writes SEO-AUDIT.md
 SEO-AUDIT.md                 ← latest audit report + post-deploy checklist
-dist/                        ← generated site (git-ignored, do not edit)
+
+The generated `.html` files live in the repo root and are committed, so
+the repo deploys directly as a static site. Do not hand-edit them —
+edit `content/posts/*.json` (or templates in `build.py`) and rebuild.
+`build.py` only writes/removes files it manages (stale post/category
+pages are tracked via the previous `content/posts-index.json`); it
+never wipes the repo root.
 ```
 
 ## Build & check
 
 ```bash
-python3 build.py            # renders dist/ + posts index, prints word counts
+python3 build.py            # regenerates root .html files + posts index
 python3 scripts/check.py    # validates links/meta/structure; exit 1 on errors
 python3 scripts/seo_audit.py  # SEO audit; writes SEO-AUDIT.md, exit 1 on failure
-python3 -m http.server -d dist 8000   # optional local preview
+python3 -m http.server 8000   # optional local preview of the repo root
+# python3 build.py --out preview   # optional throwaway preview directory
 ```
 
 ## Adding a post
@@ -68,7 +85,9 @@ python3 -m http.server -d dist 8000   # optional local preview
    posts, with a duplicate title/meta, or linking to a post that does
    not exist yet — so write related posts in plan order, or temporarily
    point `related` at existing posts and fix it when the planned ones land.
-6. Set `status: "published"`, rebuild, run the checker.
+6. Set `status: "published"`, rebuild, run the checker. The page
+   filename/URL derive from the title, so changing a published title
+   renames its page — add a 301 from the old title URL in that case.
 
 
 ## Posts index (JSON)
@@ -77,14 +96,31 @@ python3 -m http.server -d dist 8000   # optional local preview
 clear exactly which posts exist and what type they are:
 
 - `content/posts-index.json` — committed in the repo
-- `dist/posts.json` — public copy at `/posts.json`
+- `posts.json` — public copy in the repo root, served at `/posts.json`
 
 Each contains the generated date, origin, total/published/draft counts,
 categories with counts, and a `posts[]` list (sorted by category, then
-slug) with slug, title, tool name, category, `type: "tool-guide"`,
-status, path, canonical URL, meta description, word count, official URL,
-related slugs, alternatives (names + slugs) and published/modified dates.
-Every post also has its own page at `/<slug>/index.html` in `dist/`.
+slug) with slug (internal ID), title, tool name, category,
+`type: "tool-guide"`, status, `file` (the title-named .html file),
+extensionless path, canonical URL, meta description, word count,
+official URL, related slugs, alternatives (names + slugs) and
+published/modified dates.
+
+**Page names come from post titles** (Ahyan's instruction): the title
+is slugified (lowercase, punctuation/dots removed, spaces to hyphens),
+so "Beautiful.ai Review: Features and Free Limits Explained" becomes
+`beautiful-ai-review-features-and-free-limits-explained.html`.
+Canonicals, internal links, sitemap and feed use the **extensionless**
+form (`/beautiful-ai-review-features-and-free-limits-explained`)
+because Cloudflare Pages — the blueprint host — 301-redirects
+`/page.html` to `/page` by default (official Serving Pages behaviour);
+the extensionless URL is the one Pages serves with 200, so it is the
+only correct canonical form, while the `.html` file stays in the repo.
+Categories follow the same rule (`category/<category>.html` file at
+`/category/<category>`). Old short-slug URLs (`/chatgpt` and
+`/chatgpt/`) 301-redirect to the title URL via the generated
+`_redirects` (208 rules); no rule points extensionless → `.html`,
+which would loop against Pages' own redirect.
 
 ## SEO features
 
@@ -130,9 +166,20 @@ patterns appear in the output.
 
 1. Push this folder to the GitHub repo (`iTsAhyan/AhyanCreationsLTD`).
 2. In Cloudflare Pages, connect the repo with:
-   - **Build command:** `python3 build.py`
-   - **Build output directory:** `dist`
+- **Build command:** none needed (the generated `.html` files are
+     committed in the repo root). Optionally `python3 build.py` to
+     regenerate them on each deploy.
+   - **Build output directory:** `/` (repo root)
    - No framework preset, no environment variables needed.
+
+   **Why canonicals are extensionless:** Cloudflare Pages redirects
+   `/page.html` to the extensionless `/page` by default (official
+   Serving Pages behaviour). The `.html` files live in the repo with
+   title-derived names; Pages serves each at its clean title URL, and
+   canonicals/sitemap/feed/internal links all use that clean form, so
+   no declared URL is a redirect. After deploy, spot-check that a
+   title URL returns 200, its `.html` form 301s to it, and an old
+   short slug (e.g. `/chatgpt`) 301s to the title URL.
 3. Attach the root domain `ahyancreations.top` to this Pages project in
    Cloudflare. This replaces the previous homepage at the root.
 4. After deploy, verify the domain in Google Search Console and submit
@@ -148,7 +195,7 @@ patterns appear in the output.
 
 ## Performance notes
 
-One small stylesheet (content-hashed in `dist/`), system fonts, zero JavaScript, zero external
+One small stylesheet (content-hashed copy in `assets/`), system fonts, zero JavaScript, zero external
 assets, semantic HTML, responsive tables and dark-mode support. That
 covers the basics for a 95+ mobile PageSpeed score; re-measure after ads
 are enabled, since third-party banner code is the usual score killer.
