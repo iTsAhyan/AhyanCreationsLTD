@@ -1,0 +1,71 @@
+{
+  "slug": "smallpdf",
+  "title": "Smallpdf Review: Features and Free Limits Explained",
+  "meta_description": "Smallpdf review: features and free limits, daily download caps, AI and Sign.com limits, privacy, pros, cons and free alternatives.",
+  "category": "File & Utility Tools",
+  "tool_name": "Smallpdf",
+  "official_url": "https://smallpdf.com",
+  "status": "published",
+  "intro": [
+    "Smallpdf is an online PDF suite built around a clean, friendly interface: compress a file that is too large to email, merge several documents into one, convert a PDF to Word, split out pages, sign a form, or ask an AI tool questions about a long report. Everything runs from the browser, with nothing to install.",
+    "This Smallpdf review: features and free limits explains the catch clearly, because Smallpdf is generous with tools but strict about how often free users can download results. Its pricing page promises 30+ tools free, yet labels most with a daily download limit and keeps direct text editing and strong compression for Pro.",
+    "Smallpdf suits people who handle PDFs occasionally and value polish, clear guidance and reliable conversions over unlimited free volume. It is less suitable for all-day document processing, because the free allowance runs out quickly."
+  ],
+  "features": [
+    "Convert PDFs to and from Word, Excel, PowerPoint and images, with OCR options for scanned documents when your plan includes them.",
+    "Compress PDFs with basic compression free and Strong Compression on Pro.",
+    "Organise documents by merging, splitting, rotating, deleting and extracting pages, plus a reader and annotator.",
+    "Edit and finish documents with annotation, page numbers, cropping, redaction, watermarks and form filling; direct Edit Text editing of existing text is a Pro feature.",
+    "Sign PDFs and use the bundled Sign.com account, which is limited on the free plan and unlimited with a Pro subscription.",
+    "AI PDF tools include Chat with PDF, an AI summarizer, Translate PDF and an AI question generator, alongside mobile app access and cloud storage options."
+  ],
+  "how_to_use": [
+    "Go to the official Smallpdf website and pick the tool you need, such as Compress PDF, Merge PDF, PDF to Word or Sign PDF.",
+    "Upload your file, then choose pages, format or compression settings.",
+    "For editing or signing, add text, highlights or your signature in the preview and check every page.",
+    "Process the file and download the result, remembering that free downloads count towards Smallpdf's daily limit, so avoid repeated test runs.",
+    "Open the download to verify layout and page order before sending it."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Smallpdf's official pricing page and Privacy Notice: Free includes 30+ tools, limited document downloads and limited mobile app access.",
+    "Smallpdf's pricing page labels most free tools with a daily download limit but does not publish the exact number there; its help centre has been reported in December 2026 as allowing up to 2 conversions per day for free and non-registered users, so treat two a day as the working limit and check the site if it matters.",
+    "Free users get basic compression, while Strong Compression, batch compress and convert, direct Edit Text and OCR inside PDF-to-Word, Excel and PowerPoint conversions are Pro features in the official comparison table.",
+    "AI tools are limited free, with a 50 MB AI-tool file size limit on every plan and a 25,000 to 35,000 word document limit free versus 100,000 words on Pro; the bundled Sign.com free account is limited to 2 documents a month.",
+    "For file size, pricing simply says Limited free and Unlimited on Pro, with no general megabyte cap published. Pro offers a 7-day trial; prices are localised and were not displayed on the fetched pricing page, while recent December 2026 reports of the official US page mostly put Pro at 9 US dollars per month billed as 108 a year, with higher figures also reported, so confirm at checkout.",
+    "Privacy: files are uploaded with TLS encryption. The Privacy Notice says account files are deleted within one hour unless saved, saved files generally within 14 days after you delete them, and guests get only a vaguer reasonable-period promise, with no exact hour published."
+  ],
+  "pros": [
+    "The interface is exceptionally clear, making conversions, merging and signing approachable for beginners.",
+    "Free access spans 30+ tools rather than a single converter, so occasional users can solve varied document problems without installing software.",
+    "Pro is genuinely complete, adding unlimited downloads, Edit Text, OCR, strong compression, batch processing, AI tools and unlimited Sign.com Premium.",
+    "Security credentials include ISO/IEC 27001 certification, GDPR and CCPA compliance, plus TLS encryption."
+  ],
+  "cons": [
+    "The free daily download limit is the main constraint: around two conversions a day is fine for emergencies but frustrating for regular document work.",
+    "Key capabilities such as editing existing text, strong compression, batch jobs and OCR conversions require Pro, so free users hit feature walls as well as count limits.",
+    "Pricing is localised and not always displayed clearly before checkout, and reported Pro prices vary, so checking your exact local amount matters.",
+    "Guest privacy wording is less precise than account wording, since Smallpdf publishes no exact deletion hour for users who are not signed in."
+  ],
+  "alternatives": [
+    {
+      "name": "iLovePDF",
+      "note": "A broad PDF toolkit with published per-task file and size limits, often better free value for merging, compressing and converting several documents.",
+      "slug": "ilovepdf"
+    },
+    {
+      "name": "Sejda",
+      "note": "An online PDF editor and converter with its own free allowances, worth trying for editing, forms and page tasks when Smallpdf limits bite.",
+      "slug": "sejda"
+    },
+    {
+      "name": "PDF24 Tools",
+      "note": "A large free collection of PDF creation, conversion and editing tools, useful as a no-cost backup for everyday document jobs.",
+      "slug": "pdf24-tools"
+    }
+  ],
+  "related": [
+    "sejda",
+    "cloudconvert",
+    "convertio"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "ilovepdf",
+  "title": "iLovePDF Review: Features and Free Limits Explained",
+  "meta_description": "iLovePDF review: features and free limits per tool, file-size caps, privacy and deletion, honest pros and cons, and free alternatives.",
+  "category": "File & Utility Tools",
+  "tool_name": "iLovePDF",
+  "official_url": "https://www.ilovepdf.com",
+  "status": "published",
+  "intro": [
+    "iLovePDF is a browser-based PDF toolkit for the jobs people actually repeat: merging files for an application, compressing a scan so it fits an email limit, converting Word documents to PDF, splitting out a few pages, rotating a sideways scan, or adding a signature before sending. Instead of installing a heavy desktop suite, you open a tool, upload your file, choose the options, and download the result.",
+    "This iLovePDF review: features and free limits looks closely at where the free plan stops, because iLovePDF does not use one simple daily allowance. Its official pricing page sets limits tool by tool, covering both how many files you can process in one task and how large that task can be. A merge can be generous while an Office conversion is much tighter.",
+    "iLovePDF suits occasional and regular document work when you want many tools in one familiar place and do not need advanced desktop publishing. It is less suitable if files must never leave your computer or you need deep text editing."
+  ],
+  "features": [
+    "Organise PDFs with Merge, Split, Remove Pages, Reorder Pages, Rotate, Crop and Organize tools.",
+    "Convert between formats: Word, PowerPoint and Excel to PDF, PDF back to those Office formats, PDF to JPG, images to PDF, Web to PDF and PDF to Markdown.",
+    "Compress PDFs for email and uploads, repair damaged files, and run OCR PDF to make scanned pages searchable and selectable as text.",
+    "Edit and annotate PDFs, fill PDF Forms, add page numbers and watermarks, redact sensitive content, compare two PDFs and sign documents online.",
+    "Protect PDFs with a password or unlock PDFs you are authorised to open.",
+    "Premium adds unlimited document processing, larger batches, desktop and mobile apps, workflows, digital signatures, regional processing and 2,000 AI credits."
+  ],
+  "how_to_use": [
+    "Go to the official iLovePDF website and choose the exact tool you need, such as Merge PDF, Compress PDF or PDF to Word, from the tool list.",
+    "Upload files from your device or a connected cloud account, then check the order and options.",
+    "Adjust the settings for that tool: page ranges for splitting, compression level, conversion format, rotation, watermark text or signature placement.",
+    "Start the task and keep the tab open until the download button appears.",
+    "Download and check the result, then press Delete now if you want the uploaded copy removed immediately."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against iLovePDF's official pricing and security pages: the Free plan gives access to essential tools with limited document processing.",
+    "Free per-task examples: Merge allows 25 files up to 100 MB, Split 1 file up to 100 MB, Compress 2 files up to 200 MB, and Image to PDF 20 images up to 40 MB.",
+    "Office conversions are tighter free: Word, PowerPoint, Excel and PDF-to-Office tasks allow 1 file up to 15 MB, while PDF to JPG allows 2 files up to 25 MB and Edit PDF 1 file up to 100 MB.",
+    "iLovePDF does not publish a single daily or hourly task number on its pricing page as of December 13, 2026; the published limits are per task, so do not rely on a quoted daily cap from elsewhere.",
+    "Some features are Premium-only in the official table, including OCR inside PDF-to-Office conversions, advanced OCR, PDF to PDF/A, AI Summarizer and Translate PDF; Premium is listed at 5 US dollars per month billed annually, 60 US dollars per year, with unlimited processing and up to 4 GB per task for most tools.",
+    "Privacy: uploads are processed on iLovePDF servers, in the EEA by default, deleted within 2 hours or immediately with Delete now, and never used to train AI; signed documents are kept 5 years for legal reasons. The separate iLoveAPI has its own plans and limits."
+  ],
+  "pros": [
+    "A very wide toolset means merging, converting, compressing and signing rarely requires another website.",
+    "Free limits are published tool by tool, so you can check before uploading whether a 25-file merge or a 200 MB compression task will fit.",
+    "The interface is straightforward, with each tool doing one clear job.",
+    "Privacy terms are specific: automatic deletion within 2 hours, an immediate Delete now option, and a stated promise not to train AI on your files."
+  ],
+  "cons": [
+    "Office conversions are capped at 1 file and 15 MB free, easy to exceed with image-heavy documents.",
+    "Useful extras such as OCR inside Office conversions, PDF/A conversion, AI summarising and translation sit behind Premium rather than the free plan.",
+    "Web processing means uploading documents to iLovePDF servers, so highly confidential files may belong in local desktop software instead.",
+    "Batch work is limited free, for example only 2 files per compression task, making large repeated jobs slow without Premium."
+  ],
+  "alternatives": [
+    {
+      "name": "Smallpdf",
+      "note": "A polished PDF suite with 30+ tools and strong editing on Pro, but its free plan uses a daily download limit rather than generous per-task allowances.",
+      "slug": "smallpdf"
+    },
+    {
+      "name": "Sejda",
+      "note": "Another broad online PDF editor and converter, worth trying when you want different free allowances for editing, forms and page organisation.",
+      "slug": "sejda"
+    },
+    {
+      "name": "PDF24 Tools",
+      "note": "A large free toolbox for creating, converting and editing PDFs, useful as a backup when iLovePDF size or batch limits get in the way.",
+      "slug": "pdf24-tools"
+    }
+  ],
+  "related": [
+    "smallpdf",
+    "sejda",
+    "cloudconvert"
+  ]
+}

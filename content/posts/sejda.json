@@ -1,0 +1,71 @@
+{
+  "slug": "sejda",
+  "title": "Sejda Review: Features and Free Limits for PDF Tasks",
+  "meta_description": "Sejda review: features and free limits for editing, merging, compressing and signing PDFs, with hourly caps, pricing, file deletion and alternatives.",
+  "category": "File & Utility Tools",
+  "tool_name": "Sejda",
+  "official_url": "https://www.sejda.com",
+  "status": "published",
+  "intro": [
+    "Sejda is a PDF toolkit for the jobs that interrupt a working day: editing text on a form, signing a document, merging scans, splitting a long report, compressing a file that is too large to email, or converting a PDF into Word or Excel. Instead of one large application, it offers many single-purpose tools in the browser, plus a desktop app that processes files on your own computer.",
+    "This sejda review: features and free limits looks at where the free version genuinely helps and where it stops. The short answer is that free web use is generous for occasional tasks, with no signup required, but it is capped by the hour, so a morning of heavy PDF work will hit the wall quickly unless you wait, use the desktop app, or pay for a pass.",
+    "Sejda suits students, office workers and small teams who need a clean PDF editor without installing a full suite. It is less suitable for bulk processing, very long documents, or confidential files you are not allowed to upload, although the offline desktop version answers that last concern."
+  ],
+  "features": [
+    "PDF editor to add or change text, insert images, links and shapes, annotate pages, and fill in forms directly in the browser.",
+    "Fill and sign tools: type, draw or upload a signature, add checkmarks, and create form fields such as text boxes and dropdowns.",
+    "Page tools to merge, split, delete, crop, rotate and reorder pages, including combining PDFs and images into one document.",
+    "Compress, convert and OCR tools for shrinking PDFs, turning PDFs into Office or image formats, and making scans searchable.",
+    "Security tools including password protection, redaction that permanently blacks out sensitive content, watermarks and page numbers.",
+    "Sejda Desktop for offline work, where files are processed locally on your computer instead of being uploaded to Sejda's servers."
+  ],
+  "how_to_use": [
+    "Open the official Sejda website and choose the exact tool you need, such as Edit, Merge, Split, Compress or Fill & Sign.",
+    "Upload your file from your computer, or pick it from Dropbox or Google Drive where the tool offers those options.",
+    "Make your changes, check page order and spelling carefully, and use redaction rather than whiteout for anything truly sensitive.",
+    "Apply the changes and download the finished PDF, then open it once to confirm the result looks correct before sending it.",
+    "For private documents, install Sejda Desktop instead, so the same kind of task runs locally without an upload."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Sejda's official pricing, tool and desktop pages: free web use needs no signup and is limited by page, hourly and tool-specific caps.",
+    "Most free web tools state documents up to 200 pages or 50 MB and 3 tasks per hour; some tools are stricter, for example Merge states 50 pages or 50 MB, so check the tool page before starting.",
+    "Free Sejda Desktop allows 3 tasks per day, documents up to 50 MB and 200 pages, compression up to 100 MB, OCR up to 10 pages, images up to 5 MB, and combining up to 30 files and 50 pages.",
+    "Web uploads are stated to be automatically deleted after 2 hours; Sejda's privacy policy says uploaded and output files are permanently deleted, no backups are made, and shared public links are deleted after 7 days.",
+    "Paid web plans on December 13, 2026: a $5 one-time Week Pass for 7 days, $7.50 per month, or $63 per year including Sejda Desktop; the Week Pass and Monthly plans are web-only.",
+    "All paid plans include unlimited documents with no page or hourly limits, OCR up to 100 pages, multiple files at once, up to 21 minutes processing per task, uploads up to 500 MB per file, and email support."
+  ],
+  "pros": [
+    "No signup for free web use, so a one-off edit, signature or merge takes minutes rather than an account setup first.",
+    "A genuinely useful editor, not just a converter: text editing, forms, signatures, annotation and redaction sit in one place.",
+    "Clear privacy story for uploads, with automatic deletion after 2 hours and an offline desktop option for sensitive files.",
+    "The $5 Week Pass is a sensible way to pay only for a busy week instead of committing to a long subscription."
+  ],
+  "cons": [
+    "Only 3 free web tasks per hour, so chained jobs such as merge, compress and sign can exhaust the allowance in one sitting.",
+    "Limits vary by tool, with some page caps lower than the headline 200 pages, which can surprise you mid-task.",
+    "Desktop access is not included in the cheaper web Week Pass or Monthly plan; it comes with the annual plan or a desktop pass.",
+    "Web processing still means uploading your document to someone else's server, which some workplaces and clients will not allow."
+  ],
+  "alternatives": [
+    {
+      "name": "iLovePDF",
+      "note": "Another broad browser PDF suite for merging, compressing, converting and signing, worth comparing if Sejda's hourly cap bites.",
+      "slug": "ilovepdf"
+    },
+    {
+      "name": "Smallpdf",
+      "note": "A polished PDF platform with editing and conversion tools, better if you prefer a guided, account-based workflow.",
+      "slug": "smallpdf"
+    },
+    {
+      "name": "PDF24 Tools",
+      "note": "A large collection of free PDF utilities, useful when you need an unusual one-off tool rather than a full editor.",
+      "slug": "pdf24-tools"
+    }
+  ],
+  "related": [
+    "cloudconvert",
+    "convertio",
+    "pdf24-tools"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "cloudconvert",
+  "title": "CloudConvert Review: Features and Free Limits Explained",
+  "meta_description": "CloudConvert review: features and free limits for converting 200+ formats, with daily credits, 1 GB files, credit pricing, privacy and alternatives.",
+  "category": "File & Utility Tools",
+  "tool_name": "CloudConvert",
+  "official_url": "https://cloudconvert.com",
+  "status": "published",
+  "intro": [
+    "CloudConvert is an online file converter for the moments when a file will not open where you need it: a document that must become a PDF, an image in the wrong format, a video that needs to be audio, or an ebook, archive, CAD or font file that your usual apps cannot handle. You drop the file into the browser, choose the output format, and download the result.",
+    "This cloudconvert review: features and free limits explains the part most people misunderstand: the free plan is metered in conversion credits, not simply in files. Ten free credits a day sounds like ten conversions, and often it is, but longer jobs and some document conversions cost more than one credit, so your real allowance depends on what you convert.",
+    "CloudConvert suits anyone who converts varied formats occasionally, and developers who want the same engine through an API. It is less ideal for converting long videos in bulk for free, or for files that must never leave your computer, because every conversion happens on CloudConvert's servers."
+  ],
+  "features": [
+    "Conversion across more than 200 formats in categories including documents, images, video, audio, spreadsheets, slides, e-books, archives, vector, CAD and fonts.",
+    "Per-conversion options such as quality, resolution, codec and bitrate where the format supports them, instead of one fixed output for everyone.",
+    "A REST API that builds jobs from import, convert and export tasks, so conversions can be automated inside your own app or workflow.",
+    "Storage integrations for importing and exporting files, including services such as Amazon S3, Google Cloud Storage, Azure and SFTP.",
+    "Extra operations beyond plain conversion, including merging files, creating thumbnails, adding watermarks, website screenshots and PDF operations such as OCR.",
+    "Team billing on paid plans, so one central account can share credits while each member's files and conversions remain private."
+  ],
+  "how_to_use": [
+    "Go to the official CloudConvert website, select or drop your file, and choose the output format offered for that file type.",
+    "Open the conversion options if you need a specific quality, size, codec or resolution, rather than accepting every default blindly.",
+    "Start the conversion and wait for it to finish; free tasks run at low processing priority, so busy periods can feel slower.",
+    "Download the converted file and check it opens correctly, especially for documents where fonts and layout can shift.",
+    "Use the delete button beside the download to remove your file from the server immediately instead of waiting for automatic deletion."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against CloudConvert's official pricing, security and privacy pages: the Free plan is for personal use, testing and hobby projects, with no credit card required.",
+    "Free use gives 10 conversion credits per day with a daily reset, a maximum file size of 1 GB, maximum processing time of 5 minutes, 5 concurrent tasks, and low processing priority.",
+    "Credits are not the same as files: a general conversion costs at least 1 credit, Office or iWork to PDF at least 2, and PDF to Office at least 4, plus 1 credit for every extra minute beyond the first; only successful conversions are charged.",
+    "The same credit system covers web and API use, and the Free plan includes all API features and bandwidth, so API testing draws from the same 10 daily credits rather than a separate free allowance.",
+    "Privacy: files are transferred over SSL, each conversion runs in a separate isolated container, and CloudConvert says it does not read, look into or mine file data; files deleted with the delete button go immediately, and automatically at the latest after 24 hours.",
+    "Paid options are one-time credit packages that never expire, monthly subscriptions whose unused credits do not roll over, and custom Enterprise plans, all with high priority and unlimited file size, processing time and concurrent tasks; the official pricing slider prices did not display in our December 13, 2026 text check, and recent November to December 2026 reports consistently put 1,000 credits at $17 as a package or $9 per month as a subscription, so confirm your currency and volume on the slider before paying."
+  ],
+  "pros": [
+    "Huge format range in one place, covering office files and specialist types that most free converters simply do not offer.",
+    "A generous 1 GB free file-size limit, far above the small caps on many rival free converters.",
+    "Honest, flexible pricing: buy credits once if you convert occasionally, or subscribe if your usage is steady every month.",
+    "Strong published privacy controls, including isolated containers, SSL transfers, immediate manual deletion and a 24-hour automatic limit."
+  ],
+  "cons": [
+    "Ten daily credits disappear fast on PDF to Office conversions or longer media jobs, which cost several credits each.",
+    "Free tasks are capped at 5 minutes of processing and run at low priority, so long videos are a poor fit for the free plan.",
+    "Files must be uploaded to CloudConvert's servers; there is no offline or local-processing mode for confidential material.",
+    "Credit pricing takes a moment to understand, and subscription credits expire monthly, so unused allowance is wasted."
+  ],
+  "alternatives": [
+    {
+      "name": "Convertio",
+      "note": "Another broad online converter with a similar daily free allowance, worth comparing for the formats you use most.",
+      "slug": "convertio"
+    },
+    {
+      "name": "iLovePDF",
+      "note": "Better if your conversions are mostly PDF-focused and you also want merging, compressing and signing tools.",
+      "slug": "ilovepdf"
+    },
+    {
+      "name": "PDF24 Tools",
+      "note": "A free PDF utility collection for document jobs, useful when you do not need CloudConvert's wider format range.",
+      "slug": "pdf24-tools"
+    }
+  ],
+  "related": [
+    "convertio",
+    "pdf24-tools",
+    "virustotal"
+  ]
+}

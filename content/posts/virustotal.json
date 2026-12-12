@@ -1,0 +1,71 @@
+{
+  "slug": "virustotal",
+  "title": "VirusTotal Review: Features and Free Limits Explained",
+  "meta_description": "VirusTotal review: features and free limits for scanning files and URLs with 70+ engines, public API quotas, file size caps and the privacy warning.",
+  "category": "File & Utility Tools",
+  "tool_name": "VirusTotal",
+  "official_url": "https://www.virustotal.com",
+  "status": "published",
+  "intro": [
+    "VirusTotal is a free online service that checks a suspicious file, URL, domain, IP address or file hash against more than 70 antivirus scanners and URL or domain blocklisting services at once. Instead of trusting one antivirus verdict, you see how many engines flagged the item, what each one called it, and what related behaviour or context was found. That makes it a useful second opinion before opening an unfamiliar download or link.",
+    "This VirusTotal review: features and free limits explains what the free web interface and public API allow, and the important catch that comes with them. Standard submissions are not private: reports are shared with the public VirusTotal community, results are shared between examining partners, and the contents of submitted files or pages may also be shared with premium customers. Never upload sensitive, confidential or personal material.",
+    "VirusTotal suits anyone checking a non-confidential installer, attachment, game mod or suspicious link, and security learners who want to see detection names and relationships. It is not a replacement for antivirus software on your device, because it only analyses what you submit and cannot block or remove anything. Used carefully, with the sharing model understood, it is one of the strongest free safety checks available."
+  ],
+  "features": [
+    "File scanning with more than 70 antivirus products, plus dynamic analysis sandboxes and other security tools that add behaviour and context to the verdict.",
+    "URL, domain and IP address checks against blocklisting services and scanners, useful for judging a suspicious link before you visit or trust it.",
+    "Hash search, so you can look up a known file by its MD5, SHA-1 or SHA-256 hash without uploading the file contents themselves.",
+    "Detailed reports showing each engine's detection label, first submission information, file details, relationships and community comments and votes.",
+    "A free public API for registered Community users, letting simple scripts automate file and URL submissions and report lookups.",
+    "Paid premium and private options for professionals, including higher API quotas, advanced threat hunting and a separate Private Scanning service."
+  ],
+  "how_to_use": [
+    "First decide whether the item is safe to share. If a file or URL contains personal, confidential or business information, do not submit it to the standard public service.",
+    "For a file you already have, consider searching its hash first; if VirusTotal already knows it, you may get a report without uploading the contents.",
+    "Otherwise open the official VirusTotal website, choose the file or URL option, submit the item, and wait for the engines to finish analysing it.",
+    "Read the detection ratio in context: many engines flagging an unknown download is a strong warning, while one generic detection on a well-known file may be a false positive.",
+    "Check the details, behaviour and community sections, then decide cautiously. A clean report lowers the risk but never proves a file is completely safe to run."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against VirusTotal's official documentation: any user can upload files and URLs and search for free through the web interface.",
+    "The general upload limit is 650 MB. Through the API, files up to 32 MB use the direct endpoint, while larger files need a one-time upload URL that accepts up to 650 MB.",
+    "Files larger than 200 MB are often bundles such as archives or ISO images; VirusTotal recommends uploading the individual inner files instead, because some engines time out or skip big files.",
+    "The free public API requires a VirusTotal Community account and is limited to 500 requests per day at a rate of 4 requests per minute.",
+    "The public API must not be used in commercial products or services, or in business workflows that do not contribute new files, and multiple accounts must not be used to bypass the limits.",
+    "Privacy limit: standard submissions are added to the VirusTotal dataset and shared with the community and examining partners, and file contents may be shared with premium customers. VirusTotal does not publish a deletion period for standard public submissions, so assume they persist; only the paid Private Scanning service states a retention period, usually about 24 hours."
+  ],
+  "pros": [
+    "Dozens of independent engine verdicts in one report give a much clearer picture than a single antivirus scan, including likely false positives.",
+    "Files, URLs, domains, IP addresses and hashes are all covered, so one free tool handles most everyday suspicious-item checks.",
+    "Hash lookup can answer questions about known files without uploading their contents, which is the privacy-friendlier way to start.",
+    "The free public API, at 500 requests a day, is generous for personal scripts, learning and small non-commercial automation."
+  ],
+  "cons": [
+    "Standard uploads are shared with the security community, partners and possibly premium customers, so confidential files and private URLs must never be submitted.",
+    "It is not real-time protection: VirusTotal cannot stop a malicious file running on your device or clean an infection afterwards.",
+    "A clean result is not a guarantee, because new or targeted malware may not be detected by any engine yet.",
+    "The public API is non-commercial only and capped at 4 requests per minute, so business or high-volume use needs a paid premium licence."
+  ],
+  "alternatives": [
+    {
+      "name": "Have I Been Pwned",
+      "note": "Not a file scanner at all; it checks whether your email or password appeared in known data breaches, better for account security checks.",
+      "slug": "have-i-been-pwned"
+    },
+    {
+      "name": "Perplexity AI",
+      "note": "A search answer engine with citations, better for researching a suspicious sender, company or scam message than for scanning a file.",
+      "slug": "perplexity-ai"
+    },
+    {
+      "name": "ChatGPT",
+      "note": "A conversational assistant that can explain a suspicious message or detection name in plain language, but it cannot scan files with antivirus engines.",
+      "slug": "chatgpt"
+    }
+  ],
+  "related": [
+    "wolframalpha",
+    "speedtest-by-ookla",
+    "have-i-been-pwned"
+  ]
+}

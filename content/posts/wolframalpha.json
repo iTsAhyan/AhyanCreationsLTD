@@ -1,0 +1,71 @@
+{
+  "slug": "wolframalpha",
+  "title": "WolframAlpha Review: Features and Free Limits Explained",
+  "meta_description": "WolframAlpha review: features and free limits for maths and science answers, what Pro adds with step-by-step solutions, and separate API pricing.",
+  "category": "File & Utility Tools",
+  "tool_name": "WolframAlpha",
+  "official_url": "https://www.wolframalpha.com",
+  "status": "published",
+  "intro": [
+    "WolframAlpha is a computational knowledge engine from Wolfram: instead of returning a list of web pages, it interprets your question and computes a direct answer. Type a maths problem, a physics formula, a unit conversion, a chemical compound or a statistics question in plain language or mathematical notation, and it returns structured results with plots, alternative forms and related data. It feels like a calculator, textbook and data reference combined.",
+    "This WolframAlpha review: features and free limits explains what you can do for free and where the paywall sits. The free website and Basic account handle everyday queries and customisable preferences, but they deliberately do not include step-by-step solutions. Those worked explanations, extra computation time, file uploads and practice problems are the core of the paid Pro plans, and developer API access is priced separately again.",
+    "WolframAlpha suits students, teachers, engineers and curious people who need a reliable computed answer rather than a chatty explanation. It is less suited to open-ended writing, opinions or questions that need web sources and citations. For checking homework answers, exploring functions and converting or comparing quantities, the free version is genuinely useful, as long as you do not need it to show its working."
+  ],
+  "features": [
+    "Natural language and mathematical input, so you can ask in everyday words or type equations, integrals, matrices and formulas directly.",
+    "Broad subject coverage across mathematics, physics, chemistry, engineering, statistics, units, dates, geography, finance and everyday data.",
+    "Structured result pages with plots, graphs, alternative forms, exact and decimal values, and related quantities beyond the single answer you asked for.",
+    "Step-by-step solutions on Pro plans, walking through algebra, calculus, differential equations, chemistry and other problems one stage at a time.",
+    "Practice problems with hints, guided calculators, customised graphics and downloadable results for Pro subscribers who study or teach regularly.",
+    "Developer APIs, including Full Results, Short Answers and an LLM API, for embedding WolframAlpha computation into apps, bots and AI systems."
+  ],
+  "how_to_use": [
+    "Open the official WolframAlpha website and type your question or expression into the input box, using plain language if you are unsure of the notation.",
+    "Check the input interpretation at the top of the results page to confirm WolframAlpha understood the problem the way you intended it.",
+    "Read the result pods for the answer, plots and alternative forms, and use the examples and topic pages to learn better query phrasing.",
+    "Create a free Basic account if you want saved, customisable preferences such as units and location for your queries.",
+    "If you need the working rather than just the answer, look for the step-by-step option; on the free plan this is where Pro is required."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against WolframAlpha's official Pro pricing page: the Basic plan is free with sign-in and includes customisable preferences.",
+    "Basic explicitly does not include step-by-step solutions, so free users get answers and result pages but not the worked, stage-by-stage explanations.",
+    "Pro adds step-by-step solutions, practice problems, guided calculators, 2x extended computation time and a 2 MB file upload limit with instant analysis.",
+    "As shown on December 13, 2026, Pro was priced at €5.25 per month billed €63.00 annually, or €11.99 monthly; Pro Premium was €8.75 per month billed €105.00 annually, or €12.50 monthly, with 3x computation time and 5 MB uploads. Prices vary by region and currency, so check the pricing page for your country.",
+    "WolframAlpha does not publish a daily query cap for the free website or Basic account as of December 13, 2026; the visible free limits are standard computation time and the missing Pro features.",
+    "API access is separate from Pro: Wolfram offers free access for up to 2,000 non-commercial API calls per month, while commercial and high-volume API pricing is arranged through its sales contact rather than a published rate card."
+  ],
+  "pros": [
+    "Answers are computed rather than guessed, which makes WolframAlpha especially trustworthy for maths, science, units and structured data questions.",
+    "The free website is immediately useful without payment, covering a huge range of subjects from school algebra to engineering formulas.",
+    "Result pages show plots, alternative forms and related information, helping you understand and sanity-check an answer, not just copy it.",
+    "Pro is comparatively affordable on annual billing and adds the step-by-step working that students most often want."
+  ],
+  "cons": [
+    "Step-by-step solutions, the feature many students want most, are behind the Pro paywall and excluded from the free Basic plan.",
+    "It is not a conversational assistant or web search engine, so open-ended, opinion-based or source-heavy questions are better handled elsewhere.",
+    "Free computation time is standard rather than extended, so heavy symbolic or numerical queries may need Pro's longer limits.",
+    "Commercial API pricing is not published as a simple rate card, so developers must contact Wolfram to model production costs."
+  ],
+  "alternatives": [
+    {
+      "name": "ChatGPT",
+      "note": "A conversational AI assistant, better for explaining concepts in words and tutoring dialogue, but its arithmetic is generated rather than computed.",
+      "slug": "chatgpt"
+    },
+    {
+      "name": "Google Gemini",
+      "note": "Google's free assistant, better for everyday questions tied to Google services, though less specialised for exact symbolic computation.",
+      "slug": "google-gemini"
+    },
+    {
+      "name": "Perplexity AI",
+      "note": "A search answer engine with citations, better when you need sources and current information rather than a computed result.",
+      "slug": "perplexity-ai"
+    }
+  ],
+  "related": [
+    "speedtest-by-ookla",
+    "have-i-been-pwned",
+    "ilovepdf"
+  ]
+}
