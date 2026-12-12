@@ -1,0 +1,71 @@
+{
+  "slug": "vercel",
+  "title": "Vercel Review: Features and Free Limits Explained",
+  "meta_description": "Vercel review: features and free limits on the Hobby plan, including 100 GB transfer, function caps, non-commercial rules, pros, cons and alternatives.",
+  "category": "Web Development Tools",
+  "tool_name": "Vercel",
+  "official_url": "https://vercel.com/",
+  "status": "published",
+  "intro": [
+    "Vercel is a platform for deploying and hosting front-end applications and websites, best known for its close fit with frameworks such as Next.js. You connect a Git repository, Vercel builds and deploys it, and every push can produce a preview deployment with its own URL. Production traffic is served through Vercel's CDN, with serverless functions available for APIs and dynamic rendering.",
+    "This vercel review: features and free limits looks at the Hobby plan, which is free but comes with two conditions that decide whether it fits your project. First, usage is capped at fixed monthly allowances and you cannot buy more. Second, Vercel's terms limit Hobby to personal or non-commercial use, so a business site, client project or store belongs on the paid Pro plan even if traffic is tiny.",
+    "Within those rules, Hobby suits personal sites, portfolios, learning projects and non-commercial experiments that benefit from polished previews and framework support. It is a poor fit for commercial work, team collaboration, or anything that might exceed its allowances, because exceeding a limit generally pauses the feature rather than billing you, and there is no top-up to restore it early. That makes the decision less about raw allowances, which are comfortable for most personal projects, and more about whether the project is commercial and whether anyone else needs access to deploy or review it alongside you."
+  ],
+  "features": [
+    "Automatic CI/CD from GitHub, GitLab or Bitbucket, with preview deployments for branches and pull requests and instant rollback to an earlier deployment. This preview-first workflow is a large part of Vercel's appeal for front-end work.",
+    "A global CDN with HTTPS certificates, custom domains, redirects, rewrites and middleware support included across plans.",
+    "Vercel Functions with Fluid compute for APIs and server-rendered routes, metered by active CPU, provisioned memory and invocations.",
+    "Framework-aware builds with environment variables, monorepo support, build logs and remote caching to speed up repeat deployments.",
+    "Built-in observability, including Web Analytics, Speed Insights and runtime logs, although Hobby retention and event allowances are limited.",
+    "Additional platform services such as Blob storage, image optimisation, cron jobs and a web application firewall with a small number of custom rules."
+  ],
+  "how_to_use": [
+    "Create a free Vercel account, import a Git repository from the dashboard, and let Vercel detect your framework and its default build settings.",
+    "Check the build command, output directory and any environment variables your project needs, then deploy and open the generated vercel.app address.",
+    "Push commits to a branch to get preview deployments, review them, and merge to your production branch when the change is ready to go live.",
+    "Add a custom domain in the project settings and update your DNS records as instructed so Vercel can issue the HTTPS certificate.",
+    "Monitor usage in the dashboard against the Hobby allowances, and upgrade to Pro before launching anything commercial or adding teammates."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Vercel's official pricing page and Hobby plan documentation: Hobby is free, with fixed monthly allowances and no option to purchase additional usage.",
+    "Hobby includes 100 GB of Fast Data Transfer, 10 GB of Fast Origin Transfer and 1,000,000 CDN requests per month, plus 50,000 Web Analytics events.",
+    "Functions include 1,000,000 invocations, 4 hours of Active CPU and 360 GB-hours of provisioned memory per month, with a maximum function duration of 300 seconds.",
+    "Account limits include 200 projects, 100 deployments per day, 50 domains per project, one developer seat, no team collaboration features and one hour of runtime logs.",
+    "Vercel's terms restrict Hobby to personal or non-commercial use; Pro, for commercial work and teams, was $20 a month with one deploying seat and $20 of usage credit, excluding taxes.",
+    "There is no Hobby billing cycle and no overage bill: if you exceed an allowance, you generally wait until 30 days have passed to use that feature again, or upgrade."
+  ],
+  "pros": [
+    "The deployment workflow is smooth, with framework detection, preview URLs for every change and instant rollbacks built in.",
+    "Hobby allowances are generous for a personal project, including 100 GB of transfer and a million CDN requests and function invocations.",
+    "Because extra usage cannot be bought on Hobby, there is no surprise overage invoice; the risk is pausing, not an unexpected bill.",
+    "Analytics, speed insights, image optimisation and firewall basics are available without assembling separate services."
+  ],
+  "cons": [
+    "The non-commercial restriction is decisive: client work, a business site or anything earning money requires the $20-a-month Pro plan.",
+    "Hobby is a single-person plan, with one developer seat and no team collaboration features or viewer seats.",
+    "Exceeding an allowance can pause a feature for up to 30 days, and there is no way to pay a small amount to restore it sooner.",
+    "Runtime logs are kept for only one hour on Hobby, which makes investigating a problem after the fact difficult."
+  ],
+  "alternatives": [
+    {
+      "name": "Cloudflare Pages",
+      "note": "Unlimited static bandwidth and requests with no non-commercial-only rule stated on its product pages, and unlimited dashboard users.",
+      "slug": "cloudflare-pages"
+    },
+    {
+      "name": "Netlify",
+      "note": "Allows commercial use on its free plan with unlimited deploy previews, but meters everything from a small 300-credit monthly pool.",
+      "slug": "netlify"
+    },
+    {
+      "name": "Replit",
+      "note": "A browser-based coding and hosting environment for building and sharing apps, useful for prototypes rather than production front ends.",
+      "slug": "replit"
+    }
+  ],
+  "related": [
+    "github-copilot",
+    "cursor",
+    "replit"
+  ]
+}

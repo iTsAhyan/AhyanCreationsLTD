@@ -1,0 +1,70 @@
+{
+  "alternatives": [
+    {
+      "name": "CodePen",
+      "note": "A larger front-end community with unlimited public Pens free, embeds and forking, plus private Pens and asset hosting on PRO.",
+      "slug": "codepen"
+    },
+    {
+      "name": "Replit",
+      "note": "A full browser development environment with hosting, better when a snippet grows into a multi-file app with a backend.",
+      "slug": "replit"
+    },
+    {
+      "name": "Bolt",
+      "note": "An AI builder that generates a web app from a prompt, useful when you want a whole site rather than a code snippet.",
+      "slug": "bolt-new"
+    }
+  ],
+  "category": "Web Development Tools",
+  "cons": [
+    "Free use shows ads, and the site asks you to whitelist it in a content blocker, which some users will find distracting.",
+    "Private fiddles require PRO, so free fiddles should be treated as public and never contain secrets or client code.",
+    "No realtime collaboration is listed, so it is a sharing tool rather than a pair-programming environment like some newer editors.",
+    "Official pricing and account rules were not visible on the fetched homepage, so check the current PRO price in the editor before paying."
+  ],
+  "features": [
+    "Separate HTML, CSS and JavaScript panes with a result pane, so a small experiment can be written, run and understood at a glance.",
+    "Framework and library support, including starters the official site highlights for React and Tailwind, plus common preprocessors used in front-end examples.",
+    "Shareable fiddle links and embeds, making it easy to drop a working example into documentation, a blog post or a support thread.",
+    "Forking existing fiddles, so you can take someone else's example, change one thing, and show exactly what difference it makes.",
+    "External resources, letting a fiddle load libraries and stylesheets from a CDN instead of pasting whole libraries into the panes.",
+    "PRO features listed on the official homepage: ad-free editor and listing pages, Fiddle Pages on a custom domain, collections, private fiddles and early access to pre-released features."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against JSFiddle's official homepage: JSFiddle asks free users to whitelist it in a content blocker or go PRO, and lists ad-free use, Fiddle Pages, collections and private fiddles as PRO features.",
+    "The free playground includes HTML, CSS and JavaScript editing, framework support, public fiddles and embeds, with ads in the editor and listing pages; no free fiddle-count cap is published on the official homepage.",
+    "Private fiddles and private collections require PRO; the official homepage says PRO users can make as many private fiddles and private collections as they wish, implying free fiddles are not private.",
+    "Qualifier: the fetched official homepage did not show the PRO price or anonymous-use rules. Multiple recent consistent reports in late 2026 list PRO at 8 euros per month or 80 euros once for one year, and say fiddles can be created while logged out, with a free account keeping them organised.",
+    "No live collaboration or co-editing feature is listed on the official homepage, and no shutdown was found; the site still presents itself as serving 4+ million users, but it publishes little roadmap or changelog detail, so long-term maintenance is harder to judge than with CodePen."
+  ],
+  "how_to_use": [
+    "Open the official JSFiddle website and start writing in the HTML, CSS and JavaScript panes; recent reports consistently say you can run code without first creating an account.",
+    "Add any framework or external library the example needs, keep the code as small as possible, and run it to check the result pane.",
+    "Save the fiddle to get a shareable link, and create a free account if you want your fiddles kept together in one place for later.",
+    "Share the link or embed code with a short explanation of what to look at, especially when the fiddle reproduces a bug for someone else.",
+    "Move anything important into your own repository once it works, and consider PRO only if you need private fiddles, collections or no ads."
+  ],
+  "intro": [
+    "JSFiddle is one of the original online code playgrounds for front-end work. You write HTML, CSS and JavaScript in separate panes, run the result in the browser, and share the fiddle as a link. It became a standard way to attach a small reproducible example to a forum question, bug report, tutorial or interview exercise.",
+    "This JSFiddle review: features and free limits covers what you get without paying, what needs an account, and what is reserved for PRO. The core playground is free and supported by ads, while private fiddles, collections, an ad-free editor and custom-domain Fiddle Pages are PRO features. Some account and pricing details are not spelled out on the fetched official homepage, so they are flagged plainly below.",
+    "JSFiddle suits developers and learners who want the fastest possible route from an idea or bug to a shareable link, with no local setup. It is less suitable as a home for a large application, private client work on the free plan, or live pair programming, since no realtime co-editing feature is listed among its PRO features."
+  ],
+  "meta_description": "JSFiddle review: features and free limits for anonymous and account use, private fiddles on PRO, ads, pros, cons and free alternatives.",
+  "official_url": "https://jsfiddle.net",
+  "pros": [
+    "Very low friction: open the site, write three panes of code, run it, and share a link, which is exactly what a bug report needs.",
+    "The free core is genuinely useful, with framework support and embeds, rather than a short trial that stops after a few days.",
+    "Fiddles are small and focused by design, which makes them easier for another developer to read than a whole project repository.",
+    "PRO is simple to understand: pay to remove ads and get private fiddles, collections and custom-domain Fiddle Pages."
+  ],
+  "related": [
+    "regex101",
+    "pagespeed-insights",
+    "gtmetrix"
+  ],
+  "slug": "jsfiddle",
+  "status": "published",
+  "title": "JSFiddle Review: Features and Free Limits Explained",
+  "tool_name": "JSFiddle"
+}

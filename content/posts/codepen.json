@@ -1,0 +1,70 @@
+{
+  "alternatives": [
+    {
+      "name": "JSFiddle",
+      "note": "A long-running HTML, CSS and JavaScript playground for quick snippets and bug reports, free with ads and private fiddles on PRO.",
+      "slug": "jsfiddle"
+    },
+    {
+      "name": "Replit",
+      "note": "A fuller browser coding environment with hosting, better when a demo grows into a multi-file project or needs a backend.",
+      "slug": "replit"
+    },
+    {
+      "name": "Lovable",
+      "note": "An AI app builder that generates and hosts a whole web app from a prompt, useful when you want a finished site rather than a snippet.",
+      "slug": "lovable"
+    }
+  ],
+  "category": "Web Development Tools",
+  "cons": [
+    "Free Pens are always public and MIT licensed, so never put private, client or commercially sensitive code in a free Pen.",
+    "Three files per Pen on Free is tight once a demo needs separate components, data files or several stylesheets and scripts.",
+    "No asset hosting on Free means images, fonts and media must be hosted somewhere else and linked in, which adds friction.",
+    "Privacy, deployment, custom domains, collaborators and removing ads all require PRO, starting at $12 per month on monthly billing."
+  ],
+  "features": [
+    "A live front-end editor for HTML, CSS and JavaScript, with the rendered result next to the code so changes are visible as you work.",
+    "Public Pens and Collections that appear on your profile and in search, where other users can heart, comment on and fork your work.",
+    "The CodePen 2.0 editor, launched in 2026, combines the old Pen and Project editors, adds a real file system, versions, and built-in realtime collaboration for invited editors.",
+    "Embeds for putting a Pen into a blog post, documentation page or tutorial, so readers can see and interact with the demo in place.",
+    "Export options including downloading a Pen as a zip file, which helps when a small experiment grows into code you want in your own project.",
+    "PRO features including privacy controls, CodePen AI, asset hosting for images and other files, deployed Pens with custom domains, and no ads."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against CodePen's official PRO pricing page: the Free plan costs $0 per month and includes unlimited public Pens with 3 files per Pen.",
+    "Free also includes unlimited Collections, but private Pens and private Collections are PRO features; by default Pens and Collections are public, shown on your profile and in search.",
+    "Asset hosting is not included free: PRO Starter lists 5 MB media uploads and 2 GB total storage, while free accounts have no CodePen-hosted asset storage in the pricing table.",
+    "Deployed Pens, custom domains for deployed Pens, custom embed themes, collaborators, versions, Live Preview and CodePen AI are listed as PRO features, not free ones; API limits on Free are 150 requests per hour.",
+    "Starter PRO is listed at $12 per month on monthly billing, with privacy controls, 50 files per Pen and 5 collaborators. Public Pens are MIT licensed according to CodePen's licensing docs, so others may reuse them; private Pens carry no implicit licence. No shutdown or pivot was found; CodePen launched its 2.0 editor in 2026 and the Classic Editor remains available."
+  ],
+  "how_to_use": [
+    "Go to the official CodePen website and create a free account, then start a new Pen and add your HTML, CSS and JavaScript in the editor.",
+    "Keep the first version small: one component, animation or bug at a time, so the Pen stays easy to understand, share and debug.",
+    "Save the Pen with a clear title and description, remembering that a free Pen is public and other people can find and fork it.",
+    "Share the Pen link for feedback, or use its embed code in an article or lesson; check how the embed looks on mobile before publishing.",
+    "If the work becomes private, needs uploaded assets, or grows beyond three files, export it to your own project or consider a PRO plan."
+  ],
+  "intro": [
+    "CodePen is a browser-based editor and community for front-end development. You write HTML, CSS and JavaScript in a Pen, see the result beside your code, and share the working demo as a link. For years it has been a common place to test a layout idea, reproduce a bug, teach a concept, or browse how other developers solved a small interface problem.",
+    "This CodePen review: features and free limits explains the trade at the centre of the free plan. You can create unlimited public Pens and Collections, which is generous for learning and sharing, but free Pens are public, limited to three files, and do not include private work, asset hosting or deployment. Those sit behind PRO.",
+    "CodePen suits learners, front-end developers, teachers and designers who want quick experiments and public examples without setting up a local project. It is a poor fit for private client code on the free plan, for larger multi-file applications, or for anything you would not want other people to view, fork and reuse under its public licensing rules."
+  ],
+  "meta_description": "CodePen review: features and free limits for public Pens, PRO privacy and asset hosting, embeds, licensing, pros, cons and alternatives.",
+  "official_url": "https://codepen.io",
+  "pros": [
+    "Unlimited public Pens for free makes CodePen excellent for practice, teaching examples, bug reports and sharing small front-end ideas.",
+    "The community is the feature: searching and forking public Pens is a fast way to learn techniques you would not think of alone.",
+    "Embeds turn a demo into teaching material, letting readers interact with the result instead of only reading static code.",
+    "The 2.0 editor shows the product is still actively developed, with versions, deployment and realtime collaboration for PRO users."
+  ],
+  "related": [
+    "jsfiddle",
+    "regex101",
+    "pagespeed-insights"
+  ],
+  "slug": "codepen",
+  "status": "published",
+  "title": "CodePen Review: Features and Free Limits Explained",
+  "tool_name": "CodePen"
+}

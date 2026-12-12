@@ -1,0 +1,70 @@
+{
+  "alternatives": [
+    {
+      "name": "CodePen",
+      "note": "A free browser playground where you can test JavaScript regular expressions inside real code, though it lacks Regex101's multi-flavor explanations and unit tests.",
+      "slug": "codepen"
+    },
+    {
+      "name": "JSFiddle",
+      "note": "Another free code playground for checking JavaScript patterns and replacements in context, best for quick browser-side experiments rather than cross-engine work.",
+      "slug": "jsfiddle"
+    },
+    {
+      "name": "Replit",
+      "note": "A free online coding environment where you can run a small Python, JavaScript or Go script using that language's own regex library for a final runtime check.",
+      "slug": "replit"
+    }
+  ],
+  "category": "Web Development Tools",
+  "cons": [
+    "Useful depth is paywalled: the diagram view, AI Assistant, benchmarks, formatting and longer debugger traces require Pro.",
+    "Free caps are real, including two test strings, two pipeline layers and a 50-event debugger preview, which heavy users may hit.",
+    "Pro pricing is not published in the public documentation, so you must sign in and check the plan screen for the current figure.",
+    "A pattern that passes in Regex101 still needs a final check in your exact runtime, because library and Unicode versions can differ."
+  ],
+  "features": [
+    "Ten regex flavors to choose from: PCRE2, legacy PCRE, JavaScript, Python, Golang, Java, .NET 10.0, Rust, POSIX ERE and POSIX BRE, so you can test against the engine your application uses.",
+    "Live matching with highlighted matches and capture groups, plus Intellisense-style completion assistance while you write the pattern.",
+    "Unit tests for should-match and should-not-match cases, which helps you check that a pattern keeps working after you edit it.",
+    "Substitution and text pipeline tools for previewing replacements and chained text transformations before applying them in code.",
+    "Save and share workspaces with versioned access links; signing in gives you account ownership, titles, tags, favorites and private-workspace controls.",
+    "A regex converter, debugger preview and single-file loading on the free plan, with fuller conversion, longer traces and document workflows on Pro."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Regex101's official documentation and Free versus Pro comparison: matching patterns, unit tests and Intellisense are included on the free plan.",
+    "Free use includes two test strings, a 50-event Regex Debugger preview for PCRE2, conversion from any flavor to JavaScript, two Text Pipeline transformation layers and single-file loading.",
+    "Saving and sharing a workspace is included for free; an account is needed for ownership, organizing saved work, and making an account-owned workspace private.",
+    "Pro adds features such as the AI Assistant, Regex Diagram, benchmarks, formatting, longer debugger traces, conversion to all target flavors, unit-test exports and Office, PDF, gzip and multiple-file operations.",
+    "Regex101's public documentation does not publish a fixed Pro price; it says to sign in and open Upgrade to Pro, where the plan screen lists the current price, currency and billing period, so check there before paying."
+  ],
+  "how_to_use": [
+    "Open Regex101 and select the flavor that matches your target runtime first, for example JavaScript for browser code or Python for the Python re module.",
+    "Enter your pattern and paste representative test text, including awkward edge cases such as empty values, punctuation and text that should not match.",
+    "Check the highlighted matches and capture groups, then adjust flags and the pattern until both the matches and the non-matches are correct.",
+    "Add unit tests for the important cases, and use substitution preview if your real task is replacing or extracting text rather than only matching it.",
+    "Save and share the workspace if you need a stable link, sign in before saving if you want account ownership or a private workspace, and avoid putting real credentials or customer data in shared examples."
+  ],
+  "intro": [
+    "Regex101 is an online workbench for building, testing and debugging regular expressions. You enter a pattern and sample text, choose the regex flavor your code actually uses, and see matches and capture groups highlighted as you edit. That flavor choice matters, because regular expressions are a family of dialects: a pattern that works in PCRE2 may be invalid in Go or behave differently in JavaScript or Python.",
+    "This regex101 review: features and free limits explains what the free version covers and where the paid Pro plan begins. The core tester is genuinely usable for free, including matching, unit tests and saved workspaces, but some deeper tools are capped or reserved for Pro. Returning users should also note that Regex101 is no longer simply an all-free tool with no premium tier.",
+    "Regex101 suits developers, data cleaners and learners who need to check a pattern against realistic examples before putting it into production code. It is less of a complete answer if you need long debugger traces, an AI assistant, benchmarks or document-file workflows without paying. For everyday pattern checking across several engines, the free version still does the main job well."
+  ],
+  "meta_description": "Regex101 review: features and free limits for testing regular expressions, saved workspaces, Pro limits, pros, cons and free alternatives.",
+  "official_url": "https://regex101.com",
+  "pros": [
+    "Flavor coverage is the main strength: testing in the target engine catches syntax differences that a generic regex tester would easily miss in practice.",
+    "The free plan covers the core workflow of matching, unit tests, substitution preview and saved workspaces, not just a brief demo.",
+    "Saved, versioned workspaces make it easy to share an exact pattern and its examples with a teammate or return to them later.",
+    "Official documentation is clear about local processing for matching and about which features need an account or Pro."
+  ],
+  "related": [
+    "pagespeed-insights",
+    "gtmetrix",
+    "cloudflare-pages"
+  ],
+  "slug": "regex101",
+  "status": "published",
+  "title": "Regex101 Review: Features and Free Limits Explained",
+  "tool_name": "Regex101"
+}

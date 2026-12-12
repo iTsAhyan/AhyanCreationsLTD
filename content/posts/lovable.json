@@ -1,0 +1,70 @@
+{
+  "alternatives": [
+    {
+      "name": "Bolt",
+      "note": "Another prompt-based web app builder with a free tier metered by tokens, worth comparing if Lovable's daily credit cap feels too tight.",
+      "slug": "bolt-new"
+    },
+    {
+      "name": "v0 by Vercel",
+      "note": "Vercel's AI builder for web interfaces and apps, attractive if you already deploy on Vercel and want that workflow.",
+      "slug": "v0-by-vercel"
+    },
+    {
+      "name": "Replit",
+      "note": "A browser-based coding environment with AI help and hosting, better if you want to work closer to the code yourself.",
+      "slug": "replit"
+    }
+  ],
+  "category": "Web Development Tools",
+  "cons": [
+    "Five build credits a day, capped at 30 a month on Free, runs out quickly if you iterate a lot or ask for complex changes.",
+    "Build mode cost varies with the complexity of the request, so predicting exactly how far free credits will go is difficult.",
+    "Custom domains, downloading the codebase as a zip, editing code in Lovable and removing the badge all require paying, starting at $25 per month.",
+    "You cannot choose your framework or database, and it does not generate native iOS or Android apps, so some projects will outgrow it."
+  ],
+  "features": [
+    "Prompt-based building: describe a website, dashboard, portal, marketplace or internal tool in plain language and Lovable generates the interface and supporting code.",
+    "Built-in backend, often called Cloud, covering database, login, storage and server functions, so many apps do not need a separate backend setup at the start.",
+    "Publishing and hosting on a lovable.app address with HTTPS included, with later edits staying off the live site until you publish again.",
+    "Git sync with GitHub, GitLab and Bitbucket on every plan, including Free, so the generated code can live in a repository you control.",
+    "Workspace collaboration with unlimited members on every plan; plans are priced by credits rather than seats, and credits are shared across the workspace.",
+    "Plan, Build and Chat modes in the project chat, plus a code editor you can read on any plan, although editing code directly requires a paid plan."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Lovable's official subscription plans and FAQ documentation: Free includes 5 daily build credits, capped at 30 per calendar month.",
+    "Daily build credits reset at 00:00 UTC and do not roll over; if you use all 5 each day, you receive them for the first 6 days of the month, then none until the next month.",
+    "Free also includes a daily chat allowance plus monthly grants of 20 Cloud credits, 4 AI credits and 1 connector credit for running your app; exact chat allowance size is not stated in the plans table.",
+    "Workspace-private projects and Git sync are included on Free, and publishing to invited people only is limited to 10 people per project; custom domains, code editing, code download and removing the Edit with Lovable badge require a paid plan.",
+    "Pro starts at $25 per month, or $250 per year, for 100 monthly subscription credits plus 5 daily build credits with no monthly cap; Business starts at $50 per month for 100 credits. Lovable says your apps and code are yours to use commercially, subject to third-party rights."
+  ],
+  "how_to_use": [
+    "Go to the official Lovable website, sign up for free, and start a project by describing the app, its users, main pages and the most important actions in clear detail.",
+    "Review the first generated version carefully, then request small, specific changes one at a time instead of asking for a complete redesign in every message.",
+    "Add backend features such as login or stored data only when you need them, and check who can see or change that data before inviting real users.",
+    "Connect Git sync early if the project matters, so you keep a copy of the code in GitHub, GitLab or Bitbucket outside Lovable.",
+    "Publish to the free lovable.app address to share it, test the live version on mobile and desktop, and only then decide whether a custom domain is worth paying for."
+  ],
+  "intro": [
+    "Lovable is an AI development platform that builds full-stack web applications from a description in plain language. Instead of starting with a blank code editor, you explain the site or app you want, review what it generates, and keep asking for changes in a project chat. Lovable writes the interface and, where needed, the backend, database, login and integrations, then hosts the finished app for you.",
+    "This Lovable review: features and free limits looks closely at the credit system, because that is what decides how much you can actually build for free. The free plan is real and lets you publish, but daily build credits are capped each month, and several things people expect from a finished product, such as a custom domain and downloading the codebase, sit on paid plans.",
+    "Lovable suits founders, freelancers, small teams and non-developers who want a working web app or landing page quickly and are happy to iterate by prompting. Developers may also use it for prototypes they later continue elsewhere. It is less suitable if you need a native mobile app, a specific framework such as Next.js, or many hours of building every day without paying."
+  ],
+  "meta_description": "Lovable review: features and free limits, daily build credits, publishing rules, code export, honest pros and cons, and free alternatives.",
+  "official_url": "https://lovable.dev",
+  "pros": [
+    "You can go from an idea to a published web app without first setting up a framework, database, login system and hosting by hand.",
+    "Git sync on the free plan is important: ownership is practical, not just promised, because the code can live in your own repository.",
+    "Pricing by workspace credits rather than seats makes collaboration simpler, since adding members does not itself raise the subscription price.",
+    "Hosting on a lovable.app address is free on all plans, so a small published project does not consume credits simply by being live."
+  ],
+  "related": [
+    "codepen",
+    "jsfiddle",
+    "regex101"
+  ],
+  "slug": "lovable",
+  "status": "published",
+  "title": "Lovable Review: Features and Free Limits Explained",
+  "tool_name": "Lovable"
+}

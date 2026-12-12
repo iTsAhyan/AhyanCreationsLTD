@@ -1,0 +1,71 @@
+{
+  "slug": "cloudflare-pages",
+  "title": "Cloudflare Pages Review: Features and Free Limits Explained",
+  "meta_description": "Cloudflare Pages review: features and free limits, including unlimited static bandwidth, 500 monthly builds, Functions caps, pros, cons and alternatives.",
+  "category": "Web Development Tools",
+  "tool_name": "Cloudflare Pages",
+  "official_url": "https://www.cloudflare.com/en-ca/products/pages/",
+  "status": "published",
+  "intro": [
+    "Cloudflare Pages is Cloudflare's platform for building and hosting websites and front-end applications on its global network. You connect a Git repository or upload built files, Pages runs your build, and the result is served from a free pages.dev subdomain or your own custom domain. It fits static sites, documentation, portfolios, blogs and many framework-based front ends, with optional serverless Functions when a site needs dynamic behaviour.",
+    "This cloudflare pages review: features and free limits focuses on the distinction that matters most: static files are unusually generous, while builds and dynamic code are capped. Requests to static assets are free and unlimited on free and paid plans, and Cloudflare markets unlimited bandwidth, requests and seats. The practical ceilings are instead 500 builds a month, file limits, and a shared daily quota for Pages Functions.",
+    "Pages suits developers and site owners who want fast global delivery without watching a bandwidth meter, including small commercial sites, since its product and limits pages state no non-commercial-only restriction, although Cloudflare's general terms still apply. It is less straightforward if you need heavy server-side processing, very large files, or many simultaneous builds. Cloudflare's current docs also steer some new static projects toward Workers, so check that guidance before starting."
+  ],
+  "features": [
+    "Git-based continuous deployment from GitHub or GitLab, with automatic rebuilds on new commits and preview deployments for reviewing changes before they reach production.",
+    "Direct Upload as an alternative to Git integration, useful when you build locally or in another CI system and only want Pages to host the finished output.",
+    "Global delivery through Cloudflare's network, with SSL included, a free pages.dev subdomain for every project, and support for custom domains.",
+    "Pages Functions for serverless dynamic routes such as APIs, form handling and middleware, billed through the Workers model rather than as static hosting.",
+    "Integration with the wider Cloudflare developer platform, so a Pages front end can sit alongside services such as Workers, R2 storage and D1 databases.",
+    "Unlimited dashboard users for managing a site, plus free privacy-first web analytics, which makes it practical for small teams without per-seat hosting charges."
+  ],
+  "how_to_use": [
+    "Create a free Cloudflare account, open Workers & Pages in the dashboard, and choose to create a Pages project by connecting a Git repository or uploading files.",
+    "Select your repository and production branch, then set the framework preset if one applies, or enter your build command and build output directory manually.",
+    "Save and deploy, then check the generated pages.dev address, build log and preview deployment to confirm the site works as expected.",
+    "Add a custom domain in the project settings if you have one, follow the DNS instructions Cloudflare gives you, and wait for the certificate to become active.",
+    "Push new commits to trigger rebuilds, use preview deployments to review branches, and add Pages Functions only where you need dynamic behaviour, since they use a separate quota."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Cloudflare's official Pages limits and Functions pricing docs and its Pages product page: Free is $0, with static asset requests free and unlimited.",
+    "Bandwidth and static requests are marketed as unlimited on all plans, and seats are unlimited, but the docs cap an account at 100 Pages projects, a limit Cloudflare says is not routinely increased.",
+    "Free builds are limited to 500 per month, one build at a time per account, with each build timing out after 20 minutes; Pro raises this to 5,000 builds and five concurrent builds.",
+    "A free site can contain up to 20,000 files, and a single asset can be at most 25 MiB, so large videos and downloads belong in object storage rather than in the site itself.",
+    "Pages Functions count toward the Workers Free quota of 100,000 requests per day, shared with Workers, resetting at midnight UTC, with 10 milliseconds of CPU time per invocation.",
+    "Each free project can have up to 100 custom domains; deployments are generally kept for 30 days, except the 100 most recent and the current production deployment."
+  ],
+  "pros": [
+    "Unlimited static bandwidth and requests remove the traffic-spike bill anxiety that comes with metered hosting, which is rare at a $0 price.",
+    "No per-seat charge and unlimited dashboard users make it easy for a small team to manage sites together on the free plan.",
+    "Custom domains, SSL, preview deployments and a pages.dev subdomain are included without needing a paid upgrade first.",
+    "The path to dynamic features is built in through Functions and other Cloudflare services, so a static site can grow without moving hosts."
+  ],
+  "cons": [
+    "Only one build runs at a time on Free, so several active projects sharing an account can queue behind each other.",
+    "The 25 MiB single-file limit and 20,000-file cap rule out hosting large media directly, even though bandwidth itself is unlimited.",
+    "Dynamic code is far less generous than static hosting: 100,000 Function requests a day and 10 milliseconds of CPU per invocation is a real ceiling.",
+    "Cloudflare's docs now recommend Workers for some new projects, so Pages' long-term positioning is less clear than its current feature list suggests."
+  ],
+  "alternatives": [
+    {
+      "name": "Netlify",
+      "note": "Credit-based free hosting with unlimited deploy previews and commercial use allowed, but only 300 credits a month before projects pause.",
+      "slug": "netlify"
+    },
+    {
+      "name": "Vercel",
+      "note": "Polished framework hosting with a generous Hobby allowance, but the free plan is restricted to personal, non-commercial use.",
+      "slug": "vercel"
+    },
+    {
+      "name": "CodePen",
+      "note": "A browser-based playground for sharing front-end experiments quickly, better for demos and snippets than for hosting a full website.",
+      "slug": "codepen"
+    }
+  ],
+  "related": [
+    "netlify",
+    "vercel",
+    "github-copilot"
+  ]
+}
