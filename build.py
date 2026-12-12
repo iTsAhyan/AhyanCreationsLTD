@@ -589,80 +589,297 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 """
 
 
-def post_card(site, post):
+# Per-category accent colour + line icon for the homepage showcase.
+# Icons are simple inline SVGs (stroke = currentColor), no external assets.
+CATEGORY_STYLE = {
+    "AI Chat & Writing": ("#6366f1",
+        '<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>'),
+    "AI Image Generation": ("#db2777",
+        '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/>'),
+    "AI Productivity & Research": ("#0e7490",
+        '<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>'),
+    "AI Video & Audio": ("#9333ea",
+        '<polygon points="6 3 20 12 6 21 6 3"/>'),
+    "Design & Media": ("#ea580c",
+        '<path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><circle cx="11" cy="11" r="2"/>'),
+    "File & Utility Tools": ("#059669",
+        '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h2"/>'),
+    "Guides & How-Tos": ("#b45309",
+        '<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>'),
+    "SEO & Marketing": ("#2563eb",
+        '<path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/>'),
+    "Web Development Tools": ("#0891b2",
+        '<polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>'),
+}
+
+
+def category_icon(category):
+    colour, paths = CATEGORY_STYLE.get(category, ("#4338ca", ""))
+    return (f'<span class="category-icon" style="--cat:{colour}" '
+            f'aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" '
+            f'stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+            f'stroke-linejoin="round" focusable="false">{paths}</svg></span>')
+
+
+def post_card(site, post, eager=False):
     badge = ' <span class="badge badge--draft">Draft sample</span>' if post["status"] == "draft" else ""
     kind = "Guide" if post_type(post) == "guide" else "Review"
     thumb = thumb_for(site, post)
     media = ""
     if thumb.get("image_url"):
-        media = f"""<a class="card-media" href="{esc(site.url(post_path(post)))}" tabindex="-1">
+        loading = "eager" if eager else "lazy"
+        media = f"""<a class="card-media" href="{esc(site.url(post_path(post)))}" tabindex="-1" aria-hidden="true">
 <img src="{esc(thumb['image_url'])}" alt="{esc(thumb.get('alt') or post['title'])}"
-width="800" height="420" loading="lazy" decoding="async"
+width="800" height="420" loading="{loading}" decoding="async"
 referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display='none'">
 </a>
 """
-    return f"""<article class="card">
+    # Search haystack beyond the visible card text: tool name plus the
+    # tools/alternatives named inside the post, so "notion" finds the
+    # Notion-alternatives guide as well as the Notion review.
+    extra = [post.get("tool_name", "")]
+    extra += [t.get("name", "") for t in post.get("tools", [])]
+    extra += [a.get("name", "") for a in post.get("alternatives", [])]
+    search_text = " ".join([post["title"], post["category"], kind] + extra).lower()
+    colour = CATEGORY_STYLE.get(post["category"], ("#4338ca",))[0]
+    return f"""<article class="card" style="--cat:{colour}" data-category="{esc(post['category'])}" data-kind="{kind.lower()}" data-search="{esc(search_text)}">
 {media}<p class="card-kicker"><span class="badge">{esc(post['category'])}</span>{badge}</p>
 <h3><a href="{esc(site.url(post_path(post)))}">{esc(post['title'])}</a></h3>
 <p class="card-desc">{esc(post['meta_description'])}</p>
-<p class="card-meta"><span>{kind}</span><span aria-hidden="true">·</span><time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time></p>
+<p class="card-meta"><span class="card-kind">{kind}</span><span aria-hidden="true">·</span><time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time></p>
 </article>"""
+
+
+def home_search_script(total):
+    """Live homepage search + category filter. Progressive enhancement:
+    without JS every card stays visible and the form submits ?q=…,
+    which this script also reads on load (SearchAction target)."""
+    return """<script>
+(function () {
+  var input = document.getElementById('site-search');
+  var form = document.getElementById('search-form');
+  var grid = document.getElementById('all-posts-grid');
+  if (!input || !grid) return;
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var pills = Array.prototype.slice.call(
+    document.querySelectorAll('.filter-pill'));
+  var count = document.getElementById('result-count');
+  var heroCount = document.getElementById('search-count');
+  var clearBtn = document.getElementById('clear-filters');
+  var empty = document.getElementById('no-results');
+  var total = cards.length;
+  var activeCategory = 'All';
+  cards.forEach(function (card, i) {
+    card._index = i;
+    card._search = card.getAttribute('data-search') || '';
+    var h = card.querySelector('h3');
+    card._title = h ? h.textContent.toLowerCase() : '';
+    card._haystack = (card._search + ' ' + card.textContent).toLowerCase();
+  });
+  function apply() {
+    var query = input.value.trim().toLowerCase();
+    var terms = query.split(/\\s+/).filter(Boolean);
+    var shown = 0;
+    cards.forEach(function (card) {
+      var okCat = activeCategory === 'All' ||
+        card.getAttribute('data-category') === activeCategory;
+      var okText = terms.every(function (t) {
+        return card._haystack.indexOf(t) !== -1;
+      });
+      var show = okCat && okText;
+      card.hidden = !show;
+      if (show) {
+        shown++;
+        card.classList.add('in');
+        /* Relevance: title matches first, then tool/alternative
+           mentions, then excerpt-only matches. */
+        var score = 0;
+        if (query && card._title.indexOf(query) !== -1) score += 50;
+        terms.forEach(function (t) {
+          if (card._title.indexOf(t) !== -1) score += 10;
+          else if (card._search.indexOf(t) !== -1) score += 4;
+          else score += 1;
+        });
+        card.style.order = terms.length
+          ? String(card._index - score * 1000) : '';
+      } else {
+        card.style.order = '';
+      }
+    });
+    var label = 'Showing ' + shown + ' of ' + total + ' guides';
+    if (count) count.textContent = label;
+    if (heroCount) {
+      heroCount.textContent = (terms.length || activeCategory !== 'All')
+        ? label : '';
+    }
+    if (empty) empty.hidden = shown !== 0;
+    if (clearBtn) {
+      clearBtn.hidden = !(terms.length || activeCategory !== 'All');
+    }
+    try {
+      var url = new URL(window.location.href);
+      if (input.value.trim()) url.searchParams.set('q', input.value.trim());
+      else url.searchParams.delete('q');
+      window.history.replaceState(null, '', url);
+    } catch (e) { /* file:// preview */ }
+  }
+  input.addEventListener('input', apply);
+  if (form) form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    apply();
+    var section = document.getElementById('all-posts');
+    if (section) section.scrollIntoView({ behavior: 'smooth' });
+  });
+  pills.forEach(function (pill) {
+    pill.addEventListener('click', function () {
+      activeCategory = pill.getAttribute('data-filter');
+      pills.forEach(function (p) {
+        var on = p === pill;
+        p.classList.toggle('is-active', on);
+        p.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      apply();
+    });
+  });
+  if (clearBtn) clearBtn.addEventListener('click', function () {
+    input.value = '';
+    activeCategory = 'All';
+    pills.forEach(function (p) {
+      var on = p.getAttribute('data-filter') === 'All';
+      p.classList.toggle('is-active', on);
+      p.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    apply();
+    input.focus();
+  });
+  var q = '';
+  try { q = new URLSearchParams(window.location.search).get('q') || ''; }
+  catch (e) { q = ''; }
+  if (q) {
+    input.value = q;
+    apply();
+    var section = document.getElementById('all-posts');
+    if (section) section.scrollIntoView();
+  }
+  /* Reveal-on-scroll (content is visible without JS; reduced-motion
+     users and old browsers simply never get the .reveal class). */
+  var reduced = window.matchMedia &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduced && 'IntersectionObserver' in window) {
+    var targets = document.querySelectorAll(
+      '.home-section .section-head, .category-card, .cta-band');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    targets.forEach(function (el) {
+      el.classList.add('reveal');
+      io.observe(el);
+    });
+  }
+})();
+</script>
+"""
 
 
 def render_home(site, posts, categories):
     published = [p for p in posts if p["status"] == "published"]
     guides = [p for p in published if post_type(p) == "guide"]
-    by_slug = {p["slug"]: p for p in published}
-    featured = guides[:6]
-    curated = ["chatgpt", "canva", "claude", "figma", "gamma",
-               "perplexity-ai", "leonardo-ai", "capcut", "grammarly"]
-    reviews = [by_slug[slug] for slug in curated if slug in by_slug]
     counts = Counter(p["category"] for p in published)
+    total = len(published)
+    # Every published post on the homepage: the 20 Best-Free/How-To
+    # guides first, then reviews grouped by category, title order inside.
+    ordered = sorted(
+        published,
+        key=lambda p: (0 if post_type(p) == "guide" else 1,
+                       p["category"].lower(), p["title"].lower()))
     cat_cards = "\n".join(
-        f'<li><a class="category-card" href="{esc(site.url(category_path(c)))}">'
+        f'<li><a class="category-card" href="{esc(site.url(category_path(c)))}" '
+        f'style="--cat:{CATEGORY_STYLE.get(c, ("#4338ca",))[0]}">'
+        f'{category_icon(c)}'
         f'<span class="category-card-name">{esc(c)}</span>'
         f'<span class="category-card-meta">{counts[c]} guides '
-        f'<span aria-hidden="true">→</span></span></a></li>'
+        f'<span aria-hidden="true">\u2192</span></span></a></li>'
         for c in categories)
-    featured_cards = "\n".join(post_card(site, p) for p in featured)
-    review_cards = "\n".join(post_card(site, p) for p in reviews)
+    all_cards = "\n".join(
+        post_card(site, p, eager=(i < 3)) for i, p in enumerate(ordered))
+    pills = "\n".join(
+        [f'<button type="button" class="filter-pill is-active" '
+         f'data-filter="All" aria-pressed="true">All '
+         f'<span class="pill-count">{total}</span></button>'] +
+        [f'<button type="button" class="filter-pill" '
+         f'data-filter="{esc(c)}" aria-pressed="false">{esc(c)} '
+         f'<span class="pill-count">{counts[c]}</span></button>'
+         for c in categories])
+    popular = ["ChatGPT", "background remover", "PDF", "free image generator",
+               "Notion alternatives", "transcribe"]
+    popular_chips = "\n".join(
+        f'<li><a href="{esc(site.url())}?q={esc(term.replace(" ", "+"))}">'
+        f'{esc(term)}</a></li>' for term in popular)
+    search_icon = ('<svg class="search-icon" viewBox="0 0 24 24" fill="none" '
+                   'stroke="currentColor" stroke-width="2.2" '
+                   'stroke-linecap="round" aria-hidden="true" '
+                   'focusable="false"><circle cx="11" cy="11" r="7"/>'
+                   '<path d="m21 21-4.3-4.3"/></svg>')
     body = f"""<section class="hero">
 <p class="hero-eyebrow"><span class="badge">AI &amp; Web Tools</span></p>
 <h1>AI &amp; Web Tools, <span class="gradient-text">explained plainly</span></h1>
 <p class="hero-lede">{esc(site.config['site_description'])}</p>
-<p class="hero-actions">
-<a class="btn btn-primary" href="{esc(site.url(category_path('Guides & How-Tos')))}">Browse the guides</a>
-<a class="btn btn-ghost" href="#categories">Explore categories</a>
-</p>
+<form class="search-card" id="search-form" role="search" method="get" action="{esc(site.url())}">
+<label class="search-label" for="site-search">Search all {total} guides</label>
+<div class="search-row">
+{search_icon}
+<input id="site-search" name="q" type="search" autocomplete="off"
+placeholder="Search {total} AI &amp; web tool guides\u2026"
+aria-describedby="search-hint">
+<button type="submit" class="btn btn-primary search-submit">Search</button>
+</div>
+<p class="search-hint" id="search-hint">Try a tool name, a job like \u201cbackground remover\u201d, or a category. <span id="search-count" class="search-count"></span></p>
+<ul class="popular-searches" aria-label="Popular searches">
+<li class="popular-label" aria-hidden="true">Popular:</li>
+{popular_chips}
+</ul>
+</form>
 <ul class="hero-stats">
-<li><strong>{len(published)}</strong><span>published guides</span></li>
+<li><strong>{total}</strong><span>published guides</span></li>
+<li><strong>{len(guides)}</strong><span>best-free &amp; how-to guides</span></li>
 <li><strong>{len(categories)}</strong><span>categories</span></li>
 <li><strong>Verified</strong><span>free limits checked {PUBLISH_DATE_HUMAN}</span></li>
 </ul>
 </section>
 <section class="home-section" aria-labelledby="categories">
-<div class="section-head"><h2 id="categories">Categories</h2>
+<div class="section-head"><p class="section-eyebrow">Browse by job</p>
+<h2 id="categories">Categories</h2>
 <p>Start with the job you need done, then compare the free options honestly.</p></div>
 <ul class="category-grid">
 {cat_cards}
 </ul></section>
-<section class="home-section" aria-labelledby="featured">
-<div class="section-head"><h2 id="featured">Featured guides</h2>
-<p>Best-free roundups and step-by-step how-tos, with real free limits stated up front.</p></div>
-<div class="grid">
-{featured_cards}
+<section class="home-section all-posts" id="all-posts" aria-labelledby="all-posts-heading">
+<div class="section-head"><p class="section-eyebrow">The full library</p>
+<h2 id="all-posts-heading">All guides &amp; reviews</h2>
+<p>Every one of the {total} published posts \u2014 {len(guides)} best-free and how-to guides first, then tool reviews by category. Search or filter to narrow it down.</p></div>
+<div class="filter-bar">
+<div class="filter-pills" role="group" aria-label="Filter by category">
+{pills}
 </div>
-<p class="section-more"><a class="btn btn-ghost" href="{esc(site.url(category_path('Guides & How-Tos')))}">All {len(guides)} guides <span aria-hidden="true">→</span></a></p>
+<p class="filter-meta"><span id="result-count" aria-live="polite">Showing {total} of {total} guides</span>
+<button type="button" id="clear-filters" class="clear-filters" hidden>Clear search &amp; filters</button></p>
+</div>
+<div class="grid" id="all-posts-grid">
+{all_cards}
+</div>
+<div class="no-results" id="no-results" hidden>
+<h3>No guides match that search</h3>
+<p>Try a shorter word, a tool name like \u201cCanva\u201d, or clear the filters to see all {total} guides again.</p>
+</div>
 </section>
-<section class="home-section" aria-labelledby="latest">
-<div class="section-head"><h2 id="latest">Latest tool reviews</h2>
-<p>Features, how to use each tool, where the free plan ends, and three free alternatives.</p></div>
-<div class="grid">
-{review_cards}
-</div></section>
 <section class="cta-band" aria-labelledby="cta-heading">
 <h2 id="cta-heading">Honest limits, before you pay</h2>
-<p>Every guide states what the free plan really includes — watermarks, caps and commercial-use rules included — checked against the tool's official pages.</p>
+<p>Every guide states what the free plan really includes \u2014 watermarks, caps and commercial-use rules included \u2014 checked against the tool\u2019s official pages.</p>
 <p class="hero-actions">
 <a class="btn btn-light" href="{esc(site.url('about-us'))}">About {ORGANIZATION}</a>
 <a class="btn btn-outline-light" href="{esc(site.url('contact-us'))}">Contact Us</a>
@@ -672,13 +889,20 @@ def render_home(site, posts, categories):
         {"@context": "https://schema.org", "@type": "WebSite",
          "name": site.config["site_name"], "url": site.absolute(""),
          "description": site.config["site_description"], "inLanguage": "en",
-         "publisher": organization(site)},
+         "publisher": organization(site),
+         "potentialAction": {
+             "@type": "SearchAction",
+             "target": {"@type": "EntryPoint",
+                        "urlTemplate": site.absolute("") +
+                        "?q={search_term_string}"},
+             "query-input": "required name=search_term_string"}},
         {"@context": "https://schema.org", **organization(site)},
     ]
     return layout(site, title=f"{site.config['site_name']} | AI & Web Tool Guides",
                   meta_description=site.config["site_description"], path="", body=body,
                   structured_data=structured, body_class="page-home",
-                  og_image=default_thumb(site))
+                  og_image=default_thumb(site),
+                  body_end=home_search_script(total))
 
 
 def render_category(site, category, posts):

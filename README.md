@@ -303,13 +303,19 @@ collects and stores nothing.
 
 ## Performance notes
 
-Premium editorial design in one stylesheet (~21 KB, content-hashed copy in
+Premium editorial design in one stylesheet (~29 KB, content-hashed copy in
 `assets/`): navy/indigo brand identity with logo lockup, sticky blurred
-header with pill category nav, hero homepage with category showcase and
-card grids (1 column phone / 2 tablet / 3 desktop), readable article
-column with byline, numbered sections, pros/cons cards, comparison tables
-and FAQ cards, multi-column footer. System fonts, no JavaScript except the tiny inline view-counter
-script on article pages, zero
+header with pill category nav, hero homepage with a glass search card
+(live search over all 120 posts — title, tool name, category and the
+tools named inside each post, relevance-ranked, combinable with category
+filter pills, `?q=` deep links + SearchAction schema), category showcase
+with per-category icons/colours, and an "All guides & reviews" grid
+listing every published post (guides first, then reviews by category;
+thumbnails lazy-loaded, first row eager). Card grids are 1 column phone /
+2 tablet / 3 desktop; readable article column with byline, numbered
+sections, pros/cons cards, comparison tables and FAQ cards, multi-column
+footer. System fonts, no JavaScript except the tiny inline view-counter
+script on article pages and the homepage search/filter script, zero
 external assets, semantic HTML, responsive tables, dark-mode support
 (`prefers-color-scheme`), AA contrast, 44px touch targets and
 reduced-motion respect. That covers the basics for a 95+ mobile PageSpeed
