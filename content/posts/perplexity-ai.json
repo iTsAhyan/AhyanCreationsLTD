@@ -1,62 +1,70 @@
 {
   "slug": "perplexity-ai",
-  "title": "Perplexity AI Review: Features, Free Limits and Alternatives",
-  "meta_description": "A draft guide to Perplexity AI covering key features, how to use it for research, free limits to verify, pros and cons, and three free alternatives.",
+  "title": "Perplexity AI Review: Features and Free Limits",
+  "meta_description": "Perplexity AI review: features and free limits, how to use cited AI search, honest pros and cons, and three free alternatives to compare.",
   "category": "AI Chat & Writing",
   "tool_name": "Perplexity AI",
   "official_url": "https://www.perplexity.ai",
-  "status": "draft",
+  "status": "published",
   "intro": [
-    "DRAFT SAMPLE — replace this text with a researched introduction before publishing. This placeholder marks the spot for an overview of how an AI answer engine differs from a traditional search engine.",
-    "In the final version, explain who benefits most from source-backed answers and what readers should still verify themselves."
+    "Perplexity AI is an AI answer engine rather than a general chatbot, and that difference shapes everything about how you should use it. You ask a question, Perplexity searches, and it writes an answer with sources you can open and check. For research, product comparisons, news background and study questions, seeing where claims come from is often more valuable than a longer, smoother answer with no evidence attached.",
+    "This Perplexity AI review: features and free limits explains what the free Standard plan allows. Perplexity describes practically unlimited basic searches, a very limited amount of Pro Searches, and basic file uploads. Its help center comparison is specific: free users get three Pro Searches per day and one Research query per month, with no advanced AI models, image generation or premium support. That makes free Perplexity excellent for everyday questions, but rationed for deep work.",
+    "Perplexity suits students, writers, researchers, journalists and curious readers who want sourced answers fast. It is less suited to long creative drafting, image creation on the free plan, or choosing a specific advanced model yourself. If your main problem is finding and checking information rather than generating text, it deserves a place beside your regular chatbot. A good way to judge it is to bring one real question you would normally spend twenty minutes searching for, then compare the cited answer, the quality of the sources, and how quickly follow-up questions get you to a decision you trust. If that test saves time, the free plan is already earning its keep, and the paid tiers only matter when the daily Pro Search limit starts to bite."
   ],
   "features": [
-    "Direct answers to questions with cited sources (verify current behaviour).",
-    "Follow-up questions that keep the context of the conversation.",
-    "Useful for quick research, comparisons and background reading.",
-    "Collections or spaces for organising topics may be available — verify."
+    "Cited answers to research questions, with sources attached so you can verify claims instead of trusting the assistant's word alone.",
+    "Practically unlimited basic searches on the free plan, covering everyday questions, definitions, comparisons and background research.",
+    "Pro Searches for more thorough, multi-step searching, available in a very limited amount on the free plan and extended on paid plans.",
+    "Research queries for deeper reports on complex topics, limited to one per month on the free plan according to Perplexity's comparison table.",
+    "Search history access, so you can return to earlier questions and sources instead of repeating the same research from scratch.",
+    "Basic file uploads in limited amounts, letting you ask questions about your own material alongside web sources, with Perplexity choosing the model."
   ],
   "how_to_use": [
-    "Open the official website and type a specific question.",
-    "Read the answer and open the cited sources to check them.",
-    "Ask follow-up questions to narrow the topic down.",
-    "Cross-check important claims before citing them anywhere."
+    "Open the official Perplexity website or app and type a specific question, including context such as dates, places, budgets or criteria that matter.",
+    "Read the answer together with its sources, opening the most important citations to confirm the claim says what Perplexity says it says.",
+    "Ask follow-up questions to narrow the topic, compare options, or request a table, timeline or summary based on the sources found.",
+    "Save your limited Pro Searches and monthly Research query for complex questions where deeper searching will change the quality of the result.",
+    "Use the findings in your own writing with your own citations, rather than copying Perplexity's wording or trusting a single source."
   ],
   "free_limits": [
-    "DRAFT SAMPLE: check the current free plan on the official pricing page before publishing; limits change often.",
-    "Note exactly which features are free, which need an account, and which need a paid plan.",
-    "Record the date you verified the limits so the post can be refreshed later."
+    "Verified on December 13, 2026 against Perplexity's official help center plan comparison: the free Standard plan includes practically unlimited basic searches.",
+    "Free users get three Pro Searches per day, which are the more thorough searches, so save them for questions that genuinely need depth.",
+    "Free users get one Research query per month, making the deepest report-style feature a monthly treat rather than a daily habit.",
+    "Basic file uploads are limited on the free plan, Perplexity picks the best model for your query, and search history access is included.",
+    "The free plan has no access to advanced AI models, image generation or premium support, and no browser agent queries, as of December 13, 2026."
   ],
   "pros": [
-    "Sources make it easier to verify claims than a plain chatbot answer.",
-    "Fast way to get an overview of an unfamiliar topic.",
-    "A free option lets readers test it — verify current terms."
+    "Sources attached to answers make fact-checking faster and more honest than a chatbot answer with no evidence trail.",
+    "Practically unlimited basic searches mean the free plan handles everyday research without a constant usage counter.",
+    "Specific published limits, three Pro Searches a day and one Research query a month, make planning your usage easy.",
+    "Follow-up questions keep the research thread together, so comparisons and narrowing questions build on earlier sources."
   ],
   "cons": [
-    "Citations do not guarantee the answer is correct.",
-    "Advanced models and features may need a paid plan — verify.",
-    "Free usage limits may apply — verify current terms."
+    "Only three Pro Searches per day and one Research query per month on free, so deep research is quickly rationed.",
+    "No advanced model choice, image generation or premium support on the free plan, unlike paid Pro and Max tiers.",
+    "Citations can still point to weak or outdated sources, so opening and judging sources remains your responsibility.",
+    "It is weaker than a general chatbot for long creative writing, brainstorming and document drafting workflows."
   ],
   "alternatives": [
     {
       "name": "ChatGPT",
-      "slug": "chatgpt",
-      "note": "General-purpose AI chat for writing and brainstorming."
+      "note": "OpenAI's general assistant with unlimited free text chat subject to abuse guardrails, better for drafting and everyday conversation.",
+      "slug": "chatgpt"
     },
     {
       "name": "Google Gemini",
-      "slug": "google-gemini",
-      "note": "Google's AI assistant; compare free access and integrations."
+      "note": "Google's free assistant with Deep Research and image tools, handy if you already use a Google Account every day.",
+      "slug": "google-gemini"
     },
     {
-      "name": "Microsoft Copilot",
-      "slug": "microsoft-copilot",
-      "note": "Microsoft's AI assistant, often bundled with its products."
+      "name": "Claude",
+      "note": "Anthropic's assistant for careful writing and long documents, with free usage limited every five hours and every week.",
+      "slug": "claude"
     }
   ],
   "related": [
-    "chatgpt",
-    "canva",
-    "remove-bg"
+    "deepseek",
+    "grok",
+    "poe"
   ]
 }

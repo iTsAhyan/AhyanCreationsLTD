@@ -1,0 +1,71 @@
+{
+  "alternatives": [
+    {
+      "name": "ChatGPT",
+      "note": "A flexible general assistant for brainstorming, outlining and occasional scene help, without fiction-specific story management.",
+      "slug": "chatgpt"
+    },
+    {
+      "name": "Claude",
+      "note": "Worth comparing for long-context drafting, critique and rewriting when you prefer a conversational writing partner.",
+      "slug": "claude"
+    },
+    {
+      "name": "Google Gemini",
+      "note": "Google's AI assistant for research, ideas and general writing tasks alongside your fiction workflow.",
+      "slug": "google-gemini"
+    }
+  ],
+  "category": "AI Chat & Writing",
+  "cons": [
+    "There is no free-forever plan, and 10,000 trial credits can disappear quickly on long generations.",
+    "Credit pricing makes costs harder to predict than a flat unlimited plan, especially during heavy drafting months.",
+    "It is a poor fit for business writing, SEO articles or homework, where a general assistant is more flexible.",
+    "AI prose still needs strong human editing; continuity, originality and voice remain the author's responsibility."
+  ],
+  "features": [
+    "Story Bible: organise your synopsis, genre, style, characters, worldbuilding, outline and scenes so generations can use your story context.",
+    "Write: get suggested next passages that analyse characters, tone and plot arc, with options you can accept, edit or reject.",
+    "Describe: turn flat moments into richer sensory description that helps readers picture characters and settings.",
+    "Expand and Rewrite: stretch scenes that move too quickly, or revise sentences and dialogue with specific directions.",
+    "Brainstorm and Canvas: explore plot points, character arcs, names, titles and twists on a visual planning canvas.",
+    "Feedback: higher plans add developmental edits, line edits and beta-reader style feedback on scenes, chapters or longer work.",
+    "Fiction models: use Sudowrite's Muse and Ballad models alongside more than 30 other models, with style matching and series continuity tools."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026: Sudowrite does not offer a permanent free plan. Its official site describes a free trial, then paid plans starting at $10 per month after the trial.",
+    "Sudowrite's official blog says the free trial gives you 10,000 free credits to try the tools, and its homepage says no credit card is needed and you can cancel any time.",
+    "Credits are spent when the AI generates or revises text, so a long chapter draft can use a large share of the trial; test short scenes first.",
+    "The official pricing page listed Hobby and Student at $10 per month and Professional at $22 per month in the yearly view, with Professional adding developmental edits, line edits and beta reads.",
+    "If you cancel, Sudowrite's pricing FAQ says you can still access and work on your projects, but you will not be able to use AI features without a paid plan."
+  ],
+  "how_to_use": [
+    "Go to the official Sudowrite website and start the free trial; Sudowrite says no credit card is needed to try it.",
+    "Create a project and fill in the Story Bible with your premise, characters, world, outline and a sample of your writing style.",
+    "Draft a scene yourself first, then use Write, Describe or Expand on a small section so you can judge the voice before spending many credits.",
+    "Use Rewrite and Brainstorm to fix weak dialogue, pacing or plot problems, and keep the suggestions that genuinely improve the story.",
+    "Before subscribing, estimate how often you write and choose a credit allowance that matches your drafting pace, not just the cheapest headline price."
+  ],
+  "intro": [
+    "Sudowrite is an AI writing partner built specifically for fiction. Unlike a general chatbot that treats every prompt as a fresh conversation, Sudowrite is designed around a story: characters, worldbuilding, outline, scenes and style. Its Story Bible helps the AI remember what your book is about while it suggests descriptions, dialogue, rewrites and next passages.",
+    "This sudowrite review: features and free limits is for novelists, screenwriters and hobby fiction writers deciding whether a specialised tool is worth paying for. The key point is that Sudowrite is not a free-forever service. It offers a credit-based free trial, then paid plans where the monthly credit allowance largely decides how much AI generation you can do.",
+    "That specialisation is both its strength and its limit. If you write marketing copy, essays or business documents, a general assistant will probably serve you better. If you are drafting a novel and want help with pacing, description, brainstorming and continuity, Sudowrite's fiction-first tools may feel much more natural than prompting a chatbot chapter by chapter. Writers who already outline carefully will usually get more from Sudowrite than writers hoping the AI will invent a whole novel, because clear characters, scenes and goals give every generation something solid to work with."
+  ],
+  "meta_description": "This sudowrite review: features and free limits explained, including the 10,000-credit trial, Story Bible, fiction tools, pros, cons and alternatives.",
+  "official_url": "https://sudowrite.com",
+  "pros": [
+    "Built for fiction, with Story Bible, scene tools and style matching that general chatbots do not organise as well.",
+    "The trial needs no credit card, so writers can test the editor and voice without payment details.",
+    "Describe, Expand, Rewrite and Brainstorm help with specific craft problems, not just generating whole chapters.",
+    "You keep access to your projects after cancelling, rather than losing your manuscript when a subscription ends."
+  ],
+  "related": [
+    "chatgpt",
+    "claude",
+    "google-gemini"
+  ],
+  "slug": "sudowrite",
+  "status": "published",
+  "title": "Sudowrite Review: Features and Free Limits for Fiction",
+  "tool_name": "Sudowrite"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "google-gemini",
+  "title": "Google Gemini Review: Features and Free Limits",
+  "meta_description": "Google Gemini review: features and free limits, how to use it with a Google Account, honest pros and cons, and three free alternatives.",
+  "category": "AI Chat & Writing",
+  "tool_name": "Google Gemini",
+  "official_url": "https://gemini.google.com",
+  "status": "published",
+  "intro": [
+    "Google Gemini is Google's AI assistant for everyday questions, writing, ideas and creative tasks, and its biggest advantage is how naturally it fits into a Google Account you probably already have. Instead of creating yet another login for another service, you open Gemini, sign in with Google, and start chatting, drafting, researching or generating images. For people who live in Gmail, Drive, Docs and Android, that convenience is a real reason to try it first.",
+    "This Google Gemini review: features and free limits looks at what the free plan actually gives you. Google lists the free plan at $0 per month with a Google Account, including access to Gemini and 15 GB of cloud storage across Gmail, Drive and Photos. Usage is not unlimited, though: limits are compute-based, refresh every five hours, and stop at a weekly limit, with paid plans multiplying how much you can do.",
+    "Gemini suits students, writers, creators and Google users who want one assistant for questions, drafts, images and research. It is less compelling if you dislike being tied to a Google Account, or if you need a guaranteed number of prompts each day for a production workflow. For free everyday help inside Google's ecosystem, it is a very practical starting point. The fairest test is a normal week of use: ask everyday questions, draft a few messages, try one image and one Deep Research report, and notice whether the five-hour refresh ever interrupts you. For light and medium use, many people will rarely notice the ceiling at all."
+  ],
+  "features": [
+    "Everyday chat for questions, writing, brainstorming and explanations, with automatic model selection choosing a suitable model for each request on the free plan.",
+    "Image generation and editing included in the free Gemini app, so you can create or change pictures from a text description without a separate tool.",
+    "Deep Research for longer, source-based reports when a question needs more than a quick answer and you want material gathered for you.",
+    "Gemini Live for spoken conversation, useful for practising explanations, talking through ideas, or asking questions hands-free while doing something else.",
+    "Canvas for drafting and refining documents and simple projects in a workspace beside the chat, instead of copying text back and forth.",
+    "Skills and Gemini Notebook access on the free plan, plus 15 GB of cloud storage shared across Gmail, Google Drive and Google Photos."
+  ],
+  "how_to_use": [
+    "Open the official Gemini website or app and sign in with your Google Account, then start a new chat from the main prompt box.",
+    "Write a clear request that includes your goal, audience, preferred length and tone, and attach a file or image if the task depends on one.",
+    "Choose a feature when it fits the job: Deep Research for reports, Canvas for drafts, Gemini Live for speaking, or image tools for pictures.",
+    "Refine the answer with follow-up prompts, asking for shorter, simpler, more detailed or differently structured versions until it matches your need.",
+    "Check important facts against the sources and your own knowledge, then save the final result in Drive, Docs or your own files."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Google's official Gemini plans pages: the Free plan is $0 per month with a Google Account.",
+    "Free includes access to Gemini with automatic model selection, image generation and editing, Deep Research, Gemini Live, Canvas and Skills.",
+    "Google says Gemini app usage limits are compute-based, factoring in prompt complexity, features used and chat length, rather than a simple message count.",
+    "Your limit refreshes every five hours until you reach your weekly limit, and Google does not publish an exact daily prompt cap as of December 13, 2026.",
+    "Paid steps are listed as Google AI Plus at $4.99 per month with two times the usage access of Free, and Google AI Pro at $19.99 per month with four times."
+  ],
+  "pros": [
+    "No new account needed for most people, because the free plan works with a Google Account and sits beside Gmail, Drive and Photos.",
+    "A generous free feature set, including image generation and editing, Deep Research, Gemini Live and Canvas, not only plain text chat.",
+    "The 15 GB of included cloud storage across Gmail, Drive and Photos adds practical value beyond the assistant itself.",
+    "Paid upgrades are clearly stepped, with Plus doubling and Pro quadrupling free usage access if you outgrow the free plan."
+  ],
+  "cons": [
+    "Usage limits are compute-based and unpublished as a prompt number, so heavy features can use up your allowance unpredictably.",
+    "The five-hour refresh and weekly limit can interrupt long research or creative sessions on the free plan.",
+    "Best Google app integration, such as Gemini in Gmail and Docs, is tied to paid plans rather than the free tier.",
+    "Answers still need checking, especially for current events, numbers and citations, despite Google's search background."
+  ],
+  "alternatives": [
+    {
+      "name": "ChatGPT",
+      "note": "OpenAI's assistant with unlimited free text chat subject to abuse guardrails, good if you want conversation without compute-based limits.",
+      "slug": "chatgpt"
+    },
+    {
+      "name": "Claude",
+      "note": "Anthropic's assistant for careful writing and long documents, with free usage limited every five hours and every week.",
+      "slug": "claude"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "note": "Microsoft's assistant with a limited free version, better suited to people whose work lives in Windows and Microsoft 365.",
+      "slug": "microsoft-copilot"
+    }
+  ],
+  "related": [
+    "microsoft-copilot",
+    "perplexity-ai",
+    "deepseek"
+  ]
+}

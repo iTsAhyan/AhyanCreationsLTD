@@ -1,0 +1,71 @@
+{
+  "alternatives": [
+    {
+      "name": "ChatGPT",
+      "note": "Better for general writing, brainstorming and questions when you do not need relationship tracking or connected inboxes.",
+      "slug": "chatgpt"
+    },
+    {
+      "name": "Claude",
+      "note": "Worth comparing for drafting careful emails and working with long documents in a natural, clear style.",
+      "slug": "claude"
+    },
+    {
+      "name": "Grammarly",
+      "note": "Choose it when your main need is checking grammar, clarity and tone rather than managing follow-ups.",
+      "slug": "grammarly"
+    }
+  ],
+  "category": "AI Chat & Writing",
+  "cons": [
+    "The free plan is small: one connected source and 25 active relationships will not cover a busy client workload.",
+    "Connecting email, Slack and calendars requires trust, so privacy-conscious users should read the controls carefully first.",
+    "Rytr is no longer positioned as a general long-form writing tool, so novelists and bloggers may be disappointed.",
+    "Relationship summaries can still be wrong or incomplete, so check important commitments against the original messages."
+  ],
+  "features": [
+    "Engage relationship records: Rytr builds a picture of each person from connected email, Slack, calendar and meeting notes, without manual data entry.",
+    "Daily briefings: see who needs you, what you promised and what to say next, in the app or by text on supported plans.",
+    "Meeting preparation: review what changed, what you promised and what needs an answer before a call, instead of searching old threads.",
+    "Follow-up drafts in your voice: Rytr drafts replies and follow-ups for approval, and says nothing goes out without your approval.",
+    "Browser extension: surface relationship context and draft replies while working in Gmail, Slack and LinkedIn.",
+    "Connected sources: link the tools you choose, disconnect them later, and review or correct what Rytr remembers about people.",
+    "Privacy controls: Rytr says it treats instructions inside messages as text rather than commands, and filters passwords and access keys before AI processing."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026: Rytr has a free plan. The official pricing page lists 1 connected source, 25 active relationships and 25 Engage actions per month.",
+    "The free plan also includes 3 person research runs and a daily briefing, and Rytr says no credit card is required to start.",
+    "Personal was listed at $19 per month with 2 connected sources, 250 active relationships, 250 Engage actions and 10 person research runs per month.",
+    "Pro was listed at $49 per month with all connected sources, 1,000 active relationships, 2,000 Engage actions, 50 research runs and morning and evening briefings.",
+    "Yearly billing saves 20% compared with monthly pricing. The official pricing page does not publish an exact writing or character cap as of December 13, 2026, so do not rely on older character-limit claims."
+  ],
+  "how_to_use": [
+    "Go to the official Rytr website and create a free account; the pricing page says no credit card is required to start free.",
+    "Connect one source first, such as your email or calendar, and check that you are comfortable with the permissions before adding more tools.",
+    "Review the relationships Rytr finds, correct anything wrong, and remove memories you do not want it to keep.",
+    "Read your daily briefing, open meeting prep before calls, and edit follow-up drafts so they sound like you before approving them.",
+    "Upgrade only if the free limits on connected sources, relationships or Engage actions become a real bottleneck in your weekly work."
+  ],
+  "intro": [
+    "Rytr has changed direction. It was widely known as a budget AI writing assistant for short copy, but its homepage now describes it as an AI relationship manager and follow-up assistant. It connects to tools such as Gmail, Outlook, Slack, calendars and meeting notes, remembers clients, conversations and commitments, and helps you prepare for meetings and follow up on time.",
+    "This rytr review: features and free limits covers the current product, not the old template writer described in many older posts. Writing still matters, because Rytr drafts replies and follow-ups in your voice, but the centre of the product is now Engage: briefings, meeting preparation, relationship records and drafts that wait for your approval before anything is sent.",
+    "That makes Rytr most interesting for freelancers, consultants and small teams who juggle many client conversations. If you simply want a general chatbot for essays or brainstorming, other tools may fit better. If your problem is forgetting promises, losing context between meetings or letting relationships go quiet, Rytr's free plan gives you a low-risk way to test the idea. The best test is practical: connect one inbox, follow the briefing for a week, and count how many forgotten replies or unprepared meetings it actually prevents for you in real client work."
+  ],
+  "meta_description": "This rytr review: features and free limits explained, including the free plan, Engage follow-up tools, paid tiers, pros, cons and alternatives.",
+  "official_url": "https://rytr.me",
+  "pros": [
+    "A genuine free plan with no credit card required makes Rytr easy to test before paying anything.",
+    "Briefings and meeting prep solve a real problem for people managing many client relationships.",
+    "Drafts wait for approval, which is safer than an assistant that sends messages automatically.",
+    "Paid plans are cheaper than many marketing AI platforms, especially if you only need one or two connected sources."
+  ],
+  "related": [
+    "sudowrite",
+    "chatgpt",
+    "claude"
+  ],
+  "slug": "rytr",
+  "status": "published",
+  "title": "Rytr Review: Features and Free Limits for Follow-Ups",
+  "tool_name": "Rytr"
+}

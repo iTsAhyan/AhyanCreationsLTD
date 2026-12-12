@@ -1,0 +1,71 @@
+{
+  "alternatives": [
+    {
+      "name": "Perplexity AI",
+      "note": "Useful for researching questions with cited sources and seeing how AI answers present information, though it is not a brand-tracking platform.",
+      "slug": "perplexity-ai"
+    },
+    {
+      "name": "ChatGPT",
+      "note": "Better for general writing and manually testing how an AI assistant answers questions about your topic or brand.",
+      "slug": "chatgpt"
+    },
+    {
+      "name": "Rytr",
+      "note": "A lower-cost writing and follow-up assistant with a free plan for people who need drafts rather than AI search analytics.",
+      "slug": "rytr"
+    }
+  ],
+  "category": "AI Chat & Writing",
+  "cons": [
+    "No free plan, and the entry price is far above what a solo writer would pay for occasional AI articles.",
+    "A card is required for the trial, so it is not a risk-free signup for people who forget cancellation dates.",
+    "Self-serve plans track only ChatGPT, Gemini and Google AI Overviews; wider platform tracking needs Enterprise.",
+    "Visibility data is only useful if you have time and budget to publish fixes and measure whether answers actually change."
+  ],
+  "features": [
+    "AI search visibility tracking: monitor how your brand appears across ChatGPT, Gemini and Google AI Overviews on the self-serve plans.",
+    "Prompt and answer tracking: Starter tracks 50 prompts and 150 answers daily, while Basic and Growth raise those limits substantially.",
+    "Competitor gap finding: see which prompts recommend competitors instead of you, so content work can target real visibility gaps.",
+    "AI articles: plans include a monthly article allowance, from 15 articles on Starter to 50 on Growth, to help fix missing or weak coverage.",
+    "Site audits: audit pages for SEO and AI-search issues, with page limits that rise by plan, from 100 pages per audit on Starter upward.",
+    "Action Center and agents: higher tiers add guided actions and agentic workflows for content, citations and technical fixes.",
+    "Ads monitoring and sentiment: track related advertising and, on Growth and above, sentiment around how AI answers describe your brand."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026: Writesonic does not list a permanent free plan on its official pricing page. The free option is a 7-day free trial.",
+    "A card is required to start the trial, according to the official pricing FAQ. Writesonic says it does not charge until the trial ends, and your bank may show a temporary $1 hold.",
+    "Starter was listed at $79 per month billed annually, with 50 prompts, 150 answers tracked daily, 15 AI articles per month, 10 site audits and 1 user.",
+    "Basic was listed at $199 per month billed annually and Growth at $399 per month billed annually; annual billing saves 20% compared with monthly billing.",
+    "Enterprise pricing is custom and expands tracking to more AI platforms, so small writers should not assume the self-serve plans are designed for personal blogging."
+  ],
+  "how_to_use": [
+    "Go to the official Writesonic website, review the pricing page, and start the trial only when you have a brand, website and competitor list ready to test.",
+    "Create a project for your brand and add the prompts customers might ask AI assistants when looking for products or services like yours.",
+    "Check the first visibility results to see where ChatGPT, Gemini or Google AI Overviews mention you, ignore you or recommend competitors.",
+    "Use the article and audit tools to fix the biggest gaps, starting with pages or topics that influence buying decisions.",
+    "Re-check tracked prompts over time, compare answer changes after publishing, and keep improving content rather than treating one report as a final score."
+  ],
+  "intro": [
+    "Writesonic is no longer mainly the low-cost AI article writer many older reviews describe. Its official pricing page now calls it an AI search visibility platform: it tracks how a brand appears in answers from ChatGPT, Gemini and Google AI Overviews, shows where competitors are recommended instead, and helps create content and site fixes to close those gaps.",
+    "This writesonic review: features and free limits focuses on that current product. If you arrived here looking for a cheap tool to generate blog posts, read the free-limits section carefully: there is a short trial, but the paid plans are priced for marketing teams that care about AI search visibility, prompts tracked, articles and audits, not for casual writing.",
+    "For a business that depends on search traffic, the idea is timely. People increasingly ask AI assistants for recommendations, and a brand can be invisible in those answers even if it ranks in traditional search. Writesonic tries to measure that visibility daily, explain the gaps, and connect the findings to articles, audits and agent workflows in one system. Before paying, list the twenty questions buyers ask most often, check how AI assistants answer them today, and use the trial to see whether Writesonic finds gaps your team can realistically fix."
+  ],
+  "meta_description": "This writesonic review: features and free limits explained, including its AI search visibility pivot, 7-day trial, pricing, pros, cons and alternatives.",
+  "official_url": "https://writesonic.com",
+  "pros": [
+    "Directly addresses AI answer visibility, which traditional SEO tools may not measure in the same way.",
+    "Connects tracking to action through articles, audits and agent workflows instead of only showing a dashboard.",
+    "Clear published limits for prompts, answers, articles, audits and users make plan comparison easier.",
+    "The 7-day trial lets a marketing team test real prompts before paying, provided they remember to cancel in time."
+  ],
+  "related": [
+    "rytr",
+    "sudowrite",
+    "chatgpt"
+  ],
+  "slug": "writesonic",
+  "status": "published",
+  "title": "Writesonic Review: Features and Free Limits for AI Search",
+  "tool_name": "Writesonic"
+}

@@ -1,62 +1,70 @@
 {
   "slug": "chatgpt",
-  "title": "ChatGPT Review: Key Features, Free Limits and Alternatives",
-  "meta_description": "A draft guide to ChatGPT covering key features, how to get started, free-plan limits to verify, pros and cons, and three free alternatives.",
+  "title": "ChatGPT Review: Features and Free Limits Explained",
+  "meta_description": "ChatGPT review: features and free limits, how to use it for writing and study, honest pros and cons, and three free alternatives to compare.",
   "category": "AI Chat & Writing",
   "tool_name": "ChatGPT",
   "official_url": "https://chatgpt.com",
-  "status": "draft",
+  "status": "published",
   "intro": [
-    "DRAFT SAMPLE — replace this text with a researched introduction before publishing. This placeholder shows where the introduction belongs and how the finished guide will be structured for readers comparing AI chat tools.",
-    "In the final version, explain in plain language what the tool is for, who it suits, and what a new user can realistically do with the free version before paying for anything."
+    "ChatGPT is OpenAI's general-purpose AI assistant, and for many people it is still the first tool they try when they want help writing, studying, planning or solving an everyday problem. You type or speak a request in plain language, and it replies in a conversation you can keep refining with follow-up questions. That simple back-and-forth is the main appeal: instead of learning menus and settings, you explain what you need, check the draft, and ask for changes in tone, length or detail.",
+    "This ChatGPT review: features and free limits looks at what a new user can realistically do without paying. The free plan is genuinely useful for everyday text chat, but the more demanding tools around it, such as uploads, image creation, voice and deep research, are limited. Understanding that split matters, because it decides whether ChatGPT can be your daily assistant for free or whether you will keep bumping into ceilings and need a paid plan or a second tool alongside it.",
+    "ChatGPT suits students, writers, office workers, small business owners and anyone who wants a first draft or a clear explanation quickly. It is less suitable as a sole source of truth for medical, legal or financial decisions, because fluent answers can still be wrong. Used as a drafting and thinking partner, with your own checking on top, it is one of the easiest AI tools to start with."
   ],
   "features": [
-    "Conversational answers to questions and follow-up prompts (verify current capabilities).",
-    "Drafting and rewriting text such as emails, summaries and outlines.",
-    "Help with brainstorming, planning and explaining difficult topics step by step.",
-    "File and image inputs may be available depending on plan — verify before publishing."
+    "Conversational chat for questions, explanations, brainstorming and step-by-step help, where each follow-up can build on what you asked before instead of starting again from zero.",
+    "Writing help for emails, essays, summaries, outlines, social posts and rewrites, including changing tone, shortening long text, or turning rough notes into a structured draft.",
+    "File and image inputs on the free plan in limited amounts, so you can ask questions about a document or picture rather than only pasting text into the chat box.",
+    "Image creation in limited amounts on the free plan, useful for simple illustrations, social graphics and visual ideas without opening a separate design tool.",
+    "Voice chats in limited amounts, which makes it practical for practising a language, talking through ideas hands-free, or asking quick questions while doing something else.",
+    "Deep research in limited amounts for longer, source-based reports, plus limited memory and context so the assistant can remember some preferences across conversations."
   ],
   "how_to_use": [
-    "Open the official website and create an account if one is required.",
-    "Start a new chat and describe your task clearly, including tone and length.",
-    "Ask follow-up questions to refine the answer instead of starting over.",
-    "Check important facts against reliable sources before using the output."
+    "Open the official ChatGPT website or app and sign in or create an account if prompted, then start a new chat from the main screen.",
+    "Describe your task clearly in the first message: say what you want, who it is for, how long it should be, and what tone or format you prefer.",
+    "Read the first answer critically, then ask follow-ups to fix specific parts, for example asking for a shorter version, simpler words, or more examples.",
+    "Use uploads, image creation or voice only when they genuinely help, because those tools are limited on the free plan and are best saved for important tasks.",
+    "Copy the final text into your own document and check names, dates, numbers and claims against reliable sources before you publish or send anything."
   ],
   "free_limits": [
-    "DRAFT SAMPLE: check the current free plan on the official pricing page before publishing; limits change often.",
-    "Note exactly which features are free, which need an account, and which need a paid plan.",
-    "Record the date you verified the limits so the post can be refreshed later."
+    "Verified on December 13, 2026 against OpenAI's official ChatGPT pricing page: the Free plan is listed for everyday tasks, and the free version is available to everyone.",
+    "The official page says free users get unlimited text chats with GPT-6, with a note that unlimited text chats are subject to abuse guardrails, so ordinary conversation is the generous part.",
+    "Messages with uploads are limited on the free plan, and image creation and voice chats are also limited, rather than being open-ended like plain text chat.",
+    "Deep research, memory and context, Codex access and ChatGPT Work access on desktop are all described as limited on the free plan, with expanded access on paid plans.",
+    "The official pricing page does not publish an exact daily cap for those limited tools as of December 13, 2026, so plan around the word limited rather than a fixed number."
   ],
   "pros": [
-    "Easy for beginners to start with a simple chat interface.",
-    "Useful across writing, study and everyday planning tasks.",
-    "A free option lets readers test it before paying — verify current terms."
+    "Very easy to start: the chat interface needs almost no learning, and a clear first prompt usually produces a usable draft within seconds.",
+    "Broad everyday usefulness across writing, study, planning, coding questions and explanations, so one free account covers many small tasks.",
+    "Unlimited text chat on the free plan, subject to abuse guardrails, makes it practical for daily questions without watching a message counter.",
+    "Follow-up conversation makes editing natural, because you can ask for changes in plain words instead of rewriting the whole request."
   ],
   "cons": [
-    "Answers can be wrong, so fact-checking is essential.",
-    "The best features may sit behind a paid plan — verify current terms.",
-    "Free usage may be limited at busy times — verify current terms."
+    "Answers can sound confident while being wrong or out of date, so important facts, links and calculations always need your own verification.",
+    "The most powerful tools are limited for free, including uploads, images, voice and deep research, which can interrupt bigger projects.",
+    "Memory and context are limited on the free plan, so long documents and long-running projects may lose detail or need repeating.",
+    "Because limits are described as limited rather than numbered, it is hard to predict exactly how much heavy use the free plan allows."
   ],
   "alternatives": [
     {
       "name": "Claude",
-      "slug": "claude",
-      "note": "Another AI assistant worth comparing for writing and long documents."
+      "note": "Anthropic's assistant, strong for careful writing and long documents, with a free plan that has limited usage every five hours and every week.",
+      "slug": "claude"
     },
     {
       "name": "Google Gemini",
-      "slug": "google-gemini",
-      "note": "Google's AI assistant; compare its free access and integrations."
+      "note": "Google's assistant with a free plan tied to a Google Account, handy if you already use Gmail, Drive and other Google services daily.",
+      "slug": "google-gemini"
     },
     {
-      "name": "Perplexity AI",
-      "slug": "perplexity-ai",
-      "note": "Search-focused AI answers with sources; good for research questions."
+      "name": "Microsoft Copilot",
+      "note": "Microsoft's assistant with a limited free version, most attractive if your work already lives in Windows and Microsoft 365 apps.",
+      "slug": "microsoft-copilot"
     }
   ],
   "related": [
-    "perplexity-ai",
-    "canva",
-    "remove-bg"
+    "claude",
+    "google-gemini",
+    "microsoft-copilot"
   ]
 }

@@ -1,0 +1,70 @@
+{
+  "slug": "claude",
+  "title": "Claude Review: Features and Free Limits Explained",
+  "meta_description": "Claude review: features and free limits from Anthropic, how to use it for writing and documents, honest pros and cons, and free alternatives.",
+  "category": "AI Chat & Writing",
+  "tool_name": "Claude",
+  "official_url": "https://claude.ai",
+  "status": "published",
+  "intro": [
+    "Claude is Anthropic's AI assistant, built for people who want thoughtful help with writing, analysis, coding and longer documents rather than only quick one-line answers. You chat with it in plain language, give it background material, and ask it to draft, summarise, explain or improve what you are working on. Many users choose it when the quality and tone of the writing matter as much as speed, for example for reports, essays, proposals and careful editing.",
+    "This Claude review: features and free limits explains what the free plan includes and where it stops. Anthropic is unusually clear about the shape of the limit: free usage is limited every five hours and every week, even though no exact message count is published. That means Claude can be excellent for focused sessions, but heavy all-day use on the free plan will eventually pause, and you need to plan important work around those resets or consider paying.",
+    "Claude suits writers, students, researchers, developers and professionals who work with long text and want a calm, capable drafting partner. It is less ideal if you need unlimited casual chatting all day for free, or if you want an assistant deeply built into a particular office suite. As a free tool for serious writing sessions, though, it is one of the strongest options to test first."
+  ],
+  "features": [
+    "Chat on web, desktop and mobile, so you can start a conversation at your desk and continue it later on your phone without changing tools.",
+    "Web search built into the free plan, which helps when a question needs current information rather than only what the model already knows.",
+    "File creation and code execution on the free plan, useful for producing documents, spreadsheets, small scripts and structured outputs from a conversation.",
+    "Memory across conversations, so Claude can keep useful context about your preferences and projects instead of treating every chat as a first meeting.",
+    "Connectors for your apps and tools, plus Artifacts for creating and refining content such as documents, code and interactive pieces in a separate panel.",
+    "Claude Design, Slides and Docs are listed on the free plan, extending it beyond plain chat into presentation and document-style work."
+  ],
+  "how_to_use": [
+    "Go to the official Claude website and sign up with an email address, then open a new chat and choose the model offered on your plan.",
+    "Give Claude the background it needs: paste or upload your source text, explain the audience, and state the format and length you want.",
+    "Ask for a first draft, then refine it in follow-ups by pointing to exact paragraphs and requesting clearer wording, stronger structure or a different tone.",
+    "Use Artifacts, file creation or code execution when the output should become a document, table or script rather than staying as chat text.",
+    "Before using the result, check facts, quotations and numbers yourself, and save your final version outside Claude so your work is never trapped in one chat."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Anthropic's official Claude pricing page: the Free plan costs $0 and is described as free for everyone.",
+    "Free usage is limited every five hours and every week, so both a short session cap and a longer weekly cap apply to free accounts.",
+    "Anthropic does not publish an exact message count for the free plan as of December 13, 2026; how fast you reach a limit depends on the model, chat length and file size.",
+    "The free plan still includes chat on web, desktop and mobile, web search, file creation, code execution, memory, connectors and Artifacts.",
+    "Paid Pro is listed at $17 per month with an annual subscription discount, $200 billed up front, or $20 if billed monthly, with more usage than Free; prices exclude tax."
+  ],
+  "pros": [
+    "Strong, natural writing quality makes Claude especially good for editing, long drafts and explanations that need a careful, human tone.",
+    "The free plan is feature-rich, including web search, file creation, code execution, memory, connectors and Artifacts, not just basic chat.",
+    "Works across web, desktop and mobile, so the same assistant fits both focused desk work and quick questions on the move.",
+    "Clear limit structure: knowing usage resets on five-hour and weekly cycles helps you plan serious sessions instead of guessing."
+  ],
+  "cons": [
+    "Free usage is capped every five hours and every week, so long or file-heavy sessions can stop in the middle of important work.",
+    "No exact free message count is published, which makes it hard to predict how many prompts a particular project will allow.",
+    "More usage, Claude Code, Projects and more models sit on paid plans, so the free version is a sample of the full product.",
+    "Like every AI assistant, Claude can make factual mistakes, so research claims and citations still need independent checking."
+  ],
+  "alternatives": [
+    {
+      "name": "ChatGPT",
+      "note": "OpenAI's assistant with unlimited free text chat subject to abuse guardrails, better if you want lots of everyday conversation without session caps.",
+      "slug": "chatgpt"
+    },
+    {
+      "name": "Google Gemini",
+      "note": "Google's free assistant for Google Account holders, attractive if Gmail, Drive and Google storage are already part of your routine.",
+      "slug": "google-gemini"
+    },
+    {
+      "name": "Perplexity AI",
+      "note": "A search-focused answer engine with citations, better when checking sources matters more than drafting long documents.",
+      "slug": "perplexity-ai"
+    }
+  ],
+  "related": [
+    "google-gemini",
+    "microsoft-copilot",
+    "perplexity-ai"
+  ]
+}

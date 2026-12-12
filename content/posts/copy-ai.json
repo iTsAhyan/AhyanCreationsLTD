@@ -1,0 +1,71 @@
+{
+  "alternatives": [
+    {
+      "name": "ChatGPT",
+      "note": "Better for individuals who want flexible writing, brainstorming and question answering without buying a GTM platform.",
+      "slug": "chatgpt"
+    },
+    {
+      "name": "Rytr",
+      "note": "A simpler writing and follow-up assistant with a free plan, suited to short drafts and everyday communication.",
+      "slug": "rytr"
+    },
+    {
+      "name": "Grammarly",
+      "note": "Consider it when your main need is polishing grammar, clarity and tone in text you have already written.",
+      "slug": "grammarly"
+    }
+  ],
+  "category": "AI Chat & Writing",
+  "cons": [
+    "There is no free plan, which makes Copy.ai a poor choice for students or writers who only need occasional copy.",
+    "The GTM focus can feel like overkill for a solo blogger who simply wants help drafting articles or social posts.",
+    "Plan changes mean older tutorials and reviews may describe features, prices or free limits that no longer exist.",
+    "Workflow automation still needs careful setup and human review; bad inputs can produce confident but wrong outreach at scale."
+  ],
+  "features": [
+    "GTM workflows: build repeatable AI processes for tasks such as prospecting, content creation, lead processing and account-based marketing.",
+    "Content creation: draft marketing material such as SEO content, thought leadership, social posts and sales collateral with AI assistance.",
+    "Prospecting and lead processing: research accounts and contacts, enrich inbound leads and help prepare personalised outreach for sales teams.",
+    "Translation and localisation: adapt campaigns for other languages and markets instead of translating every asset manually from scratch.",
+    "Model choice: Copy.ai describes itself as LLM model agnostic, with models from OpenAI, Anthropic and Google shown on its homepage.",
+    "Integrations: the official site claims more than 2,000 integrations, including tools such as Salesforce, HubSpot, Slack and Zapier.",
+    "Chat for one-off tasks: use conversational AI for brainstorming and quick content jobs before turning successful prompts into workflows."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026: Copy.ai no longer offers a free plan. Its official help centre says, in plain terms, that there is no longer a free plan because it had to be sunset.",
+    "The same official help article says new users need to purchase either the Chat plan or the Agents plan, so older claims about a monthly free word allowance should not be relied on.",
+    "Because the plan structure has changed, check the official pricing page for the current price, seats and workflow credits before budgeting; do not copy prices from old reviews.",
+    "If you cancel a subscription, the official help centre says you lose access to the products while projects and folders remain until you resubscribe, so export anything important first.",
+    "The official pages checked did not publish a free-trial word or credit cap as of December 13, 2026, so treat any third-party trial claim with caution and confirm it at checkout."
+  ],
+  "how_to_use": [
+    "Visit the official Copy.ai website and review the current pricing page carefully, because plan names and limits have changed over time.",
+    "Choose the plan that matches your team size and whether you need simple chat or full workflow automation, then create your workspace.",
+    "Add your brand information, product details and examples of good output so the AI has context beyond a single prompt.",
+    "Start with one clear use case, such as drafting outreach or repurposing a campaign, and test the output on real but low-risk material.",
+    "Turn a process that works into a workflow, connect the tools your team already uses, and keep a human approval step before anything is sent or published."
+  ],
+  "intro": [
+    "Copy.ai began as an AI copywriting tool, but it now presents itself as an AI-native go-to-market, or GTM, platform. That means it is aimed less at someone who wants a few blog paragraphs and more at sales and marketing teams that want repeatable processes for prospecting, content creation, inbound lead handling, account-based marketing, translation and deal coaching.",
+    "This copy.ai review: features and free limits explains that change clearly, because older guides still describe Copy.ai as a simple free AI writer. That description is out of date. Copy.ai's own help centre says the free plan was sunset, and new users need to purchase a plan. Readers looking for a free copywriting tool should therefore look at the alternatives below instead of signing up expecting free words.",
+    "For the right team, though, the new direction could be useful. Copy.ai combines chat, workflows, integrations and access to models from providers such as OpenAI, Anthropic and Google. The value is not one clever paragraph; it is turning a marketing or sales task into a process that can be run again with consistent inputs, brand guidance and connected business data. Before buying, map one weekly sales or marketing task, estimate how many hours it takes today, and judge Copy.ai against that saving rather than against the price of a simple writing app."
+  ],
+  "meta_description": "This copy.ai review: features and free limits explained, including why there is no free plan now, GTM workflows, pros, cons and free alternatives.",
+  "official_url": "https://www.copy.ai",
+  "pros": [
+    "Useful for sales and marketing teams that want repeatable GTM processes, not just one-off AI paragraphs.",
+    "Access to several major AI models in one platform can reduce the need for separate subscriptions.",
+    "A large integrations catalogue makes it easier to connect AI workflows with CRM and communication tools.",
+    "Chat, content and workflow features sit together, so a successful prompt can become a reusable team process."
+  ],
+  "related": [
+    "writesonic",
+    "rytr",
+    "sudowrite"
+  ],
+  "slug": "copy-ai",
+  "status": "published",
+  "title": "Copy.ai Review: Features and Free Limits for GTM Teams",
+  "tool_name": "Copy.ai"
+}

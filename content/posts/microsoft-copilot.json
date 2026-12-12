@@ -1,0 +1,70 @@
+{
+  "slug": "microsoft-copilot",
+  "title": "Microsoft Copilot Review: Features and Free Limits",
+  "meta_description": "Microsoft Copilot review: features and free limits, how to use the free version, honest pros and cons, and three free alternatives to try.",
+  "category": "AI Chat & Writing",
+  "tool_name": "Microsoft Copilot",
+  "official_url": "https://copilot.microsoft.com",
+  "status": "published",
+  "intro": [
+    "Microsoft Copilot is Microsoft's AI assistant, and its appeal is simple: it is already close to the tools many people use every day, including Windows, Edge and Microsoft 365. You can ask questions, brainstorm, draft text, summarise information and create content in a familiar Microsoft environment instead of adopting a completely separate service. For office workers and students on Microsoft accounts, that closeness can matter more than small differences between AI models.",
+    "This Microsoft Copilot review: features and free limits separates the free assistant from Copilot inside paid Microsoft 365 apps, because confusing the two leads to disappointment. Microsoft offers a limited free version of Copilot subject to available capacity and limits. When you hit a limit, you can upgrade or come back later. Deeper help inside Word, Excel, PowerPoint and Outlook comes with eligible Microsoft 365 subscriptions, not with the free version alone.",
+    "Copilot suits Windows users, Microsoft 365 subscribers, students and office teams who want AI help near their documents and email. It is less ideal if you want a transparent daily prompt allowance, or if your work lives mainly in Google services. As a free assistant you may already have access to, it is well worth testing before paying for anything else. Try it first on ordinary jobs such as summarising a long article, drafting a polite email, or turning meeting notes into action points. If those tasks feel faster inside Microsoft's environment than in a separate chatbot, Copilot has a clear role in your routine, even before any subscription enters the picture."
+  ],
+  "features": [
+    "AI chat for questions, brainstorming, drafting and summarising, available as a standalone assistant for everyday tasks on the go and at your desk.",
+    "Content creation help for first drafts, outlines, rewrites and ideas, which you can then move into your own documents and presentations.",
+    "A mobile app experience for asking questions, gathering information and creating content away from your computer, alongside web and Windows access.",
+    "Integration with Microsoft 365 apps on eligible subscriptions, where Copilot can help draft documents, analyse data, create presentations and summarise emails in context.",
+    "A single experience bringing together AI capabilities from models selected by Microsoft, so you do not need to switch between separate AI tools.",
+    "Familiar Microsoft account sign-in, which makes it easy for existing Windows and Microsoft 365 users to start without another new login."
+  ],
+  "how_to_use": [
+    "Open the official Microsoft Copilot website or app and sign in with your Microsoft account so your access matches your subscription, if you have one.",
+    "Start with a clear request: state the task, the audience, the length you want and any background Copilot needs to produce a useful first draft.",
+    "Ask follow-up questions to shorten, expand, simplify or restructure the answer, rather than accepting the first version automatically.",
+    "If you have an eligible Microsoft 365 subscription, try Copilot inside Word, Excel, PowerPoint or Outlook for help directly in your workflow.",
+    "Check facts, figures and wording yourself before sending or publishing, and save the final version in your own files or OneDrive."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Microsoft's official Copilot pricing page for individuals: Microsoft offers a limited free version of Copilot.",
+    "The free version is subject to available capacity and limits, so access can tighten when demand is high rather than following a fixed daily allowance.",
+    "When you hit a limit, Microsoft says you can choose to upgrade to a paid option or come back later, which makes free use best for flexible, non-urgent tasks.",
+    "Microsoft does not publish an exact daily prompt cap for the free version on that pricing page as of December 13, 2026, and limits vary by plan and region.",
+    "Copilot inside Microsoft 365 apps like Word, Excel, PowerPoint and Outlook, with expanded AI usage allowances, requires an eligible Microsoft 365 subscription."
+  ],
+  "pros": [
+    "Already close to Windows, Edge and Microsoft 365, so many users can start with an account and tools they already know.",
+    "Useful for everyday drafting, summarising, brainstorming and questions without paying for a separate AI subscription first.",
+    "Paid Microsoft 365 integration is genuinely convenient, putting help inside Word, Excel, PowerPoint and Outlook where work happens.",
+    "A standalone mobile app makes Copilot practical for quick questions and content ideas away from your desk."
+  ],
+  "cons": [
+    "The free version is limited and capacity-dependent, so it may pause at busy times exactly when you need it most.",
+    "No exact free daily cap is published, making it hard to plan heavy or deadline-driven work around the free version.",
+    "The most valuable in-app features require an eligible Microsoft 365 subscription, which is easy to misunderstand from marketing.",
+    "Features, availability and usage limits vary by plan and region, so your experience may differ from another user's."
+  ],
+  "alternatives": [
+    {
+      "name": "ChatGPT",
+      "note": "OpenAI's assistant with unlimited free text chat subject to abuse guardrails, clearer if you want generous everyday conversation for free.",
+      "slug": "chatgpt"
+    },
+    {
+      "name": "Google Gemini",
+      "note": "Google's free assistant for Google Account holders, better if your documents and email live in Gmail and Drive instead.",
+      "slug": "google-gemini"
+    },
+    {
+      "name": "Perplexity AI",
+      "note": "A cited answer engine for research questions, useful when sources matter more than office-app integration.",
+      "slug": "perplexity-ai"
+    }
+  ],
+  "related": [
+    "perplexity-ai",
+    "deepseek",
+    "grok"
+  ]
+}
