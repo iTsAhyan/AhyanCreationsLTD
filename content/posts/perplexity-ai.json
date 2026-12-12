@@ -1,0 +1,62 @@
+{
+  "slug": "perplexity-ai",
+  "title": "Perplexity AI Review: Features, Free Limits and Alternatives",
+  "meta_description": "A draft guide to Perplexity AI covering key features, how to use it for research, free limits to verify, pros and cons, and three free alternatives.",
+  "category": "AI Chat & Writing",
+  "tool_name": "Perplexity AI",
+  "official_url": "https://www.perplexity.ai",
+  "status": "draft",
+  "intro": [
+    "DRAFT SAMPLE — replace this text with a researched introduction before publishing. This placeholder marks the spot for an overview of how an AI answer engine differs from a traditional search engine.",
+    "In the final version, explain who benefits most from source-backed answers and what readers should still verify themselves."
+  ],
+  "features": [
+    "Direct answers to questions with cited sources (verify current behaviour).",
+    "Follow-up questions that keep the context of the conversation.",
+    "Useful for quick research, comparisons and background reading.",
+    "Collections or spaces for organising topics may be available — verify."
+  ],
+  "how_to_use": [
+    "Open the official website and type a specific question.",
+    "Read the answer and open the cited sources to check them.",
+    "Ask follow-up questions to narrow the topic down.",
+    "Cross-check important claims before citing them anywhere."
+  ],
+  "free_limits": [
+    "DRAFT SAMPLE: check the current free plan on the official pricing page before publishing; limits change often.",
+    "Note exactly which features are free, which need an account, and which need a paid plan.",
+    "Record the date you verified the limits so the post can be refreshed later."
+  ],
+  "pros": [
+    "Sources make it easier to verify claims than a plain chatbot answer.",
+    "Fast way to get an overview of an unfamiliar topic.",
+    "A free option lets readers test it — verify current terms."
+  ],
+  "cons": [
+    "Citations do not guarantee the answer is correct.",
+    "Advanced models and features may need a paid plan — verify.",
+    "Free usage limits may apply — verify current terms."
+  ],
+  "alternatives": [
+    {
+      "name": "ChatGPT",
+      "slug": "chatgpt",
+      "note": "General-purpose AI chat for writing and brainstorming."
+    },
+    {
+      "name": "Google Gemini",
+      "slug": "google-gemini",
+      "note": "Google's AI assistant; compare free access and integrations."
+    },
+    {
+      "name": "Microsoft Copilot",
+      "slug": "microsoft-copilot",
+      "note": "Microsoft's AI assistant, often bundled with its products."
+    }
+  ],
+  "related": [
+    "chatgpt",
+    "canva",
+    "remove-bg"
+  ]
+}

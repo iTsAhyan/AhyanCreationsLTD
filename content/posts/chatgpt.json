@@ -1,0 +1,62 @@
+{
+  "slug": "chatgpt",
+  "title": "ChatGPT Review: Key Features, Free Limits and Alternatives",
+  "meta_description": "A draft guide to ChatGPT covering key features, how to get started, free-plan limits to verify, pros and cons, and three free alternatives.",
+  "category": "AI Chat & Writing",
+  "tool_name": "ChatGPT",
+  "official_url": "https://chatgpt.com",
+  "status": "draft",
+  "intro": [
+    "DRAFT SAMPLE — replace this text with a researched introduction before publishing. This placeholder shows where the introduction belongs and how the finished guide will be structured for readers comparing AI chat tools.",
+    "In the final version, explain in plain language what the tool is for, who it suits, and what a new user can realistically do with the free version before paying for anything."
+  ],
+  "features": [
+    "Conversational answers to questions and follow-up prompts (verify current capabilities).",
+    "Drafting and rewriting text such as emails, summaries and outlines.",
+    "Help with brainstorming, planning and explaining difficult topics step by step.",
+    "File and image inputs may be available depending on plan — verify before publishing."
+  ],
+  "how_to_use": [
+    "Open the official website and create an account if one is required.",
+    "Start a new chat and describe your task clearly, including tone and length.",
+    "Ask follow-up questions to refine the answer instead of starting over.",
+    "Check important facts against reliable sources before using the output."
+  ],
+  "free_limits": [
+    "DRAFT SAMPLE: check the current free plan on the official pricing page before publishing; limits change often.",
+    "Note exactly which features are free, which need an account, and which need a paid plan.",
+    "Record the date you verified the limits so the post can be refreshed later."
+  ],
+  "pros": [
+    "Easy for beginners to start with a simple chat interface.",
+    "Useful across writing, study and everyday planning tasks.",
+    "A free option lets readers test it before paying — verify current terms."
+  ],
+  "cons": [
+    "Answers can be wrong, so fact-checking is essential.",
+    "The best features may sit behind a paid plan — verify current terms.",
+    "Free usage may be limited at busy times — verify current terms."
+  ],
+  "alternatives": [
+    {
+      "name": "Claude",
+      "slug": "claude",
+      "note": "Another AI assistant worth comparing for writing and long documents."
+    },
+    {
+      "name": "Google Gemini",
+      "slug": "google-gemini",
+      "note": "Google's AI assistant; compare its free access and integrations."
+    },
+    {
+      "name": "Perplexity AI",
+      "slug": "perplexity-ai",
+      "note": "Search-focused AI answers with sources; good for research questions."
+    }
+  ],
+  "related": [
+    "perplexity-ai",
+    "canva",
+    "remove-bg"
+  ]
+}

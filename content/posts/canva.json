@@ -1,0 +1,62 @@
+{
+  "slug": "canva",
+  "title": "Canva Review: Key Features, Free Limits and Alternatives",
+  "meta_description": "A draft guide to Canva covering key design features, how beginners can get started, free-plan limits to verify, pros, cons and three alternatives.",
+  "category": "Design & Media",
+  "tool_name": "Canva",
+  "official_url": "https://www.canva.com",
+  "status": "draft",
+  "intro": [
+    "DRAFT SAMPLE — replace this text with a researched introduction before publishing. This placeholder shows where an overview of browser-based design tools for non-designers will go.",
+    "In the final version, explain what kinds of graphics readers can make, and where the free version stops being enough."
+  ],
+  "features": [
+    "Templates for social posts, presentations, posters and documents.",
+    "Drag-and-drop editor that runs in the browser.",
+    "Stock photos, icons and fonts, some free and some paid — verify.",
+    "AI-assisted design features may be available — verify current terms."
+  ],
+  "how_to_use": [
+    "Open the official website and create a free account.",
+    "Pick a template sized for where the design will be used.",
+    "Replace the text and images with your own content.",
+    "Download the finished design in the format you need."
+  ],
+  "free_limits": [
+    "DRAFT SAMPLE: check the current free plan on the official pricing page before publishing; limits change often.",
+    "Note exactly which features are free, which need an account, and which need a paid plan.",
+    "Record the date you verified the limits so the post can be refreshed later."
+  ],
+  "pros": [
+    "Beginner-friendly; no design software to install.",
+    "Templates make consistent social graphics quick to produce.",
+    "A free plan exists for testing — verify current limits."
+  ],
+  "cons": [
+    "Popular templates and assets may require a paid plan — verify.",
+    "Designs can look generic if templates are used unchanged.",
+    "Free export options may be limited — verify current terms."
+  ],
+  "alternatives": [
+    {
+      "name": "Figma",
+      "slug": "figma",
+      "note": "Professional interface design tool with a free tier to compare."
+    },
+    {
+      "name": "Photopea",
+      "slug": "photopea",
+      "note": "Free browser photo editor similar in spirit to Photoshop."
+    },
+    {
+      "name": "Adobe Express",
+      "slug": "adobe-express",
+      "note": "Adobe's simplified design tool; compare free features."
+    }
+  ],
+  "related": [
+    "chatgpt",
+    "perplexity-ai",
+    "remove-bg"
+  ]
+}

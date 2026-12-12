@@ -1,0 +1,62 @@
+{
+  "slug": "remove-bg",
+  "title": "remove.bg Review: Features, Free Limits and Alternatives",
+  "meta_description": "A draft guide to remove.bg covering how background removal works, free image limits to verify, pros and cons, and three free alternatives to compare.",
+  "category": "Design & Media",
+  "tool_name": "remove.bg",
+  "official_url": "https://www.remove.bg",
+  "status": "draft",
+  "intro": [
+    "DRAFT SAMPLE — replace this text with a researched introduction before publishing. This placeholder marks where an explanation of automatic background removal for product photos and portraits will go.",
+    "In the final version, explain when an automatic tool is enough and when manual editing still wins."
+  ],
+  "features": [
+    "Automatic background removal from uploaded photos.",
+    "Transparent PNG output for use in designs and listings.",
+    "Batch processing and API options may exist — verify current terms.",
+    "Works in the browser without installing software."
+  ],
+  "how_to_use": [
+    "Open the official website and upload a photo.",
+    "Wait for the automatic cut-out to be generated.",
+    "Preview the result around hair and fine edges.",
+    "Download the image at the resolution your plan allows."
+  ],
+  "free_limits": [
+    "DRAFT SAMPLE: check the current free plan on the official pricing page before publishing; limits change often.",
+    "Note exactly which features are free, which need an account, and which need a paid plan.",
+    "Record the date you verified the limits so the post can be refreshed later."
+  ],
+  "pros": [
+    "Very fast compared with manual selection tools.",
+    "No design skills needed for a clean cut-out.",
+    "Free previews let readers judge quality first — verify terms."
+  ],
+  "cons": [
+    "Full-resolution downloads may require payment — verify.",
+    "Complex edges can still need manual touch-ups.",
+    "Uploading photos means trusting a third-party service."
+  ],
+  "alternatives": [
+    {
+      "name": "Canva Background Remover",
+      "slug": "canva",
+      "note": "Built into Canva; compare plan requirements."
+    },
+    {
+      "name": "Photopea",
+      "slug": "photopea",
+      "note": "Manual and automatic tools in a free browser editor."
+    },
+    {
+      "name": "Adobe Express",
+      "slug": "adobe-express",
+      "note": "Adobe's quick background remover; compare free limits."
+    }
+  ],
+  "related": [
+    "chatgpt",
+    "perplexity-ai",
+    "canva"
+  ]
+}

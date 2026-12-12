@@ -1,0 +1,101 @@
+number,category,tool,target_keyword,slug,internal_link_1,internal_link_2,internal_link_3
+1,AI Chat & Writing,ChatGPT,chatgpt review: features and free limits,chatgpt,claude,google-gemini,microsoft-copilot
+2,AI Chat & Writing,Claude,claude review: features and free limits,claude,google-gemini,microsoft-copilot,perplexity-ai
+3,AI Chat & Writing,Google Gemini,google gemini review: features and free limits,google-gemini,microsoft-copilot,perplexity-ai,deepseek
+4,AI Chat & Writing,Microsoft Copilot,microsoft copilot review: features and free limits,microsoft-copilot,perplexity-ai,deepseek,grok
+5,AI Chat & Writing,Perplexity AI,perplexity ai review: features and free limits,perplexity-ai,deepseek,grok,poe
+6,AI Chat & Writing,DeepSeek,deepseek review: features and free limits,deepseek,grok,poe,grammarly
+7,AI Chat & Writing,Grok,grok review: features and free limits,grok,poe,grammarly,quillbot
+8,AI Chat & Writing,Poe,poe review: features and free limits,poe,grammarly,quillbot,jasper-ai
+9,AI Chat & Writing,Grammarly,grammarly review: features and free limits,grammarly,quillbot,jasper-ai,copy-ai
+10,AI Chat & Writing,QuillBot,quillbot review: features and free limits,quillbot,jasper-ai,copy-ai,writesonic
+11,AI Chat & Writing,Jasper AI,jasper ai review: features and free limits,jasper-ai,copy-ai,writesonic,rytr
+12,AI Chat & Writing,Copy.ai,copy.ai review: features and free limits,copy-ai,writesonic,rytr,sudowrite
+13,AI Chat & Writing,Writesonic,writesonic review: features and free limits,writesonic,rytr,sudowrite,chatgpt
+14,AI Chat & Writing,Rytr,rytr review: features and free limits,rytr,sudowrite,chatgpt,claude
+15,AI Chat & Writing,Sudowrite,sudowrite review: features and free limits,sudowrite,chatgpt,claude,google-gemini
+16,AI Image Generation,Midjourney,midjourney review: features and free limits,midjourney,leonardo-ai,ideogram,adobe-firefly
+17,AI Image Generation,Leonardo AI,leonardo ai review: features and free limits,leonardo-ai,ideogram,adobe-firefly,stable-diffusion
+18,AI Image Generation,Ideogram,ideogram review: features and free limits,ideogram,adobe-firefly,stable-diffusion,recraft
+19,AI Image Generation,Adobe Firefly,adobe firefly review: features and free limits,adobe-firefly,stable-diffusion,recraft,freepik-ai-image-generator
+20,AI Image Generation,Stable Diffusion,stable diffusion review: features and free limits,stable-diffusion,recraft,freepik-ai-image-generator,canva-magic-media
+21,AI Image Generation,Recraft,recraft review: features and free limits,recraft,freepik-ai-image-generator,canva-magic-media,microsoft-designer-image-creator
+22,AI Image Generation,Freepik AI Image Generator,freepik ai image generator review: features and free limits,freepik-ai-image-generator,canva-magic-media,microsoft-designer-image-creator,playground-ai
+23,AI Image Generation,Canva Magic Media,canva magic media review: features and free limits,canva-magic-media,microsoft-designer-image-creator,playground-ai,krea-ai
+24,AI Image Generation,Microsoft Designer Image Creator,microsoft designer image creator review: features and free limits,microsoft-designer-image-creator,playground-ai,krea-ai,flux-ai
+25,AI Image Generation,Playground AI,playground ai review: features and free limits,playground-ai,krea-ai,flux-ai,midjourney
+26,AI Image Generation,Krea AI,krea ai review: features and free limits,krea-ai,flux-ai,midjourney,leonardo-ai
+27,AI Image Generation,Flux AI,flux ai review: features and free limits,flux-ai,midjourney,leonardo-ai,ideogram
+28,AI Video & Audio,Runway,runway review: features and free limits,runway,pika,luma-dream-machine,kling-ai
+29,AI Video & Audio,Pika,pika review: features and free limits,pika,luma-dream-machine,kling-ai,hailuo-ai
+30,AI Video & Audio,Luma Dream Machine,luma dream machine review: features and free limits,luma-dream-machine,kling-ai,hailuo-ai,capcut
+31,AI Video & Audio,Kling AI,kling ai review: features and free limits,kling-ai,hailuo-ai,capcut,descript
+32,AI Video & Audio,Hailuo AI,hailuo ai review: features and free limits,hailuo-ai,capcut,descript,elevenlabs
+33,AI Video & Audio,CapCut,capcut review: features and free limits,capcut,descript,elevenlabs,murf-ai
+34,AI Video & Audio,Descript,descript review: features and free limits,descript,elevenlabs,murf-ai,suno
+35,AI Video & Audio,ElevenLabs,elevenlabs review: features and free limits,elevenlabs,murf-ai,suno,udio
+36,AI Video & Audio,Murf AI,murf ai review: features and free limits,murf-ai,suno,udio,heygen
+37,AI Video & Audio,Suno,suno review: features and free limits,suno,udio,heygen,runway
+38,AI Video & Audio,Udio,udio review: features and free limits,udio,heygen,runway,pika
+39,AI Video & Audio,HeyGen,heygen review: features and free limits,heygen,runway,pika,luma-dream-machine
+40,AI Productivity & Research,Notion AI,notion ai review: features and free limits,notion-ai,google-notebooklm,otter-ai,fireflies-ai
+41,AI Productivity & Research,Google NotebookLM,google notebooklm review: features and free limits,google-notebooklm,otter-ai,fireflies-ai,gamma
+42,AI Productivity & Research,Otter.ai,otter.ai review: features and free limits,otter-ai,fireflies-ai,gamma,beautiful-ai
+43,AI Productivity & Research,Fireflies.ai,fireflies.ai review: features and free limits,fireflies-ai,gamma,beautiful-ai,elicit
+44,AI Productivity & Research,Gamma,gamma review: features and free limits,gamma,beautiful-ai,elicit,consensus
+45,AI Productivity & Research,Beautiful.ai,beautiful.ai review: features and free limits,beautiful-ai,elicit,consensus,motion
+46,AI Productivity & Research,Elicit,elicit review: features and free limits,elicit,consensus,motion,reclaim-ai
+47,AI Productivity & Research,Consensus,consensus review: features and free limits,consensus,motion,reclaim-ai,mem-ai
+48,AI Productivity & Research,Motion,motion review: features and free limits,motion,reclaim-ai,mem-ai,napkin-ai
+49,AI Productivity & Research,Reclaim.ai,reclaim.ai review: features and free limits,reclaim-ai,mem-ai,napkin-ai,notion-ai
+50,AI Productivity & Research,Mem AI,mem ai review: features and free limits,mem-ai,napkin-ai,notion-ai,google-notebooklm
+51,AI Productivity & Research,Napkin AI,napkin ai review: features and free limits,napkin-ai,notion-ai,google-notebooklm,otter-ai
+52,SEO & Marketing,Ahrefs,ahrefs review: features and free limits,ahrefs,semrush,ubersuggest,mangools
+53,SEO & Marketing,Semrush,semrush review: features and free limits,semrush,ubersuggest,mangools,google-keyword-planner
+54,SEO & Marketing,Ubersuggest,ubersuggest review: features and free limits,ubersuggest,mangools,google-keyword-planner,answerthepublic
+55,SEO & Marketing,Mangools,mangools review: features and free limits,mangools,google-keyword-planner,answerthepublic,alsoasked
+56,SEO & Marketing,Google Keyword Planner,google keyword planner review: features and free limits,google-keyword-planner,answerthepublic,alsoasked,screaming-frog
+57,SEO & Marketing,AnswerThePublic,answerthepublic review: features and free limits,answerthepublic,alsoasked,screaming-frog,surfer-seo
+58,SEO & Marketing,AlsoAsked,alsoasked review: features and free limits,alsoasked,screaming-frog,surfer-seo,frase
+59,SEO & Marketing,Screaming Frog,screaming frog review: features and free limits,screaming-frog,surfer-seo,frase,mailchimp
+60,SEO & Marketing,Surfer SEO,surfer seo review: features and free limits,surfer-seo,frase,mailchimp,buffer
+61,SEO & Marketing,Frase,frase review: features and free limits,frase,mailchimp,buffer,ahrefs
+62,SEO & Marketing,Mailchimp,mailchimp review: features and free limits,mailchimp,buffer,ahrefs,semrush
+63,SEO & Marketing,Buffer,buffer review: features and free limits,buffer,ahrefs,semrush,ubersuggest
+64,Web Development Tools,Muse,muse review: features and free limits,github-copilot,cursor,replit,windsurf
+65,Web Development Tools,Cursor,cursor review: features and free limits,cursor,replit,windsurf,v0-by-vercel
+66,Web Development Tools,Replit,replit review: features and free limits,replit,windsurf,v0-by-vercel,bolt-new
+67,Web Development Tools,Windsurf,windsurf review: features and free limits,windsurf,v0-by-vercel,bolt-new,lovable
+68,Web Development Tools,v0 by Vercel,v0 by vercel review: features and free limits,v0-by-vercel,bolt-new,lovable,codepen
+69,Web Development Tools,Bolt.new,bolt.new review: features and free limits,bolt-new,lovable,codepen,jsfiddle
+70,Web Development Tools,Lovable,lovable review: features and free limits,lovable,codepen,jsfiddle,regex101
+71,Web Development Tools,CodePen,codepen review: features and free limits,codepen,jsfiddle,regex101,pagespeed-insights
+72,Web Development Tools,JSFiddle,jsfiddle review: features and free limits,jsfiddle,regex101,pagespeed-insights,gtmetrix
+73,Web Development Tools,Regex101,regex101 review: features and free limits,regex101,pagespeed-insights,gtmetrix,cloudflare-pages
+74,Web Development Tools,PageSpeed Insights,pagespeed insights review: features and free limits,pagespeed-insights,gtmetrix,cloudflare-pages,netlify
+75,Web Development Tools,GTmetrix,gtmetrix review: features and free limits,gtmetrix,cloudflare-pages,netlify,vercel
+76,Web Development Tools,Cloudflare Pages,cloudflare pages review: features and free limits,cloudflare-pages,netlify,vercel,github-copilot
+77,Web Development Tools,Netlify,netlify review: features and free limits,netlify,vercel,github-copilot,cursor
+78,Web Development Tools,Vercel,vercel review: features and free limits,vercel,github-copilot,cursor,replit
+79,Design & Media,Canva,canva review: features and free limits,canva,figma,photopea,adobe-express
+80,Design & Media,Figma,figma review: features and free limits,figma,photopea,adobe-express,remove-bg
+81,Design & Media,Photopea,photopea review: features and free limits,photopea,adobe-express,remove-bg,tinypng
+82,Design & Media,Adobe Express,adobe express review: features and free limits,adobe-express,remove-bg,tinypng,squoosh
+83,Design & Media,remove.bg,remove.bg review: features and free limits,remove-bg,tinypng,squoosh,unsplash
+84,Design & Media,TinyPNG,tinypng review: features and free limits,tinypng,squoosh,unsplash,pexels
+85,Design & Media,Squoosh,squoosh review: features and free limits,squoosh,unsplash,pexels,coolors
+86,Design & Media,Unsplash,unsplash review: features and free limits,unsplash,pexels,coolors,google-fonts
+87,Design & Media,Pexels,pexels review: features and free limits,pexels,coolors,google-fonts,iconify
+88,Design & Media,Coolors,coolors review: features and free limits,coolors,google-fonts,iconify,canva
+89,Design & Media,Google Fonts,google fonts review: features and free limits,google-fonts,iconify,canva,figma
+90,Design & Media,Iconify,iconify review: features and free limits,iconify,canva,figma,photopea
+91,File & Utility Tools,iLovePDF,ilovepdf review: features and free limits,ilovepdf,smallpdf,sejda,cloudconvert
+92,File & Utility Tools,Smallpdf,smallpdf review: features and free limits,smallpdf,sejda,cloudconvert,convertio
+93,File & Utility Tools,Sejda,sejda review: features and free limits,sejda,cloudconvert,convertio,pdf24-tools
+94,File & Utility Tools,CloudConvert,cloudconvert review: features and free limits,cloudconvert,convertio,pdf24-tools,virustotal
+95,File & Utility Tools,Convertio,convertio review: features and free limits,convertio,pdf24-tools,virustotal,wolframalpha
+96,File & Utility Tools,PDF24 Tools,pdf24 tools review: features and free limits,pdf24-tools,virustotal,wolframalpha,speedtest-by-ookla
+97,File & Utility Tools,VirusTotal,virustotal review: features and free limits,virustotal,wolframalpha,speedtest-by-ookla,have-i-been-pwned
+98,File & Utility Tools,WolframAlpha,wolframalpha review: features and free limits,wolframalpha,speedtest-by-ookla,have-i-been-pwned,ilovepdf
+99,File & Utility Tools,Speedtest by Ookla,speedtest by ookla review: features and free limits,speedtest-by-ookla,have-i-been-pwned,ilovepdf,smallpdf
+100,File & Utility Tools,Have I Been Pwned,have i been pwned review: features and free limits,have-i-been-pwned,ilovepdf,smallpdf,sejda

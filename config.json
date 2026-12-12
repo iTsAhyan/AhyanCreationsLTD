@@ -1,0 +1,22 @@
+{
+  "_placement_note": "PLACEMENT RESOLVED by Ahyan (2026-12-13): fresh root site, everything created anew, old homepage not preserved in this build. base_path=/ and canonical origin https://ahyancreations.top. Values stay configurable here only for future moves.",
+  "ads": {
+    "_policy": "Display/native banners ONLY (A-ADS / Adsterra). Never add popunder, redirect, pop-up, push-notification or auto-redirect code. Slots render as inert placeholders while enabled is false.",
+    "a_ads": {
+      "_placeholder": "PASTE A-ADS DISPLAY BANNER CODE HERE (supplied by Ahyan) — do not invent unit IDs",
+      "header_banner_html": "",
+      "in_content_banner_html": ""
+    },
+    "adsterra": {
+      "_placeholder": "PASTE ADSTERRA NATIVE/DISPLAY BANNER CODE HERE (supplied by Ahyan) — do not invent unit IDs",
+      "footer_banner_html": "",
+      "native_banner_html": ""
+    },
+    "enabled": false
+  },
+  "base_path": "/",
+  "language": "en",
+  "origin": "https://ahyancreations.top",
+  "site_description": "Practical guides to AI and web tools: key features, how to use them, free limits, pros and cons, and free alternatives.",
+  "site_name": "Ahyan Creations — AI & Web Tools"
+}
