@@ -1,0 +1,70 @@
+{
+  "slug": "flux-ai",
+  "title": "Flux AI Review: Features and Free Limits Explained",
+  "meta_description": "Flux AI review: features and free limits for Black Forest Labs' FLUX models, open weights, API pricing, pros, cons and alternatives.",
+  "category": "AI Image Generation",
+  "tool_name": "Flux AI",
+  "official_url": "https://bfl.ai",
+  "status": "published",
+  "intro": [
+    "Flux AI in this review means the FLUX image model family from Black Forest Labs, the company behind the official bfl.ai website, API and open-weight releases. It does not mean the many unofficial websites that borrow the Flux name. FLUX is not mainly a consumer subscription app with galleries and presets; it is a set of models you use through Black Forest Labs' hosted API and playground, through partner platforms, or by running open weights yourself.",
+    "This Flux AI review: features and free limits explains the two very different ways to access it. Hosted use is pay as you go, with no subscription or seat fee, so you pay per generated image. Free use is possible through open-weight models, but the licence depends on the exact model: some are fully open for commercial use, while others are non-commercial unless you buy a licence.",
+    "FLUX suits developers, technical creators and businesses that want strong image generation and editing inside their own product or workflow, and tinkerers who enjoy running models locally. It is less suitable for beginners who want a friendly free website with daily credits. If that is what you need, a hosted studio such as Krea or Leonardo will feel much simpler. The distinction matters because unofficial sites may charge for access, offer different models, or imply rights they cannot grant. Starting from Black Forest Labs' own pages keeps pricing, model names and licence terms clear before you build anything around FLUX. It also helps you choose between convenience and control honestly."
+  ],
+  "features": [
+    "Text-to-image generation across several FLUX model generations and sizes, from smaller fast models to larger flagship models for maximum quality.",
+    "Image editing from written instructions, including changing specific elements while asking the model to keep the rest of the scene unchanged.",
+    "Multi-reference composition on newer models, combining subjects, products, settings or styles from several input images into one output.",
+    "Strong typography and layout control in recent models, including quoted text, colour values and bounding-box placement for design-style images.",
+    "A pay-as-you-go API with credit-based pricing, where 1 credit equals $0.01 and prices vary by model and output resolution.",
+    "Open-weight releases for selected models, allowing local running, fine-tuning and LoRA training under the licence attached to each model."
+  ],
+  "how_to_use": [
+    "Decide how you will access FLUX: through the official Black Forest Labs API and playground, a partner platform, or open weights on your own computer.",
+    "For hosted use, create an account at bfl.ai, add credits, and choose a model based on the speed, quality, resolution and price you need.",
+    "Write a clear prompt with the subject first, then action, style, setting, lighting and any exact text in quotation marks.",
+    "For editing, supply one or more reference images and state precisely what should change and what must stay exactly the same.",
+    "Check the output carefully, record the model and cost, and confirm the licence for your use case before publishing or selling the result."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Black Forest Labs' official pricing and licensing pages at bfl.ai: hosted FLUX is pay as you go, with no subscriptions or seat fees.",
+    "There is no general free hosted plan with daily credits on the official pricing page; API and playground generation is charged per image using credits.",
+    "Free local use is available through open weights: FLUX.2 [klein] 4B is Apache 2.0, allowing free commercial use, according to Black Forest Labs.",
+    "Other open-weight models, including FLUX.2 [klein] 9B and FLUX.2 [dev], use the FLUX Non-Commercial License, so commercial local use requires a licence.",
+    "As an example of hosted pricing, FLUX 3.1 Image lists $0.015 per 1MP image in fast mode and $0.030 in quality mode before any launch discount."
+  ],
+  "pros": [
+    "You pay only for images you generate on the hosted API, with no subscription or seat fee, which suits irregular or automated workloads.",
+    "Open-weight options give technical users real control, including local running and fine-tuning, instead of locking every generation into one website.",
+    "Editing and multi-reference tools make FLUX useful for product scenes, consistent characters and design layouts, not only one-off pictures.",
+    "Commercial rights are included for API generations according to Black Forest Labs, and some open models are fully open under Apache 2.0."
+  ],
+  "cons": [
+    "There is no simple free hosted plan for casual users, so beginners must either pay per image or set up open weights themselves.",
+    "Licensing is model-specific and easy to misunderstand; assuming every FLUX download is free for commercial use would be a mistake.",
+    "Running larger open-weight models locally needs suitable hardware and technical setup, which many creators will not have.",
+    "It is a model family and API rather than a polished consumer studio, so templates, galleries and beginner guidance are limited."
+  ],
+  "alternatives": [
+    {
+      "name": "Krea AI",
+      "note": "A free plan with 100 compute units a day and real-time generation, much easier for beginners, though without a commercial licence.",
+      "slug": "krea-ai"
+    },
+    {
+      "name": "Leonardo AI",
+      "note": "A free plan with daily fast tokens in a conventional AI art studio, better if you want hosted generation without API setup.",
+      "slug": "leonardo-ai"
+    },
+    {
+      "name": "Playground AI",
+      "note": "A free design editor for templates and merch with commercial use included, though generation and download limits are very small.",
+      "slug": "playground-ai"
+    }
+  ],
+  "related": [
+    "midjourney",
+    "leonardo-ai",
+    "ideogram"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "alternatives": [
+    {
+      "name": "Recraft",
+      "note": "A hosted design generator with a free plan and editable vectors, far easier to start with if you do not want to install models.",
+      "slug": "recraft"
+    },
+    {
+      "name": "Freepik AI Image Generator",
+      "note": "A browser-based generator with free access to try, useful for quick images without local hardware or setup.",
+      "slug": "freepik-ai-image-generator"
+    },
+    {
+      "name": "Canva Magic Media",
+      "note": "Canva's built-in AI image tool, free to try inside Canva designs, best when the image must sit in a poster or social post.",
+      "slug": "canva-magic-media"
+    }
+  ],
+  "category": "AI Image Generation",
+  "cons": [
+    "No simple free website: beginners must install software, download large model files and solve hardware or configuration problems before generating anything.",
+    "Hardware costs are real, because larger models need capable graphics memory; a weak laptop may be slow or unable to run the model you want.",
+    "Licence terms need care, especially the US$1M revenue threshold, registration duties and differences between model versions, so commercial users should read them fully.",
+    "Lookalike sites using the Stable Diffusion name can confuse newcomers about what is official, what is free and who is responsible for support."
+  ],
+  "features": [
+    "A family of models rather than one product: Stable Diffusion 3.5 includes Large for quality, Large Turbo for faster four-step generation, and Medium designed for consumer hardware.",
+    "Versatile styles, with Stability AI highlighting 3D, photography, painting and line art among the looks the 3.5 models can produce from text prompts.",
+    "Strong prompt adherence and diverse outputs are central claims for Stable Diffusion 3.5, helping detailed instructions about subjects, scenes and composition survive into the final image.",
+    "Self-hosting with advanced customisation: deploy the models in your own environment, keep data under your control, and build your own interface, workflow or product around them.",
+    "API and cloud options exist alongside self-hosting, including Stability AI's API and cloud partners, for people who prefer paying for hosted generation instead of running hardware.",
+    "Related Stability AI editing services cover editing images, upscaling them, and controlling variations or sketches, extending the generator into a fuller workflow."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Stability AI's official licence and Stable Image pages: Stable Diffusion 3.5 is presented as a model family you can deploy on your own infrastructure, use via API, or access through web applications.",
+    "There is no single hosted free plan for Stable Diffusion itself; free use means downloading and running the open-weight models yourself, or using a third-party host whose own limits and prices apply.",
+    "The Stability AI Community License, which includes the Stable Diffusion 3.5 Suite, is free for researchers, developers, small businesses and creators with less than US$1M in annual revenue, covering research, non-commercial and commercial use.",
+    "Organisations generating over US$1M in annual revenue and using the models commercially need a paid Enterprise License with custom pricing; commercial use connected to research may also require registration with Stability AI.",
+    "Running locally has no per-image fee but is not cost-free: you need graphics hardware, storage, electricity and time, while hosted API or cloud use is charged separately."
+  ],
+  "how_to_use": [
+    "Start at Stability AI's official website to identify the exact model you mean, such as Stable Diffusion 3.5, and read its licence before downloading anything.",
+    "Choose your route: run the model locally with suitable software and graphics hardware, use Stability AI's API, or pick a reputable third-party host that runs it for you.",
+    "Download the official model weights from Stability AI's official release channels, accept any licence terms presented, and install the interface or code needed to load them.",
+    "Write a detailed prompt, set image size and generation settings, and generate a small batch so you can compare results and adjust wording, style and seed.",
+    "Save the best outputs with your settings, check them for errors and rights issues, and confirm your licence position before using images in commercial work."
+  ],
+  "intro": [
+    "Stable Diffusion is Stability AI's family of open-weight text-to-image models, and that distinction matters. It is not a single hosted website with one sign-up button, whatever lookalike sites using the name may suggest. The official source is Stability AI at stability.ai and its official model releases; the weights are software you download, run or host yourself, or access through a third-party service.",
+    "This stable diffusion review: features and free limits explains what free really means here. There is no ordinary free plan with daily credits, because there is no single consumer app to subscribe to. Instead, free use means downloading the models and generating images on your own hardware, or using a third-party host that may have its own limits and charges. Your costs move from subscription fees to graphics hardware, electricity, setup time and troubleshooting.",
+    "Stable Diffusion suits technical creators, developers and businesses that want control: private generation, customisation, fine-tuning and no per-image fee once everything is running. It is a poor fit if you want polished results in a browser in two minutes, have a weak computer, or do not want to read licence terms. For people willing to learn, it remains one of the most flexible ways to generate images."
+  ],
+  "meta_description": "Stable Diffusion review: features and free limits of Stability AI's open-weight models, local running, hardware needs, licence terms and alternatives.",
+  "official_url": "https://stability.ai/stable-image",
+  "pros": [
+    "Real control: self-hosting keeps generation private, removes per-image fees, and lets you customise models and workflows in ways hosted websites rarely allow.",
+    "Generous licence for most people: the Community License is free below US$1M annual revenue and allows commercial use within its terms.",
+    "Choice of model sizes, from Large for quality to Medium for consumer hardware and Turbo for speed, lets you match the model to your machine.",
+    "You own outputs generated from the core models as between you and Stability AI, subject to applicable law and its acceptable use policy."
+  ],
+  "related": [
+    "recraft",
+    "freepik-ai-image-generator",
+    "canva-magic-media"
+  ],
+  "slug": "stable-diffusion",
+  "status": "published",
+  "title": "Stable Diffusion Review: Features and Free Limits Explained",
+  "tool_name": "Stable Diffusion"
+}

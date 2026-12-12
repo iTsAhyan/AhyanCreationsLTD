@@ -1,0 +1,70 @@
+{
+  "alternatives": [
+    {
+      "name": "Playground AI",
+      "note": "A standalone image generator free to try, better if you want style variety and experimentation beyond personal cards and posts.",
+      "slug": "playground-ai"
+    },
+    {
+      "name": "Krea AI",
+      "note": "Free to try with real-time generation and upscaling, better for creators who want to guide an image while it is being made.",
+      "slug": "krea-ai"
+    },
+    {
+      "name": "Flux AI",
+      "note": "Image models free to try through hosted tools, better if image quality and prompt detail matter more than templates.",
+      "slug": "flux-ai"
+    }
+  ],
+  "category": "AI Image Generation",
+  "cons": [
+    "The personal, non-commercial licence rules out client work, ads and products for sale, even though the tool itself is free to use.",
+    "Free creation is limited and Microsoft does not state one clear free image number, making heavy or deadline-driven use hard to plan.",
+    "Names and entry points have shifted between Bing Image Creator, Copilot and Designer, which can confuse people following older guides.",
+    "Generated text inside images may be misspelled or in the wrong language, so wording should be added and proofread in the editor."
+  ],
+  "features": [
+    "Create images from a text description in Designer, then download the result, copy it into a file or email, or open it in the Designer canvas. That makes it useful both for a single picture and for a visual that still needs text, framing or small corrections.",
+    "Ready-made creation types beyond plain images, including greeting cards, invitations, stickers, collages, banners and social media posts.",
+    "AI photo editing tools such as generative erase, background removal or blurring, framing and upscaling images to higher resolution.",
+    "Enhance prompt rewrites a short description into a more detailed prompt, which helps beginners get better first results without prompt skills.",
+    "Designer also appears across Microsoft apps, including image creation with Copilot in Word and PowerPoint for eligible subscribers.",
+    "Designs save to the cloud under your Microsoft account, and uploaded personal images are stored in OneDrive for use across devices."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Microsoft's official Designer support pages: Designer is free to use with a Microsoft account.",
+    "Microsoft says a subscription may be required for those who want to create more frequently, so free AI creation is limited rather than unlimited.",
+    "Microsoft does not publish one exact free image cap on the Designer FAQ checked; AI credits and limits depend on your Microsoft plan and feature.",
+    "Designer is licensed for personal, non-commercial use with your Microsoft account, which is the biggest limit for business or client projects.",
+    "Copilot image creation in Word and PowerPoint needs a Copilot Pro subscription, and desktop apps also need Microsoft 365, so that route is paid."
+  ],
+  "how_to_use": [
+    "Go to designer.microsoft.com or open the Designer mobile app, then sign in with a personal Microsoft account, which is free to create.",
+    "Choose the image creation option, or pick a card, invitation, sticker, banner or social post if you want a finished design instead.",
+    "Describe the image clearly, including subject, setting, style and mood, and use Enhance prompt if you want help adding useful detail.",
+    "Select Generate, compare the options, and regenerate with a revised description if the composition, style or details are not right.",
+    "Download, copy or edit the chosen image in Designer, then check any text inside it carefully because generated words may be misspelled."
+  ],
+  "intro": [
+    "Microsoft Designer Image Creator is best understood as image creation inside Microsoft Designer, Microsoft's AI graphic design tool, rather than as one fixed standalone product. Microsoft has moved this experience across Bing Image Creator, Copilot and Designer over time, and its current support pages describe Designer itself: describe what you want, and generative AI creates images, cards, invitations, stickers, collages and social posts. You do not need to install professional software or understand layers, masks and typography before making something presentable for family, friends, a club or a personal social account.",
+    "This microsoft designer image creator review: features and free limits explains the current offer honestly. Designer is free to use with a Microsoft account, but Microsoft says a subscription may be required for people who want to create more frequently, and AI use is tied to monthly credits on Microsoft plans. Just as important, Designer is licensed for personal, non-commercial use with your Microsoft account.",
+    "It suits everyday users who want a birthday card, invitation, sticker, banner or social image without learning design software, especially if they already use Word, PowerPoint or OneDrive. It is a poor fit for client work, advertising or merchandise because of the personal-use licence, and heavy creators will feel the credit limits. For free personal projects, though, it is simple, friendly and worth trying. The learning curve is deliberately small: a sentence is enough to begin, and the editing canvas is there when the first generated version needs a different crop, background or headline before sharing."
+  ],
+  "meta_description": "Microsoft Designer Image Creator review: features and free limits, how Designer and Copilot image creation work, pros, cons and alternatives.",
+  "official_url": "https://designer.microsoft.com",
+  "pros": [
+    "It is genuinely free to start with a Microsoft account, with no separate Designer subscription needed for occasional personal creations.",
+    "Prompts can produce finished cards, invitations, stickers and social posts, not only raw images, which saves layout work for beginners.",
+    "Editing tools such as background removal, generative erase and upscaling sit beside generation, so one result can be polished in place.",
+    "Cloud saving and Microsoft app integration make it convenient if your documents, photos and presentations already live with Microsoft."
+  ],
+  "related": [
+    "playground-ai",
+    "krea-ai",
+    "flux-ai"
+  ],
+  "slug": "microsoft-designer-image-creator",
+  "status": "published",
+  "title": "Microsoft Designer Image Creator Review: Features and Free Limits Explained",
+  "tool_name": "Microsoft Designer Image Creator"
+}
