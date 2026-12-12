@@ -226,7 +226,14 @@ collects and stores nothing.
 
 ## Performance notes
 
-One small stylesheet (content-hashed copy in `assets/`), system fonts, zero JavaScript, zero external
-assets, semantic HTML, responsive tables and dark-mode support. That
-covers the basics for a 95+ mobile PageSpeed score; re-measure after ads
-are enabled, since third-party banner code is the usual score killer.
+Premium editorial design in one stylesheet (~21 KB, content-hashed copy in
+`assets/`): navy/indigo brand identity with logo lockup, sticky blurred
+header with pill category nav, hero homepage with category showcase and
+card grids (1 column phone / 2 tablet / 3 desktop), readable article
+column with byline, numbered sections, pros/cons cards, comparison tables
+and FAQ cards, multi-column footer. System fonts, zero JavaScript, zero
+external assets, semantic HTML, responsive tables, dark-mode support
+(`prefers-color-scheme`), AA contrast, 44px touch targets and
+reduced-motion respect. That covers the basics for a 95+ mobile PageSpeed
+score; re-measure after ads are enabled, since third-party banner code is
+the usual score killer.

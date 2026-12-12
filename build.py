@@ -323,8 +323,64 @@ def breadcrumb_ld(site, trail):
                 for i, (name, path) in enumerate(trail)]}
 
 
+LOGO_SVG = (
+    '<svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" '
+    'focusable="false"><defs><linearGradient id="brand-grad" x1="0" y1="0" '
+    'x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/>'
+    '<stop offset=".55" stop-color="#7c3aed"/>'
+    '<stop offset="1" stop-color="#0e7490"/></linearGradient></defs>'
+    '<rect width="64" height="64" rx="15" fill="url(#brand-grad)"/>'
+    '<path d="M32 11 51 53h-9.8l-3.3-7.9H26.1L22.8 53H13Zm0 18.2-3.6 8.4h7.2Z" '
+    'fill="#fff"/></svg>')
+
+
+def brand_lockup(site):
+    return (f'<a class="brand" href="{esc(site.url())}" '
+            f'aria-label="{esc(site.config["site_name"])} — home">'
+            f'{LOGO_SVG}<span class="brand-text">'
+            f'<span class="brand-name">Ahyan Creations '
+            f'<span class="brand-ltd">LTD</span></span>'
+            f'<span class="brand-tag">AI &amp; Web Tools</span>'
+            f'</span></a>')
+
+
+def breadcrumb(site, trail):
+    """trail: [(name, path or None for current page), ...]"""
+    items = []
+    for name, path in trail:
+        if path is None:
+            items.append(f'<li aria-current="page">{esc(name)}</li>')
+        else:
+            items.append(f'<li><a href="{esc(site.url(path))}">{esc(name)}</a></li>')
+    return ('<nav class="breadcrumb" aria-label="Breadcrumb"><ol>'
+            + "".join(items) + "</ol></nav>")
+
+
+def post_header(site, post):
+    return f"""<header class="post-header">
+<p class="post-kicker"><a class="badge" href="{esc(site.url(category_path(post['category'])))}">{esc(post['category'])}</a></p>
+<h1>{esc(post['title'])}</h1>
+<div class="byline">
+<span class="avatar" aria-hidden="true">A</span>
+<div class="byline-text">
+<p class="byline-name">By {AUTHOR} · {ORGANIZATION}</p>
+<p class="meta">Published <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
+Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time></p>
+</div>
+</div>
+</header>"""
+
+
+def faq_items(faqs):
+    return "\n".join(
+        f'<div class="faq-item"><h3>{esc(q)}</h3>\n<p>{esc(a)}</p></div>'
+        for q, a in faqs)
+
+
+
 def layout(site, *, title, meta_description, path, body, noindex=False,
-           og_type="website", structured_data=(), article_section=None):
+           og_type="website", structured_data=(), article_section=None,
+           body_class=""):
     canonical = site.absolute(path)
     robots = ("noindex,follow" if noindex else
               "index,follow,max-image-preview:large,max-snippet:-1")
@@ -366,42 +422,57 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 {article_meta}<meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(meta_description)}">
-<meta name="theme-color" content="#0b5cad">
+<meta name="theme-color" content="#0a1633">
 <link rel="icon" href="{esc(site.url('assets/favicon.svg'))}" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{esc(site.config['site_name'])} — latest tool guides" href="{esc(site.url('feed.xml'))}">
 <link rel="stylesheet" href="{esc(site.url(site.css_path))}">
 {ld_blocks}</head>
-<body>
+<body class="{esc(body_class)}">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-<a class="brand" href="{esc(site.url())}">{esc(site.config['site_name'])}</a>
-<nav aria-label="Primary"><ul class="nav-list">
+<div class="header-inner">
+{brand_lockup(site)}
+<nav class="utility-nav" aria-label="Company"><ul>
+<li><a href="{esc(site.url('about-us'))}">About Us</a></li>
+<li><a class="utility-cta" href="{esc(site.url('contact-us'))}">Contact Us</a></li>
+</ul></nav>
+</div>
+<nav class="category-nav" aria-label="Primary"><div class="category-nav-inner"><ul class="nav-list">
 <li><a href="{esc(site.url())}">Home</a></li>
 {cat_nav}
-<li><a href="{esc(site.url('about-us'))}">About Us</a></li>
-<li><a href="{esc(site.url('contact-us'))}">Contact Us</a></li>
-</ul></nav>
+</ul></div></nav>
 </header>
-{header_ad}
-<main id="main">
+<div class="ad-wrap">{header_ad}</div>
+<main id="main" class="site-main">
 {body}
 </main>
-{footer_ad}
+<div class="ad-wrap">{footer_ad}</div>
 <footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-grid">
+<div class="footer-brand">
+{brand_lockup(site)}
 <p>{esc(site.config['site_name'])} — guides to AI &amp; web tools, their free limits and alternatives.</p>
-<nav aria-label="Categories"><ul class="nav-list">
+</div>
+<nav class="footer-col" aria-label="Categories"><h2>Categories</h2><ul class="footer-list">
 {cat_nav}
 </ul></nav>
-<nav aria-label="Company"><ul class="nav-list">
+<nav class="footer-col" aria-label="Company"><h2>Company</h2><ul class="footer-list">
 <li><a href="{esc(site.url('about-us'))}">About Us</a></li>
 <li><a href="{esc(site.url('contact-us'))}">Contact Us</a></li>
 <li><a href="{esc(site.url('privacy-policy'))}">Privacy Policy</a></li>
 <li><a href="{esc(site.url('terms-of-service'))}">Terms of Service</a></li>
 </ul></nav>
-<p><a href="{esc(site.url('sitemap.xml'))}">Sitemap</a> ·
-<a href="{esc(site.url('feed.xml'))}">RSS feed</a> ·
-<a href="{esc(site.url('posts.json'))}">Posts index (JSON)</a></p>
+<div class="footer-col"><h2>Explore</h2><ul class="footer-list">
+<li><a href="{esc(site.url('sitemap.xml'))}">Sitemap</a></li>
+<li><a href="{esc(site.url('feed.xml'))}">RSS feed</a></li>
+<li><a href="{esc(site.url('posts.json'))}">Posts index (JSON)</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
 <p>© 2026 {ORGANIZATION}. All rights reserved. Founded by {AUTHOR}.</p>
+</div>
+</div>
 </footer>
 </body>
 </html>
@@ -409,29 +480,75 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 
 
 def post_card(site, post):
-    badge = ' <span class="badge">Draft sample</span>' if post["status"] == "draft" else ""
+    badge = ' <span class="badge badge--draft">Draft sample</span>' if post["status"] == "draft" else ""
+    kind = "Guide" if post_type(post) == "guide" else "Review"
     return f"""<article class="card">
-<h3><a href="{esc(site.url(post_path(post)))}">{esc(post['title'])}</a>{badge}</h3>
-<p>{esc(post['meta_description'])}</p>
-<p class="meta">{esc(post['category'])}</p>
+<p class="card-kicker"><span class="badge">{esc(post['category'])}</span>{badge}</p>
+<h3><a href="{esc(site.url(post_path(post)))}">{esc(post['title'])}</a></h3>
+<p class="card-desc">{esc(post['meta_description'])}</p>
+<p class="card-meta"><span>{kind}</span><span aria-hidden="true">·</span><time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time></p>
 </article>"""
 
 
 def render_home(site, posts, categories):
-    cards = "\n".join(post_card(site, p) for p in posts)
-    cat_links = "\n".join(
-        f'<li><a href="{esc(site.url(category_path(c)))}">{esc(c)}</a></li>'
+    published = [p for p in posts if p["status"] == "published"]
+    guides = [p for p in published if post_type(p) == "guide"]
+    by_slug = {p["slug"]: p for p in published}
+    featured = guides[:6]
+    curated = ["chatgpt", "canva", "claude", "figma", "gamma",
+               "perplexity-ai", "leonardo-ai", "capcut", "grammarly"]
+    reviews = [by_slug[slug] for slug in curated if slug in by_slug]
+    counts = Counter(p["category"] for p in published)
+    cat_cards = "\n".join(
+        f'<li><a class="category-card" href="{esc(site.url(category_path(c)))}">'
+        f'<span class="category-card-name">{esc(c)}</span>'
+        f'<span class="category-card-meta">{counts[c]} guides '
+        f'<span aria-hidden="true">→</span></span></a></li>'
         for c in categories)
-    body = f"""<h1>AI &amp; Web Tools, explained plainly</h1>
-<p>{esc(site.config['site_description'])}</p>
-<section aria-labelledby="categories"><h2 id="categories">Categories</h2>
-<ul class="category-list">
-{cat_links}
+    featured_cards = "\n".join(post_card(site, p) for p in featured)
+    review_cards = "\n".join(post_card(site, p) for p in reviews)
+    body = f"""<section class="hero">
+<p class="hero-eyebrow"><span class="badge">AI &amp; Web Tools</span></p>
+<h1>AI &amp; Web Tools, <span class="gradient-text">explained plainly</span></h1>
+<p class="hero-lede">{esc(site.config['site_description'])}</p>
+<p class="hero-actions">
+<a class="btn btn-primary" href="{esc(site.url(category_path('Guides & How-Tos')))}">Browse the guides</a>
+<a class="btn btn-ghost" href="#categories">Explore categories</a>
+</p>
+<ul class="hero-stats">
+<li><strong>{len(published)}</strong><span>published guides</span></li>
+<li><strong>{len(categories)}</strong><span>categories</span></li>
+<li><strong>Verified</strong><span>free limits checked {PUBLISH_DATE_HUMAN}</span></li>
+</ul>
+</section>
+<section class="home-section" aria-labelledby="categories">
+<div class="section-head"><h2 id="categories">Categories</h2>
+<p>Start with the job you need done, then compare the free options honestly.</p></div>
+<ul class="category-grid">
+{cat_cards}
 </ul></section>
-<section aria-labelledby="latest"><h2 id="latest">Latest guides</h2>
+<section class="home-section" aria-labelledby="featured">
+<div class="section-head"><h2 id="featured">Featured guides</h2>
+<p>Best-free roundups and step-by-step how-tos, with real free limits stated up front.</p></div>
 <div class="grid">
-{cards}
-</div></section>"""
+{featured_cards}
+</div>
+<p class="section-more"><a class="btn btn-ghost" href="{esc(site.url(category_path('Guides & How-Tos')))}">All {len(guides)} guides <span aria-hidden="true">→</span></a></p>
+</section>
+<section class="home-section" aria-labelledby="latest">
+<div class="section-head"><h2 id="latest">Latest tool reviews</h2>
+<p>Features, how to use each tool, where the free plan ends, and three free alternatives.</p></div>
+<div class="grid">
+{review_cards}
+</div></section>
+<section class="cta-band" aria-labelledby="cta-heading">
+<h2 id="cta-heading">Honest limits, before you pay</h2>
+<p>Every guide states what the free plan really includes — watermarks, caps and commercial-use rules included — checked against the tool's official pages.</p>
+<p class="hero-actions">
+<a class="btn btn-light" href="{esc(site.url('about-us'))}">About {ORGANIZATION}</a>
+<a class="btn btn-outline-light" href="{esc(site.url('contact-us'))}">Contact Us</a>
+</p>
+</section>"""
     structured = [
         {"@context": "https://schema.org", "@type": "WebSite",
          "name": site.config["site_name"], "url": site.absolute(""),
@@ -441,22 +558,28 @@ def render_home(site, posts, categories):
     ]
     return layout(site, title=f"{site.config['site_name']} | AI & Web Tool Guides",
                   meta_description=site.config["site_description"], path="", body=body,
-                  structured_data=structured)
+                  structured_data=structured, body_class="page-home")
 
 
 def render_category(site, category, posts):
     cards = "\n".join(post_card(site, p) for p in posts)
-    body = f"""<nav aria-label="Breadcrumb"><a href="{esc(site.url())}">Home</a> / {esc(category)}</nav>
-<h1>{esc(category)}</h1>
-<div class="grid">
-{cards}
-</div>"""
+    count = len([p for p in posts if p["status"] == "published"])
     cat_path = category_path(category)
     description = (f"Best free tools and how-to guides: honest free limits, "
                    f"step-by-step instructions, comparisons and alternatives."
                    if category == "Guides & How-Tos" else
                    f"Guides to {category.lower()} tools: features, how to use them, "
                    f"free limits, pros and cons, and free alternatives.")
+    body = f"""{breadcrumb(site, [("Home", ""), (category, None)])}
+<header class="page-band">
+<p class="post-kicker"><span class="badge">Category</span></p>
+<h1>{esc(category)}</h1>
+<p class="page-band-lede">{esc(description)}</p>
+<p class="page-band-meta">{count} published guides · Free limits verified {PUBLISH_DATE_HUMAN}</p>
+</header>
+<div class="grid">
+{cards}
+</div>"""
     published = [p for p in posts if p["status"] == "published"]
     structured = [
         {"@context": "https://schema.org", "@type": "CollectionPage",
@@ -475,11 +598,12 @@ def render_category(site, category, posts):
     ]
     return layout(site, title=f"{category} Tools & Guides | {site.config['site_name']}",
                   meta_description=description, path=cat_path, body=body,
-                  structured_data=structured)
+                  structured_data=structured, body_class="page-category")
 
 
-def bullet_list(items):
-    return "<ul>\n" + "\n".join(f"<li>{esc(i)}</li>" for i in items) + "\n</ul>"
+def bullet_list(items, cls="check-list"):
+    return (f'<ul class="{cls}">\n'
+            + "\n".join(f"<li>{esc(i)}</li>" for i in items) + "\n</ul>")
 
 
 def post_faqs(post):
@@ -514,7 +638,7 @@ def render_post(site, post, by_slug):
     native_ad = ad_slot(site, "native-banner",
                         ads.get("adsterra", {}).get("native_banner_html", ""))
     intro = "\n".join(f"<p>{esc(p)}</p>" for p in post["intro"])
-    steps = "<ol>\n" + "\n".join(f"<li>{esc(s)}</li>" for s in post["how_to_use"]) + "\n</ol>"
+    steps = '<ol class="steps">\n' + "\n".join(f"<li>{esc(s)}</li>" for s in post["how_to_use"]) + "\n</ol>"
     alt_rows = []
     for alt in post["alternatives"]:
         name = esc(alt["name"])
@@ -526,41 +650,38 @@ def render_post(site, post, by_slug):
                   'price and free limit against the official site before publishing.</p>\n'
                   if post["status"] == "draft" else "")
     faqs = post_faqs(post)
-    faq_html = "\n".join(
-        f"<h3>{esc(q)}</h3>\n<p>{esc(a)}</p>" for q, a in faqs)
+    faq_html = faq_items(faqs)
     # Section order is fixed by the blueprint:
     # Intro -> Key Features -> How to Use -> Free Limits -> Pros/Cons ->
     # 3 Free Alternatives table -> Official Link (nofollow) -> Related Posts.
-    body = f"""<nav aria-label="Breadcrumb"><a href="{esc(site.url())}">Home</a> /
-<a href="{esc(site.url(category_path(post['category'])))}">{esc(post['category'])}</a> /
-{esc(post['tool_name'])}</nav>
-<article>
-<h1>{esc(post['title'])}</h1>
-<p class="meta">By {AUTHOR} · {ORGANIZATION}<br>
-Published <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
-Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
-<a href="{esc(site.url(category_path(post['category'])))}">{esc(post['category'])}</a></p>
-{draft_note}<section aria-labelledby="intro"><h2 id="intro">Introduction</h2>
+    body = f"""{breadcrumb(site, [("Home", ""), (post['category'], category_path(post['category'])), (post['tool_name'], None)])}
+<article class="post">
+{post_header(site, post)}
+{draft_note}<section class="article-section" aria-labelledby="intro"><h2 id="intro">Introduction</h2>
 {intro}
 </section>
 {in_content_ad}
-<section aria-labelledby="features"><h2 id="features">Key Features</h2>
+<section class="article-section" aria-labelledby="features"><h2 id="features">Key Features</h2>
 {bullet_list(post['features'])}
 </section>
-<section aria-labelledby="how-to"><h2 id="how-to">How to Use {esc(post['tool_name'])}</h2>
+<section class="article-section" aria-labelledby="how-to"><h2 id="how-to">How to Use {esc(post['tool_name'])}</h2>
 {steps}
 </section>
-<section aria-labelledby="free-limits"><h2 id="free-limits">Free Limits</h2>
+<section class="article-section" aria-labelledby="free-limits"><h2 id="free-limits">Free Limits</h2>
 {bullet_list(post['free_limits'])}
 </section>
-<section aria-labelledby="pros-cons"><h2 id="pros-cons">Pros and Cons</h2>
-<h3>Pros</h3>
-{bullet_list(post['pros'])}
-<h3>Cons</h3>
-{bullet_list(post['cons'])}
+<section class="article-section" aria-labelledby="pros-cons"><h2 id="pros-cons">Pros and Cons</h2>
+<div class="pros-cons">
+<div class="pc-card pc-card--pros"><h3>Pros</h3>
+{bullet_list(post['pros'], "pc-list")}
+</div>
+<div class="pc-card pc-card--cons"><h3>Cons</h3>
+{bullet_list(post['cons'], "pc-list")}
+</div>
+</div>
 </section>
 {native_ad}
-<section aria-labelledby="alternatives"><h2 id="alternatives">3 Free Alternatives to {esc(post['tool_name'])}</h2>
+<section class="article-section" aria-labelledby="alternatives"><h2 id="alternatives">3 Free Alternatives to {esc(post['tool_name'])}</h2>
 <div class="table-wrap"><table>
 <caption>Three free alternatives to {esc(post['tool_name'])} compared</caption>
 <thead><tr><th scope="col">Alternative</th><th scope="col">Why consider it</th></tr></thead>
@@ -568,14 +689,14 @@ Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
 {chr(10).join(alt_rows)}
 </tbody></table></div>
 </section>
-<section aria-labelledby="official"><h2 id="official">Official Link</h2>
-<p><a href="{esc(post['official_url'])}" rel="nofollow noopener" target="_blank">Visit the official {esc(post['tool_name'])} website</a></p>
+<section class="article-section" aria-labelledby="official"><h2 id="official">Official Link</h2>
+<p class="official-action"><a class="btn btn-primary" href="{esc(post['official_url'])}" rel="nofollow noopener" target="_blank">Visit the official {esc(post['tool_name'])} website <span aria-hidden="true">↗</span></a></p>
 </section>
-<section aria-labelledby="faq"><h2 id="faq">Frequently Asked Questions</h2>
+<section class="article-section" aria-labelledby="faq"><h2 id="faq">Frequently Asked Questions</h2>
 {faq_html}
 </section>
-<section aria-labelledby="related"><h2 id="related">Related Posts</h2>
-<div class="grid">
+<section class="article-section" aria-labelledby="related"><h2 id="related">Related Posts</h2>
+<div class="grid grid--related">
 {related_cards}
 </div>
 </section>
@@ -601,7 +722,8 @@ Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
     return layout(site, title=post["title"], meta_description=post["meta_description"],
                   path=post_path(post), body=body,
                   noindex=(post["status"] == "draft"), og_type="article",
-                  structured_data=structured, article_section=post["category"])
+                  structured_data=structured, article_section=post["category"],
+                  body_class="page-post")
 
 
 
@@ -619,49 +741,44 @@ def render_guide(site, post, by_slug):
     for tool in post["tools"]:
         links = []
         if tool.get("slug") in by_slug:
-            links.append(f'<a href="{esc(site.url(post_path(by_slug[tool["slug"]])))}">'
+            links.append(f'<a class="btn btn-ghost btn-small" href="{esc(site.url(post_path(by_slug[tool["slug"]])))}">'
                          f'Read our {esc(tool["name"])} review</a>')
-        links.append(f'<a href="{esc(tool["official_url"])}" rel="nofollow noopener" '
-                     f'target="_blank">Official {esc(tool["name"])} website</a>')
+        links.append(f'<a class="btn btn-primary btn-small" href="{esc(tool["official_url"])}" rel="nofollow noopener" '
+                     f'target="_blank">Official {esc(tool["name"])} website <span aria-hidden="true">↗</span></a>')
         tool_blocks.append(
-            f"<h3>{esc(tool['name'])}</h3>\n<p>{esc(tool['best_for'])}</p>\n"
-            f"<p><strong>Free limits:</strong> {esc(tool['free_limits'])}</p>\n"
-            f"<p>{' · '.join(links)}</p>")
+            f'<article class="tool-card"><h3>{esc(tool["name"])}</h3>\n'
+            f"<p>{esc(tool['best_for'])}</p>\n"
+            f'<p class="tool-limits"><strong>Free limits:</strong> {esc(tool["free_limits"])}</p>\n'
+            f'<p class="tool-actions">{" ".join(links)}</p></article>')
         name = esc(tool["name"])
         if tool.get("slug") in by_slug:
             name = f'<a href="{esc(site.url(post_path(by_slug[tool["slug"]])))}">{name}</a>'
         rows.append(f'<tr><th scope="row">{name}</th><td>{esc(tool["best_for"])}</td>'
                     f'<td>{esc(tool["free_limits"])}</td></tr>')
-    steps = "<ol>\n" + "\n".join(f"<li>{esc(x)}</li>" for x in post["steps"]) + "\n</ol>"
+    steps = '<ol class="steps">\n' + "\n".join(f"<li>{esc(x)}</li>" for x in post["steps"]) + "\n</ol>"
     related_cards = "\n".join(post_card(site, by_slug[slug]) for slug in post["related"])
     faqs = post_faqs(post)
-    faq_html = "\n".join(f"<h3>{esc(q)}</h3>\n<p>{esc(a)}</p>" for q, a in faqs)
+    faq_html = faq_items(faqs)
     steps_heading = "Step by Step" if post["title"].startswith("How to") else "How to Choose and Use Them"
     label = post.get("breadcrumb_label") or post["title"]
-    body = f"""<nav aria-label="Breadcrumb"><a href="{esc(site.url())}">Home</a> /
-<a href="{esc(site.url(category_path(post['category'])))}">{esc(post['category'])}</a> /
-{esc(label)}</nav>
-<article>
-<h1>{esc(post['title'])}</h1>
-<p class="meta">By {AUTHOR} · {ORGANIZATION}<br>
-Published <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
-Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
-<a href="{esc(site.url(category_path(post['category'])))}">{esc(post['category'])}</a></p>
-<section aria-labelledby="intro"><h2 id="intro">Introduction</h2>
+    body = f"""{breadcrumb(site, [("Home", ""), (post['category'], category_path(post['category'])), (label, None)])}
+<article class="post">
+{post_header(site, post)}
+<section class="article-section" aria-labelledby="intro"><h2 id="intro">Introduction</h2>
 {intro}
 </section>
-<section aria-labelledby="quick-picks"><h2 id="quick-picks">Quick Picks</h2>
+<section class="article-section" aria-labelledby="quick-picks"><h2 id="quick-picks">Quick Picks</h2>
 {bullet_list(post['quick_picks'])}
 </section>
 {in_content_ad}
-<section aria-labelledby="recommended-tools"><h2 id="recommended-tools">Recommended Tools</h2>
+<section class="article-section" aria-labelledby="recommended-tools"><h2 id="recommended-tools">Recommended Tools</h2>
 {chr(10).join(tool_blocks)}
 </section>
-<section aria-labelledby="steps"><h2 id="steps">{steps_heading}</h2>
+<section class="article-section" aria-labelledby="steps"><h2 id="steps">{steps_heading}</h2>
 {steps}
 </section>
 {native_ad}
-<section aria-labelledby="comparison"><h2 id="comparison">Comparison Table</h2>
+<section class="article-section" aria-labelledby="comparison"><h2 id="comparison">Comparison Table</h2>
 <div class="table-wrap"><table>
 <caption>Recommended tools compared: best use and free limits (verified {PUBLISH_DATE_HUMAN})</caption>
 <thead><tr><th scope="col">Tool</th><th scope="col">Best for</th><th scope="col">Free limits</th></tr></thead>
@@ -669,14 +786,14 @@ Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
 {chr(10).join(rows)}
 </tbody></table></div>
 </section>
-<section aria-labelledby="choosing-tips"><h2 id="choosing-tips">Choosing Tips</h2>
+<section class="article-section" aria-labelledby="choosing-tips"><h2 id="choosing-tips">Choosing Tips</h2>
 {bullet_list(post['choosing_tips'])}
 </section>
-<section aria-labelledby="faq"><h2 id="faq">Frequently Asked Questions</h2>
+<section class="article-section" aria-labelledby="faq"><h2 id="faq">Frequently Asked Questions</h2>
 {faq_html}
 </section>
-<section aria-labelledby="related"><h2 id="related">Related Posts</h2>
-<div class="grid">
+<section class="article-section" aria-labelledby="related"><h2 id="related">Related Posts</h2>
+<div class="grid grid--related">
 {related_cards}
 </div>
 </section>
@@ -709,13 +826,14 @@ Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
                   meta_description=post["meta_description"],
                   path=post_path(post), body=body,
                   noindex=(post["status"] == "draft"), og_type="article",
-                  structured_data=structured, article_section=post["category"])
+                  structured_data=structured, article_section=post["category"],
+                  body_class="page-post")
 
 
 def _sections_html(sections):
     out = []
     for heading, blocks in sections:
-        out.append(f'<section aria-labelledby="{slugify(heading)}">'
+        out.append(f'<section class="article-section" aria-labelledby="{slugify(heading)}">'
                    f'<h2 id="{slugify(heading)}">{esc(heading)}</h2>')
         for block in blocks:
             if isinstance(block, list):
@@ -953,10 +1071,12 @@ mail app instead.</p>"""
 
 def render_company_page(site, page):
     path = page["slug"]
-    body = f"""<nav aria-label="Breadcrumb"><a href="{esc(site.url())}">Home</a> /
-{esc(page['title'])}</nav>
-<article>
+    body = f"""{breadcrumb(site, [("Home", ""), (page['title'], None)])}
+<article class="post page-article">
+<header class="post-header">
+<p class="post-kicker"><span class="badge">{ORGANIZATION}</span></p>
 <h1>{esc(page['title'])}</h1>
+</header>
 {company_page_body(site, page)}
 </article>"""
     canonical = site.absolute(path)
@@ -976,15 +1096,21 @@ def render_company_page(site, page):
                                        (page["title"], path)])]
     return layout(site, title=f"{page['title']} | {site.config['site_name']}",
                   meta_description=page["meta_description"], path=path,
-                  body=body, structured_data=structured)
+                  body=body, structured_data=structured,
+                  body_class="page-company")
 
 
 def render_404(site):
-    body = f"""<h1>Page not found</h1>
-<p>The page you are looking for does not exist. <a href="{esc(site.url())}">Go to the homepage</a>.</p>"""
+    body = f"""<section class="not-found">
+<p class="hero-eyebrow"><span class="badge">404</span></p>
+<h1>Page not found</h1>
+<p>The page you are looking for does not exist.</p>
+<p><a class="btn btn-primary" href="{esc(site.url())}">Go to the homepage</a></p>
+</section>"""
     return layout(site, title=f"Page Not Found | {site.config['site_name']}",
                   meta_description="The page you are looking for does not exist.",
-                  path="404", body=body, noindex=True)
+                  path="404", body=body, noindex=True,
+                  body_class="page-404")
 
 
 def posts_index(site, posts, categories):
