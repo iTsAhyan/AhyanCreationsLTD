@@ -21,7 +21,7 @@
 | OpenGraph meta | 120 | 120 | PASS |
 | Twitter meta | 120 | 120 | PASS |
 | Meta robots index,follow | 120 | 120 | PASS |
-| JSON-LD Article+BreadcrumbList+FAQPage | 120 | 120 | PASS |
+| JSON-LD WebPage+Article+BreadcrumbList+FAQPage | 120 | 120 | PASS |
 | JSON-LD URLs extensionless | 120 | 120 | PASS |
 | Internal links extensionless, no old slugs | 120 | 120 | PASS |
 | FAQ visible in HTML | 120 | 120 | PASS |
@@ -31,6 +31,8 @@
 | Visible publish date | 120 | 120 | PASS |
 | Byline + author credit (Ahyan / Ahyan Creations LTD) | 120 | 120 | PASS |
 | Footer company links + copyright credit | 120 | 120 | PASS |
+| Real-time view counter (placeholder + script, no fake count) | 120 | 120 | PASS |
+| Thumbnail hero image + og:image/twitter:image | 120 | 120 | PASS |
 | Word count 750-1000 | 120 | 120 | PASS |
 | Guide internal tool links >= 3 | 20 | 20 | PASS |
 | HowTo schema on How-to guides | 5 | 5 | PASS |
@@ -53,6 +55,12 @@
 | _headers exists | 1 | 1 | PASS |
 | _redirects old short slugs -> title URLs (no loop rules) | 1 | 1 | PASS |
 | assets/favicon.svg exists | 1 | 1 | PASS |
+| View counter Pages Function (KV binding VIEWS) | 1 | 1 | PASS |
+| Privacy Policy discloses aggregate view counting | 1 | 1 | PASS |
+| thumbnails.json covers 120/120 (free-license hosts, unique) | 1 | 1 | PASS |
+| Sitemap image:image entries (one per post) | 1 | 1 | PASS |
+| feed.xml media:content thumbnails | 1 | 1 | PASS |
+| No orphan posts (linked from category page) | 120 | 120 | PASS |
 | No popunder/redirect patterns | 141 | 141 | PASS |
 | No AI-authorship credit (Ahyan / Ahyan Creations LTD) | 142 | 142 | PASS |
 

@@ -119,6 +119,7 @@ class Site:
         self.base_path = base
         self.categories = []          # filled in main() before rendering
         self.css_path = "assets/style.css"  # replaced with hashed name in main()
+        self.thumbnails = {}  # slug -> external image dict, filled in main()
 
     def url(self, path=""):
         """Site-relative URL including base_path, e.g.
@@ -295,6 +296,8 @@ def ad_slot(site, slot_name, code):
 def json_ld(obj):
     """One <script type=application/ld+json> block. Structured data must
     describe visible, true content only — no fake ratings/reviews."""
+    if isinstance(obj, dict):
+        obj = {k: v for k, v in obj.items() if v is not None}
     payload = json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
     return f'<script type="application/ld+json">{payload}</script>'
 
@@ -356,7 +359,17 @@ def breadcrumb(site, trail):
             + "".join(items) + "</ol></nav>")
 
 
+EYE_SVG = (
+    '<svg class="view-count-icon" viewBox="0 0 24 24" aria-hidden="true" '
+    'focusable="false"><path d="M12 5c5 0 9.3 3 11 7-1.7 4-6 7-11 7S2.7 16 1 12c1.7-4 6-7 11-7Zm0 '
+    '2C8.2 7 4.8 9 3.2 12 4.8 15 8.2 17 12 17s7.2-2 8.8-5C19.2 9 15.8 7 12 7Zm0 '
+    '1.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7Z" fill="currentColor"/></svg>')
+
+
 def post_header(site, post):
+    # Real-time view counter placeholder: space is reserved in CSS so
+    # filling it in causes no layout shift; it stays invisible (and no
+    # number is ever hard-coded) unless the /api/views Function answers.
     return f"""<header class="post-header">
 <p class="post-kicker"><a class="badge" href="{esc(site.url(category_path(post['category'])))}">{esc(post['category'])}</a></p>
 <h1>{esc(post['title'])}</h1>
@@ -365,10 +378,95 @@ def post_header(site, post):
 <div class="byline-text">
 <p class="byline-name">By {AUTHOR} · {ORGANIZATION}</p>
 <p class="meta">Published <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
-Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time></p>
+Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time><span class="view-count" data-view-count data-slug="{esc(post['slug'])}" aria-hidden="true">{EYE_SVG}<span data-view-number></span> views</span></p>
 </div>
 </div>
 </header>"""
+
+
+def view_counter_script(site):
+    """Tiny inline counter for article pages only (no per-card fetches).
+
+    Counts once per browser session per post via sessionStorage, then
+    displays the aggregate total from the Cloudflare Pages Function at
+    /api/views (KV binding VIEWS). If the API is unavailable — local
+    preview, binding not set up yet, offline — the placeholder simply
+    stays invisible; a number is never invented. See README for the
+    one-time KV setup Ahyan does in the Cloudflare dashboard."""
+    api = esc(site.url("api/views"))
+    return f"""<script>
+(function () {{
+  var el = document.querySelector("[data-view-count]");
+  if (!el || !window.fetch) return;
+  var slug = el.getAttribute("data-slug");
+  var key = "viewed:" + slug;
+  var counted = false;
+  try {{ counted = sessionStorage.getItem(key) === "1"; }} catch (e) {{}}
+  var request = counted
+    ? fetch("{api}?slug=" + encodeURIComponent(slug),
+            {{ credentials: "same-origin" }})
+    : fetch("{api}", {{ method: "POST", credentials: "same-origin",
+        headers: {{ "Content-Type": "application/json" }},
+        body: JSON.stringify({{ slug: slug }}) }});
+  request.then(function (res) {{
+    if (!res.ok) throw new Error("views unavailable");
+    return res.json();
+  }}).then(function (data) {{
+    if (!data || typeof data.views !== "number") return;
+    try {{ sessionStorage.setItem(key, "1"); }} catch (e) {{}}
+    el.querySelector("[data-view-number]").textContent =
+      data.views.toLocaleString();
+    el.removeAttribute("aria-hidden");
+    el.classList.add("is-visible");
+  }}).catch(function () {{ /* counter offline: stay hidden, no fake count */ }});
+}})();
+</script>
+"""
+
+
+def thumb_for(site, post):
+    return site.thumbnails.get(post["slug"]) or {}
+
+
+def default_thumb(site):
+    return site.thumbnails.get("_default") or {}
+
+
+def hero_image(site, post):
+    """Article hero: external free-license image specific to the title
+    (content/thumbnails.json). Hides itself gracefully if the remote
+    host ever fails; aspect-ratio reserves space (no CLS)."""
+    thumb = thumb_for(site, post)
+    if not thumb.get("image_url"):
+        return ""
+    credit = ""
+    if thumb.get("credit"):
+        label = esc(thumb["credit"])
+        if thumb.get("source_page"):
+            label = (f'<a href="{esc(thumb["source_page"])}" '
+                     f'rel="nofollow noopener" target="_blank">{label}</a>')
+        credit = f'<figcaption class="hero-credit">{label}</figcaption>'
+    return f"""<figure class="post-hero">
+<img src="{esc(thumb['image_url'])}" alt="{esc(thumb.get('alt') or post['title'])}"
+width="{int(thumb.get('width') or 1200)}" height="{int(thumb.get('height') or 630)}"
+fetchpriority="high" decoding="async" referrerpolicy="no-referrer"
+onerror="this.closest('figure').style.display='none'">
+{credit}
+</figure>
+"""
+
+
+def web_page_ld(site, post, canonical):
+    """WebPage node for an article: ties the Article's
+    mainEntityOfPage @id to a described page in the WebSite."""
+    return {"@context": "https://schema.org", "@type": "WebPage",
+            "@id": canonical, "url": canonical, "name": post["title"],
+            "description": post["meta_description"], "inLanguage": "en",
+            "datePublished": PUBLISH_DATE, "dateModified": PUBLISH_DATE,
+            "author": person(), "publisher": organization(site),
+            "isPartOf": {"@type": "WebSite",
+                         "name": site.config["site_name"],
+                         "url": site.absolute("")}}
 
 
 def faq_items(faqs):
@@ -380,7 +478,7 @@ def faq_items(faqs):
 
 def layout(site, *, title, meta_description, path, body, noindex=False,
            og_type="website", structured_data=(), article_section=None,
-           body_class=""):
+           body_class="", body_end="", og_image=None):
     canonical = site.absolute(path)
     robots = ("noindex,follow" if noindex else
               "index,follow,max-image-preview:large,max-snippet:-1")
@@ -396,7 +494,19 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
             f'content="{PUBLISH_DATE}T00:00:00+00:00">\n'
             f'<meta property="article:modified_time" '
             f'content="{PUBLISH_DATE}T00:00:00+00:00">\n'
-            f'<meta property="article:section" content="{esc(article_section or "")}">\n')
+            f'<meta property="article:section" content="{esc(article_section or "")}">\n'
+            f'<meta property="article:author" content="{AUTHOR}">\n')
+    og_image_meta = ""
+    twitter_card = "summary"
+    if og_image and og_image.get("image_url"):
+        twitter_card = "summary_large_image"
+        og_image_meta = (
+            f'<meta property="og:image" content="{esc(og_image["image_url"])}">\n'
+            f'<meta property="og:image:width" content="{int(og_image.get("width") or 1200)}">\n'
+            f'<meta property="og:image:height" content="{int(og_image.get("height") or 630)}">\n'
+            f'<meta property="og:image:alt" content="{esc(og_image.get("alt") or title)}">\n'
+            f'<meta name="twitter:image" content="{esc(og_image["image_url"])}">\n'
+            f'<meta name="twitter:image:alt" content="{esc(og_image.get("alt") or title)}">\n')
     ld_blocks = "\n".join(json_ld(obj) for obj in structured_data)
     if ld_blocks:
         ld_blocks += "\n"
@@ -419,7 +529,7 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 <meta property="og:description" content="{esc(meta_description)}">
 <meta property="og:url" content="{esc(canonical)}">
 <meta property="og:locale" content="en_US">
-{article_meta}<meta name="twitter:card" content="summary">
+{og_image_meta}{article_meta}<meta name="twitter:card" content="{twitter_card}">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(meta_description)}">
 <meta name="theme-color" content="#0a1633">
@@ -474,7 +584,7 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 </div>
 </div>
 </footer>
-</body>
+{body_end}</body>
 </html>
 """
 
@@ -482,8 +592,17 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 def post_card(site, post):
     badge = ' <span class="badge badge--draft">Draft sample</span>' if post["status"] == "draft" else ""
     kind = "Guide" if post_type(post) == "guide" else "Review"
+    thumb = thumb_for(site, post)
+    media = ""
+    if thumb.get("image_url"):
+        media = f"""<a class="card-media" href="{esc(site.url(post_path(post)))}" tabindex="-1">
+<img src="{esc(thumb['image_url'])}" alt="{esc(thumb.get('alt') or post['title'])}"
+width="800" height="420" loading="lazy" decoding="async"
+referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display='none'">
+</a>
+"""
     return f"""<article class="card">
-<p class="card-kicker"><span class="badge">{esc(post['category'])}</span>{badge}</p>
+{media}<p class="card-kicker"><span class="badge">{esc(post['category'])}</span>{badge}</p>
 <h3><a href="{esc(site.url(post_path(post)))}">{esc(post['title'])}</a></h3>
 <p class="card-desc">{esc(post['meta_description'])}</p>
 <p class="card-meta"><span>{kind}</span><span aria-hidden="true">·</span><time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time></p>
@@ -558,7 +677,8 @@ def render_home(site, posts, categories):
     ]
     return layout(site, title=f"{site.config['site_name']} | AI & Web Tool Guides",
                   meta_description=site.config["site_description"], path="", body=body,
-                  structured_data=structured, body_class="page-home")
+                  structured_data=structured, body_class="page-home",
+                  og_image=default_thumb(site))
 
 
 def render_category(site, category, posts):
@@ -598,7 +718,8 @@ def render_category(site, category, posts):
     ]
     return layout(site, title=f"{category} Tools & Guides | {site.config['site_name']}",
                   meta_description=description, path=cat_path, body=body,
-                  structured_data=structured, body_class="page-category")
+                  structured_data=structured, body_class="page-category",
+                  og_image=default_thumb(site))
 
 
 def bullet_list(items, cls="check-list"):
@@ -657,7 +778,7 @@ def render_post(site, post, by_slug):
     body = f"""{breadcrumb(site, [("Home", ""), (post['category'], category_path(post['category'])), (post['tool_name'], None)])}
 <article class="post">
 {post_header(site, post)}
-{draft_note}<section class="article-section" aria-labelledby="intro"><h2 id="intro">Introduction</h2>
+{hero_image(site, post)}{draft_note}<section class="article-section" aria-labelledby="intro"><h2 id="intro">Introduction</h2>
 {intro}
 </section>
 {in_content_ad}
@@ -703,11 +824,18 @@ def render_post(site, post, by_slug):
 </article>"""
     canonical = site.absolute(post_path(post))
     structured = [
+        web_page_ld(site, post, canonical),
         {"@context": "https://schema.org", "@type": "Article",
          "headline": post["title"], "description": post["meta_description"],
          "author": person(), "publisher": organization(site),
          "datePublished": PUBLISH_DATE, "dateModified": PUBLISH_DATE,
          "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
+         "image": ({"@type": "ImageObject",
+                    "url": thumb_for(site, post)["image_url"],
+                    "width": int(thumb_for(site, post).get("width") or 1200),
+                    "height": int(thumb_for(site, post).get("height") or 630),
+                    "caption": thumb_for(site, post).get("alt") or post["title"]}
+                   if thumb_for(site, post).get("image_url") else None),
          "articleSection": post["category"], "inLanguage": "en"},
         breadcrumb_ld(site, [("Home", ""),
                              (post["category"],
@@ -723,7 +851,9 @@ def render_post(site, post, by_slug):
                   path=post_path(post), body=body,
                   noindex=(post["status"] == "draft"), og_type="article",
                   structured_data=structured, article_section=post["category"],
-                  body_class="page-post")
+                  body_class="page-post",
+                  body_end=view_counter_script(site),
+                  og_image=thumb_for(site, post))
 
 
 
@@ -764,7 +894,7 @@ def render_guide(site, post, by_slug):
     body = f"""{breadcrumb(site, [("Home", ""), (post['category'], category_path(post['category'])), (label, None)])}
 <article class="post">
 {post_header(site, post)}
-<section class="article-section" aria-labelledby="intro"><h2 id="intro">Introduction</h2>
+{hero_image(site, post)}<section class="article-section" aria-labelledby="intro"><h2 id="intro">Introduction</h2>
 {intro}
 </section>
 <section class="article-section" aria-labelledby="quick-picks"><h2 id="quick-picks">Quick Picks</h2>
@@ -800,11 +930,18 @@ def render_guide(site, post, by_slug):
 </article>"""
     canonical = site.absolute(post_path(post))
     structured = [
+        web_page_ld(site, post, canonical),
         {"@context": "https://schema.org", "@type": "Article",
          "headline": post["title"], "description": post["meta_description"],
          "author": person(), "publisher": organization(site),
          "datePublished": PUBLISH_DATE, "dateModified": PUBLISH_DATE,
          "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
+         "image": ({"@type": "ImageObject",
+                    "url": thumb_for(site, post)["image_url"],
+                    "width": int(thumb_for(site, post).get("width") or 1200),
+                    "height": int(thumb_for(site, post).get("height") or 630),
+                    "caption": thumb_for(site, post).get("alt") or post["title"]}
+                   if thumb_for(site, post).get("image_url") else None),
          "articleSection": post["category"], "inLanguage": "en"},
         breadcrumb_ld(site, [("Home", ""),
                              (post["category"], category_path(post["category"])),
@@ -827,7 +964,9 @@ def render_guide(site, post, by_slug):
                   path=post_path(post), body=body,
                   noindex=(post["status"] == "draft"), og_type="article",
                   structured_data=structured, article_section=post["category"],
-                  body_class="page-post")
+                  body_class="page-post",
+                  body_end=view_counter_script(site),
+                  og_image=thumb_for(site, post))
 
 
 def _sections_html(sections):
@@ -932,8 +1071,15 @@ mail app instead.</p>"""
             ("Information we collect directly", [
                 "We collect no personal information directly through this "
                 "website. There are no accounts, no comment forms, no "
-                "newsletter sign-ups and no analytics trackers installed by "
-                "us. The contact form does not send anything to our servers: "
+                "newsletter sign-ups and no third-party analytics trackers "
+                "installed by us. Each guide page shows a view count: when "
+                "you open a guide, your browser sends that guide's "
+                "identifier to our own counting endpoint, which adds one to "
+                "an aggregate per-page total stored in Cloudflare KV. Only "
+                "the running total per page is stored — no name, email, IP "
+                "address or browsing history is recorded by the counter, "
+                "and it cannot be used to identify or profile you. The "
+                "contact form does not send anything to our servers: "
                 "it opens your own Gmail compose window with the message "
                 "pre-filled, and the email reaches us only if you choose to "
                 "press send in Gmail. If you email us, we receive your email "
@@ -950,7 +1096,12 @@ mail app instead.</p>"""
                 "to build profiles of individual readers."]),
             ("Cookies and local storage", [
                 "This website itself does not set cookies and does not use "
-                "local storage to track you. If advertising is enabled (see "
+                "local storage to track you. To avoid counting the same "
+                "reading session twice, guide pages store a small "
+                "sessionStorage flag in your browser (for example "
+                "\u201cviewed:chatgpt\u201d) that disappears when the browser "
+                "session ends; it contains no personal information and is "
+                "never sent to us. If advertising is enabled (see "
                 "below), advertising partners may set their own cookies. "
                 "You can block or delete cookies at any time in your "
                 "browser settings; the guides will still work normally."]),
@@ -1097,7 +1248,7 @@ def render_company_page(site, page):
     return layout(site, title=f"{page['title']} | {site.config['site_name']}",
                   meta_description=page["meta_description"], path=path,
                   body=body, structured_data=structured,
-                  body_class="page-company")
+                  body_class="page-company", og_image=default_thumb(site))
 
 
 def render_404(site):
@@ -1110,7 +1261,7 @@ def render_404(site):
     return layout(site, title=f"Page Not Found | {site.config['site_name']}",
                   meta_description="The page you are looking for does not exist.",
                   path="404", body=body, noindex=True,
-                  body_class="page-404")
+                  body_class="page-404", og_image=default_thumb(site))
 
 
 def posts_index(site, posts, categories):
@@ -1157,6 +1308,9 @@ def posts_index(site, posts, categories):
             "tools": [{"name": t["name"], "slug": t.get("slug"),
                        "official_url": t["official_url"]}
                       for t in p.get("tools", [])],
+            "thumbnail": (site.thumbnails.get(p["slug"]) or {}).get("image_url"),
+            "thumbnail_alt": (site.thumbnails.get(p["slug"]) or {}).get("alt"),
+            "thumbnail_credit": (site.thumbnails.get(p["slug"]) or {}).get("credit"),
             "date_published": PUBLISH_DATE,
             "date_modified": PUBLISH_DATE,
         } for p in ordered],
@@ -1179,10 +1333,15 @@ def render_feed(site, posts):
             f"    <description>{esc(p['meta_description'])}</description>\n"
             f"    <category>{esc(p['category'])}</category>\n"
             f"    <pubDate>{pub_date}</pubDate>\n"
-            "  </item>")
+            + (f'    <media:content url="{esc(thumb_for(site, p)["image_url"])}" '
+               f'medium="image" width="{int(thumb_for(site, p).get("width") or 1200)}" '
+               f'height="{int(thumb_for(site, p).get("height") or 630)}"/>\n'
+               if thumb_for(site, p).get("image_url") else "")
+            + "  </item>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<rss version="2.0" '
-            'xmlns:atom="http://www.w3.org/2005/Atom">\n'
+            'xmlns:atom="http://www.w3.org/2005/Atom" '
+            'xmlns:media="http://search.yahoo.com/mrss/">\n'
             "<channel>\n"
             f"  <title>{esc(site.config['site_name'])}</title>\n"
             f"  <link>{esc(site.absolute(''))}</link>\n"
@@ -1209,6 +1368,9 @@ def render_headers():
 
 /assets/favicon.svg
   Cache-Control: public, max-age=86400
+
+/api/*
+  Cache-Control: no-store
 """
 
 
@@ -1318,6 +1480,19 @@ def main():
         print("Build aborted: fix the errors above.", file=sys.stderr)
         return 1
 
+    thumbs_file = ROOT / "content" / "thumbnails.json"
+    if thumbs_file.exists():
+        site.thumbnails = json.loads(
+            thumbs_file.read_text(encoding="utf-8"))
+    missing_thumbs = [p["slug"] for p in posts
+                      if p["status"] == "published"
+                      and not (site.thumbnails.get(p["slug"]) or {})
+                      .get("image_url")]
+    if missing_thumbs:
+        print(f"ERROR thumbnails.json missing image_url for "
+              f"{len(missing_thumbs)} post(s): {missing_thumbs[:5]}",
+              file=sys.stderr)
+        return 1
     by_slug = {p["slug"]: p for p in posts}
     categories = sorted({p["category"] for p in posts})
     site.categories = categories
@@ -1358,18 +1533,30 @@ def main():
     # (extensionless
     # canonical URLs, the form Cloudflare Pages serves with 200),
     # each with <lastmod>. Submit in Search Console only after deploy.
-    urls = [site.absolute("")]
-    urls += [site.absolute(category_path(c)) for c in categories]
-    urls += [site.absolute(post_path(p))
-             for p in posts if p["status"] == "published"]
-    urls += [site.absolute(page["slug"]) for page in COMPANY_PAGES]
-    entries = "\n".join(
+    plain_urls = [site.absolute("")]
+    plain_urls += [site.absolute(category_path(c)) for c in categories]
+    plain_urls += [site.absolute(page["slug"]) for page in COMPANY_PAGES]
+    entries = [
         f"  <url><loc>{esc(u)}</loc><lastmod>{PUBLISH_DATE}</lastmod></url>"
-        for u in urls)
+        for u in plain_urls]
+    for p in posts:
+        if p["status"] != "published":
+            continue
+        thumb = thumb_for(site, p)
+        image = ""
+        if thumb.get("image_url"):
+            image = (f"<image:image><image:loc>{esc(thumb['image_url'])}"
+                     f"</image:loc><image:title>"
+                     f"{esc(thumb.get('alt') or p['title'])}</image:title>"
+                     f"</image:image>")
+        entries.append(
+            f"  <url><loc>{esc(site.absolute(post_path(p)))}</loc>"
+            f"<lastmod>{PUBLISH_DATE}</lastmod>{image}</url>")
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        f"{entries}\n</urlset>\n", encoding="utf-8")
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
+        + "\n".join(entries) + "\n</urlset>\n", encoding="utf-8")
 
     # Posts index: committed copy in content/ (so the repo shows exactly
     # which posts exist and of what type) + public copy at /posts.json.

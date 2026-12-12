@@ -52,6 +52,11 @@ content/posts/*.json         ← one JSON file per post (source of truth)
 content/posts-index.json     ← generated inventory of every post (see below)
 content-plan.md / .csv       ← 120-topic plan (keyword, slug, 3 internal links each)
 scripts/make_content_plan.py ← regenerates the content plan
+functions/api/views.js       ← real-time view counter (Pages Function, KV binding VIEWS)
+content/thumbnails.json      ← external free-license thumbnail URL per post
+                               (Pexels/Unsplash/Pixabay/Wikimedia; hotlinked,
+                               verified; slug -> image_url/source_page/alt/credit)
+scripts/test_views.mjs       ← node tests for the view counter (mock KV)
 scripts/check.py             ← validates root .html site (links, meta, structure)
 scripts/seo_audit.py         ← full SEO audit of root site; writes SEO-AUDIT.md
 SEO-AUDIT.md                 ← latest audit report + post-deploy checklist
@@ -145,10 +150,13 @@ which would loop against Pages' own redirect.
 Implemented legitimate on-page/technical SEO throughout:
 
 - Unique title/meta/canonical per page; canonicals are self-referencing
-- OpenGraph + Twitter cards, `og:locale`, article published/modified/section
+- OpenGraph + Twitter `summary_large_image` cards with per-post thumbnail
+  `og:image`/`twitter:image` (+ dimensions/alt), `og:locale`, article
+  published/modified/section/author
 - Meta robots `index,follow,max-image-preview:large,max-snippet:-1`
   (drafts and 404 stay `noindex`)
-- JSON-LD structured data describing visible content only: `Article` +
+- JSON-LD structured data describing visible content only: `WebPage` +
+  `Article` +
   `BreadcrumbList` + `FAQPage` on posts, `WebSite` + `Organization` on
   the home page (plus `HowTo` on How-to guides, steps matching the
   visible list exactly), `CollectionPage` + `BreadcrumbList` + `ItemList` on
@@ -156,12 +164,14 @@ Implemented legitimate on-page/technical SEO throughout:
 - A visible 3-question FAQ on every post, generated from that post's own
   verified data, matching its `FAQPage` schema exactly
 - Header/footer category navigation, breadcrumbs, exactly 3 related-post
-  internal links per post, skip-to-content link, table captions
+  internal links per post, skip-to-content link, table captions; the audit
+  also verifies no orphan posts (every post linked from its category page)
 - `sitemap.xml` with `<lastmod>`, `robots.txt`, RSS at `/feed.xml`
   (120 items), favicon, theme-color
 - Content-hashed CSS filename with 1-year immutable cache via the
-  generated Cloudflare `_headers` file (plus security headers; deliberately
-  no strict CSP, which would break future ad banner code)
+  generated Cloudflare `_headers` file (plus security headers and
+  `Cache-Control: no-store` for `/api/*`; deliberately no strict CSP,
+  which would break future ad banner code)
 
 **Honest ranking note:** nobody can guarantee a #1 search ranking. This
 setup covers the on-page and technical factors under our control; ranking
@@ -169,6 +179,72 @@ also depends on competition, backlinks, indexing, content freshness and
 user signals. See `SEO-AUDIT.md` for the audit results and the
 post-deploy checklist (Search Console, PageSpeed, backlinks, CTR
 monitoring, periodic free-limit refreshes, ad CLS watch).
+
+## Real-time view counter
+
+Every post/guide page shows a live view count in its byline
+(eye icon + "N views"), served by the Cloudflare Pages Function in
+`functions/api/views.js` backed by a Workers KV namespace bound as
+**`VIEWS`**:
+
+- `GET /api/views?slug=<post-slug>` → `{ "slug": ..., "views": n }`
+- `POST /api/views` with JSON `{ "slug": ... }` → increments, returns the
+  new total. The page script counts once per browser session per post
+  (`sessionStorage` flag), then just reads the total on later views in
+  the same session. Only the aggregate total per page is stored
+  (KV key `views:<slug>`); no personal data is recorded — see the
+  Privacy Policy page.
+- If the Function or KV binding is unavailable (local preview, binding
+  not set up yet), the counter stays invisible. A number is never
+  hard-coded or invented.
+- KV is eventually consistent and increments are read-modify-write, so
+  simultaneous views in different regions can occasionally lose a count.
+  Fine for a display counter; not billing-grade.
+- Tests: `node scripts/test_views.mjs` (mock KV; covers increment,
+  invalid slug, missing binding, cross-origin rejection).
+
+**One-time setup Ahyan does in Cloudflare (after the Pages project
+exists):**
+
+1. Cloudflare dashboard → **Workers & Pages** → **KV** → **Create a
+   namespace**, name it e.g. `ahyancreations-views`.
+2. Open the **Pages project** for this site → **Settings** →
+   **Bindings** (Functions → KV namespace bindings) → **Add binding**:
+   variable name exactly **`VIEWS`**, KV namespace
+   `ahyancreations-views`. Add it for Production (and Preview if you
+   want counts there too — they would share the same namespace).
+3. **Redeploy** the Pages project (Deployments → Retry deployment, or
+   push any commit) so the Function picks up the binding.
+4. Open any post on the live site: the byline should show the eye icon
+   and a count that rises once per browser session.
+
+Until step 2 is done the site works normally and simply shows no count.
+
+Free-tier note: Workers KV free plan allows 1,000 writes/day site-wide
+(100,000 reads/day), resetting 00:00 UTC, max 1 write/sec to the same
+key. Beyond that the counter endpoint returns 503 and pages simply keep
+the count hidden for that view. Workers Paid ($5/mo) raises writes to
+1M/month if traffic outgrows the free tier.
+
+## Post thumbnails (external image links)
+
+Every post has a thumbnail image specific to its title/topic, hotlinked
+from a free-license host — no image files are stored in this repo. The
+mapping lives in `content/thumbnails.json` (slug → `image_url`,
+`source_page`, `alt`, `credit`, dimensions; `_default` is the
+home/company social image). Sources are restricted to
+`images.pexels.com`, `images.unsplash.com`, `cdn.pixabay.com` and
+`upload.wikimedia.org` (Wikimedia Commons CC/PD only); every URL was
+verified to load hotlinked with a cross-origin referer before being
+recorded, and each post's image is unique. Thumbnails appear as the
+article hero (with a Photo credit line linking the source page), on
+home/category/related cards (lazy-loaded), and in `og:image` /
+`twitter:image`, Article JSON-LD, sitemap `image:image` entries, RSS
+`media:content` and `posts.json`. If a remote image ever fails, the
+hero/card image hides itself gracefully. Caveat: hotlinking depends on
+the source host staying up and keeping its licence terms; the credit +
+source page in `thumbnails.json` is the provenance record if an image
+ever needs replacing.
 
 ## Ads (A-ADS / Adsterra)
 
@@ -221,6 +297,7 @@ collects and stores nothing.
 
 - [ ] A-ADS and/or Adsterra display/native banner unit codes (his accounts)
 - [ ] Cloudflare Pages connection to the GitHub repo + domain routing
+- [ ] KV namespace + `VIEWS` binding for the view counter (steps above)
 - [ ] Go-ahead to deploy to the live root domain (replaces old homepage)
 - [ ] Approval of each post's facts/free limits before it is published
 
@@ -231,7 +308,8 @@ Premium editorial design in one stylesheet (~21 KB, content-hashed copy in
 header with pill category nav, hero homepage with category showcase and
 card grids (1 column phone / 2 tablet / 3 desktop), readable article
 column with byline, numbered sections, pros/cons cards, comparison tables
-and FAQ cards, multi-column footer. System fonts, zero JavaScript, zero
+and FAQ cards, multi-column footer. System fonts, no JavaScript except the tiny inline view-counter
+script on article pages, zero
 external assets, semantic HTML, responsive tables, dark-mode support
 (`prefers-color-scheme`), AA contrast, 44px touch targets and
 reduced-motion respect. That covers the basics for a 95+ mobile PageSpeed

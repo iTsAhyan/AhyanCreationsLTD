@@ -346,3 +346,30 @@ tbody tr+tr th,tbody tr+tr td{border-top:1px solid var(--border)}
   .hero-lede,.page-band-lede,.cta-band p{color:#222}
   a{color:#000}
   .card,.tool-card,.faq-item,.pc-card{box-shadow:none;break-inside:avoid}}
+
+/* ---------- Real-time view counter (article byline) ---------- */
+/* Space is reserved before the count loads (no layout shift); the
+   placeholder stays invisible until /api/views answers, and forever
+   if it cannot — a number is never hard-coded. */
+.view-count{display:inline-flex;align-items:center;gap:.32em;
+  min-width:7.5em;margin-left:.55em;padding-left:.55em;
+  border-left:1px solid var(--border);font-weight:650;
+  visibility:hidden}
+.view-count.is-visible{visibility:visible}
+.view-count-icon{width:1.15em;height:1.15em;flex:none;opacity:.85}
+@media print{.view-count{display:none}}
+
+/* ---------- Post thumbnails (external free-license images) ---------- */
+.card-media{display:block;margin:-1.35rem -1.35rem 1.1rem;overflow:hidden;
+  border-radius:var(--radius) var(--radius) 0 0;aspect-ratio:800/420;
+  background:var(--surface-2,#e8edf5)}
+.card-media img{width:100%;height:100%;object-fit:cover;display:block;
+  transition:transform .35s ease}
+.card:hover .card-media img{transform:scale(1.045)}
+.post-hero{margin:1.6rem 0 .4rem}
+.post-hero img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;
+  display:block;border-radius:1.1rem;box-shadow:var(--shadow-md);
+  background:var(--surface-2,#e8edf5)}
+.hero-credit{margin-top:.5rem;font-size:.82rem;color:var(--faint);text-align:right}
+.hero-credit a{color:inherit}
+@media print{.card-media{display:none}}
