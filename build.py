@@ -721,7 +721,7 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
 
 
 def home_search_script(total):
-    """Live homepage search + category filter + 10-per-page pager.
+    """Live homepage search + 10-per-page pager.
 
     Progressive enhancement: without JS every card stays visible and
     the form submits ?q=…, which this script also reads on load
@@ -736,8 +736,6 @@ def home_search_script(total):
   var grid = document.getElementById('all-posts-grid');
   if (!input || !grid) return;
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
-  var pills = Array.prototype.slice.call(
-    document.querySelectorAll('.filter-pill'));
   var count = document.getElementById('result-count');
   var heroCount = document.getElementById('search-count');
   var clearBtn = document.getElementById('clear-filters');
@@ -748,7 +746,6 @@ def home_search_script(total):
   var pageStatus = document.getElementById('page-status');
   var total = cards.length;
   var PER_PAGE = 10;
-  var activeCategory = 'All';
   var matches = cards.slice();
   var page = 1;
   var reduced = window.matchMedia &&
@@ -774,7 +771,7 @@ def home_search_script(total):
     });
     var label = 'Showing ' + matches.length + ' of ' + total + ' guides';
     if (count) count.textContent = label;
-    var filtering = input.value.trim() || activeCategory !== 'All';
+    var filtering = !!input.value.trim();
     if (heroCount) heroCount.textContent = filtering ? label : '';
     if (empty) empty.hidden = matches.length !== 0;
     if (clearBtn) clearBtn.hidden = !filtering;
@@ -792,12 +789,9 @@ def home_search_script(total):
     var query = input.value.trim().toLowerCase();
     var terms = query.split(/\\s+/).filter(Boolean);
     matches = cards.filter(function (card) {
-      var okCat = activeCategory === 'All' ||
-        card.getAttribute('data-category') === activeCategory;
-      var okText = terms.every(function (t) {
+      return terms.every(function (t) {
         return card._haystack.indexOf(t) !== -1;
       });
-      return okCat && okText;
     });
     if (terms.length) {
       /* Relevance: title matches first, then tool/alternative
@@ -844,25 +838,8 @@ def home_search_script(total):
     apply();
     scrollToGrid();
   });
-  pills.forEach(function (pill) {
-    pill.addEventListener('click', function () {
-      activeCategory = pill.getAttribute('data-filter');
-      pills.forEach(function (p) {
-        var on = p === pill;
-        p.classList.toggle('is-active', on);
-        p.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-      apply();
-    });
-  });
   if (clearBtn) clearBtn.addEventListener('click', function () {
     input.value = '';
-    activeCategory = 'All';
-    pills.forEach(function (p) {
-      var on = p.getAttribute('data-filter') === 'All';
-      p.classList.toggle('is-active', on);
-      p.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
     apply();
     input.focus();
   });
@@ -876,7 +853,7 @@ def home_search_script(total):
      users and old browsers simply never get the .reveal class). */
   if (!reduced && 'IntersectionObserver' in window) {
     var targets = document.querySelectorAll(
-      '.home-section .section-head, .category-card, .cta-band');
+      '.home-section .section-head, .cta-band');
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
@@ -905,29 +882,8 @@ def render_home(site, posts, categories):
         published,
         key=lambda p: (0 if post_type(p) == "guide" else 1,
                        p["category"].lower(), p["title"].lower()))
-    cat_cards = "\n".join(
-        f'<li><a class="category-card" href="{esc(site.url(category_path(c)))}" '
-        f'style="--cat:{CATEGORY_STYLE.get(c, ("#4338ca",))[0]}">'
-        f'{category_icon(c)}'
-        f'<span class="category-card-name">{esc(c)}</span>'
-        f'<span class="category-card-meta">{counts[c]} guides '
-        f'<span aria-hidden="true">\u2192</span></span></a></li>'
-        for c in categories)
     all_cards = "\n".join(
         post_card(site, p, eager=(i < 10)) for i, p in enumerate(ordered))
-    pills = "\n".join(
-        [f'<button type="button" class="filter-pill is-active" '
-         f'data-filter="All" aria-pressed="true">All '
-         f'<span class="pill-count">{total}</span></button>'] +
-        [f'<button type="button" class="filter-pill" '
-         f'data-filter="{esc(c)}" aria-pressed="false">{esc(c)} '
-         f'<span class="pill-count">{counts[c]}</span></button>'
-         for c in categories])
-    popular = ["ChatGPT", "background remover", "PDF", "free image generator",
-               "Notion alternatives", "transcribe"]
-    popular_chips = "\n".join(
-        f'<li><a href="{esc(site.url())}?q={esc(term.replace(" ", "+"))}">'
-        f'{esc(term)}</a></li>' for term in popular)
     search_icon = ('<svg class="search-icon" viewBox="0 0 24 24" fill="none" '
                    'stroke="currentColor" stroke-width="2.2" '
                    'stroke-linecap="round" aria-hidden="true" '
@@ -946,11 +902,8 @@ placeholder="Search {total} AI &amp; web tool guides\u2026"
 aria-describedby="search-hint">
 <button type="submit" class="btn btn-primary search-submit">Search</button>
 </div>
-<p class="search-hint" id="search-hint">Try a tool name, a job like \u201cbackground remover\u201d, or a category. <span id="search-count" class="search-count"></span></p>
-<ul class="popular-searches" aria-label="Popular searches">
-<li class="popular-label" aria-hidden="true">Popular:</li>
-{popular_chips}
-</ul>
+<p class="search-hint" id="search-hint">Try a tool name, a job like \u201cbackground remover\u201d, or a category. <span id="search-count" class="search-count" aria-live="polite"></span>
+<button type="button" id="clear-filters" class="clear-filters" hidden>Clear search</button></p>
 </form>
 <ul class="hero-stats">
 <li><strong>{total}</strong><span>published guides</span></li>
@@ -959,24 +912,11 @@ aria-describedby="search-hint">
 <li><strong>Verified</strong><span>free limits checked {PUBLISH_DATE_HUMAN}</span></li>
 </ul>
 </section>
-<section class="home-section" aria-labelledby="categories">
-<div class="section-head"><p class="section-eyebrow">Browse by job</p>
-<h2 id="categories">Categories</h2>
-<p>Start with the job you need done, then compare the free options honestly.</p></div>
-<ul class="category-grid">
-{cat_cards}
-</ul></section>
 <section class="home-section all-posts" id="all-posts" aria-labelledby="all-posts-heading">
 <div class="section-head"><p class="section-eyebrow">The full library</p>
 <h2 id="all-posts-heading">All guides &amp; reviews</h2>
-<p>Every one of the {total} published posts \u2014 {len(guides)} best-free and how-to guides first, then tool reviews by category. Search or filter to narrow it down.</p></div>
-<div class="filter-bar">
-<div class="filter-pills" role="group" aria-label="Filter by category">
-{pills}
-</div>
-<p class="filter-meta"><span id="result-count" aria-live="polite">Showing {total} of {total} guides</span>
-<button type="button" id="clear-filters" class="clear-filters" hidden>Clear search &amp; filters</button></p>
-</div>
+<p>Every one of the {total} published posts \u2014 {len(guides)} best-free and how-to guides first, then tool reviews by category. Use the search bar above to narrow it down.</p></div>
+<p class="result-line"><span id="result-count" aria-live="polite">Showing {total} of {total} guides</span></p>
 <div class="grid" id="all-posts-grid">
 {all_cards}
 </div>
@@ -987,7 +927,7 @@ aria-describedby="search-hint">
 </nav>
 <div class="no-results" id="no-results" hidden>
 <h3>No guides match that search</h3>
-<p>Try a shorter word, a tool name like \u201cCanva\u201d, or clear the filters to see all {total} guides again.</p>
+<p>Try a shorter word, a tool name like \u201cCanva\u201d, or clear the search to see all {total} guides again.</p>
 </div>
 </section>
 <section class="cta-band" aria-labelledby="cta-heading">

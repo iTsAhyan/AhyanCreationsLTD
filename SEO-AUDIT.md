@@ -42,7 +42,7 @@
 | Canonicals unique across site | 1 | 1 | PASS |
 | Home JSON-LD WebSite+Organization | 1 | 1 | PASS |
 | Organization founder + contact email | 1 | 1 | PASS |
-| Homepage all posts + search/filter/pager + SearchAction | 1 | 1 | PASS |
+| Homepage all posts + search/pager (no category filter) + SearchAction | 1 | 1 | PASS |
 | Company pages (About/Contact/Privacy/Terms) | 4 | 4 | PASS |
 | Contact form opens Gmail compose (Subject/Message/Send) | 1 | 1 | PASS |
 | Category JSON-LD CollectionPage+BreadcrumbList+ItemList | 9 | 9 | PASS |

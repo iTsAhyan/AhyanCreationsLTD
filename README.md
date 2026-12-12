@@ -309,10 +309,11 @@ header with the site logo on the left and a Menu Bar on the right
 (native `<details>` dropdown — all 9 categories with counts, About Us,
 Privacy Policy, Terms and Conditions, Contact Us; Esc/click-outside
 close, links reachable without JS), hero homepage with a glass search
-card (live search over all 120 posts — title, tool name, category and
-the tools named inside each post, relevance-ranked, combinable with
-category filter pills, `?q=` deep links + SearchAction schema),
-category showcase with per-category icons/colours, and an "All guides &
+card — the only element on top, per Ahyan (live search over all 120
+posts — title, tool name, category and the tools named inside each
+post, relevance-ranked, `?q=` deep links + SearchAction schema; no
+category showcase or filter pills on the homepage, categories live in
+the header Menu and Footer), then an "All guides &
 reviews" grid carrying every published post in the HTML (guides first,
 then reviews by category) shown 10 at a time with Load More / Previous
 pagination that also applies to filtered results (thumbnails
