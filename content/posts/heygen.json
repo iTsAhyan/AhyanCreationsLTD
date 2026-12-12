@@ -1,0 +1,70 @@
+{
+  "alternatives": [
+    {
+      "name": "Descript",
+      "note": "An editor built around transcripts, better if you already record real footage and want to cut it by editing text.",
+      "slug": "descript"
+    },
+    {
+      "name": "ElevenLabs",
+      "note": "A voice-first platform for narration and dubbing when you need audio quality more than an on-screen avatar.",
+      "slug": "elevenlabs"
+    },
+    {
+      "name": "CapCut",
+      "note": "A general video editor for social content, useful when templates, captions and manual editing matter more than AI presenters.",
+      "slug": "capcut"
+    }
+  ],
+  "category": "AI Video & Audio",
+  "cons": [
+    "Only three free videos a month, each capped at one minute and watermarked, so free output is a test rather than a content pipeline.",
+    "Free videos cannot be used commercially, meaning successful tests must be re-rendered after upgrading before they can be shipped.",
+    "Paid usage is metered in credits whose cost varies by model and duration, so budgeting needs care at higher volumes.",
+    "Avatar video still needs consent, disclosure and script checking; a realistic presenter does not remove responsibility for claims or likeness rights. That paperwork matters more as avatar use becomes routine in commercial production."
+  ],
+  "features": [
+    "Stock avatars and one custom video avatar on the free plan, expanding to more presenters and custom avatar options on paid plans.",
+    "Avatar 6 and Video Agent access for generating presenter video from text and other inputs without filming yourself each time.",
+    "Video translation with lip-sync, expanding from over 30 languages on Free to more than 175 languages and dialects on Creator and above.",
+    "Voice tools including large AI voice libraries, voice cloning options and, on Creator, HeyGen Voice with up to ten hours of text to speech.",
+    "An AI Studio editor with templates, backgrounds and scene controls, so avatar clips can be assembled into complete presentations and explainers.",
+    "Paid credit system across features, with Creator including 600 credits, 1080p export, watermark removal and videos up to thirty minutes each."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against HeyGen's official pricing page: the Free plan costs $0 per month and includes three videos a month, watermarked, with no credit card required.",
+    "Free videos are up to one minute each and include access to Avatar 6 and Video Agent, one custom video avatar, over 500 ready-made presenters and over 30 languages.",
+    "The free plan does not run on the paid credit system; credits begin on paid plans, where the cost of a video varies by model, duration and complexity.",
+    "HeyGen's official guidance says free-plan output is licensed only for personal, non-commercial and internal evaluation use, not advertising, client work or monetised products.",
+    "Creator starts at $29 per month, or $24 per month billed annually, with 600 credits, 1080p export, watermark removal, 175-plus languages and videos up to thirty minutes."
+  ],
+  "how_to_use": [
+    "Go to the official HeyGen website and sign up for the free plan; HeyGen says no credit card is required to start.",
+    "Write a short script first, keeping sentences conversational and checking names, numbers and pronunciation before you render.",
+    "Choose a stock presenter or create your custom avatar, then select a voice, language, background and format that match where the video will appear.",
+    "Preview the timing, gestures and lip-sync, revise the script in small sections, and use your limited free videos on the versions most likely to be final.",
+    "Before publishing commercially, upgrade and re-render the video on a paid plan, because free-plan output cannot be sold, monetised or used in client work."
+  ],
+  "intro": [
+    "HeyGen is an AI video platform that turns a script into a presenter-led video using a stock avatar, a photo avatar or a custom digital twin of a real person. Instead of booking a studio and filming every revision, you type the words, choose a voice and background, and render a new version when the script changes. It is aimed at marketers, educators, product teams and creators who publish explainers, training and social videos regularly.",
+    "This heygen review: features and free limits focuses on what you can genuinely test before paying. The free plan includes up to three watermarked videos a month, each up to one minute, with access to Avatar 6, Video Agent, one custom video avatar, more than 500 ready-made presenters and over 30 languages. That is enough to judge avatar quality and workflow, but free output is licensed for personal, non-commercial evaluation only.",
+    "HeyGen suits people who need repeatable talking-head video without a camera, especially when the same message must be updated often or translated. It is less suitable for cinematic footage, physical product demonstrations or anyone expecting unlimited free exports. Treat the free plan as a serious trial, then budget for Creator if you want watermark-free videos you can publish commercially, and keep records of consent, plan status and generation dates for anything a client will rely on."
+  ],
+  "meta_description": "HeyGen review: features and free limits, 3 watermarked videos monthly, avatar and translation tools, Creator pricing, pros, cons and alternatives.",
+  "official_url": "https://www.heygen.com",
+  "pros": [
+    "The free plan lets you test a custom avatar and current avatar models before paying, rather than only watching a demo.",
+    "Script changes are cheap to produce once an avatar is set up, which suits training, product updates and frequently revised explainers.",
+    "Translation and lip-sync into many languages can multiply one video's reach without hiring presenters in every market.",
+    "Paid plans clearly remove the watermark and grant commercial use, making the step from trial to publishable work straightforward."
+  ],
+  "related": [
+    "runway",
+    "pika",
+    "luma-dream-machine"
+  ],
+  "slug": "heygen",
+  "status": "published",
+  "title": "HeyGen Review: Features and Free Limits Explained",
+  "tool_name": "HeyGen"
+}

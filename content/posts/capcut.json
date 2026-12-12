@@ -1,0 +1,71 @@
+{
+  "slug": "capcut",
+  "title": "CapCut Review: Features and Free Limits Explained",
+  "meta_description": "CapCut review: features and free limits for video editing, AI credits, watermark rules, Pro pricing, honest pros and cons, and free alternatives.",
+  "category": "AI Video & Audio",
+  "tool_name": "CapCut",
+  "official_url": "https://www.capcut.com",
+  "status": "published",
+  "intro": [
+    "CapCut is a video editor for phone, desktop and web, built around fast social-media production rather than complicated professional timelines. You can trim footage, add captions, music, stickers, transitions and effects, start from templates, or generate scenes with its AI video tools and then keep editing them on the timeline. That combination makes it popular with short-form creators and small businesses.",
+    "In this capcut review: features and free limits, the free plan is genuinely useful for everyday editing, but it is not unlimited access to every premium asset or AI model. CapCut's official pricing page lists Free at USD 0 with free templates and basic editing tools, while AI generation, premium templates, advanced features and large cloud storage are pushed toward paid plans and credits.",
+    "CapCut suits beginners, TikTok and Reels creators, YouTube Shorts editors and marketers who need polished vertical videos quickly. It is less ideal if your work depends on a fixed library of premium music, predictable AI generation volume or guaranteed export conditions across regions. Start free, test a complete export with the exact assets you plan to publish, and upgrade only when a real limit blocks delivery."
+  ],
+  "features": [
+    "Multi-track timeline editing with trimming, splitting, speed controls, text, stickers, filters, transitions and effects for both vertical and widescreen videos.",
+    "Free templates for social formats, helping beginners start with a proven structure instead of arranging every caption, cut and animation from an empty project.",
+    "Auto captions and transcription tools that turn speech into editable subtitles, improving accessibility and making silent autoplay videos easier to follow.",
+    "Background removal and other AI-assisted editing tools for presenter videos, product clips and cleaner compositions without a traditional green-screen setup.",
+    "AI video generation from scripts or reference images, including avatar and template workflows whose generated scenes can be revised on the editing timeline.",
+    "Music, sound effects, stock media and design assets inside the editor, reducing the need to search separate libraries for every short project."
+  ],
+  "how_to_use": [
+    "Open CapCut on the web, desktop or mobile app, sign in, and create a project with the aspect ratio required by TikTok, Reels, Shorts or YouTube.",
+    "Import your footage, photos, voiceover and music, then arrange the story on the timeline before adding captions, stickers, transitions or visual effects.",
+    "Use a free template when speed matters, but replace sample text and media carefully and check whether every asset is free or marked for Pro.",
+    "Add auto captions, correct names and technical words manually, then adjust timing, font size and placement so subtitles remain readable on a phone.",
+    "Export a short test file first, inspect the beginning, transitions and ending for branding or prompts, and only then render the final version for publishing."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against CapCut's official pricing page: Free costs USD 0 and includes free templates and basic editing tools.",
+    "The pricing page does not list a monthly AI credit allowance for Free, while Pro includes 1,200 monthly AI credits, premium templates, advanced features and 1 TB of storage.",
+    "CapCut offers new users a seven-day Pro trial with no credit card required to begin, but availability may vary by region, platform, billing channel and promotion.",
+    "Watermark-free export is conditional rather than universal: templates can add an ending CapCut logo, and premium assets or AI elements may prompt an upgrade at export.",
+    "CapCut does not publish one universal free export resolution on its pricing page; available settings can vary by workflow, account, device, model and region.",
+    "Individual Pro is listed at USD 19.99 per month, Team at USD 12.49 per seat per month, and plan availability and features may vary by region and platform."
+  ],
+  "pros": [
+    "The free editor covers the essentials most short-form creators need, including timeline editing, templates, captions, effects, music and social aspect ratios.",
+    "Working across mobile, desktop and web makes it easy to record on a phone, refine captions on a computer and export from the same account.",
+    "AI generation and normal editing sit in one workflow, so generated scenes can be trimmed, captioned, scored and branded without moving between several apps.",
+    "Templates and auto captions shorten production time for repetitive formats such as product demos, talking-head clips, tutorials and promotional shorts."
+  ],
+  "cons": [
+    "Premium templates, effects, music and advanced AI features can interrupt an apparently free project with upgrade prompts at the export stage.",
+    "AI generation depends on credits, trials or account offers, and the free pricing page does not promise a fixed monthly generation allowance.",
+    "Watermark and resolution conditions vary with assets, workflow, device and region, so a clean test on one project does not guarantee every future export.",
+    "Music and stock-asset licences need individual checking for commercial advertising; exporting a file successfully does not prove every included asset is cleared."
+  ],
+  "alternatives": [
+    {
+      "name": "Descript",
+      "note": "A transcript-based audio and video editor, better when spoken-word editing, captions and podcast-style cleanup are the centre of your workflow.",
+      "slug": "descript"
+    },
+    {
+      "name": "Canva",
+      "note": "A design-first editor with templates for social posts, presentations and simple videos, useful when graphics and brand assets matter most.",
+      "slug": "canva"
+    },
+    {
+      "name": "Runway",
+      "note": "An AI generation and creative video platform, better when producing original generated scenes matters more than everyday timeline editing.",
+      "slug": "runway"
+    }
+  ],
+  "related": [
+    "descript",
+    "elevenlabs",
+    "murf-ai"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "hailuo-ai",
+  "title": "Hailuo AI Review: Features and Free Limits Explained",
+  "meta_description": "Hailuo AI review: features and free limits from MiniMax, including welcome credits, watermark rules, Standard pricing, pros, cons and alternatives.",
+  "category": "AI Video & Audio",
+  "tool_name": "Hailuo AI",
+  "official_url": "https://hailuoai.video",
+  "status": "published",
+  "intro": [
+    "Hailuo AI is MiniMax's AI video and image generator, designed for creators who want generated clips with sound, reference control and the ability to revise a scene instead of starting again. Its current MiniMax H3 model can combine text, images, video and audio references, then produce short clips for social media, advertising concepts, product stories and film-style experiments.",
+    "In this hailuo ai review: features and free limits, free use is best understood as a short trial rather than a standing monthly allowance. New users may receive a one-time welcome package of credits, but Hailuo's official terms say those credits expire three days after they are granted. Free downloads also include a watermark, and paid plans provide the clearer commercial-use rights.",
+    "Hailuo suits creators who value native sound, character or camera references and precise edits to people, objects, dialogue and backgrounds. It is less suitable if you want to generate a little every day for free, because the welcome credits are temporary. Use the trial window with a prepared shot list, compare the results honestly, and subscribe only if the quality justifies a monthly credit budget."
+  ],
+  "features": [
+    "MiniMax H3 text-to-video generation for five to fifteen second clips at 24 frames per second, with native stereo sound included in the generated result.",
+    "Image-to-video and first-and-last-frame workflows, useful when the opening composition, product position or final pose must match an existing visual plan.",
+    "Omni Reference support for up to twelve files in total, combining images, video and audio to guide character appearance, motion, camera work, voice and editing style.",
+    "Precise video editing instructions to replace, add or remove people and objects, change backgrounds and lighting, or revise dialogue while keeping untouched parts comparatively stable.",
+    "Multiple aspect ratios, including vertical 9:16 and widescreen 16:9, with H3 output listed up to 1440p or 2K depending on the selected settings.",
+    "AI image generation alongside video tools, so reference stills, campaign visuals and animated versions can be developed inside the same Hailuo workspace."
+  ],
+  "how_to_use": [
+    "Create an account on Hailuo AI's official website and note the expiry date of any welcome credits immediately, because the trial window is short.",
+    "Choose MiniMax H3 or another available model, then select text-to-video, a frame-based workflow or Omni Reference according to the material you already have.",
+    "Write a specific prompt covering the subject, action, setting, camera movement, mood and sound, and attach clean references for anything that must remain consistent.",
+    "Set duration, aspect ratio and resolution before generating, keeping early tests short and lower cost until the motion and audio direction are working.",
+    "Review the whole clip for faces, hands, lip movement, background changes and sound quality, then use targeted edit instructions instead of regenerating everything blindly."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Hailuo AI's official subscription terms and MiniMax H3 page: free users get basic features, but video downloads include a watermark.",
+    "New users receive a one-time welcome package of free credits under the official terms, and those credits expire three days after being granted; the terms do not publish a fixed amount.",
+    "No standing daily or monthly free credit allowance is published in the official subscription terms, so Hailuo should not be planned as an unlimited or renewable free generator.",
+    "Free users may queue up to three generation tasks and generate one video at a time, while paid plans include queue priority and higher parallel limits.",
+    "Commercial rights are expressly described for content generated and downloaded on a paid subscription; do not assume the same commercial permission applies to free watermarked output.",
+    "Standard is listed in the official terms at $14.99 per month with 1,000 monthly credits, watermark-free downloads and accelerated generation, although promotions may change the checkout price."
+  ],
+  "pros": [
+    "Native stereo sound is built into MiniMax H3 generation, making dialogue, ambience and effects part of the clip rather than a separate production step.",
+    "Reference control is unusually broad, with images, video and audio guiding identity, performance, camera movement, voice and visual style in one generation.",
+    "Targeted editing can revise selected people, objects, scenes or dialogue, which may save credits compared with discarding an otherwise good clip.",
+    "The paid Standard plan clearly combines monthly credits, watermark-free downloads, queue priority and commercial-use rights for regular creator work."
+  ],
+  "cons": [
+    "Welcome credits expire after three days, so registering before you have prompts and references ready can waste most of the free trial.",
+    "Free downloads are watermarked, and the official terms do not give free output the same clear commercial-use statement as paid subscription output.",
+    "Monthly subscription credits expire after one month and do not roll over, so an oversized plan can waste money during quiet production periods.",
+    "Credit costs vary by model, duration, resolution and mode, making the real cost per finished clip harder to predict than the headline subscription price."
+  ],
+  "alternatives": [
+    {
+      "name": "Kling AI",
+      "note": "Kuaishou's generator for cinematic text-to-video, image-to-video and element-based consistency, with commercial rights starting on its paid Standard plan.",
+      "slug": "kling-ai"
+    },
+    {
+      "name": "Runway",
+      "note": "An AI video platform combining generation with creative editing controls, useful when post-production flexibility matters as much as the first clip.",
+      "slug": "runway"
+    },
+    {
+      "name": "Pika",
+      "note": "A simpler generator for playful effects and short social videos, worth trying when speed and experimentation matter more than reference control.",
+      "slug": "pika"
+    }
+  ],
+  "related": [
+    "capcut",
+    "descript",
+    "elevenlabs"
+  ]
+}

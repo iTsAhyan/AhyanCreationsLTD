@@ -1,0 +1,71 @@
+{
+  "slug": "luma-dream-machine",
+  "title": "Luma Dream Machine Review: Features and Free Limits Explained",
+  "meta_description": "Luma Dream Machine review: features and free limits, its move to Luma and Ray, trial credits, paid pricing, commercial rules and alternatives.",
+  "category": "AI Video & Audio",
+  "tool_name": "Luma Dream Machine",
+  "official_url": "https://lumalabs.ai",
+  "status": "published",
+  "intro": [
+    "Luma Dream Machine was the name many creators first knew for Luma's text-to-video and image-to-video generator, but that product name has now been retired. Luma presents its current service simply as Luma, built around the Ray video models, the Uni image models and agent-based creative workflows. Anyone returning after using the older Dream Machine should therefore expect a broader, more production-oriented platform rather than the standalone clip generator they remember.",
+    "This luma dream machine review: features and free limits has a clear headline: there is no free plan on Luma's current pricing page. Luma says free trial credits are included on all plans and that you can try the platform before choosing one, but it does not publish how many trial credits you receive. That makes Luma free to try in a limited sense, not free to keep using every month.",
+    "Luma suits agencies, filmmakers and brand teams who want high-end video controls, HDR output, third-party models and collaborative project workflows, and who can justify a subscription. It is much harder to recommend to a beginner looking for a no-cost monthly allowance. The technology may be impressive, but the entry price and unpublished trial size mean budget-conscious creators should compare alternatives first."
+  ],
+  "features": [
+    "Ray video generation for text-to-video and image-to-video, with published credit costs by resolution, including 720p and 1080p options for five- and ten-second clips.",
+    "Video-to-video modification and reframing, so existing footage can be transformed or adapted to another aspect ratio instead of regenerated from a prompt alone.",
+    "Multi-keyframe direction with up to 16 keyframes per clip, giving creators more control over how a shot develops from beginning to end.",
+    "Native HDR generation and EXR export on suitable workflows, aimed at grading and visual-effects pipelines rather than only social posting.",
+    "Luma Agents and project workflows that keep context across planning, image, video and audio generation, with guest collaborator edit access on Plus.",
+    "Access to Luma and third-party image, video and audio models from one credit balance, plus utilities such as upscaling, background removal and reframing."
+  ],
+  "how_to_use": [
+    "Go to the official Luma website and open the current Luma app rather than searching for the retired Dream Machine product name or old bookmarks.",
+    "Check the pricing page before generating, note that Plus is the entry individual plan, and confirm what trial credits your account actually shows.",
+    "Start with a short test at a lower resolution, using a precise prompt or a strong reference image, so you can judge motion and prompt following cheaply.",
+    "Use keyframes, reframing or video modification when control matters, and compare the credit cost of Ray with third-party models before choosing a final render.",
+    "Before publishing, confirm your plan includes commercial use and keep the project files and prompts, because trial output is restricted to internal evaluation."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Luma's official pricing page: individual plans are Plus, Pro and Ultra, with Team and Enterprise for business, and no $0 free plan is listed.",
+    "Luma's official information page says free trial credits are included on all plans, but it does not publish the number of credits, so no exact free cap can be stated honestly.",
+    "Luma's terms say trials last no more than 14 days unless otherwise agreed in writing, and trial output may only be used for internal evaluation and testing.",
+    "The pricing page does not state a watermark rule for trial output as of December 13, 2026, so do not assume trial clips are clean or publishable.",
+    "Commercial use is listed as a Plus plan feature, and monthly credits reset each billing cycle, so unused paid credits should be treated as use-it-or-lose-it.",
+    "Paid Plus is listed at $30 per month, or $25 per month billed yearly, with 10,000 credits; Pro is $90 or $75 yearly with 40,000, and Ultra is $300 or $250 yearly with 150,000."
+  ],
+  "pros": [
+    "Production-focused controls such as multi-keyframe direction, video modification, reframing, HDR and EXR export go beyond a basic prompt box.",
+    "One workspace combines Luma's Ray and Uni models with third-party image, video and audio models, reducing the need for separate subscriptions.",
+    "Published per-generation credit costs by model and resolution help teams estimate whether a shot fits a monthly credit budget.",
+    "Agent workflows and collaborator access suit teams developing a campaign across several assets, not just one isolated clip."
+  ],
+  "cons": [
+    "There is no free plan on the current pricing page, and the size of the free trial credit allowance is not published.",
+    "Trial output is limited by Luma's terms to internal evaluation and testing, so it should not be used as free commercial content.",
+    "Plus starts at $30 monthly, or $25 billed yearly, which is a high entry price compared with cheaper AI video subscriptions.",
+    "Monthly credits reset each cycle and high-resolution or HDR generations cost far more credits, so budgets can disappear quickly."
+  ],
+  "alternatives": [
+    {
+      "name": "Kling AI",
+      "note": "A dedicated AI video generator that may suit creators who want strong motion without paying Luma's higher entry subscription.",
+      "slug": "kling-ai"
+    },
+    {
+      "name": "Hailuo AI",
+      "note": "MiniMax's video tool, worth comparing for simpler short clips and a different approach to credits and free access.",
+      "slug": "hailuo-ai"
+    },
+    {
+      "name": "CapCut",
+      "note": "A mainstream video editor with AI features, better if editing, captions and social templates matter more than frontier video generation.",
+      "slug": "capcut"
+    }
+  ],
+  "related": [
+    "kling-ai",
+    "hailuo-ai",
+    "capcut"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "pika",
+  "title": "Pika Review: Features and Free Limits Explained",
+  "meta_description": "Pika review: features and free limits, including zero monthly free credits, no watermark, credit packs, commercial rules, pros and alternatives.",
+  "category": "AI Video & Audio",
+  "tool_name": "Pika",
+  "official_url": "https://pika.art",
+  "status": "published",
+  "intro": [
+    "Pika is an AI platform for creating and editing video, images and audio in the browser. It combines Pika's own video models with well-known third-party models, then wraps them in task-based apps for effects, keyframe animation, motion transfer, product clips, soundtracks and other short-form jobs. After a major relaunch as a broader creative suite, it is now less a single text-to-video generator and more a shelf of specialised tools sharing one credit balance.",
+    "This pika review: features and free limits needs to be blunt about the word free. Pika has a $0 plan and its exports carry no watermark, which sounds generous, but the plan includes zero monthly credits. In practice, generating means buying a credit pack or subscribing, apart from occasional limited-time promotions. Free therefore describes the account and access, not a recurring supply of free generations.",
+    "Pika suits social creators and experimenters who want many models and playful effects in one place, especially if short clips matter more than long scenes. It is a poor choice if you expected a dependable free allowance every month, or if you need commercial rights without paying. Its value appears when you compare the cost of one credit balance against subscribing to several model services separately."
+  ],
+  "features": [
+    "Video Studio for making clips from text, images and references, with a choice of Pika and third-party models rather than being locked to one generator.",
+    "Pika 2.5 text-to-video and image-to-video at 720p or 1080p, with five-second prompt-only clips and five- or ten-second clips from a reference image.",
+    "Pikaframes, which animates between two and five ordered still images, giving you more control over the start, middle and end of a transformation.",
+    "Pikaffects and other one-tap effect apps that turn a photo into a shareable effect video without writing a detailed prompt.",
+    "Editing apps for motion transfer, swapping elements, extending clips, relighting, colour grading, camera moves and upscaling existing media.",
+    "Image and audio creation in the same platform, including image models, speech, music, sound effects and a soundtrack tool for scoring a finished clip."
+  ],
+  "how_to_use": [
+    "Go to the official Pika website and create a free account, then browse the apps catalogue and choose the tool that matches the job instead of starting with a model name.",
+    "Open Video Studio for a general clip, Pikaframes for animation between stills, or Pikaffects for a ready-made effect from one photo.",
+    "Add a prompt and any reference media, choose the model, duration and resolution, and read the credit estimate carefully before you generate.",
+    "Because the free plan has no monthly credits, decide whether a credit pack or the Starter subscription is cheaper for the number of clips you actually plan to make.",
+    "Download the finished file, check motion, faces, text and sound, and remember that commercial use requires a paid plan even though there is no watermark."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Pika's official pricing page: the Free plan costs $0, includes access to all models and allows two video plus two image or audio generations in parallel.",
+    "The same pricing table lists monthly credits on Free as zero, credit packs only, so there is no recurring free generation allowance to rely on.",
+    "Free plan exports have no watermark, which is unusual, but the comparison table and FAQ reserve the commercial license for Starter, Creator and Fancy plans.",
+    "Credit packs start at $25 for 1,500 credits; top-up credits expire 365 days after purchase and work on Pika's web and MCP surfaces, not its API or iOS app.",
+    "Example published costs include 10 credits for a five-second Pika H3 Flex clip at 768p, 20 credits for Pika 2.5 at 720p, and 116 credits for Seedance 2.5 at 720p.",
+    "Paid Starter is listed at $10 per month, or $8 per month billed annually, with 600 credits monthly, no watermark and a commercial license; payments are non-refundable."
+  ],
+  "pros": [
+    "All models are available on every individual plan, so plan choice is mainly about credits, concurrency and licensing rather than unlocking a catalogue.",
+    "No watermark on any plan, including Free, makes test exports cleaner to judge and share for personal, non-commercial purposes.",
+    "A wide range of focused apps, from Pikaffects and Pikaframes to motion transfer and soundtracks, suits fast social content workflows.",
+    "Credit packs let occasional users pay once without a subscription, and purchased top-up credits last for 365 days."
+  ],
+  "cons": [
+    "The free plan includes zero monthly credits, so calling it free video generation without qualification would mislead most readers.",
+    "There is no commercial license on Free, and buying a credit pack does not add one; commercial work needs Starter or above.",
+    "Premium models can consume credits very quickly, so a headline credit balance may produce only a few high-resolution clips.",
+    "Payments are stated as non-refundable, which makes choosing the right first pack or subscription more important than with a trial."
+  ],
+  "alternatives": [
+    {
+      "name": "Luma Dream Machine",
+      "note": "Now Luma, with Ray models, HDR options and agent workflows for production teams, but no free plan on its current pricing page.",
+      "slug": "luma-dream-machine"
+    },
+    {
+      "name": "Kling AI",
+      "note": "A focused AI video generator to compare for motion quality, clip length and credit pricing before committing to Pika's multi-model approach.",
+      "slug": "kling-ai"
+    },
+    {
+      "name": "Hailuo AI",
+      "note": "MiniMax's video generator, worth testing if you prefer a simpler prompt-to-clip workflow over Pika's large catalogue of apps and models.",
+      "slug": "hailuo-ai"
+    }
+  ],
+  "related": [
+    "luma-dream-machine",
+    "kling-ai",
+    "hailuo-ai"
+  ]
+}

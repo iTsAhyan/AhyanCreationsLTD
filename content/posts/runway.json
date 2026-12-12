@@ -1,0 +1,71 @@
+{
+  "slug": "runway",
+  "title": "Runway Review: Features and Free Limits Explained",
+  "meta_description": "Runway review: features and free limits, including 125 one-time credits, watermarked free videos, commercial rights, pros, cons and alternatives.",
+  "category": "AI Video & Audio",
+  "tool_name": "Runway",
+  "official_url": "https://runwayml.com",
+  "status": "published",
+  "intro": [
+    "Runway is a browser-based creative studio for generating and editing video, images and audio with AI. Instead of offering one model behind a prompt box, it brings together its own video models, video-editing tools, image generation, voice and sound tools, projects and asset storage. That breadth makes it attractive to filmmakers, social creators and marketing teams who want to develop a short clip through several steps without moving between unrelated services.",
+    "This runway review: features and free limits starts with an important warning: the free plan is a one-time sampler, not a monthly allowance. You receive 125 credits once, they never refresh, and every video made on the free plan carries a Runway watermark. The credit balance is enough to learn the workspace and test a small number of generations, but it is not a sustainable way to publish finished video every week.",
+    "Runway suits creators who value control, model choice and a professional editing workflow, and who are prepared to pay once testing turns into regular production. It is less suitable if you need a generous recurring free tier or clean exports without a subscription. Judged honestly, the free plan is best treated as a short audition for a paid studio, not as the product itself."
+  ],
+  "features": [
+    "Text-to-video and image-to-video generation, including Runway's Gen-4.5 model on paid plans, with prompts that can describe the scene, camera movement, timing and action in a single shot.",
+    "Video-to-video editing with Aleph tools, so existing footage can be restyled or transformed with instructions rather than recreated from nothing.",
+    "Access on paid plans to a catalogue of Runway and third-party image and video models, letting you compare different looks and credit costs inside one workspace.",
+    "Image generation and editing alongside video, useful for creating a starting frame, reference image or supporting still before you spend credits on motion.",
+    "Audio tools for text to speech, sound effects and music, plus lip-sync features on higher plans, so a clip can be finished with sound in the same project.",
+    "Projects, asset storage, parallel generations and upscaling on paid plans, with 4K upscaling listed from the Standard plan and larger storage as tiers rise."
+  ],
+  "how_to_use": [
+    "Go to the official Runway website, create a free account, and check which models your free workspace currently offers before planning a generation around a particular model.",
+    "Start with a short, specific prompt: name the subject, setting, camera movement and action, and keep the first test simple so you can see what the model understood.",
+    "For image-to-video, upload a strong starting image and describe mainly the motion you want, rather than repeating everything already visible in the picture.",
+    "Watch the credit cost shown before generating, keep early tests short, and save your limited free credits for ideas you genuinely want to evaluate.",
+    "Download and review the result, note the prompt and settings that worked, and upgrade only when you need recurring credits, all models and watermark-free exports."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Runway's official pricing page and free plan help page: the Free plan includes 125 credits one time, access to a limited set of generative tools and 5GB of asset storage.",
+    "Those 125 credits do not expire, but they also do not renew or refresh once spent, and credits cannot be purchased while you remain on the Free plan.",
+    "All videos generated on the Free plan feature a Runway watermark; generating without a watermark requires the Standard plan or above.",
+    "Runway's usage-rights help page says content you create is yours to use without non-commercial restrictions from Runway and no credit is required, although the free watermark still limits finished use.",
+    "Runway does not publish one fixed free resolution or duration cap, because the models available on Free can change; Gen-4.5 itself requires Standard or higher and outputs 720p for 2 to 10 seconds.",
+    "Paid Standard is listed at $15 per month, or $12 per month billed annually, with 625 credits monthly, access to all AI image and video models, no watermarks, 4K upscaling and 20GB storage."
+  ],
+  "pros": [
+    "A broad creative studio rather than a single generator, covering video, images, editing, audio, projects and storage in one account.",
+    "Strong model choice on paid plans, including Runway's own models and third-party options, so you can match cost and style to each shot.",
+    "Clear commercial position: Runway says your creations are yours to use commercially without a required credit, subject to its terms.",
+    "The free credits never expire, so you can test carefully over time instead of rushing to spend them before a deadline."
+  ],
+  "cons": [
+    "The 125 free credits are one-time only and never refresh, so free use ends permanently once the balance is spent.",
+    "Every free video is watermarked, which makes the free plan unsuitable for polished client work or a professional public portfolio.",
+    "The free model selection is limited and can change, while flagship Gen-4.5 and the full model catalogue require a paid plan.",
+    "Credit costs add up quickly with premium models and longer clips, so even paid plans need careful budgeting per generation."
+  ],
+  "alternatives": [
+    {
+      "name": "Pika",
+      "note": "A multi-model video, image and audio platform whose free exports have no watermark, although its free plan includes no monthly credits.",
+      "slug": "pika"
+    },
+    {
+      "name": "Luma Dream Machine",
+      "note": "Now presented as Luma with Ray video models and agent workflows; more production-focused, but its pricing page lists no free plan.",
+      "slug": "luma-dream-machine"
+    },
+    {
+      "name": "Kling AI",
+      "note": "A dedicated AI video generator worth comparing if realistic motion and a different credit structure matter more than Runway's wider studio.",
+      "slug": "kling-ai"
+    }
+  ],
+  "related": [
+    "pika",
+    "luma-dream-machine",
+    "kling-ai"
+  ]
+}

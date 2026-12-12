@@ -1,0 +1,71 @@
+{
+  "alternatives": [
+    {
+      "name": "Murf AI",
+      "note": "A voiceover studio with fine pitch, speed and pause controls, better for structured presentations, training and explainer narration.",
+      "slug": "murf-ai"
+    },
+    {
+      "name": "HeyGen",
+      "note": "An AI avatar platform that pairs generated speech with an on-screen presenter, better when the video needs a face as well as a voice.",
+      "slug": "heygen"
+    },
+    {
+      "name": "Descript",
+      "note": "A transcript-based audio and video editor, better for fixing and polishing recordings you already have than generating voices from scratch.",
+      "slug": "descript"
+    }
+  ],
+  "category": "AI Video & Audio",
+  "cons": [
+    "Free audio cannot be used commercially and needs attribution in the title, so it cannot quietly power a monetised channel or client deliverable.",
+    "Ten minutes of speech a month runs out fast once you regenerate lines, test voices or produce weekly long-form videos.",
+    "Credits are shared across every tool, so dubbing, music or transcription experiments reduce the narration you can generate that month.",
+    "Serious volume and Professional Voice Cloning push you to higher tiers, and unused free credits do not build up for a big project."
+  ],
+  "features": [
+    "Text to speech with expressive, natural-sounding voices for narration, dialogue, lessons and long-form reading, with controls for delivery and pacing.",
+    "A large Voice Library plus Voice Design, which creates new voices from a written description of age, accent, tone and character.",
+    "Voice cloning on paid plans: Instant Voice Cloning from short samples on Starter, and higher-fidelity Professional Voice Cloning from Creator upwards.",
+    "Studio projects for longer work such as audiobooks and multi-speaker scripts, so chapters and scenes stay organised instead of becoming loose audio files.",
+    "Speech to text, dubbing, voice changing, sound effects and music tools share the same credit balance, which is convenient but makes budgeting important.",
+    "An API for developers who want to generate speech inside apps, games, voice agents or automated video pipelines rather than clicking through the web app."
+  ],
+  "free_limits": [
+    "Checked on December 13, 2026: the figures below match ElevenLabs' published plan details as consistently reported from its official pricing page in December 2026; confirm the live page before subscribing, as prices and credits change.",
+    "The Free plan costs $0 and includes 10,000 credits per month, roughly 10 minutes of text-to-speech audio, shared across ElevenLabs tools rather than per tool.",
+    "Free-plan content has no commercial licence: it cannot be used for monetised videos, ads, client work or other commercial purposes, even if you upgrade later.",
+    "If you publish free-plan audio non-commercially, ElevenLabs requires attribution by including elevenlabs.io or 11.ai in the title of the published content.",
+    "Voice cloning is not included free: Instant Voice Cloning starts on the paid Starter plan, and Professional Voice Cloning requires Creator or above, using your own voice.",
+    "Paid Starter is listed at $6 per month with 30,000 credits, a commercial licence and Instant Voice Cloning; Creator is listed at $22 per month with 121,000 credits."
+  ],
+  "how_to_use": [
+    "Create an account on the official ElevenLabs website and start on the Free plan; keep your first tests short so you learn how credits are spent.",
+    "Open Text to Speech, paste a paragraph of your real script, and compare a few voices reading the same lines before choosing one.",
+    "Adjust voice settings and punctuation, regenerate only the lines that sound wrong, and note how many credits each attempt consumes.",
+    "For longer projects, use Studio to organise chapters or speakers, and download finished audio only after checking names, numbers and pronunciation.",
+    "Before publishing anything that earns money, upgrade to a paid plan and regenerate the audio there, because free-plan output stays non-commercial."
+  ],
+  "intro": [
+    "ElevenLabs is an AI voice platform best known for turning written text into speech that sounds strikingly human. Creators use it for video narration, audiobooks, podcasts, lessons, ads and character voices, choosing from a large voice library or designing a new voice from a description. Beyond text to speech, the same account covers tools such as speech to text, dubbing, sound effects, music and voice agents, all drawing on one shared pool of credits.",
+    "This ElevenLabs review: features and free limits focuses on the part many people miss: the free plan is generous for testing, but it is not a licence to publish commercially. Free accounts receive a monthly credit allowance that works out to roughly ten minutes of speech, yet anything generated on that plan is for non-commercial use and needs attribution if you share it. Understanding that rule before you build a channel or client project around free audio saves real trouble later.",
+    "ElevenLabs suits YouTubers, audiobook producers, educators and businesses that care about natural delivery and are willing to pay once a project earns money. It is less suitable if you need hours of narration every month on a tiny budget, or if you want a full video editor rather than a voice tool. As a way to judge modern AI speech quality, however, the free plan is an excellent starting point."
+  ],
+  "meta_description": "ElevenLabs review: features and free limits, 10,000 monthly credits, attribution and non-commercial rules, voice cloning, pros, cons and alternatives.",
+  "official_url": "https://elevenlabs.io",
+  "pros": [
+    "Voice quality and expressiveness are the main reason to choose ElevenLabs, especially for narration that must hold attention for minutes at a time.",
+    "The free monthly allowance is enough to test real scripts, compare voices and learn the credit system before paying anything.",
+    "One account covers speech, cloning, dubbing, transcription and sound effects, reducing the number of separate audio subscriptions a creator needs.",
+    "The cheapest paid plan is relatively low-priced and immediately unlocks commercial use, which matters for small monetised channels."
+  ],
+  "related": [
+    "murf-ai",
+    "suno",
+    "udio"
+  ],
+  "slug": "elevenlabs",
+  "status": "published",
+  "title": "ElevenLabs Review: Features and Free Limits Explained",
+  "tool_name": "ElevenLabs"
+}

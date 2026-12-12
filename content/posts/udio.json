@@ -1,0 +1,70 @@
+{
+  "alternatives": [
+    {
+      "name": "Suno",
+      "note": "The closest full-song rival, with free daily generation and paid plans that include capped downloads and commercial rights for permitted downloads.",
+      "slug": "suno"
+    },
+    {
+      "name": "ElevenLabs",
+      "note": "A voice and audio platform to compare for narration, sound and music tools with a different licensing approach.",
+      "slug": "elevenlabs"
+    },
+    {
+      "name": "Murf AI",
+      "note": "Better for polished voiceovers in presentations and videos when spoken audio matters more than generated songs.",
+      "slug": "murf-ai"
+    }
+  ],
+  "category": "AI Video & Audio",
+  "cons": [
+    "Downloads of audio, video and stems are disabled for everyone, so you cannot export a track for video, podcasting or streaming.",
+    "Current terms give ownership of output to Udio and its licensors and restrict use to personal, non-commercial purposes, even for subscribers.",
+    "No launch date for the reimagined licensed platform was published on the official pages checked, leaving the transition open-ended.",
+    "Paying for Standard or Pro buys more credits and tools, but not the one thing most creators need: a usable, rights-cleared file. That caution protects both your budget and your release schedule."
+  ],
+  "features": [
+    "Song generation from prompts and custom lyrics, with shorter clips and full-length generations of about two minutes ten seconds on the current plans.",
+    "Editing tools on paid plans for extending songs, remixing, inpainting sections and editing music and lyrics after the first generation.",
+    "Styles and Voices features that let paid users build from reference songs, uploaded audio and voices taken from their own earlier Udio tracks.",
+    "A public library with profiles, playlists and shareable song links, so creations can be played and discovered inside the Udio community.",
+    "Sessions timeline editing for paid subscribers, giving more precise control over extensions and replacements than a single prompt box.",
+    "Licensing partnerships with Universal Music Group and Warner Music Group, intended to power a future platform using participating artists' voices and styles."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Udio's official pricing page: the Free plan costs $0 with 10 credits per day and 100 credits per month, with no rollovers and no credit card required.",
+    "Free users can generate up to four songs at the same time, with a limit of three full-length song generations per day, and basic features only.",
+    "Udio's official help centre states that downloading of audio, video and stems has been disabled as part of the Universal Music Group partnership transition.",
+    "Udio's terms, last revised November 12, 2025, say the company and its licensors own the output, you assign any rights you might hold, and use is personal and non-commercial only.",
+    "Standard is listed at $10 per month, or $8 billed annually, with 2,400 credits monthly, and Pro at $30, or $24 annually, with 6,000 credits; paying does not currently restore downloads."
+  ],
+  "how_to_use": [
+    "Go to the official Udio website and create a free account; no credit card is required for the free plan.",
+    "Describe the genre, mood, instruments and vocal style you want, or switch to custom lyrics and paste words you wrote yourself.",
+    "Generate a few versions, listen for the strongest chorus and vocal performance, then extend or remix the version with the most potential.",
+    "Share finished sketches with an Udio link, keeping in mind that listeners will hear them inside Udio rather than as a file you control.",
+    "Do not build a release plan around Udio today: check the help centre and terms for any change to downloads before paying or promising a track to anyone."
+  ],
+  "intro": [
+    "Udio is an AI music generator that creates songs with vocals from text prompts, custom lyrics, style references and, on paid plans, uploaded audio. For a time it was Suno's closest rival on sound quality, with strong editing tools for extending, remixing and reshaping tracks. You can still generate and share songs inside Udio today, which makes it interesting for experimentation and songwriting sketches.",
+    "This udio review: features and free limits must start with the change that defines the service now. After partnering with Universal Music Group in October 2025, and later Warner Music Group, Udio disabled downloading of audio, video and stems while it builds a new licensed platform. Its current terms say Udio and its licensors own the output and that you may use it only for personal, non-commercial purposes, without downloading copies.",
+    "That means Udio has not shut down, but it has pivoted into a walled garden. It can suit hobbyists who enjoy making and sharing songs through Udio links, and anyone curious about the coming licensed service with participating artists. It does not currently suit creators who need a file for YouTube, a podcast, a client project or streaming release, even if they pay for a subscription, so choose it only with that limitation clearly in mind, and do not assume that a future licensed relaunch will unlock rights in songs made during this transition period."
+  ],
+  "meta_description": "Udio review: features and free limits, 10 daily credits, downloads disabled since its label deals, ownership rules, pros, cons and alternatives.",
+  "official_url": "https://www.udio.com",
+  "pros": [
+    "The free plan renews daily and monthly, so you can keep testing song ideas without a card or a one-off trial expiring.",
+    "Generation and editing tools are broad, covering lyrics, extensions, remixes, styles and voices in one workspace.",
+    "Sharing by link is simple for feedback, collaboration and community listening while songs stay inside Udio.",
+    "Major-label licensing deals may eventually produce a more legitimate platform with artist participation and clearer rights."
+  ],
+  "related": [
+    "heygen",
+    "runway",
+    "pika"
+  ],
+  "slug": "udio",
+  "status": "published",
+  "title": "Udio Review: Features and Free Limits Explained",
+  "tool_name": "Udio"
+}

@@ -1,0 +1,70 @@
+{
+  "alternatives": [
+    {
+      "name": "Udio",
+      "note": "Another prompt-to-song generator, but downloads are currently disabled during its licensed-platform transition, so it suits in-app experimentation only.",
+      "slug": "udio"
+    },
+    {
+      "name": "ElevenLabs",
+      "note": "Best known for AI voices and audio tools, worth comparing if narration, voiceovers or licensed music generation matter more than full songs.",
+      "slug": "elevenlabs"
+    },
+    {
+      "name": "Murf AI",
+      "note": "A voiceover-focused studio for presentations and videos, better when you need spoken narration rather than sung tracks.",
+      "slug": "murf-ai"
+    }
+  ],
+  "category": "AI Video & Audio",
+  "cons": [
+    "Free users cannot download songs as a monthly allowance or use them commercially, so the free plan does not produce release-ready assets.",
+    "Paid download caps of 20 on Pro and 60 on Premier can bind long before generation credits run out, especially if you iterate heavily.",
+    "Rights depend on the plan and download status at the right time, so careless library management can leave good songs stuck in non-commercial limbo.",
+    "Other label litigation and platform rules around AI music still create uncertainty, so distributors and video platforms may apply their own policies."
+  ],
+  "features": [
+    "Full song generation from a prompt or custom lyrics, including vocals and instrumentation, so a rough idea can become a listenable track in minutes.",
+    "The v6 model family launched in September 2026: v6-mini for free users, with the flagship v6 and more experimental v6-wild reserved for paid subscribers.",
+    "Licensed-model direction through partnerships with Warner Music Group, BMG and Believe, replacing Suno's earlier models, which were retired as v6 rolled out.",
+    "Audio uploads and song development tools on paid plans, including stem separation, so tracks can be remixed, extended or prepared for further editing.",
+    "Suno Studio on Premier and above, a browser production workspace with timeline editing, MIDI, effects and automation for more serious arrangement work.",
+    "Sharing links for songs inside Suno, which makes free creations easy to play for friends or collaborators even when downloading is not included."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Suno's official pricing page as reported in December 2026 listings: the Free plan costs $0 with 50 song credits per day, roughly ten songs, and unused credits do not roll over.",
+    "Free includes the v6-mini model and standard features, but no monthly song downloads and no commercial rights; occasional trial downloads, where offered, do not make a song eligible for commercial use.",
+    "Suno retains ownership of free-plan songs and limits them to personal, non-commercial use, so they cannot be sold, distributed to streaming services or used in monetised content.",
+    "Pro is listed at $10 per month, or $8 per month billed annually, with 2,500 credits and 20 song downloads per month plus commercial rights for permitted downloads.",
+    "Premier is listed at $30 per month, or $24 billed annually, with 10,000 credits, 60 downloads and Suno Studio; Platinum adds more credits and 120 downloads at a much higher price."
+  ],
+  "how_to_use": [
+    "Go to the official Suno website, create an account, and start with a simple prompt describing genre, mood, tempo, vocal style and subject.",
+    "For more control, write or paste your own lyrics, add structure markers such as verse and chorus, and describe the sound separately from the words.",
+    "Generate several versions, compare the choruses first, and keep notes on which prompts produced the vocals and arrangement closest to your goal.",
+    "Before planning a release, check your plan: free songs cannot be monetised, and subscribing later does not normally license free songs retroactively.",
+    "If you pay, download the finished songs through Suno within your monthly allowance and keep receipts and plan records, because commercial rights attach to permitted downloads."
+  ],
+  "intro": [
+    "Suno is an AI music generator that turns a text prompt, your own lyrics or an uploaded audio idea into a complete song with vocals, melody and arrangement. Instead of assembling loops or recording instruments, you describe the genre, mood and subject, then choose between the versions Suno creates. It is popular for demos, jingles, social videos, parody songs and quickly testing whether an idea works as a finished track.",
+    "This suno review: features and free limits comes with an important warning that older guides often miss. Suno changed after its November 2025 Warner Music Group partnership and the September 2026 launch of its v6 models, developed with partners including Warner, BMG and Believe. The free plan still lets you generate songs every day, but free songs are for personal, non-commercial use and the plan includes no monthly song downloads, so it is now mainly a sketching tool.",
+    "Suno suits creators who want a full vocal song quickly and are willing to pay before releasing anything. On paid plans, commercial rights are tied to songs you download through Suno within a monthly download allowance, which makes the download cap more important than the headline credit total. If you only want free music you can immediately put in a monetised video, read the limits below before spending hours building a library you cannot use commercially."
+  ],
+  "meta_description": "Suno review: features and free limits, 50 daily credits, no free downloads or commercial rights, paid download caps, pros, cons and alternatives.",
+  "official_url": "https://suno.com",
+  "pros": [
+    "One of the fastest ways to hear a complete song idea with vocals, which is valuable for songwriting demos, hooks and content concepts.",
+    "The free daily credits are generous for experimentation, letting you test many genres and lyric ideas without paying first.",
+    "Paid plans include commercial rights and a clear path to distribution, provided you download songs within your allowance and follow the terms.",
+    "The move to licensed v6 models with major music partners is a more sustainable direction than the disputed training approach behind earlier models."
+  ],
+  "related": [
+    "udio",
+    "heygen",
+    "runway"
+  ],
+  "slug": "suno",
+  "status": "published",
+  "title": "Suno Review: Features and Free Limits Explained",
+  "tool_name": "Suno"
+}
