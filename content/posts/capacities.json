@@ -1,0 +1,71 @@
+{
+  "alternatives": [
+    {
+      "name": "Notion AI",
+      "note": "Better for teams already living in Notion, though full AI needs a Business seat and Free only gets trial responses.",
+      "slug": "notion-ai"
+    },
+    {
+      "name": "Google NotebookLM",
+      "note": "Free source-based research assistant, better if you mainly want answers and summaries grounded in your own documents.",
+      "slug": "google-notebooklm"
+    },
+    {
+      "name": "Claude",
+      "note": "Anthropic's assistant with a feature-rich free plan, better for drafting and long documents outside a notes system.",
+      "slug": "claude"
+    }
+  ],
+  "category": "AI Productivity & Research",
+  "cons": [
+    "There is no AI on the free plan, so former Mem AI users who want automatic AI organisation immediately must pay for Pro.",
+    "Even paid plans include only a light AI budget; regular AI use means adding Plus on top, raising the real monthly cost.",
+    "Capacities is designed for individuals: there are no team plans, and sharing is view-only rather than real-time co-editing.",
+    "The object model can feel unfamiliar for the first few weeks, and there is no extension store if a built-in feature is missing."
+  ],
+  "features": [
+    "Object-based notes with custom types: create people, books, projects, recipes or research papers, each with its own properties such as dates, ratings, tags, links and checkboxes.",
+    "Daily notes as an inbox for thoughts, with quick capture from WhatsApp, Telegram or email, a timeline view, and automatic links to objects created that day.",
+    "Networked thinking through bi-directional links, backlinks panels, tags that work across the whole system, and a graph view of your knowledge network.",
+    "A block-based editor with headings, lists, toggles, tables, math and code blocks, markdown shortcuts, and embeds for images, PDFs, audio and video.",
+    "Media as first-class objects: every PDF, photo, recording and saved link can be tagged, linked and written beside, instead of sitting as a forgotten attachment.",
+    "Paid Pro extras including an AI assistant that chats with your notes, AI connectors for tools such as ChatGPT and Claude, task management, calendar integration, smart queries and whiteboards."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Capacities' official pricing page and subscriptions documentation: Basic is free forever, with no credit card required to start.",
+    "Basic includes unlimited spaces, objects and blocks, unlimited custom object types, sync across all devices, offline support, full-text search, daily notes, backlinks and graph view.",
+    "Media uploads on Basic are capped at 5 GB total, then 100 MB per month afterwards, so heavy PDF, audio or image libraries will eventually need a paid plan.",
+    "AI is not included on Basic: the AI assistant, media analysis and AI Chat Connectors are Pro and Believer features, as are tasks, calendar integration, smart queries, whiteboards and version history.",
+    "Pro is listed officially at $9.99 per month billed annually and Believer from $12.49 per month billed yearly in USD; both include only a light monthly AI budget for trying AI or very light use.",
+    "Regular AI use needs the optional Plus add-on for a much larger budget; Capacities does not publish fixed analyses-per-month numbers, and its pricing page does not state the free Pro trial length."
+  ],
+  "how_to_use": [
+    "Create a free Basic account on the official site, pick a space for one area of life, and resist importing everything until the object model feels familiar.",
+    "Start with the daily note for a week: capture thoughts, meetings and links there, then link people and projects by mentioning them so backlinks build automatically.",
+    "Add a few custom object types you genuinely track, such as Book, Person or Project, with only the properties you will actually fill in and review.",
+    "Import a small set of existing notes or saved links, tag and connect them, and test full-text search and export so you know your data can leave again.",
+    "Only trial Pro when you hit a real limit, such as wanting tasks, calendar integration or AI chat, and check how far the included AI budget stretches."
+  ],
+  "intro": [
+    "Capacities is a personal note-taking and knowledge management app that treats notes as objects rather than files in folders. A person, book, meeting, project or idea each gets its own type, properties and place in a connected network, so the same information can surface in several contexts without being copied. For anyone looking for a new home after Mem AI shut down, that structured-but-flexible approach is the main attraction.",
+    "This capacities review: features and free limits starts with unusually good news. The free Basic plan is not a short trial or a tiny starter workspace: Capacities says it is free forever, with unlimited spaces, objects, blocks and custom object types, plus sync, offline support and full export. The limits are real but specific, mainly around media uploads and the fact that AI features sit on paid plans.",
+    "Capacities therefore suits individuals who want a long-term second brain they can start free and grow into, especially daily-note writers and people who track many kinds of things. It is less suitable for teams needing shared editing, or for anyone expecting a free AI assistant inside their notes from day one. Those readers should weigh the alternatives below before moving everything in."
+  ],
+  "meta_description": "Capacities review: features and free limits, unlimited objects on Basic, the 5 GB media cap, Pro-only AI, honest pros and cons, and alternatives.",
+  "official_url": "https://capacities.io",
+  "pros": [
+    "The free plan covers the full core app with unlimited objects and sync, which is far more generous than most note-taking tools offer.",
+    "Object types give structure without a weekend of setup: a book already has an author and rating, and a meeting already has a date.",
+    "Daily notes, backlinks and quick capture make it easy to build a habit first and organise later, instead of designing a system upfront.",
+    "Import and export to Markdown, CSV and more are included free, and cancelling a paid plan keeps your content on Basic."
+  ],
+  "related": [
+    "napkin-ai",
+    "notion-ai",
+    "google-notebooklm"
+  ],
+  "slug": "capacities",
+  "status": "published",
+  "title": "Capacities Review: Features and Free Limits for Notes",
+  "tool_name": "Capacities"
+}

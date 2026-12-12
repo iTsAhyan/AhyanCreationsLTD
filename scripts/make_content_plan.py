@@ -34,7 +34,7 @@ TOPICS = [
     ("AI Productivity & Research", [
         "Notion AI", "Google NotebookLM", "Otter.ai", "Fireflies.ai",
         "Gamma", "Beautiful.ai", "Elicit", "Consensus", "Motion",
-        "Reclaim.ai", "Mem AI", "Napkin AI",
+        "Reclaim.ai", "Capacities", "Napkin AI",
     ]),
     ("SEO & Marketing", [
         "Ahrefs", "Semrush", "Ubersuggest", "Mangools",

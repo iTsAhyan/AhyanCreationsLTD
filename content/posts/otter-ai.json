@@ -1,0 +1,71 @@
+{
+  "slug": "otter-ai",
+  "title": "Otter.ai Review: Features and Free Limits Explained",
+  "meta_description": "Otter.ai review: features and free limits, including 300 free minutes a month, the 30-minute cap, consent caveats, pros, cons and alternatives.",
+  "category": "AI Productivity & Research",
+  "tool_name": "Otter.ai",
+  "official_url": "https://otter.ai",
+  "status": "published",
+  "intro": [
+    "Otter.ai is an AI meeting assistant that records, transcribes and summarises conversations, whether it joins a Zoom, Microsoft Teams or Google Meet call as a notetaker or records in person through its apps. Instead of scribbling notes while trying to listen, you get a searchable transcript with speaker labels, an automated summary and action items you can share with everyone who was there.",
+    "This otter.ai review: features and free limits focuses on the numbers that decide whether the free Basic plan is enough. It includes 300 transcription minutes a month, which sounds generous, but each conversation is capped at 30 minutes and you only ever get three lifetime file imports. In practice that suits short calls and testing, while regular hour-long meetings will push you towards a paid plan quickly.",
+    "Otter suits students, journalists, managers and small teams who live in scheduled video calls and want a reliable written record. It is less suitable for long workshops on the free plan, for anyone uncomfortable with a recording bot in meetings, or for sensitive conversations where consent and data handling need careful thought before you press record."
+  ],
+  "features": [
+    "Otter Notetaker joins Zoom, Microsoft Teams and Google Meet calls to automatically record, transcribe in real time and share notes with participants afterwards.",
+    "Live transcription with speaker identification, editable text and speaker tags, synchronised playback highlighting and keyword search across your conversation history.",
+    "Automated summaries with action items and outlines, plus a takeaways panel for assigning follow-ups to teammates after the meeting ends.",
+    "Otter AI Chat, which answers questions about a meeting live or afterwards, so you can ask what was decided without rereading the whole transcript.",
+    "Recording on web, iOS and Android for in-person conversations and lectures, with transcription and summaries available in English, French and Spanish on Basic.",
+    "Folders, sharing through channels and public links, custom vocabulary for names and jargon, and export of audio and text on the free plan."
+  ],
+  "how_to_use": [
+    "Create a free Basic account on the official site, connect your calendar, and choose which meetings Otter should join instead of letting it auto-join everything by default.",
+    "Tell participants before the meeting that Otter will record and transcribe, and check the recording-consent rules that apply where everyone is located.",
+    "During the call, watch the live transcript, highlight key moments and add comments, or use AI Chat to ask about decisions and action items in real time.",
+    "Afterwards, review the summary and transcript for errors in names, numbers and commitments, correct speaker labels, and assign action items while memories are fresh.",
+    "Export or share the notes with attendees, delete recordings you no longer need, and keep an eye on your monthly minutes and 30-minute conversation cap."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Otter's official pricing and start-for-free pages: the Basic plan is free and includes 300 transcription minutes per user per month.",
+    "Each free conversation is capped at 30 minutes, minutes are a shared pool across meetings and imported files, and unused minutes do not roll over.",
+    "Basic allows only 3 audio or video file imports for the lifetime of the account, one concurrent meeting, and access to your 25 most recent conversations.",
+    "Free AI Chat is limited to 20 queries per user per month and 3 per conversation, and free exports are limited to mp3 and txt formats.",
+    "Pro raises limits to 1,200 minutes a month, 90 minutes per conversation and 10 imports a month; recent pricing reports consistently list it at $16.99 monthly or $8.33 per month billed yearly, so confirm on the official pricing page.",
+    "Recording consent is your responsibility: Otter's help centre notes laws vary by location and some places require every participant to be notified and give permission, so always announce recording and respect objections."
+  ],
+  "pros": [
+    "300 free minutes a month is a real allowance for testing and short calls, far more than many meeting assistants give away free.",
+    "Live transcripts, speaker labels, summaries and action items arrive together, turning meetings into a searchable record instead of scattered notes.",
+    "It works across Zoom, Teams and Google Meet as well as in-person recording, so one tool covers most meeting situations.",
+    "AI Chat makes old meetings useful, letting you ask what was agreed weeks later instead of scrubbing through audio."
+  ],
+  "cons": [
+    "The 30-minute cap per free conversation cuts off exactly the longer meetings where notes matter most, despite the monthly minute pool.",
+    "Only three lifetime file imports and 25 recent conversations on Basic make it weak for backlogs of recordings or long-term archives.",
+    "A recording bot changes meeting dynamics, and consent law, workplace policy and participant objections must be handled before every call.",
+    "Transcription errors still creep in with accents, crosstalk and technical terms, so summaries need checking before you act on them."
+  ],
+  "alternatives": [
+    {
+      "name": "Fireflies.ai",
+      "note": "Another AI meeting notetaker with a free tier for recording and transcribing calls, worth comparing on minutes and integrations.",
+      "slug": "fireflies-ai"
+    },
+    {
+      "name": "Descript",
+      "note": "An editor built around transcripts, better if you mainly need to clean up and publish recorded audio or video after the fact.",
+      "slug": "descript"
+    },
+    {
+      "name": "Google NotebookLM",
+      "note": "Free and excellent for questioning transcripts and documents you already have, though it does not join or record meetings itself.",
+      "slug": "google-notebooklm"
+    }
+  ],
+  "related": [
+    "fireflies-ai",
+    "gamma",
+    "beautiful-ai"
+  ]
+}

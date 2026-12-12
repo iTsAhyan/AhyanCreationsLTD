@@ -1,0 +1,71 @@
+{
+  "slug": "notion-ai",
+  "title": "Notion AI Review: Features and Free Limits Explained",
+  "meta_description": "Notion AI review: features and free limits, why Free and Plus only get a trial, what Business includes, honest pros and cons, and free alternatives.",
+  "category": "AI Productivity & Research",
+  "tool_name": "Notion AI",
+  "official_url": "https://www.notion.com",
+  "status": "published",
+  "intro": [
+    "Notion AI is the assistant built into Notion, the workspace many people already use for notes, documents, tasks and databases. Instead of copying text into a separate chatbot, you ask for help where the work already lives: drafting a page, summarising meeting notes, filling in database properties, translating content or searching across your workspace and connected apps. That context is its main appeal, because answers can draw on your own pages rather than only on a prompt you paste in.",
+    "This notion ai review: features and free limits starts with the catch most people miss. Notion itself has a free plan, but Notion AI is not a free product in any lasting sense. As of December 2026, full Notion AI is bundled into the paid Business and Enterprise plans, while Free and Plus workspaces only receive a limited number of complimentary AI responses so they can try the features. Once those trial responses are used, upgrading to Plus does not renew them.",
+    "Notion AI therefore suits teams and professionals whose documents, projects and knowledge already live in Notion and who can justify a Business seat. It is a poor choice if you want a generous free AI assistant for everyday writing, or if you only need occasional summaries. For those readers, the free alternatives below will stretch much further than Notion's trial."
+  ],
+  "features": [
+    "Notion Agent chat that can take on multi-step tasks, using context from your workspace and connected apps to create and edit pages and databases for you.",
+    "Inline AI writing inside pages: draft, brainstorm, fix grammar, change tone, shorten or expand text, summarise a section and translate content without leaving the document.",
+    "Enterprise Search across Notion pages and connected apps such as Slack and Google Drive, so one question can surface answers from several tools at once.",
+    "AI Meeting Notes through Notion Notetaker, which transcribes conversations, summarises key points and keeps decisions searchable inside the workspace.",
+    "Database help including AI Autofill for summaries, tagging and translation, help creating databases with views and properties, and assistance writing formulas and automations.",
+    "AI blocks that generate a custom output, summary or key points for a page and can be refreshed later, plus file handling in chat and downloadable outputs such as reports."
+  ],
+  "how_to_use": [
+    "Create a Notion workspace on the official site, add a few real pages or import existing notes, and check which plan your workspace is on before spending any trial responses.",
+    "Open a page, select text or press space, and ask Notion AI to draft, edit, summarise or translate; review each suggestion and accept, discard or retry it deliberately.",
+    "Use the Agent chat for bigger jobs, such as building a task database or turning scattered notes into a structured document, and mention specific pages to give it the right context.",
+    "Try database Autofill on a small test database first, checking summaries and tags against the source pages before trusting it across a large workspace.",
+    "Track how quickly your complimentary responses disappear, then decide honestly whether daily use justifies Business, instead of upgrading to Plus expecting the AI allowance to refill."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Notion's official pricing and help pages: Notion AI is available on the Business and Enterprise plans, not as a standalone free tool.",
+    "Users on the Free and Plus plans get a limited number of complimentary AI responses to try Notion AI features; Notion does not publish an exact response count on those official pages.",
+    "Upgrading from Free to Plus does not renew your available Notion AI usage, so Plus is a collaboration and storage upgrade, not a way to buy more AI.",
+    "The Free Notion plan itself includes 512 MB of total file storage per workspace, file uploads up to 5 MB, 7-day page history and limited block storage.",
+    "Business is widely listed at $20 per seat per month billed yearly, with 1,500 Standard credits and 500 Select credits per seat each month; check the official pricing page for your currency and billing period.",
+    "Even on Business, AI use is metered by credits and some high-consumption models need extra Notion credits, so paid access is generous rather than truly unlimited."
+  ],
+  "pros": [
+    "Context is the killer feature: AI works directly on your pages, databases and connected apps instead of starting from a blank chat every time.",
+    "Writing, search, meeting notes and database autofill sit in one workspace, which can replace several separate subscriptions for a Notion-based team.",
+    "Changes are reviewable before you accept them, and Notion states it does not train its models on your content unless you opt in to sharing data.",
+    "The free Notion workspace is still useful for personal organisation, so you can test the product properly before paying for AI."
+  ],
+  "cons": [
+    "There is no lasting free AI tier: Free and Plus only get a limited trial of complimentary responses, and the exact count is not published officially.",
+    "Full access starts at the Business seat price, which is expensive for a solo user who only wants occasional drafting or summaries.",
+    "Credit-based metering on paid plans adds complexity, and heavier agent or model use can require buying additional Notion credits.",
+    "If your notes live elsewhere, moving everything into Notion just for the AI is a big commitment compared with using a standalone assistant."
+  ],
+  "alternatives": [
+    {
+      "name": "Google NotebookLM",
+      "note": "Free source-based research assistant, now called Gemini Notebook, better if you mainly want answers and summaries grounded in your own documents.",
+      "slug": "google-notebooklm"
+    },
+    {
+      "name": "Claude",
+      "note": "Anthropic's assistant with a feature-rich free plan for writing and long documents, better for drafting outside a Notion workspace.",
+      "slug": "claude"
+    },
+    {
+      "name": "Capacities",
+      "note": "An object-based notes workspace with a free Basic plan for unlimited notes, worth testing if you want structured notes without a Business seat, though its AI assistant is paid.",
+      "slug": "capacities"
+    }
+  ],
+  "related": [
+    "google-notebooklm",
+    "otter-ai",
+    "fireflies-ai"
+  ]
+}

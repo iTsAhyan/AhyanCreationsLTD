@@ -1,0 +1,70 @@
+{
+  "slug": "reclaim-ai",
+  "title": "Reclaim.ai Review: Features and Free Limits Explained",
+  "meta_description": "Reclaim.ai review: features and free limits of the Lite plan, AI calendar scheduling for focus time and habits, pros, cons and alternatives.",
+  "category": "AI Productivity & Research",
+  "tool_name": "Reclaim.ai",
+  "official_url": "https://reclaim.ai",
+  "status": "published",
+  "intro": [
+    "Reclaim.ai is an AI calendar assistant that sits on top of Google Calendar or Outlook and automatically finds time for the work meetings usually push aside. Instead of manually blocking focus time, lunch, routines and tasks, you tell Reclaim what matters and how flexible it is, and its scheduling agents place those blocks in open slots and move them when your week changes.",
+    "This reclaim.ai review: features and free limits looks closely at the free Lite plan, because that is where most individuals will start. Lite is genuinely free for one user, but it is deliberately narrow: it plans only one week ahead, allows a small number of AI agents, and keeps several task integrations and deeper customisation on paid plans. Knowing those boundaries matters before you hand it your calendar.",
+    "Reclaim suits busy professionals, freelancers and students whose days are dominated by meetings and who keep losing time for deep work or personal routines. It is less useful if you want a full project manager, plan months ahead for free, or are uncomfortable granting a third-party service access to calendar titles, descriptions and invitees. Dropbox acquired Reclaim in 2024, and it still operates under its own name."
+  ],
+  "features": [
+    "Focus Time agents defend a weekly goal for heads-down work, booking blocks around meetings and reshuffling them when higher-priority events take their place.",
+    "Habits agents schedule recurring routines such as lunch, exercise, email or a weekly review inside time windows you choose, rather than at one rigid time.",
+    "Task time-blocking turns tasks into calendar blocks before their due dates, with priorities so urgent work is defended ahead of flexible, low-priority items.",
+    "Smart Meetings and scheduling links help recurring meetings and external bookings find workable times without long email threads about availability.",
+    "Calendar Sync can copy busy blocks between connected Google and Outlook calendars, helping protect personal time from work bookings and the reverse.",
+    "An AI assistant and daily digests surface conflicts and suggest fixes, while Slack status sync can signal focus or meeting time to colleagues automatically."
+  ],
+  "how_to_use": [
+    "Sign up on the official Reclaim website and connect the Google Calendar or Outlook account you want it to manage, reviewing the permissions carefully first.",
+    "Set your working hours, meeting preferences and priorities, then create a Focus Time goal for the amount of deep work you want each week.",
+    "Add one important habit, such as lunch or exercise, with a realistic time window and duration so Reclaim has flexibility when meetings move.",
+    "Add tasks manually or connect Google Tasks on the free plan, giving each task a duration, priority and due date for sensible scheduling.",
+    "Check the first week of automatically placed blocks, adjust priorities where Reclaim guessed wrong, and only then share your scheduling link with other people."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Reclaim's official pricing page: the Lite plan is free for any single user, with no time limit stated for that plan.",
+    "Lite schedules only one week ahead, allows five AI agents, two connected calendars, one calendar sync and one personal scheduling link, with limited AI assistant use.",
+    "Tasks and the Google Tasks integration are included free, but Todoist, Asana, ClickUp, Jira and Linear integrations require a paid plan, as does full time-blocking customisation.",
+    "Reclaim's pricing page did not expose paid figures in the text we could read on December 13, 2026; multiple recent sources consistently report official Starter pricing at $10 per seat monthly billed yearly, or $12 billed monthly.",
+    "Paid Starter reportedly extends scheduling to eight weeks with ten AI agents per seat, three calendar syncs, three scheduling links and all task integrations; confirm current prices before paying."
+  ],
+  "pros": [
+    "The free Lite plan is a real product, not only a trial, and can defend focus time, a habit and tasks for an individual calendar.",
+    "Flexible blocks move around meetings automatically, which is far more realistic than fixed calendar blocks that collapse whenever a call is rescheduled.",
+    "It works with the Google or Outlook calendar you already use, so colleagues keep seeing normal events rather than needing a new scheduling app.",
+    "Reclaim says calendar data is encrypted in transit and at rest, is never sold for profit, and the service is SOC 2 Type II certified."
+  ],
+  "cons": [
+    "One week of scheduling range is the biggest free limit: work due later gets no protected time until it enters that short window.",
+    "Five AI agents fill up quickly once focus time, lunch, breaks and routines are counted, so several custom habits usually mean paying.",
+    "Useful task integrations beyond Google Tasks are paid, which hurts people whose work already lives in Todoist, Asana, ClickUp, Jira or Linear.",
+    "Reclaim needs access to sensitive calendar details, including titles, descriptions and invitees, so privacy-conscious users and employers should review its policy first."
+  ],
+  "alternatives": [
+    {
+      "name": "Notion AI",
+      "note": "Notion's free workspace and calendar tools suit people who want notes, tasks and scheduling together, though auto-scheduling is less specialised than Reclaim.",
+      "slug": "notion-ai"
+    },
+    {
+      "name": "Google Gemini",
+      "note": "Google's free assistant can help plan around Gmail and Google Calendar, better for occasional planning help than continuous automatic time defence.",
+      "slug": "google-gemini"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "note": "Microsoft's free assistant fits Outlook users who want meeting preparation and planning help inside the Microsoft ecosystem without another calendar layer.",
+      "slug": "microsoft-copilot"
+    }
+  ],
+  "related": [
+    "capacities",
+    "napkin-ai",
+    "notion-ai"
+  ]
+}

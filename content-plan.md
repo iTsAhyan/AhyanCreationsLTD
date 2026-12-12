@@ -66,10 +66,10 @@ Before writing each post, verify the tool still exists, its current free limits 
 | 44 | Gamma | gamma review: features and free limits | `gamma` | `beautiful-ai`, `elicit`, `consensus` |
 | 45 | Beautiful.ai | beautiful.ai review: features and free limits | `beautiful-ai` | `elicit`, `consensus`, `motion` |
 | 46 | Elicit | elicit review: features and free limits | `elicit` | `consensus`, `motion`, `reclaim-ai` |
-| 47 | Consensus | consensus review: features and free limits | `consensus` | `motion`, `reclaim-ai`, `mem-ai` |
-| 48 | Motion | motion review: features and free limits | `motion` | `reclaim-ai`, `mem-ai`, `napkin-ai` |
-| 49 | Reclaim.ai | reclaim.ai review: features and free limits | `reclaim-ai` | `mem-ai`, `napkin-ai`, `notion-ai` |
-| 50 | Mem AI | mem ai review: features and free limits | `mem-ai` | `napkin-ai`, `notion-ai`, `google-notebooklm` |
+| 47 | Consensus | consensus review: features and free limits | `consensus` | `motion`, `reclaim-ai`, `capacities` |
+| 48 | Motion | motion review: features and free limits | `motion` | `reclaim-ai`, `capacities`, `napkin-ai` |
+| 49 | Reclaim.ai | reclaim.ai review: features and free limits | `reclaim-ai` | `capacities`, `napkin-ai`, `notion-ai` |
+| 50 | Capacities | capacities review: features and free limits | `capacities` | `napkin-ai`, `notion-ai`, `google-notebooklm` |
 | 51 | Napkin AI | napkin ai review: features and free limits | `napkin-ai` | `notion-ai`, `google-notebooklm`, `otter-ai` |
 ## SEO & Marketing
 

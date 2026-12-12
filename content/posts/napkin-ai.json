@@ -1,0 +1,70 @@
+{
+  "slug": "napkin-ai",
+  "title": "Napkin AI Review: Features and Free Limits Explained",
+  "meta_description": "Napkin AI review: features and free limits, weekly credits, watermark and export rules, honest pros and cons, and free visual alternatives.",
+  "category": "AI Productivity & Research",
+  "tool_name": "Napkin AI",
+  "official_url": "https://www.napkin.ai",
+  "status": "published",
+  "intro": [
+    "Napkin AI turns written ideas into editable visuals. You paste or import text, select the part that needs explaining, and Napkin generates diagrams, flowcharts, mind maps, timelines, comparison charts and infographic layouts that you can then adjust by hand instead of starting from a blank design canvas.",
+    "This napkin ai review: features and free limits focuses on the question most readers actually have: can the free plan produce visuals you can publish? The answer is mixed. Free credits refresh every week and editing and PNG or PDF exports are unlimited, but every free export carries Napkin branding, and fuller PowerPoint and SVG export sits on paid plans.",
+    "Napkin suits teachers, consultants, marketers, writers and students who regularly explain processes or compare options and want a diagram in minutes. It is less suitable for precise brand design, complex data visualisation or client work where a watermark looks unprofessional. For drafting visuals quickly, though, the free plan is easy to test. A sensible test is to take one real process you explain often, generate two or three layouts, and see whether the result saves time compared with drawing boxes and arrows yourself in presentation software."
+  ],
+  "features": [
+    "Text-to-visual generation creates flowcharts, process diagrams, mind maps, timelines, tables and infographics from selected passages in your document.",
+    "Generated visuals stay editable, so you can change wording, colours, icons, layout and emphasis manually without spending more AI credits.",
+    "File import accepts PowerPoint, Word, PDF, HTML and Markdown documents, letting you turn existing reports or lesson material into visuals.",
+    "Built-in styles, fonts and icons give free users a reasonable starting design without needing separate stock libraries or design software.",
+    "Napkin Slides extends the same idea to presentations, generating editable decks from an idea, text or imported file for further refinement.",
+    "Collaboration and sharing tools let teams review visuals together, while paid brand styles keep colours and presentation design consistent across work."
+  ],
+  "how_to_use": [
+    "Sign up on the official Napkin AI website, then create a new document or import a PowerPoint, Word, PDF, HTML or Markdown file.",
+    "Write or paste a short, structured passage first, using headings or bullet points so Napkin can understand the order and relationships clearly.",
+    "Select the exact text you want visualised and generate suggestions, remembering that longer selections use roughly one credit per selected word.",
+    "Choose the clearest layout, then edit labels, colours and icons manually, since manual editing does not consume your weekly AI credits.",
+    "Export as PNG or PDF on the free plan, check the Napkin branding is acceptable for your use, and keep the editable original for later changes."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Napkin's official pricing page: the Free plan includes 500 AI credits per week for generating visuals and slides.",
+    "Credits are charged at approximately one credit per word selected for generation, so 500 weekly credits cover roughly 500 selected words before regeneration costs.",
+    "Free includes unlimited visual editing, unlimited file import and unlimited PNG and PDF export, with built-in styles, fonts and icons included.",
+    "Napkin branding appears on free visuals and cannot be removed on that plan; official Napkin pages also describe only a limited PowerPoint and Google Slides export allowance free.",
+    "Plus removes branding and unlocks unlimited PowerPoint and SVG export with 10,000 monthly credits; recent official Napkin comparisons list it at $9 per person monthly billed yearly, or $12 monthly."
+  ],
+  "pros": [
+    "It is genuinely fast: a structured paragraph becomes several editable diagram options without opening specialist design or diagramming software at all.",
+    "Weekly credit refreshes make the free plan reusable for regular light work, rather than a one-time trial that disappears after testing.",
+    "Unlimited manual editing and PNG or PDF export mean you can refine and share drafts freely once a visual has been generated.",
+    "Editable output is far more useful than a flat AI image, because wording, layout and colours can be corrected before publishing."
+  ],
+  "cons": [
+    "Napkin branding on every free export is the main catch, making free visuals look unfinished in client, commercial or formal published work.",
+    "Five hundred weekly credits disappear quickly if you select long passages or regenerate often, since cost rises with every selected word.",
+    "Unlimited PowerPoint and SVG export requires a paid plan, which matters for editable decks, vector workflows and professional design handover.",
+    "Generated diagrams still need checking: Napkin can choose a neat layout that misrepresents relationships, order or emphasis in your original text."
+  ],
+  "alternatives": [
+    {
+      "name": "Gamma",
+      "note": "Gamma's free plan creates presentations and documents from prompts, better when you need a whole deck rather than one explanatory visual.",
+      "slug": "gamma"
+    },
+    {
+      "name": "Beautiful.ai",
+      "note": "A presentation tool with smart slide layouts and a free option to explore, useful when polished decks matter more than diagrams.",
+      "slug": "beautiful-ai"
+    },
+    {
+      "name": "Canva",
+      "note": "Canva's free design platform offers templates for infographics and presentations, with more manual control but less automatic text-to-diagram generation.",
+      "slug": "canva"
+    }
+  ],
+  "related": [
+    "notion-ai",
+    "google-notebooklm",
+    "otter-ai"
+  ]
+}

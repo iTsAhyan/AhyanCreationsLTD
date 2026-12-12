@@ -1,0 +1,71 @@
+{
+  "alternatives": [
+    {
+      "name": "Ubersuggest",
+      "note": "Budget SEO suite with a free account and paid plans from $29 a month, covering keyword research, audits and rank tracking for small sites.",
+      "slug": "ubersuggest"
+    },
+    {
+      "name": "Mangools",
+      "note": "Simpler, cheaper keyword and SERP research tools that suit bloggers and small teams who do not need Semrush's full breadth.",
+      "slug": "mangools"
+    },
+    {
+      "name": "Screaming Frog",
+      "note": "Desktop crawler with a free version for technical site audits, a strong low-cost pairing with free keyword tools.",
+      "slug": "screaming-frog"
+    }
+  ],
+  "category": "SEO & Marketing",
+  "cons": [
+    "Paid plans start at a premium price, and the entry SEO plan lacks some fuller keyword, content optimisation and AI prompt features reserved for higher tiers.",
+    "The free plan's 10 reports per day and single demo project are enough for sampling, not for running ongoing SEO for a real website.",
+    "The trial requires a card and converts automatically, and cancelling involves a confirmation step, so forgetting it can mean an unwanted subscription.",
+    "Extra users start at $45 per month and several toolkits are paid add-ons, making Semrush expensive for small teams with tight budgets."
+  ],
+  "features": [
+    "Keyword research and competitor analysis tools show search demand, difficulty and the domains competing for a topic, with fuller optimisation tools on the Starter plan and above.",
+    "Position Tracking monitors keyword rankings daily, covering 500 keywords on the SEO and Starter plans, 1,500 on Pro+ and 5,000 on Advanced.",
+    "Site Audit crawls your website for technical and on-page SEO problems, with an AI-ready audit version included from the Starter plan upwards.",
+    "AI visibility reporting tracks how your brand appears in AI search, including sentiment monitoring and custom prompts; Starter tracks 50 prompts daily with 300 AI visibility reports per day.",
+    "Backlink and traffic analytics help you study competitors' link profiles and strongest pages, while MCP access on Starter and above connects Semrush data to AI assistants.",
+    "Pro+ adds historical SEO data, content optimisation, keyword cannibalisation analysis and multi-location or multi-device tracking for larger teams and agencies."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Semrush's official SEO and AI Search pricing page: the Free plan includes 1 demo project, 10 reports per day across all vital tools, Help Center access and AI Visibility features.",
+    "Multiple recent reports of Semrush's official pricing and terms consistently state the free plan needs no credit card, while the 7-day free trial on paid plans does require a card and bills automatically unless cancelled, so confirm both at sign-up.",
+    "Plan prices did not render in the official page text we could read; multiple recent reports of that same official pricing consistently list SEO at $139 per month, Starter at $199, Pro+ at $299 and Advanced at $549, or $117.33, $165.17, $248.17 and $455.67 per month billed annually.",
+    "Officially listed limits give SEO and Starter 5 websites to monitor and 500 keywords tracked daily, Pro+ 15 websites and 1,500 keywords, and Advanced 40 websites and 5,000 keywords.",
+    "Additional users are an official add-on starting at $45 per month, and reporting, content and other toolkits can cost extra, so the headline price is rarely the full team cost.",
+    "Recent reports of Semrush's refund policy describe a one-time 7-day money-back guarantee only for first-time subscriptions of 12 months or longer paid by card, with no refunds on monthly plans."
+  ],
+  "how_to_use": [
+    "Create a free Semrush account on the official site without a card, then spend your 10 daily reports deliberately on your most important keywords and competitors.",
+    "Set up the demo project for your own domain, run a Site Audit, and fix the errors and warnings most likely to affect crawling, indexing and page experience first.",
+    "Research one topic in the keyword tools, note difficulty and intent, and check which competitor pages rank before writing or updating content.",
+    "If you start the 7-day trial, set a cancellation reminder immediately, connect your real projects, and test daily Position Tracking and AI visibility reports with actual campaign data.",
+    "Before the trial ends, export the reports you need, compare the plan limits against your real usage, and cancel through the official process if the subscription will not pay for itself."
+  ],
+  "intro": [
+    "Semrush is a broad SEO and online marketing platform, now positioning itself around brand visibility in both Google search and AI answers. It combines keyword research, competitor analysis, daily position tracking, site audits, backlink data and AI visibility reporting in one account, with extra toolkits sold alongside the core plans.",
+    "This semrush review: features and free limits needs to separate two different free routes. Semrush offers a permanent free plan, but it is tightly capped at one demo project and 10 reports per day across its main tools. Separately, paid plans come with a 7-day free trial, and recent reports of Semrush's official terms consistently say that trial needs a credit card and converts to a paid subscription unless you cancel in time.",
+    "Semrush suits agencies, in-house marketers and businesses that will use several of its tools every week and can spread the subscription across real campaigns. If you only check keywords occasionally or run one small website, the free plan plus the cheaper alternatives below will usually be the smarter spend."
+  ],
+  "meta_description": "Semrush review: features and free limits, the 10-reports-a-day free plan, the 7-day card-required trial, current plan prices, pros, cons and cheaper alternatives.",
+  "official_url": "https://www.semrush.com",
+  "pros": [
+    "Breadth is the strength: keyword research, daily rank tracking, audits, backlinks and AI visibility sit in one platform instead of several subscriptions.",
+    "Daily position tracking and AI prompt monitoring suit teams that report on visibility frequently and need fresher data than weekly tools provide.",
+    "The free plan needs no card and never expires, so you can learn the interface and check a few reports each day before committing.",
+    "A 7-day trial of paid plans lets serious buyers test real projects, limits and reporting before the first charge, provided they cancel in time."
+  ],
+  "related": [
+    "ubersuggest",
+    "mangools",
+    "google-keyword-planner"
+  ],
+  "slug": "semrush",
+  "status": "published",
+  "title": "Semrush Review: Features and Free Limits Explained",
+  "tool_name": "Semrush"
+}

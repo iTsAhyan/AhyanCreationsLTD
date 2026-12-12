@@ -45,10 +45,10 @@ number,category,tool,target_keyword,slug,internal_link_1,internal_link_2,interna
 44,AI Productivity & Research,Gamma,gamma review: features and free limits,gamma,beautiful-ai,elicit,consensus
 45,AI Productivity & Research,Beautiful.ai,beautiful.ai review: features and free limits,beautiful-ai,elicit,consensus,motion
 46,AI Productivity & Research,Elicit,elicit review: features and free limits,elicit,consensus,motion,reclaim-ai
-47,AI Productivity & Research,Consensus,consensus review: features and free limits,consensus,motion,reclaim-ai,mem-ai
-48,AI Productivity & Research,Motion,motion review: features and free limits,motion,reclaim-ai,mem-ai,napkin-ai
-49,AI Productivity & Research,Reclaim.ai,reclaim.ai review: features and free limits,reclaim-ai,mem-ai,napkin-ai,notion-ai
-50,AI Productivity & Research,Mem AI,mem ai review: features and free limits,mem-ai,napkin-ai,notion-ai,google-notebooklm
+47,AI Productivity & Research,Consensus,consensus review: features and free limits,consensus,motion,reclaim-ai,capacities
+48,AI Productivity & Research,Motion,motion review: features and free limits,motion,reclaim-ai,capacities,napkin-ai
+49,AI Productivity & Research,Reclaim.ai,reclaim.ai review: features and free limits,reclaim-ai,capacities,napkin-ai,notion-ai
+50,AI Productivity & Research,Capacities,capacities review: features and free limits,capacities,napkin-ai,notion-ai,google-notebooklm
 51,AI Productivity & Research,Napkin AI,napkin ai review: features and free limits,napkin-ai,notion-ai,google-notebooklm,otter-ai
 52,SEO & Marketing,Ahrefs,ahrefs review: features and free limits,ahrefs,semrush,ubersuggest,mangools
 53,SEO & Marketing,Semrush,semrush review: features and free limits,semrush,ubersuggest,mangools,google-keyword-planner

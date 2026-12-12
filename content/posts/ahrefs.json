@@ -1,0 +1,71 @@
+{
+  "alternatives": [
+    {
+      "name": "Ubersuggest",
+      "note": "Much cheaper SEO suite with a free account and paid plans from $29 a month, better for beginners who need keyword, audit and rank data on a budget.",
+      "slug": "ubersuggest"
+    },
+    {
+      "name": "Mangools",
+      "note": "Beginner-friendly keyword and SERP tools with a lower-cost entry point, worth testing if Ahrefs feels too complex or expensive.",
+      "slug": "mangools"
+    },
+    {
+      "name": "Google Keyword Planner",
+      "note": "Google's own free keyword tool inside Google Ads, useful for search volume ranges and ad-focused keyword ideas at no cost.",
+      "slug": "google-keyword-planner"
+    }
+  ],
+  "category": "SEO & Marketing",
+  "cons": [
+    "There is no free trial of paid plans, so testing full competitor research means paying at least for the entry plan or a month of Lite.",
+    "Main plans are expensive for beginners, include only one user, and extra seats, add-ons and pay-as-you-go data can raise the real cost quickly.",
+    "Rank Tracker updates weekly rather than daily, which matters if you need fast feedback after publishing or during a ranking drop.",
+    "Refunds are generally not issued, so buying the wrong tier or forgetting a renewal is a costly mistake compared with tools offering money-back guarantees."
+  ],
+  "features": [
+    "Site Explorer shows a domain's organic keywords, top pages, estimated traffic and backlink profile, making it the core tool for competitor research and link building.",
+    "Keywords Explorer provides search volume, keyword difficulty, traffic potential and related ideas, with clusters, search intents and translations added on higher plans.",
+    "Site Audit crawls your site for technical and on-page SEO issues, tracks a Health Score over time and, on paid plans, keeps checking between full crawls.",
+    "Rank Tracker monitors keyword positions on a weekly update cycle, with tracked keyword allowances rising from 750 on Lite to 5,000 on Advanced.",
+    "Brand Radar and tracked AI prompts measure how often your brand is mentioned in AI answers, with monthly prompt checks included on paid plans and larger packages sold separately.",
+    "Content Explorer, Batch Analysis, API and MCP access support larger research jobs, letting teams pull Ahrefs data into reports and AI assistants."
+  ],
+  "free_limits": [
+    "Verified on December 13, 2026 against Ahrefs' official pricing and Ahrefs Free pages: there is no free trial of paid plans, but Ahrefs Free is a permanent free account with no credit card and no expiry date.",
+    "On Ahrefs Free, Site Explorer, Site Audit and Web Analytics work only for verified websites you own; Social Media Manager, AI Content Helper and the SEO Toolbar need no verification.",
+    "Free limits officially listed include unlimited verified websites, 5,000 Site Audit crawl credits per month per project, 1,000 backlinks and keywords visible at once, up to 1 million Web Analytics events per project and 1 free AI Content Helper document per month.",
+    "The official pricing page's plan prices did not render in the text we could read; multiple recent reports of that same official pricing consistently list Starter at $29 per month, Lite at $129, Standard at $249 and Advanced at $449 before tax, so confirm your price at checkout.",
+    "Officially listed Lite limits include 5 non-verified projects, 6 months of historical data, 750 tracked keywords, 100,000 crawl credits and 1,000 credits per user, with one user included and up to two more at $40 per month each.",
+    "Ahrefs states it does not issue refunds in general, although monthly subscribers who have not used the service may request one."
+  ],
+  "how_to_use": [
+    "Create an Ahrefs Free account on the official site, verify ownership of your website, and review Site Explorer to see your ranking keywords, top pages and backlinks.",
+    "Run a Site Audit on your verified site, fix the highest-impact errors first, then recrawl to confirm the Health Score improves.",
+    "Use the free SEO Toolbar and free checkers for quick Domain Rating and keyword ideas on any site, while remembering full competitor reports need a paid plan.",
+    "If you upgrade, start with Keywords Explorer for one topic: check difficulty and traffic potential, save promising terms to a list and compare the pages already ranking.",
+    "Add your most important keywords to Rank Tracker, review weekly movement alongside content changes, and export reports before any plan change."
+  ],
+  "intro": [
+    "Ahrefs is one of the best-known SEO platforms, built around its own web crawler and large backlink and keyword databases. Marketers use it to see which keywords a site ranks for, which pages earn organic traffic, who links to a competitor, and which technical problems might be holding a site back. It has also added tracking for how brands appear in AI answers.",
+    "This ahrefs review: features and free limits starts with a distinction Ahrefs itself stresses. There is no free trial of the paid plans and Ahrefs says it never runs discounts, but there is a permanent free account, Ahrefs Free, formerly Ahrefs Webmaster Tools. It needs no credit card and has no expiry date, yet its main reports only work on websites you verify you own.",
+    "Ahrefs suits SEO professionals, agencies and serious site owners who will use backlink, keyword and audit data every week. Beginners with one small site should start with Ahrefs Free on their own domain, then compare the cheaper alternatives below before paying, because full competitor research is firmly a paid feature."
+  ],
+  "meta_description": "Ahrefs review: features and free limits, what Ahrefs Free covers on verified sites, why there is no trial, paid plan prices, pros, cons and cheaper alternatives.",
+  "official_url": "https://ahrefs.com",
+  "pros": [
+    "Backlink and keyword data depth is why professionals pay for Ahrefs, and Site Explorer puts competitors' traffic pages and links in one report.",
+    "Ahrefs Free is genuinely permanent and card-free, giving site owners useful audit, keyword and backlink data on their own domains at no cost.",
+    "Site Audit, Rank Tracker, AI visibility tracking, API and MCP access cover most SEO workflows without stitching together several separate tools.",
+    "There are no contracts or setup fees, and you can switch or cancel from account settings, falling back to the free account."
+  ],
+  "related": [
+    "semrush",
+    "ubersuggest",
+    "mangools"
+  ],
+  "slug": "ahrefs",
+  "status": "published",
+  "title": "Ahrefs Review: Features and Free Limits Explained",
+  "tool_name": "Ahrefs"
+}
