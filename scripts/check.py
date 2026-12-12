@@ -145,6 +145,24 @@ def main():
         for extra in ("sitemap.xml", "feed.xml", "posts.json"):
             if f"{base_path}{extra}" not in href_set:
                 errors.append(f"{label}: footer link to /{extra} missing")
+        # Header Menu Bar: logo left, Menu right with 9 categories +
+        # About/Privacy/Terms and Conditions/Contact on every page.
+        for needle, what in (
+                ('class="site-menu"', "header menu"),
+                ('aria-controls="site-menu-panel"', "menu button"),
+                ('id="site-menu-panel"', "menu panel"),
+                (">Menu</span>", "Menu label"),
+                (">About Us</span>", "menu About Us"),
+                (">Privacy Policy</span>", "menu Privacy Policy"),
+                (">Terms and Conditions</span>", "menu Terms and Conditions"),
+                (">Contact Us</span>", "menu Contact Us")):
+            if needle not in raw_page:
+                errors.append(f"{label}: {what} missing")
+        menu_cats = raw_page.count('class="menu-link" href="'
+                                   f'{base_path}category/')
+        if menu_cats != 9:
+            errors.append(f"{label}: {menu_cats} menu category links, "
+                          f"expected 9")
         if f"© 2026 {ORGANIZATION}. All rights reserved." not in raw_page:
             errors.append(f"{label}: copyright credit missing")
         if f"Founded by {AUTHOR}" not in raw_page:
@@ -379,6 +397,11 @@ def main():
             ('id="all-posts-grid"', "all-posts grid"),
             ('id="result-count" aria-live="polite"', "result count"),
             ('id="no-results"', "no-results state"),
+            ('id="posts-pager"', "posts pager"),
+            ('id="prev-page" disabled>Previous</button>', "Previous button"),
+            ('id="next-page">Load More</button>', "Load More button"),
+            ('id="page-status" aria-live="polite"', "page status"),
+            ("var PER_PAGE = 10", "10-per-page pager script"),
             ('"SearchAction"', "SearchAction JSON-LD"),
             ("?q={search_term_string}", "SearchAction target")):
         if needle not in home_raw:

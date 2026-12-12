@@ -558,6 +558,15 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url,
             f"credit missing")
         href_set = {href for href, _r, _c in page.links}
         audit.record(
+            "Header menu (9 categories + About/Privacy/Terms/Contact)",
+            'class="site-menu"' in raw
+            and 'id="site-menu-panel"' in raw
+            and raw.count('class="menu-link" href="'
+                          f'{base_path}category/') == 9
+            and ">Terms and Conditions</span>" in raw
+            and ">Privacy Policy</span>" in raw,
+            f"{slug}: header menu or its category/company links missing")
+        audit.record(
             "Footer company links + copyright credit",
             all(f"{base_path}{c['slug']}" in href_set
                 for c in COMPANY_PAGES)
@@ -651,12 +660,18 @@ def audit_site(audit, out, base_path, origin, published, categories,
                 ('id="site-search" name="q" type="search"', "search input"),
                 ('id="all-posts-grid"', "all-posts grid"),
                 ('id="result-count" aria-live="polite"', "result count"),
+                ('id="posts-pager"', "posts pager"),
+                ('id="prev-page" disabled>Previous</button>',
+                 "Previous button"),
+                ('id="next-page">Load More</button>', "Load More button"),
+                ('id="page-status" aria-live="polite"', "page status"),
+                ("var PER_PAGE = 10", "10-per-page pager script"),
                 ('"SearchAction"', "SearchAction"),
                 ("?q={search_term_string}", "SearchAction target")):
             if needle not in home_raw:
                 home_problems.append(f"missing {label}")
         audit.record(
-            "Homepage all posts + search/filter + SearchAction",
+            "Homepage all posts + search/filter/pager + SearchAction",
             not home_problems,
             "home: " + "; ".join(home_problems))
     for company in COMPANY_PAGES:
