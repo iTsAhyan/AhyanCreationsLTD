@@ -628,6 +628,37 @@ def audit_site(audit, out, base_path, origin, published, categories,
             f'"founder": {{"@type": "Person", "name": "{AUTHOR}"}}'
             in home_raw and SUPPORT_EMAIL in home_raw,
             "home: Organization founder Ahyan / support email missing")
+        # Homepage carries ALL published posts + live search/filter:
+        # every post linked once as a card, search input, category
+        # pills (All + one per category), SearchAction schema whose
+        # ?q= target the page script actually honours.
+        home_problems = []
+        card_count = home_raw.count('class="card"')
+        if card_count != len(published):
+            home_problems.append(
+                f"{card_count} post cards, expected {len(published)}")
+        missing = [p["slug"] for p in published
+                   if f'href="{base_path}{title_slug(p)}"' not in home_raw]
+        if missing:
+            home_problems.append(
+                f"{len(missing)} post(s) not linked: {missing[:3]}")
+        pill_count = home_raw.count('data-filter="')
+        if pill_count != len(categories) + 1:
+            home_problems.append(
+                f"{pill_count} filter pills, expected "
+                f"{len(categories) + 1}")
+        for needle, label in (
+                ('id="site-search" name="q" type="search"', "search input"),
+                ('id="all-posts-grid"', "all-posts grid"),
+                ('id="result-count" aria-live="polite"', "result count"),
+                ('"SearchAction"', "SearchAction"),
+                ("?q={search_term_string}", "SearchAction target")):
+            if needle not in home_raw:
+                home_problems.append(f"missing {label}")
+        audit.record(
+            "Homepage all posts + search/filter + SearchAction",
+            not home_problems,
+            "home: " + "; ".join(home_problems))
     for company in COMPANY_PAGES:
         company_file = out / f"{company['slug']}.html"
         if not company_file.exists():

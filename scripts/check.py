@@ -352,6 +352,38 @@ def main():
             errors.append(f"{post['slug']}: orphan post, not linked "
                           f"from its category page")
 
+    # Homepage: ALL published posts as cards + live search/filter.
+    home_raw = (out / "index.html").read_text(encoding="utf-8",
+                                              errors="replace")
+    published_posts = [p for p in posts if p["status"] == "published"]
+    home_hrefs = {href for href, _r in pages[out / "index.html"].links} \
+        if (out / "index.html") in pages else set()
+    missing_home = [p["slug"] for p in published_posts
+                    if f"{base_path}{title_slug(p)}" not in home_hrefs]
+    if missing_home:
+        errors.append(f"index.html: {len(missing_home)} published post(s) "
+                      f"not linked from homepage: {missing_home[:5]}")
+    card_count = home_raw.count('class="card"')
+    if card_count != len(published_posts):
+        errors.append(f"index.html: {card_count} post cards, expected "
+                      f"{len(published_posts)} (all published posts)")
+    home_categories = {p["category"] for p in published_posts}
+    pill_count = home_raw.count('data-filter="')
+    if pill_count != len(home_categories) + 1:
+        errors.append(f"index.html: {pill_count} category filter pills, "
+                      f"expected {len(home_categories) + 1} (All + categories)")
+    for needle, label in (
+            ('id="search-form"', "search form"),
+            ('id="site-search" name="q" type="search"', "search input"),
+            ('for="site-search"', "search label"),
+            ('id="all-posts-grid"', "all-posts grid"),
+            ('id="result-count" aria-live="polite"', "result count"),
+            ('id="no-results"', "no-results state"),
+            ('"SearchAction"', "SearchAction JSON-LD"),
+            ("?q={search_term_string}", "SearchAction target")):
+        if needle not in home_raw:
+            errors.append(f"index.html: homepage missing {label}")
+
     banned = re.compile(r"popunder|pop-under|window\.open\s*\(|location\.replace|"
                         r"adsterra.*pop|push-notification", re.IGNORECASE)
     scan_files = html_files + [out / name for name in
