@@ -1,0 +1,970 @@
+{
+  "adobe-express": {
+    "image_url": "https://images.pexels.com/photos/27934883/pexels-photo-27934883/free-photo-of-holding-graphic-tablet-device-blank-screen-mockup.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/27934883/",
+    "alt": "Designer drawing with a stylus on a tablet in front of colourful monitors",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "adobe-firefly": {
+    "image_url": "https://images.pexels.com/photos/4238489/pexels-photo-4238489.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/4238489/",
+    "alt": "Artist creating a colorful digital landscape illustration on a tablet",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "ahrefs": {
+    "image_url": "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6248959/",
+    "alt": "Person reviewing analytics dashboards on a laptop, illustrating Ahrefs SEO analysis",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 801
+  },
+  "alsoasked": {
+    "image_url": "https://images.pexels.com/photos/5756576/pexels-photo-5756576.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/5756576/",
+    "alt": "Man raising his hand to ask a question in a meeting, illustrating AlsoAsked People Also Ask research",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "answerthepublic": {
+    "image_url": "https://images.pexels.com/photos/5239879/pexels-photo-5239879.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/5239879/",
+    "alt": "Hands using a laptop on a wooden desk to browse search results, illustrating AnswerThePublic question research",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "beautiful-ai": {
+    "image_url": "https://images.pexels.com/photos/3182838/pexels-photo-3182838.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/3182838/",
+    "alt": "Person presenting slides on a laptop during a work meeting, illustrating Beautiful.ai presentation creation",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "bolt-new": {
+    "image_url": "https://images.pexels.com/photos/7667442/pexels-photo-7667442.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7667442/",
+    "alt": "Hands editing a website in a browser-based website builder on a laptop",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "buffer": {
+    "image_url": "https://images.pexels.com/photos/4549414/pexels-photo-4549414.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/4549414/",
+    "alt": "Person managing social media across a smartphone and laptop, illustrating Buffer social scheduling",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "canva": {
+    "image_url": "https://images.pexels.com/photos/6615036/pexels-photo-6615036.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6615036/",
+    "alt": "White desk covered with design sketches, prints and creative tools",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "canva-magic-media": {
+    "image_url": "https://images.pexels.com/photos/6319744/pexels-photo-6319744.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6319744/",
+    "alt": "Designer creating colorful media graphics on a laptop at desk",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "capacities": {
+    "image_url": "https://images.pexels.com/photos/5124881/pexels-photo-5124881.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/5124881/",
+    "alt": "Hands writing notes in a planner on a desk, illustrating Capacities note-taking and organization",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "capcut": {
+    "image_url": "https://images.pexels.com/photos/8100059/pexels-photo-8100059.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/8100059/",
+    "alt": "Person editing video at computer workstation with colorful ambient lighting",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "chatgpt": {
+    "image_url": "https://images.pexels.com/photos/16094043/pexels-photo-16094043.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/16094043/",
+    "alt": "Person typing on a laptop showing the ChatGPT interface",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "claude": {
+    "image_url": "https://images.pexels.com/photos/5387292/pexels-photo-5387292.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/5387292/",
+    "alt": "Hands typing on a laptop beside a patterned notebook",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "cloudconvert": {
+    "image_url": "https://images.pexels.com/photos/5387244/pexels-photo-5387244.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/5387244/",
+    "alt": "Hands typing on a laptop while reviewing documents spread across a desk",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "cloudflare-pages": {
+    "image_url": "https://images.pexels.com/photos/4508751/pexels-photo-4508751.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/4508751/",
+    "alt": "Long aisle between server racks in a modern data center",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "codepen": {
+    "image_url": "https://images.pexels.com/photos/7988114/pexels-photo-7988114.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7988114/",
+    "alt": "Developer workspace with code displayed across two screens",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 801
+  },
+  "consensus": {
+    "image_url": "https://images.pexels.com/photos/8533011/pexels-photo-8533011.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/8533011/",
+    "alt": "Researchers collaborating over scientific documents in a laboratory, illustrating Consensus research search",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 675
+  },
+  "convertio": {
+    "image_url": "https://images.pexels.com/photos/246951/pexels-photo-246951.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/246951/",
+    "alt": "Illustration of two laptops exchanging folders, symbolizing online file conversion and transfer",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "coolors": {
+    "image_url": "https://images.pexels.com/photos/5933/color-paint-palette-wall-painting.jpg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/5933/",
+    "alt": "Fanned-out paint colour swatch deck on a blue surface",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "copy-ai": {
+    "image_url": "https://images.pexels.com/photos/6476260/pexels-photo-6476260.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6476260/",
+    "alt": "Marketing team working on laptops around a table with charts",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 801
+  },
+  "cursor": {
+    "image_url": "https://images.pexels.com/photos/34803974/pexels-photo-34803974.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/34803974/",
+    "alt": "Sunlit developer desk with a laptop displaying code",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "deepseek": {
+    "image_url": "https://images.pexels.com/photos/30530416/pexels-photo-30530416.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/30530416/",
+    "alt": "Laptop screen displaying the DeepSeek AI chat interface",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "descript": {
+    "image_url": "https://images.pexels.com/photos/5083628/pexels-photo-5083628.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/5083628/",
+    "alt": "Creator editing podcast audio on laptop with recording equipment",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "elevenlabs": {
+    "image_url": "https://images.pexels.com/photos/6860630/pexels-photo-6860630.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6860630/",
+    "alt": "Professional condenser microphone with pop filter in recording studio",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 801
+  },
+  "elicit": {
+    "image_url": "https://images.pexels.com/photos/9572539/pexels-photo-9572539.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/9572539/",
+    "alt": "People studying with books and laptops in a library, illustrating Elicit research assistance",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "figma": {
+    "image_url": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/196644/",
+    "alt": "UX and UI wireframe sketches on paper beside a smartphone",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "fireflies-ai": {
+    "image_url": "https://images.pexels.com/photos/7792818/pexels-photo-7792818.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7792818/",
+    "alt": "Team collaborating around a conference table, illustrating Fireflies.ai meeting notes",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "flux-ai": {
+    "image_url": "https://images.pexels.com/photos/32813707/pexels-photo-32813707.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/32813707/",
+    "alt": "Abstract AI-style artwork with flowing blue white and gold shapes",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "frase": {
+    "image_url": "https://images.pexels.com/photos/273222/pexels-photo-273222.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/273222/",
+    "alt": "Person working at a desk with a laptop, coffee and notebook, illustrating Frase SEO content writing",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "freepik-ai-image-generator": {
+    "image_url": "https://images.pexels.com/photos/13451104/pexels-photo-13451104.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/13451104/",
+    "alt": "Graphic designer working on creative images at a computer",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "gamma": {
+    "image_url": "https://images.pexels.com/photos/6476783/pexels-photo-6476783.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6476783/",
+    "alt": "Woman presenting to a small group, illustrating Gamma presentations",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 801
+  },
+  "github-copilot": {
+    "image_url": "https://images.pexels.com/photos/3184357/pexels-photo-3184357.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/3184357/",
+    "alt": "Developers working together at computers in a bright modern office",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 801
+  },
+  "google-fonts": {
+    "image_url": "https://images.pexels.com/photos/34704360/pexels-photo-34704360/free-photo-of-detalhe-das-letras-de-uma-impressora-antiga.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/34704360/",
+    "alt": "Vintage metal letterpress printing blocks with raised type characters",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 963
+  },
+  "google-gemini": {
+    "image_url": "https://images.pexels.com/photos/16380905/pexels-photo-16380905/free-photo-of-smartfon-internet-spojenie-pripojenie.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/16380905/",
+    "alt": "Hand holding smartphone showing an AI chatbot app page",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "google-keyword-planner": {
+    "image_url": "https://images.pexels.com/photos/17499709/pexels-photo-17499709.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/17499709/",
+    "alt": "Laptop on a desk displaying keyword planning and SEO tools, illustrating Google Keyword Planner",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 540
+  },
+  "google-notebooklm": {
+    "image_url": "https://images.pexels.com/photos/5708857/pexels-photo-5708857.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/5708857/",
+    "alt": "Study desk with a laptop and notebook seen from above, illustrating Google NotebookLM research notes",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "grammarly": {
+    "image_url": "https://images.pexels.com/photos/7968061/pexels-photo-7968061.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7968061/",
+    "alt": "Person reviewing a printed script with red editorial marks",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "grok": {
+    "image_url": "https://images.pexels.com/photos/6214965/pexels-photo-6214965.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6214965/",
+    "alt": "Person holding two smartphones for social media messaging",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "gtmetrix": {
+    "image_url": "https://images.pexels.com/photos/34069/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/34069/",
+    "alt": "Laptop displaying website analytics charts and performance data",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-ai-image-generators": {
+    "image_url": "https://images.pexels.com/photos/14965845/pexels-photo-14965845/free-photo-of-abstract-colorful-painting.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/14965845/",
+    "alt": "Vibrant abstract digital painting with bold colorful brushstrokes",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 838
+  },
+  "guide-background-removers": {
+    "image_url": "https://images.pexels.com/photos/8015461/pexels-photo-8015461.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/8015461/",
+    "alt": "White cosmetic product containers on a seamless white background",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-chatgpt-plus-alternatives": {
+    "image_url": "https://images.pexels.com/photos/31466992/pexels-photo-31466992.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/31466992/",
+    "alt": "Hand holding phone with alternative AI chat interface over laptop",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-code-assistants": {
+    "image_url": "https://images.pexels.com/photos/6804604/pexels-photo-6804604.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6804604/",
+    "alt": "Developer coding at a computer in an office",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-convert-audio-video": {
+    "image_url": "https://images.pexels.com/photos/29505140/pexels-photo-29505140.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/29505140/",
+    "alt": "Monitor displaying professional video editing software timeline close-up",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-image-resizers-converters": {
+    "image_url": "https://images.pexels.com/photos/1970801/pexels-photo-1970801.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/1970801/",
+    "alt": "Person editing photos on a desktop computer monitor",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-logo-generators": {
+    "image_url": "https://images.pexels.com/photos/8546658/pexels-photo-8546658.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/8546658/",
+    "alt": "Graphic designer workspace with color swatches and laptop",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-notion-alternatives": {
+    "image_url": "https://images.pexels.com/photos/5588395/pexels-photo-5588395.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/5588395/",
+    "alt": "Person writing notes in a notebook at a tidy desk",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-ocr-tools": {
+    "image_url": "https://images.pexels.com/photos/3791246/pexels-photo-3791246.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/3791246/",
+    "alt": "Woman lifting scanner lid at an office photocopier",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-pdf-merge-split-compress": {
+    "image_url": "https://images.pexels.com/photos/4792288/pexels-photo-4792288.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/4792288/",
+    "alt": "Organized paperwork inside an accordion file folder close-up",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 801
+  },
+  "guide-photoshop-alternatives": {
+    "image_url": "https://images.pexels.com/photos/31313716/pexels-photo-31313716.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/professional-photography-editing-workspace-31313716/",
+    "alt": "Hand editing a cityscape photo on a tablet with a stylus in a photography workspace",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-presentation-makers": {
+    "image_url": "https://images.pexels.com/photos/7648054/pexels-photo-7648054.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7648054/",
+    "alt": "Audience attending a business presentation with slides in a conference room",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-qr-codes-short-links": {
+    "image_url": "https://images.pexels.com/photos/278430/pexels-photo-278430.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/278430/",
+    "alt": "Smartphone screen displaying a large QR code",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 640
+  },
+  "guide-remove-watermarks-objects": {
+    "image_url": "https://images.pexels.com/photos/7610529/pexels-photo-7610529.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7610529/",
+    "alt": "Flat-lay of a photo editing workstation with a laptop",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 801
+  },
+  "guide-research-study-assistants": {
+    "image_url": "https://images.pexels.com/photos/9572338/pexels-photo-9572338.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/9572338/",
+    "alt": "Students studying together at a wooden table in a library",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-summarize-pdfs": {
+    "image_url": "https://images.pexels.com/photos/5537544/pexels-photo-5537544.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/5537544/",
+    "alt": "Person highlighting text in a printed document at a desk",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-transcribe-audio-video": {
+    "image_url": "https://images.pexels.com/photos/7120912/pexels-photo-7120912.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7120912/",
+    "alt": "Woman wearing headphones writing in a notebook at a desk",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 801
+  },
+  "guide-trim-crop-compress-mp4": {
+    "image_url": "https://images.pexels.com/photos/32774292/pexels-photo-32774292.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200",
+    "source_page": "https://www.pexels.com/photo/32774292/",
+    "alt": "Video editing timeline on a computer screen in a dark studio",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 627
+  },
+  "guide-voice-text-to-speech": {
+    "image_url": "https://images.pexels.com/photos/8412319/pexels-photo-8412319.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=675",
+    "source_page": "https://www.pexels.com/photo/8412319/",
+    "alt": "Person recording voice with headphones and studio microphone",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 675
+  },
+  "guide-writing-paraphrasing": {
+    "image_url": "https://images.pexels.com/photos/8518655/pexels-photo-8518655.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/8518655/",
+    "alt": "Person writing in a notebook beside an open laptop on a wooden table",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "hailuo-ai": {
+    "image_url": "https://images.pexels.com/photos/8088396/pexels-photo-8088396.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=675",
+    "source_page": "https://www.pexels.com/photo/8088396/",
+    "alt": "Hand operating professional video camera showing live monitor feed",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 675
+  },
+  "have-i-been-pwned": {
+    "image_url": "https://images.pexels.com/photos/3002282/pexels-photo-3002282.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/3002282/",
+    "alt": "Red padlock closed on a laptop keyboard, symbolizing password and data breach security",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "heygen": {
+    "image_url": "https://images.pexels.com/photos/6285285/pexels-photo-6285285.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6285285/",
+    "alt": "Woman presenter speaking on laptop screen during video call",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "iconify": {
+    "image_url": "https://images.pexels.com/photos/31148083/pexels-photo-31148083/free-photo-of-close-up-of-mobile-phone-home-screen-with-apps.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/31148083/",
+    "alt": "Smartphone home screen displaying a grid of app icons",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "ideogram": {
+    "image_url": "https://images.pexels.com/photos/6475821/pexels-photo-6475821.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6475821/",
+    "alt": "Typography poster showing letter A in many creative styles",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 900
+  },
+  "ilovepdf": {
+    "image_url": "https://images.pexels.com/photos/8297126/pexels-photo-8297126.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/8297126/",
+    "alt": "Person reviewing documents and a calculator at a wooden desk",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "jasper-ai": {
+    "image_url": "https://images.pexels.com/photos/7970815/pexels-photo-7970815.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7970815/",
+    "alt": "Marketing workspace with laptop showing social media content",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "jsfiddle": {
+    "image_url": "https://images.pexels.com/photos/37085301/pexels-photo-37085301.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/37085301/",
+    "alt": "Laptop screen showing code in a dark-themed editor outdoors",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "kling-ai": {
+    "image_url": "https://images.pexels.com/photos/3062535/pexels-photo-3062535.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/3062535/",
+    "alt": "Film crew operating professional camera equipment outdoors under white canopy",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 675
+  },
+  "krea-ai": {
+    "image_url": "https://images.pexels.com/photos/27934883/pexels-photo-27934883.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/27934883/",
+    "alt": "Artist drawing on tablet beside monitor with colorful abstract graphics",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "leonardo-ai": {
+    "image_url": "https://images.pexels.com/photos/4443133/pexels-photo-4443133.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/4443133/",
+    "alt": "Digital artist painting on a drawing tablet beside a laptop",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "lovable": {
+    "image_url": "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/1181244/",
+    "alt": "Person building a mobile app on a laptop while holding a smartphone",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 801
+  },
+  "luma-dream-machine": {
+    "image_url": "https://images.pexels.com/photos/14984140/pexels-photo-14984140/free-photo-of-clouds-over-hills-and-river.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/14984140/",
+    "alt": "Dreamy moody landscape with rolling hills clouds and distant river",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "mailchimp": {
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Polish_Post%2C_mailbox.jpg/1280px-Polish_Post%2C_mailbox.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Polish_Post,_mailbox.jpg",
+    "alt": "Mailbox for letters, illustrating Mailchimp email marketing",
+    "credit": "Zalasem1, CC BY 4.0, via Wikimedia Commons",
+    "width": 1280,
+    "height": 960
+  },
+  "mangools": {
+    "image_url": "https://images.pexels.com/photos/669615/pexels-photo-669615.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/669615/",
+    "alt": "Person analyzing printed charts and taking notes at a workspace, illustrating Mangools SEO research",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 795
+  },
+  "microsoft-copilot": {
+    "image_url": "https://images.pexels.com/photos/7993945/pexels-photo-7993945.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7993945/",
+    "alt": "Professional working on laptop at a conference table",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "microsoft-designer-image-creator": {
+    "image_url": "https://images.pexels.com/photos/4348401/pexels-photo-4348401.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/4348401/",
+    "alt": "Designer working with laptop and tablet in bright creative studio",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 803
+  },
+  "midjourney": {
+    "image_url": "https://images.pexels.com/photos/13846240/pexels-photo-13846240.png?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=675",
+    "source_page": "https://www.pexels.com/photo/13846240/",
+    "alt": "Surreal digital painting of alien landscape under multiple celestial bodies",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 675
+  },
+  "motion": {
+    "image_url": "https://images.pexels.com/photos/760710/pexels-photo-760710.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/760710/",
+    "alt": "Open planner showing a monthly calendar, illustrating Motion scheduling and planning",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 798
+  },
+  "murf-ai": {
+    "image_url": "https://images.pexels.com/photos/8412353/pexels-photo-8412353.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/8412353/",
+    "alt": "Person wearing headphones behind vintage microphone in recording studio",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "napkin-ai": {
+    "image_url": "https://images.pexels.com/photos/6326390/pexels-photo-6326390.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6326390/",
+    "alt": "Man drawing and labeling a diagram on a whiteboard, illustrating Napkin AI visual ideas",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "netlify": {
+    "image_url": "https://images.pexels.com/photos/6466141/pexels-photo-6466141.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6466141/",
+    "alt": "Server racks and networking equipment inside a data center",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "notion-ai": {
+    "image_url": "https://images.pexels.com/photos/5951544/pexels-photo-5951544.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/5951544/",
+    "alt": "Laptop, notebook and coffee on a workspace table near a window, illustrating Notion AI notes and workspace",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 801
+  },
+  "otter-ai": {
+    "image_url": "https://images.pexels.com/photos/8412322/pexels-photo-8412322.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/8412322/",
+    "alt": "Person wearing headphones at a professional studio microphone, illustrating Otter.ai voice transcription",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "pagespeed-insights": {
+    "image_url": "https://images.pexels.com/photos/248747/pexels-photo-248747.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/248747/",
+    "alt": "Car speedometer needle climbing past 100 km/h at night",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "pdf24-tools": {
+    "image_url": "https://images.pexels.com/photos/22046214/pexels-photo-22046214.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/22046214/",
+    "alt": "Man reviewing documents while using a laptop at an office desk",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 675
+  },
+  "perplexity-ai": {
+    "image_url": "https://images.pexels.com/photos/8085250/pexels-photo-8085250.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/8085250/",
+    "alt": "Woman researching with a laptop in a library setting",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "pexels": {
+    "image_url": "https://images.pexels.com/photos/16540903/pexels-photo-16540903/free-photo-of-a-man-in-mountains-taking-a-photo.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/16540903/",
+    "alt": "Photographer in an orange jacket shooting a mountain landscape at golden hour",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "photopea": {
+    "image_url": "https://images.pexels.com/photos/34168280/pexels-photo-34168280.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/34168280/",
+    "alt": "Person editing photos on a computer with keyboard and mouse",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 675
+  },
+  "pika": {
+    "image_url": "https://images.pexels.com/videos/17564232/3d-arcadian-cgi-digital-17564232.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/video/17564232/",
+    "alt": "Vibrant 3D animated tunnel of colorful rectangular geometric tubes",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 675
+  },
+  "pixelcut": {
+    "image_url": "https://images.pexels.com/photos/8532638/pexels-photo-8532638.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/8532638/",
+    "alt": "Plain black T-shirt product photo hanging against a white wall",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "playground-ai": {
+    "image_url": "https://images.pexels.com/photos/17483850/pexels-photo-17483850/free-photo-of-abstracto-resumen-tecnologia-microchip.png?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=675",
+    "source_page": "https://www.pexels.com/photo/17483850/",
+    "alt": "Playful isometric digital illustration of colorful geometric cityscape blocks",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 675
+  },
+  "poe": {
+    "image_url": "https://images.pexels.com/photos/10376167/pexels-photo-10376167.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/10376167/",
+    "alt": "Hands holding smartphone showing a text message conversation",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "quillbot": {
+    "image_url": "https://images.pexels.com/photos/9572504/pexels-photo-9572504.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/9572504/",
+    "alt": "Student writing and researching with laptop papers and notebooks",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "reclaim-ai": {
+    "image_url": "https://images.pexels.com/photos/6172482/pexels-photo-6172482.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6172482/",
+    "alt": "Person writing on a large wall calendar planner, illustrating Reclaim.ai calendar scheduling",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "recraft": {
+    "image_url": "https://images.pexels.com/photos/30889258/pexels-photo-30889258/free-photo-of-digital-art-creation-with-tablet-and-stylus.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/30889258/",
+    "alt": "Tablet displaying vibrant digital artwork with stylus resting nearby",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "regex101": {
+    "image_url": "https://images.pexels.com/photos/3872166/pexels-photo-3872166.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/3872166/",
+    "alt": "Dense, colourful lines of programming code on a screen",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "replit": {
+    "image_url": "https://images.pexels.com/photos/34803973/pexels-photo-34803973.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/34803973/",
+    "alt": "Laptop showing code beside a coffee mug on a desk",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "runway": {
+    "image_url": "https://images.pexels.com/photos/8102676/pexels-photo-8102676.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/8102676/",
+    "alt": "Colorist editing film footage on dual monitors in dark suite",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "rytr": {
+    "image_url": "https://images.pexels.com/photos/4050426/pexels-photo-4050426.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/4050426/",
+    "alt": "Freelance writer working on a laptop at home",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "screaming-frog": {
+    "image_url": "https://images.pexels.com/photos/139387/pexels-photo-139387.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/139387/",
+    "alt": "Laptop displaying website analytics and traffic reporting, illustrating Screaming Frog SEO audits",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "sejda": {
+    "image_url": "https://images.pexels.com/photos/7681321/pexels-photo-7681321.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7681321/",
+    "alt": "Hands signing and reviewing a multi-page document on a desk",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "semrush": {
+    "image_url": "https://images.pexels.com/photos/7109243/pexels-photo-7109243.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7109243/",
+    "alt": "Man reviewing marketing analytics on a laptop, illustrating Semrush marketing analysis",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "smallpdf": {
+    "image_url": "https://images.pexels.com/photos/955392/pexels-photo-955392.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/955392/",
+    "alt": "Hands signing a paper document with a fountain pen on a desk",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 801
+  },
+  "speedtest-by-ookla": {
+    "image_url": "https://images.pexels.com/photos/28348054/pexels-photo-28348054.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+    "source_page": "https://www.pexels.com/photo/smart-home-wireless-network-router-device-28348054/",
+    "alt": "Modern white Wi-Fi router with four antennas",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 675
+  },
+  "squoosh": {
+    "image_url": "https://images.pexels.com/photos/1279109/pexels-photo-1279109.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/1279109/",
+    "alt": "Laptop on a desk displaying a grid of photos",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 798
+  },
+  "stable-diffusion": {
+    "image_url": "https://images.pexels.com/photos/17485741/pexels-photo-17485741.png?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/17485741/",
+    "alt": "Digital illustration of artificial intelligence network and data streams",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 900
+  },
+  "sudowrite": {
+    "image_url": "https://images.pexels.com/photos/9572413/pexels-photo-9572413.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/9572413/",
+    "alt": "Writer pausing thoughtfully at a desk with vintage typewriter",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "suno": {
+    "image_url": "https://images.pexels.com/photos/7095424/pexels-photo-7095424.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7095424/",
+    "alt": "Music production setup with synthesizers MIDI controllers and laptop",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 675
+  },
+  "surfer-seo": {
+    "image_url": "https://images.pexels.com/photos/8036324/pexels-photo-8036324.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/8036324/",
+    "alt": "Man typing content on a laptop at a desk, illustrating Surfer SEO content optimization",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "tinypng": {
+    "image_url": "https://images.pexels.com/photos/7610442/pexels-photo-7610442.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7610442/",
+    "alt": "Flat lay of a laptop, DSLR camera and memory cards for photo work",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 801
+  },
+  "ubersuggest": {
+    "image_url": "https://images.pexels.com/photos/1704167/pexels-photo-1704167.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/1704167/",
+    "alt": "Workspace with SEO text overlay illustrating search optimisation strategy",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 675
+  },
+  "udio": {
+    "image_url": "https://images.pexels.com/photos/8133326/pexels-photo-8133326.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/8133326/",
+    "alt": "Two producers working at mixing console and vocal booth",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "unsplash": {
+    "image_url": "https://images.pexels.com/photos/15223034/pexels-photo-15223034/free-photo-of-close-up-of-an-slr-camera-lens.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/15223034/",
+    "alt": "Close-up of a camera lens with colourful light refractions",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "v0-by-vercel": {
+    "image_url": "https://images.pexels.com/photos/3888149/pexels-photo-3888149.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/3888149/",
+    "alt": "React code for a login form on a computer screen",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 797
+  },
+  "vercel": {
+    "image_url": "https://images.pexels.com/photos/5480781/pexels-photo-5480781.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/5480781/",
+    "alt": "Tall server racks with perforated fronts in a data center",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 798
+  },
+  "virustotal": {
+    "image_url": "https://images.pexels.com/photos/5380666/pexels-photo-5380666.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/5380666/",
+    "alt": "Hooded person at a multi-monitor computer setup in a dark room, evoking malware and cyber threats",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "windsurf": {
+    "image_url": "https://images.pexels.com/photos/3861972/pexels-photo-3861972.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/3861972/",
+    "alt": "Programmer typing code at a desk with multiple monitors",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "wolframalpha": {
+    "image_url": "https://images.pexels.com/photos/22690751/pexels-photo-22690751.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/22690751/",
+    "alt": "Chalkboard densely covered in handwritten mathematical formulas",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 675
+  },
+  "writesonic": {
+    "image_url": "https://images.pexels.com/photos/7818104/pexels-photo-7818104.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7818104/",
+    "alt": "Content planning notebook beside a laptop on a workspace",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 801
+  },
+  "_default": {
+    "image_url": "https://images.pexels.com/photos/29457406/pexels-photo-29457406.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/29457406/",
+    "alt": "Modern tech workspace with a large monitor, laptop and gadgets on a desk",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  }
+}
