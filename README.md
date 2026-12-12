@@ -38,6 +38,10 @@ index.html                   ← generated home page (committed)
 <title-slug>.html  (×120)    ← generated post pages, filename = slugified
                                full post title, one .html file per post
 category/<category>.html (×9)← generated category pages
+about-us.html, contact-us.html, privacy-policy.html,
+terms-of-service.html        ← generated company pages (footer-linked,
+                               in sitemap; contact form opens Gmail
+                               compose to support@ahyancreations.top)
 404.html, sitemap.xml, robots.txt, feed.xml, posts.json,
 _headers, _redirects         ← generated site files (committed)
 config.json                  ← origin + base_path + ad slots (edit this)
@@ -198,8 +202,20 @@ patterns appear in the output.
 3. Attach the root domain `ahyancreations.top` to this Pages project in
    Cloudflare. This replaces the previous homepage at the root.
 4. After deploy, verify the domain in Google Search Console and submit
-   `https://ahyancreations.top/sitemap.xml` (130 URLs: home + 9
-   categories + 120 posts, each with `<lastmod>`).
+   `https://ahyancreations.top/sitemap.xml` (134 URLs: home + 9
+   categories + 120 posts + 4 company pages, each with `<lastmod>`).
+
+## Credit and contact
+
+All content on ahyancreations.top is credited to **Ahyan** and
+**Ahyan Creations LTD**: every post carries the byline "By Ahyan ·
+Ahyan Creations LTD", Article structured data names Ahyan as author
+and Ahyan Creations LTD as publisher, the home-page Organization
+schema names Ahyan as founder, and every footer carries the copyright
+line. Contact: support@ahyancreations.top — the Contact Us page form
+(Subject + Message, Send Message button) opens the visitor's Gmail
+compose window pre-addressed to that inbox; the static site itself
+collects and stores nothing.
 
 ## What Ahyan must supply
 

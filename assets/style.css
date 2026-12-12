@@ -41,3 +41,7 @@ font-size:.92rem;padding-block:1.2rem;margin-top:2.5rem}
 .nav-list a{text-decoration:none}
 caption{text-align:left;font-weight:600;padding-block:.4rem}
 .site-footer .nav-list{margin-block:.6rem}
+.contact-form{max-width:40rem}
+.contact-form label{display:block;font-weight:600;margin-bottom:.3rem}
+.contact-form input[type=text],.contact-form textarea{width:100%;box-sizing:border-box;padding:.6rem .7rem;border:1px solid var(--border);border-radius:.5rem;background:var(--card);color:inherit;font:inherit}
+.contact-form button{padding:.65rem 1.4rem;border:0;border-radius:.5rem;background:var(--accent);color:#fff;font:inherit;font-weight:600;cursor:pointer}

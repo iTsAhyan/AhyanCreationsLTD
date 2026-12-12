@@ -26,7 +26,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from build import load_posts, post_file, post_type, title_slug, word_count, WORD_TARGET  # noqa: E402
+from build import (AUTHOR, COMPANY_PAGES, ORGANIZATION, SUPPORT_EMAIL,  # noqa: E402
+                   load_posts, post_file, post_type, title_slug, word_count,
+                   WORD_TARGET)
 
 
 class Page(HTMLParser):
@@ -134,6 +136,21 @@ def main():
         for prop in ("og:title", "og:description", "og:url"):
             if not page.metas.get(prop):
                 errors.append(f"{label}: missing {prop}")
+        raw_page = html_file.read_text(encoding="utf-8")
+        href_set = {href for href, _r in page.links}
+        for company in COMPANY_PAGES:
+            if f"{base_path}{company['slug']}" not in href_set:
+                errors.append(f"{label}: footer link to "
+                              f"/{company['slug']} missing")
+        for extra in ("sitemap.xml", "feed.xml", "posts.json"):
+            if f"{base_path}{extra}" not in href_set:
+                errors.append(f"{label}: footer link to /{extra} missing")
+        if f"© 2026 {ORGANIZATION}. All rights reserved." not in raw_page:
+            errors.append(f"{label}: copyright credit missing")
+        if f"Founded by {AUTHOR}" not in raw_page:
+            errors.append(f"{label}: founder credit missing")
+        if page.metas.get("author") != AUTHOR:
+            errors.append(f"{label}: meta author must be {AUTHOR}")
         for href, _rel in page.links:
             if href.startswith("/") and href.split("#")[0].endswith(".html"):
                 errors.append(f"{label}: internal link {href} must be "
@@ -158,6 +175,42 @@ def main():
     if not (out / "_redirects").exists():
         errors.append("_redirects missing")
 
+    for company in COMPANY_PAGES:
+        page_file = out / f"{company['slug']}.html"
+        if not page_file.exists():
+            errors.append(f"company page {company['slug']}.html missing")
+            continue
+        page = pages[page_file]
+        expected = f"{config['origin'].rstrip('/')}{base_path}{company['slug']}"
+        if page.canonical != expected:
+            errors.append(f"{company['slug']}: canonical {page.canonical} "
+                          f"!= {expected}")
+        raw = page_file.read_text(encoding="utf-8")
+        if raw.count("<h1>") != 1 or f"<h1>{company['title']}</h1>" not in raw:
+            errors.append(f"{company['slug']}: exactly one H1 "
+                          f"'{company['title']}' required")
+        if f'"{company["schema_type"]}"' not in raw \
+                or '"BreadcrumbList"' not in raw:
+            errors.append(f"{company['slug']}: {company['schema_type']} + "
+                          f"BreadcrumbList JSON-LD required")
+        if "index" not in page.metas.get("robots", ""):
+            errors.append(f"{company['slug']}: must be indexable")
+        if f"/{company['slug']}</loc>" not in sitemap:
+            errors.append(f"{company['slug']}: missing from sitemap.xml")
+    contact_raw = (out / "contact-us.html").read_text(encoding="utf-8") \
+        if (out / "contact-us.html").exists() else ""
+    for needle in ('action="https://mail.google.com/mail/"', 'method="get"',
+                   'name="view" value="cm"', 'name="fs" value="1"',
+                   f'name="to" value="{SUPPORT_EMAIL}"',
+                   'for="contact-subject">Subject</label>',
+                   'id="contact-subject" name="su" type="text" required',
+                   'for="contact-message">Message</label>',
+                   'id="contact-message" name="body"',
+                   "required", ">Send Message</button>",
+                   f'href="mailto:{SUPPORT_EMAIL}"'):
+        if needle not in contact_raw:
+            errors.append(f"contact-us: form element missing: {needle}")
+
     by_slug = {p["slug"]: p for p in posts}
     origin = config["origin"].rstrip("/")
     lo, hi = WORD_TARGET
@@ -181,6 +234,11 @@ def main():
             errors.append(f"{post['slug']}: canonical {page.canonical} "
                           f"!= {expected_canonical}")
         raw = page_file.read_text(encoding="utf-8")
+        if f"By {AUTHOR} · {ORGANIZATION}" not in raw:
+            errors.append(f"{post['slug']}: byline credit missing")
+        if f'"author": {{"@type": "Person", "name": "{AUTHOR}"}}' not in raw:
+            errors.append(f"{post['slug']}: Article author must be "
+                          f"Person {AUTHOR}")
         if post_type(post) == "guide":
             for section in ("Introduction", "Quick Picks", "Recommended Tools",
                             "Comparison Table", "Choosing Tips",
@@ -255,6 +313,19 @@ def main():
                           flags=re.DOTALL)
             if banned.search(text):
                 errors.append(f"{path.relative_to(out)}: banned ad pattern found")
+
+    authorship = re.compile(
+        r"\bAira\b|written by (an? )?AI\b|AI[- ]written|"
+        r"content (was |is )?(written|created|generated) by (an? )?AI|"
+        r"posts? (were|was) (written|created|generated) by|"
+        r"AI[- ]generated (content|posts|articles) on this (site|website)",
+        re.IGNORECASE)
+    for path in scan_files + [ROOT / "README.md"]:
+        if path.is_file():
+            text = path.read_text(encoding="utf-8", errors="replace")
+            if authorship.search(text):
+                errors.append(f"{path.name}: AI-authorship credit found; "
+                              f"credit belongs to {AUTHOR} / {ORGANIZATION}")
 
     for warning in warnings:
         print(f"WARN  {warning}")

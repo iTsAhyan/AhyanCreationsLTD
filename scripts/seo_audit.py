@@ -37,7 +37,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from build import load_posts, post_file, post_type, title_slug, word_count  # noqa: E402
+from build import (AUTHOR, COMPANY_PAGES, ORGANIZATION, SUPPORT_EMAIL,  # noqa: E402
+                   load_posts, post_file, post_type, title_slug, word_count)
 
 try:
     from build import WORD_TARGET
@@ -56,6 +57,15 @@ CATEGORY_SCHEMA_TYPES = ("CollectionPage", "BreadcrumbList", "ItemList")
 BANNED = re.compile(r"popunder|pop-under|window\.open\s*\(|location\.replace|"
                     r"adsterra.*pop|push-notification", re.IGNORECASE)
 BANNED_SUFFIXES = (".html", ".css", ".js", ".txt", ".xml", ".json")
+# No AI-authorship credit anywhere: all credit belongs to Ahyan and
+# Ahyan Creations LTD. (Tool-topic mentions of AI stay; the Muse
+# code-editor review is a product name, not a credit.)
+AUTHORSHIP_BANNED = re.compile(
+    r"\bAira\b|written by (an? )?AI\b|AI[- ]written|"
+    r"content (was |is )?(written|created|generated) by (an? )?AI|"
+    r"posts? (were|was) (written|created|generated) by|"
+    r"AI[- ]generated (content|posts|articles) on this (site|website)",
+    re.IGNORECASE)
 CONTAINER_TAGS = {"section", "div", "article", "main", "aside", "nav",
                   "header", "footer", "ul", "ol", "li", "figure"}
 CONTEXT_IDS = {"related", "alternatives", "faq", "official", "comparison", "recommended-tools"}
@@ -535,6 +545,25 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url,
             f"{slug}: no visible <time datetime=\"{AUDIT_DATE}...\"> "
             f"(found: {page.times or 'none'})")
 
+        raw = page_file.read_text(encoding="utf-8", errors="replace")
+        audit.record(
+            "Byline + author credit (Ahyan / Ahyan Creations LTD)",
+            f"By {AUTHOR} · {ORGANIZATION}" in raw
+            and f'"author": {{"@type": "Person", "name": "{AUTHOR}"}}' in raw
+            and page.metas.get("author") == AUTHOR,
+            f"{slug}: byline, Article Person author or meta author "
+            f"credit missing")
+        href_set = {href for href, _r, _c in page.links}
+        audit.record(
+            "Footer company links + copyright credit",
+            all(f"{base_path}{c['slug']}" in href_set
+                for c in COMPANY_PAGES)
+            and all(f"{base_path}{x}" in href_set for x in
+                    ("sitemap.xml", "feed.xml", "posts.json"))
+            and f"© 2026 {ORGANIZATION}. All rights reserved." in raw
+            and f"Founded by {AUTHOR}" in raw,
+            f"{slug}: footer company links or copyright credit missing")
+
     lo, hi = WORD_TARGET
     count = word_count(post)
     audit.record(f"Word count {lo}-{hi}", lo <= count <= hi,
@@ -572,6 +601,56 @@ def audit_site(audit, out, base_path, origin, published, categories,
         audit.record("Home JSON-LD WebSite+Organization", False,
                      "home: index.html missing")
 
+    if home_file.exists():
+        home_raw = home_file.read_text(encoding="utf-8", errors="replace")
+        audit.record(
+            "Organization founder + contact email",
+            f'"founder": {{"@type": "Person", "name": "{AUTHOR}"}}'
+            in home_raw and SUPPORT_EMAIL in home_raw,
+            "home: Organization founder Ahyan / support email missing")
+    for company in COMPANY_PAGES:
+        company_file = out / f"{company['slug']}.html"
+        if not company_file.exists():
+            audit.record("Company pages (About/Contact/Privacy/Terms)",
+                         False, f"{company['slug']}.html missing")
+            continue
+        cpage = parse_page(company_file)
+        craw = company_file.read_text(encoding="utf-8", errors="replace")
+        problems = []
+        if cpage.h1_texts != [company["title"]]:
+            problems.append(f"H1 {cpage.h1_texts}")
+        if cpage.canonicals != [f"{prefix}{company['slug']}"]:
+            problems.append(f"canonical {cpage.canonicals}")
+        if not (100 <= len(cpage.metas.get("description", "")) <= 170):
+            problems.append("meta description length")
+        if any(not cpage.metas.get(k)
+               for k in OG_REQUIRED + TWITTER_REQUIRED):
+            problems.append("OG/Twitter meta")
+        if "index" not in cpage.metas.get("robots", ""):
+            problems.append("robots not index")
+        if f'"{company["schema_type"]}"' not in craw \
+                or '"BreadcrumbList"' not in craw:
+            problems.append("JSON-LD type/breadcrumb")
+        audit.record("Company pages (About/Contact/Privacy/Terms)",
+                     not problems,
+                     f"{company['slug']}: " + "; ".join(problems))
+    contact_file = out / "contact-us.html"
+    contact_raw = contact_file.read_text(
+        encoding="utf-8", errors="replace") if contact_file.exists() else ""
+    audit.record(
+        "Contact form opens Gmail compose (Subject/Message/Send)",
+        all(needle in contact_raw for needle in (
+            'action="https://mail.google.com/mail/"', 'method="get"',
+            'name="view" value="cm"', 'name="fs" value="1"',
+            f'name="to" value="{SUPPORT_EMAIL}"',
+            'for="contact-subject">Subject</label>',
+            'id="contact-subject" name="su" type="text" required',
+            'for="contact-message">Message</label>',
+            'id="contact-message" name="body"',
+            ">Send Message</button>",
+            f'href="mailto:{SUPPORT_EMAIL}"')),
+        "contact-us: Gmail compose form fields/action incomplete")
+
     for category in categories:
         slug = category_slug(category)
         cat_file = out / "category" / f"{slug}.html"
@@ -589,6 +668,7 @@ def audit_site(audit, out, base_path, origin, published, categories,
     expected_urls |= {f"{prefix}category/{category_slug(c)}"
                       for c in categories}
     expected_urls |= {f"{prefix}{title_slug(p)}" for p in published}
+    expected_urls |= {f"{prefix}{c['slug']}" for c in COMPANY_PAGES}
     sitemap_urls = {}
     sitemap_file = out / "sitemap.xml"
     if not sitemap_file.exists():
@@ -853,6 +933,17 @@ def audit_site(audit, out, base_path, origin, published, categories,
                     "No popunder/redirect patterns",
                     not BANNED.search(text),
                     f"{path.relative_to(out)}: banned ad pattern found")
+                audit.record(
+                    "No AI-authorship credit (Ahyan / Ahyan Creations LTD)",
+                    not AUTHORSHIP_BANNED.search(text),
+                    f"{path.relative_to(out)}: AI-authorship credit found")
+    readme = ROOT / "README.md"
+    if readme.exists():
+        audit.record(
+            "No AI-authorship credit (Ahyan / Ahyan Creations LTD)",
+            not AUTHORSHIP_BANNED.search(
+                readme.read_text(encoding="utf-8", errors="replace")),
+            "README.md: AI-authorship credit found")
     if not scanned:
         audit.record("No popunder/redirect patterns", False,
                      "no generated files scanned (site not built?)")
@@ -882,7 +973,13 @@ def write_report(audit, stats, origin):
         "reviews + 20 Guides & How-Tos listicle/how-to guides, "
         "HowTo schema on the How-to guides); categories are "
         "`category/<category>.html` files at `/category/<category>`; "
-        "home is `index.html` at `/`.",
+        "home is `index.html` at `/`; company pages `about-us.html`, "
+        "`contact-us.html` (Gmail compose form to "
+        "support@ahyancreations.top), `privacy-policy.html` and "
+        "`terms-of-service.html` are linked from every footer and in "
+        "the sitemap (134 URLs). All content is credited to Ahyan / "
+        "Ahyan Creations LTD (byline, Article Person author, footer "
+        "copyright).",
         "",
         "## Check summary",
         "",
@@ -997,6 +1094,11 @@ def main():
         if cat_file.exists():
             indexable_pages[f"category/{category_slug(category)}"] = \
                 parse_page(cat_file)
+
+    for company in COMPANY_PAGES:
+        company_file = out / f"{company['slug']}.html"
+        if company_file.exists():
+            indexable_pages[company["slug"]] = parse_page(company_file)
 
     by_slug = {p["slug"]: p for p in posts}
     for post in published:

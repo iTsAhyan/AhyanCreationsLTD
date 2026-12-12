@@ -4,10 +4,10 @@
 - **Origin:** https://ahyancreations.top
 - **Result:** PASS — 0 error(s), 0 warning(s)
 - **Posts checked:** 120 published
-- **HTML pages in repo root:** 131
-- **Sitemap URLs:** 130
+- **HTML pages in repo root:** 135
+- **Sitemap URLs:** 134
 - **Feed items:** 120
-- **Structure:** every post is a separate committed .html file in the repo root named from its full title (`<title-slug>.html`, e.g. `chatgpt-review-features-and-free-limits-explained.html`), served by Cloudflare Pages at the extensionless canonical `https://ahyancreations.top/<title-slug>` (100 tool-guide reviews + 20 Guides & How-Tos listicle/how-to guides, HowTo schema on the How-to guides); categories are `category/<category>.html` files at `/category/<category>`; home is `index.html` at `/`.
+- **Structure:** every post is a separate committed .html file in the repo root named from its full title (`<title-slug>.html`, e.g. `chatgpt-review-features-and-free-limits-explained.html`), served by Cloudflare Pages at the extensionless canonical `https://ahyancreations.top/<title-slug>` (100 tool-guide reviews + 20 Guides & How-Tos listicle/how-to guides, HowTo schema on the How-to guides); categories are `category/<category>.html` files at `/category/<category>`; home is `index.html` at `/`; company pages `about-us.html`, `contact-us.html` (Gmail compose form to support@ahyancreations.top), `privacy-policy.html` and `terms-of-service.html` are linked from every footer and in the sitemap (134 URLs). All content is credited to Ahyan / Ahyan Creations LTD (byline, Article Person author, footer copyright).
 
 ## Check summary
 
@@ -29,6 +29,8 @@
 | Alternatives/comparison table (caption + rows) | 120 | 120 | PASS |
 | Official link rel=nofollow | 120 | 120 | PASS |
 | Visible publish date | 120 | 120 | PASS |
+| Byline + author credit (Ahyan / Ahyan Creations LTD) | 120 | 120 | PASS |
+| Footer company links + copyright credit | 120 | 120 | PASS |
 | Word count 750-1000 | 120 | 120 | PASS |
 | Guide internal tool links >= 3 | 20 | 20 | PASS |
 | HowTo schema on How-to guides | 5 | 5 | PASS |
@@ -36,9 +38,12 @@
 | Meta descriptions unique across site | 1 | 1 | PASS |
 | Canonicals unique across site | 1 | 1 | PASS |
 | Home JSON-LD WebSite+Organization | 1 | 1 | PASS |
+| Organization founder + contact email | 1 | 1 | PASS |
+| Company pages (About/Contact/Privacy/Terms) | 4 | 4 | PASS |
+| Contact form opens Gmail compose (Subject/Message/Send) | 1 | 1 | PASS |
 | Category JSON-LD CollectionPage+BreadcrumbList+ItemList | 9 | 9 | PASS |
 | Sitemap exact URL set | 1 | 1 | PASS |
-| Sitemap lastmod on every URL | 130 | 130 | PASS |
+| Sitemap lastmod on every URL | 134 | 134 | PASS |
 | robots.txt Sitemap line | 1 | 1 | PASS |
 | posts.json counts | 1 | 1 | PASS |
 | posts.json entries match content | 120 | 120 | PASS |
@@ -48,7 +53,8 @@
 | _headers exists | 1 | 1 | PASS |
 | _redirects old short slugs -> title URLs (no loop rules) | 1 | 1 | PASS |
 | assets/favicon.svg exists | 1 | 1 | PASS |
-| No popunder/redirect patterns | 137 | 137 | PASS |
+| No popunder/redirect patterns | 141 | 141 | PASS |
+| No AI-authorship credit (Ahyan / Ahyan Creations LTD) | 142 | 142 | PASS |
 
 ## Failures
 

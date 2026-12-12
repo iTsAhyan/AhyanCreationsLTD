@@ -44,6 +44,21 @@ WORD_TARGET = (750, 1000)
 PUBLISH_DATE = "2026-12-13"
 PUBLISH_DATE_HUMAN = "13 December 2026"
 ORGANIZATION = "Ahyan Creations LTD"
+AUTHOR = "Ahyan"
+SUPPORT_EMAIL = "support@ahyancreations.top"
+
+# Company pages: title-named .html files in the root, extensionless
+# canonicals, linked from every footer, included in the sitemap.
+COMPANY_PAGES = [
+    {"slug": "about-us", "title": "About Us", "schema_type": "AboutPage",
+     "meta_description": "About Ahyan Creations LTD, founded by Ahyan: clear, honest guides to AI and web tools, their free limits, features and free alternatives."},
+    {"slug": "contact-us", "title": "Contact Us", "schema_type": "ContactPage",
+     "meta_description": "Contact Ahyan Creations LTD: send a message to support@ahyancreations.top with questions, corrections or suggestions about our tool guides."},
+    {"slug": "privacy-policy", "title": "Privacy Policy", "schema_type": "WebPage",
+     "meta_description": "Privacy Policy for ahyancreations.top by Ahyan Creations LTD: what we collect, cookies, advertising partners, external links and your choices."},
+    {"slug": "terms-of-service", "title": "Terms of Service", "schema_type": "WebPage",
+     "meta_description": "Terms of Service for ahyancreations.top by Ahyan Creations LTD: informational content, free limits, trademarks, advertising and copyright."},
+]
 
 
 def esc(value):
@@ -162,7 +177,7 @@ def validate(posts):
         dupes = sorted({t for t in title_slugs if title_slugs.count(t) > 1})
         errors.append(f"Duplicate title-derived page names: {dupes}")
     reserved = {"index", "404", "category", "assets", "feed", "sitemap",
-                "robots", "posts"}
+                "robots", "posts"} | {p["slug"] for p in COMPANY_PAGES}
     for post, tslug in zip(posts, title_slugs):
         if not tslug:
             errors.append(f"{post.get('_file')}: title slugifies to empty")
@@ -284,10 +299,19 @@ def json_ld(obj):
     return f'<script type="application/ld+json">{payload}</script>'
 
 
+def person():
+    return {"@type": "Person", "name": AUTHOR}
+
+
 def organization(site):
     return {"@type": "Organization", "name": ORGANIZATION,
             "url": site.absolute(""),
-            "logo": site.absolute("assets/favicon.svg")}
+            "logo": site.absolute("assets/favicon.svg"),
+            "founder": person(),
+            "email": SUPPORT_EMAIL,
+            "contactPoint": {"@type": "ContactPoint",
+                             "email": SUPPORT_EMAIL,
+                             "contactType": "customer support"}}
 
 
 def breadcrumb_ld(site, trail):
@@ -330,6 +354,7 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(meta_description)}">
+<meta name="author" content="{AUTHOR}">
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{esc(canonical)}">
 <meta property="og:type" content="{esc(og_type)}">
@@ -353,6 +378,8 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 <nav aria-label="Primary"><ul class="nav-list">
 <li><a href="{esc(site.url())}">Home</a></li>
 {cat_nav}
+<li><a href="{esc(site.url('about-us'))}">About Us</a></li>
+<li><a href="{esc(site.url('contact-us'))}">Contact Us</a></li>
 </ul></nav>
 </header>
 {header_ad}
@@ -365,9 +392,16 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 <nav aria-label="Categories"><ul class="nav-list">
 {cat_nav}
 </ul></nav>
+<nav aria-label="Company"><ul class="nav-list">
+<li><a href="{esc(site.url('about-us'))}">About Us</a></li>
+<li><a href="{esc(site.url('contact-us'))}">Contact Us</a></li>
+<li><a href="{esc(site.url('privacy-policy'))}">Privacy Policy</a></li>
+<li><a href="{esc(site.url('terms-of-service'))}">Terms of Service</a></li>
+</ul></nav>
 <p><a href="{esc(site.url('sitemap.xml'))}">Sitemap</a> ·
 <a href="{esc(site.url('feed.xml'))}">RSS feed</a> ·
 <a href="{esc(site.url('posts.json'))}">Posts index (JSON)</a></p>
+<p>© 2026 {ORGANIZATION}. All rights reserved. Founded by {AUTHOR}.</p>
 </footer>
 </body>
 </html>
@@ -502,7 +536,8 @@ def render_post(site, post, by_slug):
 {esc(post['tool_name'])}</nav>
 <article>
 <h1>{esc(post['title'])}</h1>
-<p class="meta">Published <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
+<p class="meta">By {AUTHOR} · {ORGANIZATION}<br>
+Published <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
 Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
 <a href="{esc(site.url(category_path(post['category'])))}">{esc(post['category'])}</a></p>
 {draft_note}<section aria-labelledby="intro"><h2 id="intro">Introduction</h2>
@@ -549,7 +584,7 @@ Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
     structured = [
         {"@context": "https://schema.org", "@type": "Article",
          "headline": post["title"], "description": post["meta_description"],
-         "author": organization(site), "publisher": organization(site),
+         "author": person(), "publisher": organization(site),
          "datePublished": PUBLISH_DATE, "dateModified": PUBLISH_DATE,
          "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
          "articleSection": post["category"], "inLanguage": "en"},
@@ -608,7 +643,8 @@ def render_guide(site, post, by_slug):
 {esc(label)}</nav>
 <article>
 <h1>{esc(post['title'])}</h1>
-<p class="meta">Published <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
+<p class="meta">By {AUTHOR} · {ORGANIZATION}<br>
+Published <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
 Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
 <a href="{esc(site.url(category_path(post['category'])))}">{esc(post['category'])}</a></p>
 <section aria-labelledby="intro"><h2 id="intro">Introduction</h2>
@@ -649,7 +685,7 @@ Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
     structured = [
         {"@context": "https://schema.org", "@type": "Article",
          "headline": post["title"], "description": post["meta_description"],
-         "author": organization(site), "publisher": organization(site),
+         "author": person(), "publisher": organization(site),
          "datePublished": PUBLISH_DATE, "dateModified": PUBLISH_DATE,
          "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
          "articleSection": post["category"], "inLanguage": "en"},
@@ -674,6 +710,273 @@ Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
                   path=post_path(post), body=body,
                   noindex=(post["status"] == "draft"), og_type="article",
                   structured_data=structured, article_section=post["category"])
+
+
+def _sections_html(sections):
+    out = []
+    for heading, blocks in sections:
+        out.append(f'<section aria-labelledby="{slugify(heading)}">'
+                   f'<h2 id="{slugify(heading)}">{esc(heading)}</h2>')
+        for block in blocks:
+            if isinstance(block, list):
+                out.append(bullet_list(block))
+            else:
+                out.append(f"<p>{block}</p>")
+        out.append("</section>")
+    return "\n".join(out)
+
+
+def _mail_link():
+    return (f'<a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a>')
+
+
+def company_page_body(site, page):
+    slug = page["slug"]
+    if slug == "about-us":
+        sections = [
+            ("Who we are", [
+                f"{ORGANIZATION} is an independent publishing company founded "
+                f"and run by {AUTHOR}. This website, ahyancreations.top, is "
+                "our home for practical guides to AI and web tools: what each "
+                "tool does, how to use it, where its free plan ends, and which "
+                "free alternatives are worth comparing before you pay for "
+                "anything.",
+                "We started this site because tool pricing pages are often "
+                "hard to read and free limits are frequently buried, vague or "
+                "out of date. A reader deciding between two tools should not "
+                "have to open ten tabs and read three pricing tables to learn "
+                "whether the free plan is actually usable. Our guides put "
+                "that answer on one page, in plain language."]),
+            ("What we cover", [
+                "Our library currently holds 120 published guides across nine "
+                "categories: AI chat and writing, AI image generation, AI "
+                "video and audio, AI productivity and research, SEO and "
+                "marketing, web development tools, design and media, file and "
+                "utility tools, and a Guides &amp; How-Tos collection that "
+                "compares the best free options for a specific job, such as "
+                "removing a photo background, summarising a long PDF or "
+                "transcribing audio to text.",
+                "Every single-tool review follows the same structure so you "
+                "can compare tools quickly: key features, how to use the "
+                "tool, its free limits, pros and cons, three free "
+                "alternatives, and a link to the official website."]),
+            ("How we work", [
+                "Free limits, pricing and plan rules are checked against each "
+                "tool's official website and the check date is stated in the "
+                "guide. Where a tool does not publish an exact cap, we say so "
+                "plainly instead of guessing a number. Where a free plan is "
+                "really only a trial, carries a watermark, or does not allow "
+                "commercial use, we say that too, even when it makes the tool "
+                "look less attractive.",
+                "Tools change quickly: plans are renamed, free tiers shrink "
+                "and services occasionally shut down. We revisit guides when "
+                "a tool changes and update the page rather than leaving stale "
+                "facts in place. If you spot something that has changed, "
+                "telling us helps every reader who comes after you."]),
+            ("Get in touch", [
+                f"Questions, corrections and suggestions are welcome at "
+                f"{_mail_link()}, or through our "
+                f'<a href="{esc(site.url("contact-us"))}">Contact Us</a> page. '
+                f"Thank you for reading — {AUTHOR}, founder of {ORGANIZATION}."]),
+        ]
+        return _sections_html(sections)
+    if slug == "contact-us":
+        return f"""<p>Questions about a guide, a correction to a free limit, or a
+tool you would like us to cover? Write to {ORGANIZATION} using the form
+below, or email us directly at {_mail_link()}.</p>
+<form class="contact-form" action="https://mail.google.com/mail/" method="get" target="_blank" rel="noopener">
+<input type="hidden" name="view" value="cm">
+<input type="hidden" name="fs" value="1">
+<input type="hidden" name="to" value="{SUPPORT_EMAIL}">
+<p><label for="contact-subject">Subject</label>
+<input id="contact-subject" name="su" type="text" required autocomplete="off"
+placeholder="What is your message about?"></p>
+<p><label for="contact-message">Message</label>
+<textarea id="contact-message" name="body" rows="8" required
+placeholder="Write your message here"></textarea></p>
+<p><button type="submit">Send Message</button></p>
+</form>
+<p>Clicking <strong>Send Message</strong> opens Gmail in a new tab with your
+subject and message already filled in, addressed to {SUPPORT_EMAIL} — you
+just press send in Gmail. Nothing you type here is collected or stored by
+this website. If you do not use Gmail, email us at {_mail_link()} from any
+mail app instead.</p>"""
+    if slug == "privacy-policy":
+        sections = [
+            ("Overview", [
+                f"This Privacy Policy explains how {ORGANIZATION} "
+                "(\u201cwe\u201d, \u201cus\u201d) handles information when you visit "
+                "ahyancreations.top. It is effective from 13 December 2026. "
+                "The short version: this is a static information website. We "
+                "do not run user accounts, we do not sell personal "
+                "information, and we do not collect or store the messages "
+                "you write on our contact page."]),
+            ("Information we collect directly", [
+                "We collect no personal information directly through this "
+                "website. There are no accounts, no comment forms, no "
+                "newsletter sign-ups and no analytics trackers installed by "
+                "us. The contact form does not send anything to our servers: "
+                "it opens your own Gmail compose window with the message "
+                "pre-filled, and the email reaches us only if you choose to "
+                "press send in Gmail. If you email us, we receive your email "
+                "address and whatever you write, and we use it only to reply "
+                "and to improve our guides."]),
+            ("Server and CDN logs", [
+                "This site is served through Cloudflare's content delivery "
+                "network. Like most hosting and CDN providers, Cloudflare "
+                "processes standard technical log data when your browser "
+                "requests a page, such as your IP address, browser type, the "
+                "page requested and the time of the request. This is used to "
+                "deliver the site, keep it secure and prevent abuse, under "
+                "Cloudflare's own privacy policy. We do not use these logs "
+                "to build profiles of individual readers."]),
+            ("Cookies and local storage", [
+                "This website itself does not set cookies and does not use "
+                "local storage to track you. If advertising is enabled (see "
+                "below), advertising partners may set their own cookies. "
+                "You can block or delete cookies at any time in your "
+                "browser settings; the guides will still work normally."]),
+            ("Advertising", [
+                "We may show display and native banner advertising from "
+                "A-ADS and Adsterra to support the site. We do not use "
+                "intrusive ad formats that hijack the page or send "
+                "visitors elsewhere against their will. When "
+                "ads are shown, those partners and their advertisers may "
+                "use cookies or similar technologies to serve and measure "
+                "ads, including ads based on your visits to this and other "
+                "websites, under their own privacy policies: "
+                '<a href="https://a-ads.com/" rel="nofollow noopener" '
+                'target="_blank">A-ADS</a> and '
+                '<a href="https://adsterra.com/privacy-policy-managed/" '
+                'rel="nofollow noopener" target="_blank">Adsterra Privacy '
+                "Policy</a>. You can limit ad personalisation through your "
+                "browser's cookie controls and the choices those partners "
+                "offer."]),
+            ("External links", [
+                "Our guides link to the official websites of the tools we "
+                "cover and to other external sites. Once you leave "
+                "ahyancreations.top, the privacy policy of the site you "
+                "visit applies, not this one. We recommend reading the "
+                "privacy policy of any tool before creating an account or "
+                "uploading files to it, especially with documents, photos "
+                "or recordings."]),
+            ("Children's privacy", [
+                "This website is written for a general audience and is not "
+                "directed at children under 13. We do not knowingly collect "
+                "personal information from children. If you believe a child "
+                f"has emailed us personal information, contact us at "
+                f"{_mail_link()} and we will delete it."]),
+            ("Your choices and rights", [
+                "Because we hold almost no personal data, there is usually "
+                "nothing for us to disclose, correct or delete. If you have "
+                "emailed us and want that correspondence deleted, or if you "
+                "have any question about this policy, write to "
+                f"{_mail_link()} and we will help. You can also control "
+                "cookies and ad personalisation in your browser settings "
+                "at any time."]),
+            ("Changes to this policy", [
+                "If our practices change — for example if advertising is "
+                "switched on or a new service is added — we will update "
+                "this page and change the effective date above. Continued "
+                "use of the site after an update means you accept the "
+                "revised policy."]),
+            ("Contact", [
+                f"{ORGANIZATION}, founded by {AUTHOR}. Email: "
+                f"{_mail_link()}."]),
+        ]
+        return _sections_html(sections)
+    # terms-of-service
+    sections = [
+        ("Agreement", [
+            f"By using ahyancreations.top you agree to these Terms of "
+            f"Service. The site is published by {ORGANIZATION}, founded by "
+            f"{AUTHOR}. These terms are effective from 13 December 2026. If "
+            "you do not agree with them, please do not use the site."]),
+        ("Informational content", [
+            "Our guides are provided for general information about AI and "
+            "web tools: their features, how to use them, their free limits "
+            "and free alternatives. They are not professional, legal, "
+            "financial or technical advice for your specific situation, and "
+            "decisions you make based on a guide are your own "
+            "responsibility."]),
+        ("Free limits and pricing change", [
+            "Free plans, usage caps, watermarks and prices change often, "
+            "and a tool can rename, restrict or withdraw a free tier at any "
+            "time. We state the date each guide's facts were checked "
+            "against the tool's official website, but we cannot guarantee "
+            "that a limit or price is still current when you read it. "
+            "Always confirm the current terms on the official website "
+            "before paying, uploading important files, or relying on a "
+            "tool for commercial work."]),
+        ("Trademarks and third-party tools", [
+            "Tool names, logos and trademarks mentioned on this site belong "
+            "to their respective owners. Mentioning a tool does not imply "
+            f"endorsement by its owner, and {ORGANIZATION} is not "
+            "affiliated with the tools reviewed unless a guide explicitly "
+            "says otherwise. Your use of any third-party tool is governed "
+            "by that tool's own terms and privacy policy."]),
+        ("External links", [
+            "Guides link to official tool websites and other external "
+            "pages. We do not control those sites and are not responsible "
+            "for their content, availability, pricing or practices. "
+            "External links in reviews are marked nofollow."]),
+        ("Advertising disclosure", [
+            "This site may display advertising from partners such as A-ADS "
+            "and Adsterra (display and native banners only). Advertisers "
+            "are responsible for their own ads and landing pages; seeing "
+            "an ad here is not an endorsement of the advertised product."]),
+        ("Acceptable use", [
+            "You agree not to misuse this site: no attempts to disrupt or "
+            "overload it, no scraping that harms its availability, and no "
+            "use of our content to mislead others about a tool's pricing "
+            "or free limits."]),
+        ("Copyright", [
+            f"© 2026 {ORGANIZATION}. All rights reserved. The guides, "
+            "text and page design on ahyancreations.top are the property "
+            f"of {ORGANIZATION}. You may link to our pages and quote short "
+            "excerpts with clear attribution and a link back. Republishing "
+            "full guides, or copying them into another site or product, "
+            f"requires written permission — ask at {_mail_link()}."]),
+        ("No warranty and limitation of liability", [
+            "The site and its guides are provided \u201cas is\u201d without "
+            "warranties of any kind. To the fullest extent allowed by law, "
+            f"{ORGANIZATION} is not liable for losses arising from "
+            "reliance on a guide, from a third-party tool's changes or "
+            "outages, or from files you upload to external services."]),
+        ("Changes and contact", [
+            "We may update these terms as the site grows; the effective "
+            "date above will change when we do. Questions about these "
+            f"terms: {_mail_link()}."]),
+    ]
+    return _sections_html(sections)
+
+
+def render_company_page(site, page):
+    path = page["slug"]
+    body = f"""<nav aria-label="Breadcrumb"><a href="{esc(site.url())}">Home</a> /
+{esc(page['title'])}</nav>
+<article>
+<h1>{esc(page['title'])}</h1>
+{company_page_body(site, page)}
+</article>"""
+    canonical = site.absolute(path)
+    web_page = {"@context": "https://schema.org",
+                "@type": page["schema_type"],
+                "name": page["title"],
+                "description": page["meta_description"],
+                "url": canonical, "inLanguage": "en",
+                "author": person(), "publisher": organization(site),
+                "isPartOf": {"@type": "WebSite",
+                             "name": site.config["site_name"],
+                             "url": site.absolute("")}}
+    if page["schema_type"] == "ContactPage":
+        web_page["mainEntity"] = organization(site)
+    structured = [web_page,
+                  breadcrumb_ld(site, [("Home", ""),
+                                       (page["title"], path)])]
+    return layout(site, title=f"{page['title']} | {site.config['site_name']}",
+                  meta_description=page["meta_description"], path=path,
+                  body=body, structured_data=structured)
 
 
 def render_404(site):
@@ -702,6 +1005,9 @@ def posts_index(site, posts, categories):
         })
     return {
         "generated_date": PUBLISH_DATE,
+        "author": AUTHOR,
+        "publisher": ORGANIZATION,
+        "contact_email": SUPPORT_EMAIL,
         "site": site.config["site_name"],
         "origin": site.origin,
         "base_path": site.base_path,
@@ -913,19 +1219,24 @@ def main():
     for post in posts:
         (out / post_file(post)).write_text(
             render_post(site, post, by_slug), encoding="utf-8")
+    for page in COMPANY_PAGES:
+        (out / f"{page['slug']}.html").write_text(
+            render_company_page(site, page), encoding="utf-8")
     (out / "404.html").write_text(render_404(site), encoding="utf-8")
 
     (out / "robots.txt").write_text(
         "User-agent: *\nAllow: /\n\n"
         f"Sitemap: {site.absolute('sitemap.xml')}\n", encoding="utf-8")
 
-    # sitemap.xml — home + categories + published posts (extensionless
+    # sitemap.xml — home + categories + published posts + company pages
+    # (extensionless
     # canonical URLs, the form Cloudflare Pages serves with 200),
     # each with <lastmod>. Submit in Search Console only after deploy.
     urls = [site.absolute("")]
     urls += [site.absolute(category_path(c)) for c in categories]
     urls += [site.absolute(post_path(p))
              for p in posts if p["status"] == "published"]
+    urls += [site.absolute(page["slug"]) for page in COMPANY_PAGES]
     entries = "\n".join(
         f"  <url><loc>{esc(u)}</loc><lastmod>{PUBLISH_DATE}</lastmod></url>"
         for u in urls)
