@@ -39,7 +39,7 @@ class Page(HTMLParser):
         self.metas = {}
         self.canonical = None
         self.links = []          # (href, rel)
-        self.related_links = 0
+        self.related_links = set()
         self._in_related = False
         self.alt_rows = 0
         self._in_alt_table = False
@@ -64,7 +64,7 @@ class Page(HTMLParser):
             self.links.append((a["href"], a.get("rel", "")))
             if self._in_related and "/category/" not in a["href"]:
                 # card title link only; category text is not a link in cards
-                self.related_links += 1
+                self.related_links.add(a["href"])  # card image + title link = one related post
 
     def handle_endtag(self, tag):
         if tag == "title":
@@ -236,6 +236,15 @@ def main():
         raw = page_file.read_text(encoding="utf-8")
         if f"By {AUTHOR} · {ORGANIZATION}" not in raw:
             errors.append(f"{post['slug']}: byline credit missing")
+        if (f'data-view-count data-slug="{post["slug"]}"' not in raw
+                or "<span data-view-number></span> views" not in raw
+                or f"{base_path}api/views" not in raw
+                or "sessionStorage" not in raw):
+            errors.append(f"{post['slug']}: view-counter placeholder/"
+                          f"script missing or count hard-coded")
+        if 'class="post-hero"' not in raw or not page.metas.get("og:image"):
+            errors.append(f"{post['slug']}: thumbnail hero image or "
+                          f"og:image missing")
         if f'"author": {{"@type": "Person", "name": "{AUTHOR}"}}' not in raw:
             errors.append(f"{post['slug']}: Article author must be "
                           f"Person {AUTHOR}")
@@ -273,8 +282,8 @@ def main():
             official = [rel for href, rel in page.links if href == post["official_url"]]
             if not official or "nofollow" not in official[0]:
                 errors.append(f"{post['slug']}: official link missing rel=nofollow")
-        if page.related_links != 3:
-            errors.append(f"{post['slug']}: {page.related_links} related-post "
+        if len(page.related_links) != 3:
+            errors.append(f"{post['slug']}: {len(page.related_links)} related-post "
                           f"links, expected exactly 3")
         hrefs = {href for href, _rel in page.links}
         for rel_slug in post["related"]:
@@ -297,6 +306,51 @@ def main():
                 errors.append(f"{post['slug']}: draft page must be noindex")
         elif not in_sitemap:
             errors.append(f"{post['slug']}: published post missing from sitemap.xml")
+
+    views_fn = ROOT / "functions" / "api" / "views.js"
+    if not views_fn.exists() or "VIEWS" not in views_fn.read_text(
+            encoding="utf-8", errors="replace"):
+        errors.append("functions/api/views.js missing or lacks the "
+                      "VIEWS KV binding")
+    privacy_raw = (out / "privacy-policy.html").read_text(
+        encoding="utf-8", errors="replace") \
+        if (out / "privacy-policy.html").exists() else ""
+    if "view count" not in privacy_raw or "sessionStorage" not in privacy_raw:
+        errors.append("privacy-policy.html must disclose aggregate "
+                      "view counting + sessionStorage")
+    thumbs_file = ROOT / "content" / "thumbnails.json"
+    thumbs = json.loads(thumbs_file.read_text(encoding="utf-8")) \
+        if thumbs_file.exists() else {}
+    allowed_hosts = ("images.pexels.com", "images.unsplash.com",
+                     "cdn.pixabay.com", "upload.wikimedia.org")
+    thumb_urls = []
+    for post in posts:
+        if post["status"] != "published":
+            continue
+        url = (thumbs.get(post["slug"]) or {}).get("image_url", "")
+        thumb_urls.append(url)
+        if not url.startswith("https://") or \
+                url.split("/")[2] not in allowed_hosts:
+            errors.append(f"{post['slug']}: thumbnail URL missing or "
+                          f"host not free-license allowlist: {url!r}")
+    if len(set(thumb_urls)) != len(thumb_urls):
+        errors.append("duplicate thumbnail URLs in thumbnails.json")
+    if not (thumbs.get("_default") or {}).get("image_url"):
+        errors.append("thumbnails.json missing _default image")
+    if sitemap.count("<image:image>") != len(
+            [p for p in posts if p["status"] == "published"]):
+        errors.append("sitemap.xml image:image entries != published posts")
+    # No orphan posts: each published post linked from its category page.
+    from build import category_slug as _cat_slug
+    for post in posts:
+        if post["status"] != "published":
+            continue
+        cat_file = out / "category" / f"{_cat_slug(post['category'])}.html"
+        cat_hrefs = {href for href, _r in pages[cat_file].links} \
+            if cat_file in pages else set()
+        if f"{base_path}{title_slug(post)}" not in cat_hrefs:
+            errors.append(f"{post['slug']}: orphan post, not linked "
+                          f"from its category page")
 
     banned = re.compile(r"popunder|pop-under|window\.open\s*\(|location\.replace|"
                         r"adsterra.*pop|push-notification", re.IGNORECASE)

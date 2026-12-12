@@ -50,7 +50,7 @@ EXPECTED_TOTAL_POSTS = 120
 META_MIN, META_MAX = 100, 170
 OG_REQUIRED = ("og:title", "og:description", "og:url", "og:type")
 TWITTER_REQUIRED = ("twitter:card", "twitter:title", "twitter:description")
-POST_SCHEMA_TYPES = ("Article", "BreadcrumbList", "FAQPage")
+POST_SCHEMA_TYPES = ("WebPage", "Article", "BreadcrumbList", "FAQPage")
 HOME_SCHEMA_TYPES = ("WebSite", "Organization")
 CATEGORY_SCHEMA_TYPES = ("CollectionPage", "BreadcrumbList", "ItemList")
 # Same banned-pattern approach as scripts/check.py.
@@ -368,7 +368,7 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url,
                      "Internal links extensionless, no old slugs",
                      "Meta description 100-170 chars", "OpenGraph meta",
                      "Twitter meta", "Meta robots index,follow",
-                     "JSON-LD Article+BreadcrumbList+FAQPage",
+                     "JSON-LD WebPage+Article+BreadcrumbList+FAQPage",
                      "FAQ visible in HTML",
                      "Exactly 3 related links resolving",
                      "Alternatives/comparison table (caption + rows)",
@@ -409,7 +409,7 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url,
             f"{slug}: meta robots is {robots!r}, expected index,follow...")
 
         blocks = check_schema(
-            audit, "JSON-LD Article+BreadcrumbList+FAQPage", slug, page,
+            audit, "JSON-LD WebPage+Article+BreadcrumbList+FAQPage", slug, page,
             POST_SCHEMA_TYPES)
 
         def ld_urls(node):
@@ -469,9 +469,12 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url,
         audit.record("FAQ visible in HTML", not faq_problems,
                      f"{slug}: " + "; ".join(faq_problems))
 
-        related = [href for href, _rel, ctx in page.links
-                   if ctx == "related" and "/category/" not in href
-                   and resolve(out, base_path, href) is not None]
+        # Card image link + title link point to the same post: count
+        # distinct related destinations, not raw anchors.
+        related = list(dict.fromkeys(
+            href for href, _rel, ctx in page.links
+            if ctx == "related" and "/category/" not in href
+            and resolve(out, base_path, href) is not None))
         unresolved = [href for href in related
                       if not resolve(out, base_path, href).exists()]
         expected_related = {
@@ -563,6 +566,23 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url,
             and f"© 2026 {ORGANIZATION}. All rights reserved." in raw
             and f"Founded by {AUTHOR}" in raw,
             f"{slug}: footer company links or copyright credit missing")
+        audit.record(
+            "Real-time view counter (placeholder + script, no fake count)",
+            f'data-view-count data-slug="{slug}"' in raw
+            and "<span data-view-number></span> views" in raw
+            and f"{base_path}api/views" in raw
+            and "sessionStorage" in raw,
+            f"{slug}: view-counter placeholder/script missing or a "
+            f"count is hard-coded")
+        audit.record(
+            "Thumbnail hero image + og:image/twitter:image",
+            'class="post-hero"' in raw
+            and bool(page.metas.get("og:image"))
+            and page.metas.get("twitter:image") == page.metas.get("og:image")
+            and page.metas.get("twitter:card") == "summary_large_image"
+            and '"@type": "ImageObject"' in raw,
+            f"{slug}: hero image, og:image, twitter:image or Article "
+            f"ImageObject missing")
 
     lo, hi = WORD_TARGET
     count = word_count(post)
@@ -906,6 +926,72 @@ def audit_site(audit, out, base_path, origin, published, categories,
     audit.record("assets/favicon.svg exists",
                  (out / "assets" / "favicon.svg").exists(),
                  "assets/favicon.svg missing")
+
+    # --- view counter function + privacy + internal linking --------------
+    views_fn = ROOT / "functions" / "api" / "views.js"
+    views_src = views_fn.read_text(encoding="utf-8", errors="replace") \
+        if views_fn.exists() else ""
+    audit.record(
+        "View counter Pages Function (KV binding VIEWS)",
+        views_fn.exists() and "VIEWS" in views_src
+        and "onRequestGet" in views_src and "onRequestPost" in views_src,
+        "functions/api/views.js missing or lacks VIEWS binding/handlers")
+    privacy_file = out / "privacy-policy.html"
+    privacy_raw = privacy_file.read_text(encoding="utf-8", errors="replace") \
+        if privacy_file.exists() else ""
+    audit.record(
+        "Privacy Policy discloses aggregate view counting",
+        "view count" in privacy_raw and "sessionStorage" in privacy_raw
+        and "aggregate" in privacy_raw,
+        "privacy-policy.html does not disclose view counting")
+    thumbs_file = ROOT / "content" / "thumbnails.json"
+    thumbs = {}
+    if thumbs_file.exists():
+        try:
+            thumbs = json.loads(thumbs_file.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            thumbs = {}
+    allowed_hosts = ("images.pexels.com", "images.unsplash.com",
+                     "cdn.pixabay.com", "upload.wikimedia.org")
+    thumb_urls = [(thumbs.get(p["slug"]) or {}).get("image_url", "")
+                  for p in published]
+    audit.record(
+        "thumbnails.json covers 120/120 (free-license hosts, unique)",
+        len(published) == EXPECTED_TOTAL_POSTS
+        and all(u.startswith("https://") and
+                u.split("/")[2] in allowed_hosts for u in thumb_urls)
+        and len(set(thumb_urls)) == len(thumb_urls)
+        and bool((thumbs.get("_default") or {}).get("image_url")),
+        f"thumbnails.json: {sum(bool(u) for u in thumb_urls)}/"
+        f"{len(published)} URLs, {len(set(thumb_urls))} unique, "
+        f"hosts must be {allowed_hosts}")
+    sitemap_raw = (out / "sitemap.xml").read_text(
+        encoding="utf-8", errors="replace") \
+        if (out / "sitemap.xml").exists() else ""
+    audit.record(
+        "Sitemap image:image entries (one per post)",
+        sitemap_raw.count("<image:image>") == len(published),
+        f"sitemap.xml has {sitemap_raw.count('<image:image>')} "
+        f"image entries, expected {len(published)}")
+    feed_raw = (out / "feed.xml").read_text(
+        encoding="utf-8", errors="replace") \
+        if (out / "feed.xml").exists() else ""
+    audit.record(
+        "feed.xml media:content thumbnails",
+        feed_raw.count("<media:content") == len(published),
+        f"feed.xml has {feed_raw.count('<media:content')} "
+        f"media:content entries, expected {len(published)}")
+    # No orphan posts: every published post is linked from its category
+    # page (in addition to related/alternative/guide internal links).
+    for post in published:
+        cat_page = indexable_pages.get(
+            f"category/{category_slug(post['category'])}")
+        cat_hrefs = {href for href, _r, _c in cat_page.links} \
+            if cat_page is not None else set()
+        audit.record(
+            "No orphan posts (linked from category page)",
+            f"{base_path}{title_slug(post)}" in cat_hrefs,
+            f"{post['slug']}: not linked from its category page")
 
     # --- banned ad patterns ----------------------------------------------
     scanned = 0
