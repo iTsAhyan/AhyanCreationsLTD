@@ -403,6 +403,8 @@ def main():
             ('for="site-search"', "search label"),
             ('id="all-posts-grid"', "all-posts grid"),
             ('id="result-count" aria-live="polite"', "result count"),
+            (f'placeholder="Search {len(published_posts)} guides',
+             "short mobile search placeholder"),
             ('id="no-results"', "no-results state"),
             ('id="posts-pager"', "posts pager"),
             ('id="prev-page" disabled>Previous</button>', "Previous button"),
@@ -429,6 +431,12 @@ def main():
                           flags=re.DOTALL)
             if banned.search(text):
                 errors.append(f"{path.relative_to(out)}: banned ad pattern found")
+            # While ad slots are disabled they must render nothing
+            # visible — no empty "Advertisement" placeholder boxes.
+            if "ad-slot--placeholder" in text or ">Advertisement<" in text:
+                errors.append(f"{path.relative_to(out)}: visible ad "
+                              f"placeholder box (slots must stay hidden "
+                              f"while ads are disabled)")
 
     authorship = re.compile(
         r"\bAira\b|written by (an? )?AI\b|AI[- ]written|"
