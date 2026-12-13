@@ -56,7 +56,8 @@ HOME_SCHEMA_TYPES = ("WebSite", "Organization")
 CATEGORY_SCHEMA_TYPES = ("CollectionPage", "BreadcrumbList", "ItemList")
 # Same banned-pattern approach as scripts/check.py.
 BANNED = re.compile(r"popunder|pop-under|window\.open\s*\(|location\.replace|"
-                    r"adsterra.*pop|push-notification", re.IGNORECASE)
+                    r"adsterra.*pop|push-notification|social-?bar|"
+                    r"direct-?link", re.IGNORECASE)
 BANNED_SUFFIXES = (".html", ".css", ".js", ".txt", ".xml", ".json")
 # No AI-authorship credit anywhere: all credit belongs to Ahyan and
 # Ahyan Creations LTD. (Tool-topic mentions of AI stay; the Muse
@@ -1083,22 +1084,53 @@ def audit_site(audit, out, base_path, origin, published, categories,
             f"{base_path}{title_slug(post)}" in cat_hrefs,
             f"{post['slug']}: not linked from its category page")
 
-    # --- A-ADS unit present (ads enabled) -------------------------------
+    # --- A-ADS + Adsterra units present (ads enabled) ------------------
     import json as _json
     _cfg = _json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
     _ads = _cfg.get("ads", {})
-    if _ads.get("enabled") and _ads.get("provider") == "a-ads":
+    if _ads.get("enabled"):
         _unit = str(_ads.get("a_ads", {}).get("unit_id", ""))
+        _adst = _ads.get("adsterra", {})
+        _native = _adst.get("native_banner", {})
+        _b300 = _adst.get("banner_300x250", {})
+        _b728 = _adst.get("banner_728x90", {})
         _home = (out / "index.html").read_text(encoding="utf-8",
                                               errors="replace")
         audit.record(
             "A-ADS unit iframe on homepage (no placeholder boxes)",
             f"data-aa='{_unit}'" in _home
             and f"acceptable.a-ads.com/{_unit}/?size=Adaptive" in _home
+            and _home.count(f"data-aa='{_unit}'") == 2
             and "ad-slot--placeholder" not in _home
             and 'id="frame"' not in _home,
             f"homepage missing A-ADS unit {_unit} or has placeholder/"
             f"duplicate frame id")
+        audit.record(
+            "Adsterra 728x90 banner on homepage (only atOptions unit)",
+            f"'key': '{_b728.get('key', '')}'" in _home
+            and str(_b728.get("script_src", "")) in _home
+            and _home.count("atOptions") == 1
+            and str(_b300.get("key", "")) not in _home
+            and str(_native.get("container_id", "")) not in _home,
+            "homepage must carry exactly the Adsterra 728x90 banner "
+            "and no 300x250/Native unit")
+        _sample = next((p for p in published
+                        if post_type(p) == "tool-guide"), None)
+        if _sample is not None:
+            _raw = (out / post_file(_sample)).read_text(
+                encoding="utf-8", errors="replace")
+            audit.record(
+                "A-ADS header/native/footer + Adsterra Native/300x250 "
+                "on sample post",
+                _raw.count(f"data-aa='{_unit}'") == 3
+                and str(_native.get("script_src", "")) in _raw
+                and f'id="{_native.get("container_id", "")}"' in _raw
+                and f"'key': '{_b300.get('key', '')}'" in _raw
+                and str(_b300.get("script_src", "")) in _raw
+                and _raw.count("atOptions") == 1
+                and str(_b728.get("key", "")) not in _raw,
+                "sample post must carry A-ADS x3, Adsterra Native and "
+                "exactly one atOptions banner (300x250, never 728x90)")
 
     # --- banned ad patterns ----------------------------------------------
     scanned = 0
@@ -1130,6 +1162,11 @@ def audit_site(audit, out, base_path, origin, published, categories,
                     "No AI-authorship credit (Ahyan / Ahyan Creations LTD)",
                     not AUTHORSHIP_BANNED.search(text),
                     f"{path.relative_to(out)}: AI-authorship credit found")
+                audit.record(
+                    "At most one Adsterra atOptions banner per page",
+                    text.count("atOptions") <= 1,
+                    f"{path.relative_to(out)}: multiple atOptions "
+                    f"banners would collide on the page global")
     readme = ROOT / "README.md"
     if readme.exists():
         audit.record(
@@ -1230,9 +1267,10 @@ def write_report(audit, stats, origin):
         "- [ ] Monitor impressions, CTR and queries in Search Console; "
         "rewrite titles/meta descriptions that get impressions but few "
         "clicks.",
-        "- [ ] After enabling A-ADS/Adsterra display/native banners, "
-        "watch ad placement for layout shift (CLS) and reserve space for "
-        "banner slots.",
+        "- [x] A-ADS + Adsterra display/native banners enabled with "
+        "reserved slot space; keep watching ad placement for layout "
+        "shift (CLS) and never add popunder/social-bar/direct-link "
+        "formats.",
         "- [ ] Cloudflare Pages settings: no build command needed "
         "(generated .html files are committed in the repo root), "
         "build output directory `/` (repo root). Pages redirects "

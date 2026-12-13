@@ -462,7 +462,8 @@ def main():
             errors.append(f"index.html: homepage missing {label}")
 
     banned = re.compile(r"popunder|pop-under|window\.open\s*\(|location\.replace|"
-                        r"adsterra.*pop|push-notification", re.IGNORECASE)
+                        r"adsterra.*pop|push-notification|social-?bar|"
+                        r"direct-?link", re.IGNORECASE)
     scan_files = html_files + [out / name for name in
                                ("sitemap.xml", "robots.txt", "feed.xml",
                                 "_headers", "_redirects", "posts.json")]
@@ -481,30 +482,84 @@ def main():
             if "ad-slot--placeholder" in text:
                 errors.append(f"{path.relative_to(out)}: visible ad "
                               f"placeholder box")
+            # Adsterra banner code sets the atOptions page global:
+            # at most one banner unit may run on any single page.
+            if text.count("atOptions") > 1:
+                errors.append(f"{path.relative_to(out)}: more than one "
+                              f"Adsterra atOptions banner on one page")
 
-    # Ads enabled: Ahyan's real A-ADS unit in every slot, unique ids.
+    # Ads enabled: A-ADS + Adsterra units in their slots, unique ids,
+    # exactly one Adsterra atOptions banner per page type.
     ads_cfg = config.get("ads", {})
-    if ads_cfg.get("enabled") and ads_cfg.get("provider") == "a-ads":
+    if ads_cfg.get("enabled"):
+        providers = ads_cfg.get("providers", [])
         unit = str(ads_cfg.get("a_ads", {}).get("unit_id", ""))
-        for name in ("index.html",):
-            raw = (out / name).read_text(encoding="utf-8", errors="replace")
-            if f"data-aa='{unit}'" not in raw or \
-                    f"acceptable.a-ads.com/{unit}/?size=Adaptive" not in raw:
-                errors.append(f"{name}: A-ADS unit {unit} iframe missing")
-            if raw.count('id="frame"') or 'id="frame-' not in raw:
-                errors.append(f"{name}: ad wrapper ids must be unique "
-                              f"(frame-<slot>), never bare id=frame")
-            ids = re.findall(r'id="(frame-[^"]+)"', raw)
-            if len(ids) != len(set(ids)):
-                errors.append(f"{name}: duplicate ad wrapper ids {ids}")
+        adst = ads_cfg.get("adsterra", {})
+        native = adst.get("native_banner", {})
+        b300 = adst.get("banner_300x250", {})
+        b728 = adst.get("banner_728x90", {})
+        if providers != ["a-ads", "adsterra"]:
+            errors.append(f"config ads.providers must be "
+                          f"['a-ads', 'adsterra'], got {providers}")
+        home = (out / "index.html").read_text(encoding="utf-8",
+                                              errors="replace")
+        if f"data-aa='{unit}'" not in home or \
+                f"acceptable.a-ads.com/{unit}/?size=Adaptive" not in home:
+            errors.append(f"index.html: A-ADS unit {unit} iframe missing")
+        if home.count(f"data-aa='{unit}'") != 2:
+            errors.append("index.html: expected A-ADS in header+footer "
+                          "slots only")
+        if home.count('id="frame"') or 'id="frame-' not in home:
+            errors.append("index.html: ad wrapper ids must be unique "
+                          "(frame-<slot>), never bare id=frame")
+        ids = re.findall(r'id="(frame-[^"]+)"', home)
+        if len(ids) != len(set(ids)):
+            errors.append(f"index.html: duplicate ad wrapper ids {ids}")
+        # Homepage: Adsterra 728x90 below hero, no 300x250, no Native.
+        for needle, label in (
+                (f"'key': '{b728.get('key', '')}'", "728x90 atOptions key"),
+                (str(b728.get("script_src", "")), "728x90 script src"),
+                ("'height': 90", "728x90 height"),
+                ("'width': 728", "728x90 width")):
+            if needle not in home:
+                errors.append(f"index.html: Adsterra {label} missing")
+        if home.count("atOptions") != 1:
+            errors.append("index.html: expected exactly one Adsterra "
+                          "atOptions banner (728x90)")
+        if str(b300.get("key", "")) in home or \
+                str(native.get("container_id", "")) in home:
+            errors.append("index.html: 300x250/Native Adsterra units "
+                          "must not run on the homepage")
         sample_post = next((p for p in published_posts
                             if post_type(p) == "tool-guide"), None)
-        if sample_post is not None:
-            raw = (out / post_file(sample_post)).read_text(
+        sample_guide = next((p for p in published_posts
+                             if post_type(p) == "guide"), None)
+        for sample, label in ((sample_post, "sample post"),
+                              (sample_guide, "sample guide")):
+            if sample is None:
+                continue
+            raw = (out / post_file(sample)).read_text(
                 encoding="utf-8", errors="replace")
-            if raw.count(f"data-aa='{unit}'") < 3:
-                errors.append("sample post: expected A-ADS iframe in "
-                              "header/in-content/native/footer slots")
+            if raw.count(f"data-aa='{unit}'") != 3:
+                errors.append(f"{label}: expected A-ADS iframe in "
+                              f"header/native/footer slots")
+            for needle, what in (
+                    (str(native.get("script_src", "")), "Native script src"),
+                    (f'id="{native.get("container_id", "")}"',
+                     "Native container"),
+                    (f"'key': '{b300.get('key', '')}'",
+                     "300x250 atOptions key"),
+                    (str(b300.get("script_src", "")), "300x250 script src"),
+                    ("'height': 250", "300x250 height"),
+                    ("'width': 300", "300x250 width")):
+                if needle not in raw:
+                    errors.append(f"{label}: Adsterra {what} missing")
+            if raw.count("atOptions") != 1:
+                errors.append(f"{label}: expected exactly one Adsterra "
+                              f"atOptions banner (300x250)")
+            if str(b728.get("key", "")) in raw:
+                errors.append(f"{label}: 728x90 Adsterra unit must not "
+                              f"run on post/guide pages")
 
     authorship = re.compile(
         r"\bAira\b|written by (an? )?AI\b|AI[- ]written|"
