@@ -4,10 +4,10 @@
 - **Origin:** https://ahyancreations.top
 - **Result:** PASS — 0 error(s), 0 warning(s)
 - **Posts checked:** 130 published
-- **HTML pages in repo root:** 146
-- **Sitemap URLs:** 145
+- **HTML pages in repo root:** 147
+- **Sitemap URLs:** 146
 - **Feed items:** 130
-- **Structure:** every post is a separate committed .html file in the repo root named from its full title (`<title-slug>.html`, e.g. `chatgpt-review-features-and-free-limits-explained.html`), served by Cloudflare Pages at the extensionless canonical `https://ahyancreations.top/<title-slug>` (100 tool-guide reviews + 30 Guides & How-Tos listicle/how-to guides, HowTo schema on the How-to guides); categories are `category/<category>.html` files at `/category/<category>`; home is `index.html` at `/`; company pages `about-us.html`, `contact-us.html` (Gmail compose form to support@ahyancreations.top), `privacy-policy.html` and `terms-of-service.html` are linked from every footer and in the sitemap (145 URLs). All content is credited to Ahyan / Ahyan Creations LTD (byline, Article Person author, footer copyright).
+- **Structure:** every post is a separate committed .html file in the repo root named from its full title (`<title-slug>.html`, e.g. `chatgpt-review-features-and-free-limits-explained.html`), served by Cloudflare Pages at the extensionless canonical `https://ahyancreations.top/<title-slug>` (100 tool-guide reviews + 30 Guides & How-Tos listicle/how-to guides, HowTo schema on the How-to guides); categories are `category/<category>.html` files at `/category/<category>`; home is `index.html` at `/`; company pages `about-us.html`, `contact-us.html` (Gmail compose form to support@ahyancreations.top), `privacy-policy.html` and `terms-of-service.html` are linked from every footer and in the sitemap (146 URLs, including the /visitors statistics page). All content is credited to Ahyan / Ahyan Creations LTD (byline, Article Person author, footer copyright).
 
 ## Check summary
 
@@ -47,8 +47,9 @@
 | Contact form opens Gmail compose (Subject/Message/Send) | 1 | 1 | PASS |
 | Category JSON-LD CollectionPage+BreadcrumbList+ItemList | 9 | 9 | PASS |
 | Free Limits Index page + dataset | 1 | 1 | PASS |
+| Visitors statistics page + API | 1 | 1 | PASS |
 | Sitemap exact URL set | 1 | 1 | PASS |
-| Sitemap lastmod on every URL | 145 | 145 | PASS |
+| Sitemap lastmod on every URL | 146 | 146 | PASS |
 | robots.txt Sitemap line | 1 | 1 | PASS |
 | posts.json counts | 1 | 1 | PASS |
 | posts.json entries match content | 130 | 130 | PASS |
@@ -67,9 +68,9 @@
 | A-ADS unit iframe on homepage (no placeholder boxes) | 1 | 1 | PASS |
 | Adsterra 728x90 banner on homepage (only atOptions unit) | 1 | 1 | PASS |
 | A-ADS header/native/footer + Adsterra Native/300x250 on sample post | 1 | 1 | PASS |
-| No popunder/redirect patterns | 152 | 152 | PASS |
-| No AI-authorship credit (Ahyan / Ahyan Creations LTD) | 153 | 153 | PASS |
-| At most one Adsterra atOptions banner per page | 152 | 152 | PASS |
+| No popunder/redirect patterns | 153 | 153 | PASS |
+| No AI-authorship credit (Ahyan / Ahyan Creations LTD) | 154 | 154 | PASS |
+| At most one Adsterra atOptions banner per page | 153 | 153 | PASS |
 
 ## Failures
 

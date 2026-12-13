@@ -54,6 +54,13 @@ FREE_LIMITS_TITLE = "Free Limits Index: 100 AI & Web Tools Compared"
 FREE_LIMITS_META = ("Free Limits Index by Ahyan Creations LTD: free plans, "
                     "trial-only tools, caps, watermarks and commercial-use "
                     "rules for 100 AI and web tools, checked 13 December 2026.")
+# Public visitor statistics page: total / today / now / countries /
+# last-30-days, counted from launch by functions/api/visitors.js.
+VISITORS_SLUG = "visitors"
+VISITORS_TITLE = "Visitors"
+VISITORS_META = ("Live visitor statistics for ahyancreations.top by Ahyan "
+                 "Creations LTD: total visitors, today's visitors, visitors "
+                 "online now, countries and a 30-day chart.")
 # Tools whose own review says there is no permanent free plan. Everything
 # not listed here has a real free plan/tier per its review. "trial" =
 # trial or limited complimentary access only; "none" = no free option
@@ -209,7 +216,7 @@ def validate(posts):
         dupes = sorted({t for t in title_slugs if title_slugs.count(t) > 1})
         errors.append(f"Duplicate title-derived page names: {dupes}")
     reserved = {"index", "404", "category", "assets", "feed", "sitemap",
-                "robots", "posts", FREE_LIMITS_SLUG} | \
+                "robots", "posts", FREE_LIMITS_SLUG, VISITORS_SLUG} | \
         {p["slug"] for p in COMPANY_PAGES}
     for post, tslug in zip(posts, title_slugs):
         if not tslug:
@@ -515,6 +522,56 @@ def view_counter_script(site):
 """
 
 
+def visitor_beacon_script(site):
+    """Tiny sitewide visitor beacon (every page, via layout()).
+
+    Counts one visitor per browser session (sessionStorage flag) for
+    the public /visitors statistics, then heartbeats every 60s while
+    the page is visible so "visitors now" (active in the last
+    5 minutes) stays honest. The session id is a random anonymous
+    token kept only in sessionStorage; the server stores aggregate
+    counters plus a 5-minute active marker — no IP address or other
+    personal data (see functions/api/visitors.js and Privacy Policy).
+    Failures are silent: statistics must never break a page."""
+    api = esc(site.url("api/visitors"))
+    return f"""<script>
+(function () {{
+  if (!window.fetch) return;
+  var sid = null, counted = false;
+  try {{
+    sid = sessionStorage.getItem("visitor-sid");
+    counted = sessionStorage.getItem("visitor-counted") === "1";
+    if (!sid) {{
+      sid = (window.crypto && crypto.randomUUID)
+        ? crypto.randomUUID()
+        : "s" + Date.now().toString(36) + Math.random().toString(36).slice(2, 12);
+      sessionStorage.setItem("visitor-sid", sid);
+    }}
+  }} catch (e) {{}}
+  if (!sid) return;
+  function ping(visit) {{
+    return fetch("{api}", {{ method: "POST", credentials: "same-origin",
+      keepalive: true, headers: {{ "Content-Type": "application/json" }},
+      body: JSON.stringify({{ sid: sid, visit: visit }}) }})
+      .then(function (res) {{
+        if (visit && res.ok) {{
+          try {{ sessionStorage.setItem("visitor-counted", "1"); }} catch (e) {{}}
+        }}
+        return res;
+      }}).catch(function () {{ /* statistics offline: stay silent */ }});
+  }}
+  window.__visitorBeacon = ping(!counted);
+  setInterval(function () {{
+    if (document.visibilityState === "visible") ping(false);
+  }}, 60000);
+  document.addEventListener("visibilitychange", function () {{
+    if (document.visibilityState === "visible") ping(false);
+  }});
+}})();
+</script>
+"""
+
+
 def thumb_for(site, post):
     return site.thumbnails.get(post["slug"]) or {}
 
@@ -621,6 +678,7 @@ def site_menu(site):
 <li><a class="menu-link" href="{esc(site.url('privacy-policy'))}"><span class="menu-link-text">Privacy Policy</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
 <li><a class="menu-link" href="{esc(site.url('terms-of-service'))}"><span class="menu-link-text">Terms and Conditions</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
 <li><a class="menu-link" href="{esc(site.url(FREE_LIMITS_SLUG))}"><span class="menu-link-text">Free Limits Index</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
+<li><a class="menu-link" href="{esc(site.url(VISITORS_SLUG))}"><span class="menu-link-text">Visitors</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
 <li><a class="menu-link menu-link--cta" href="{esc(site.url('contact-us'))}"><span class="menu-link-text">Contact Us</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
 </ul>
 </nav>
@@ -730,6 +788,7 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 </ul></nav>
 <div class="footer-col"><h2>Explore</h2><ul class="footer-list">
 <li><a href="{esc(site.url(FREE_LIMITS_SLUG))}">Free Limits Index</a></li>
+<li><a href="{esc(site.url(VISITORS_SLUG))}">Visitors</a></li>
 <li><a href="{esc(site.url())}#all-posts">Search all guides</a></li>
 <li><a href="{esc(site.url('sitemap.xml'))}">Sitemap</a></li>
 <li><a href="{esc(site.url('feed.xml'))}">RSS feed</a></li>
@@ -742,7 +801,7 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 </div>
 </div>
 </footer>
-{MENU_SCRIPT}{body_end}</body>
+{MENU_SCRIPT}{visitor_beacon_script(site)}{body_end}</body>
 </html>
 """
 
@@ -1453,6 +1512,23 @@ mail app instead.</p>"""
                 "an aggregate per-page total stored in Cloudflare KV. Only "
                 "the running total per page is stored — no name, email, IP "
                 "address or browsing history is recorded by the counter, "
+                "and it cannot be used to identify or profile you. We "
+                "also publish aggregate visitor statistics on our "
+                f'<a href="{esc(site.url(VISITORS_SLUG))}">Visitors</a> '
+                "page: total visitors, today's visitors, how many "
+                "visitors are on the site now, visitors by country and "
+                "a last-30-days chart, counting from 13 December 2026. "
+                "Once per browser session your browser sends a random "
+                "anonymous session identifier to our own counting "
+                "endpoint, which adds one to those aggregate totals; "
+                "your country is taken from Cloudflare's request "
+                "metadata and stored only as a per-country total "
+                "(country-level only, never a city or precise "
+                "location). While a page is open, a small heartbeat "
+                "keeps that anonymous identifier marked active for "
+                "five minutes so the \u201cvisitors now\u201d number is "
+                "real; it then expires automatically. No IP address "
+                "or other personal data is stored by this counting, "
                 "and it cannot be used to identify or profile you. The "
                 "contact form does not send anything to our servers: "
                 "it opens your own Gmail compose window with the message "
@@ -1476,7 +1552,13 @@ mail app instead.</p>"""
                 "sessionStorage flag in your browser (for example "
                 "\u201cviewed:chatgpt\u201d) that disappears when the browser "
                 "session ends; it contains no personal information and is "
-                "never sent to us. Advertising is enabled on this site (see "
+                "never sent to us. The visitor statistics use two "
+                "similar sessionStorage values: a random anonymous "
+                "session identifier (sent to our counting endpoint "
+                "only to mark the session active for five minutes, "
+                "as described above) and a flag that you have been "
+                "counted once this session. Both disappear when the "
+                "browser session ends. Advertising is enabled on this site (see "
                 "below), and the advertising partners (A-ADS and "
                 "Adsterra) may set their own cookies inside their ad "
                 "frames and scripts. "
@@ -1978,6 +2060,196 @@ def render_free_limits_index(site, posts):
                   body_end=FREE_LIMITS_SCRIPT)
 
 
+def visitors_script(site):
+    """Visitors page: fetch /api/visitors and draw the stat cards,
+    country bars and 30-day SVG chart. Inline SVG/CSS only — no
+    external chart library. Numbers are never hard-coded: until the
+    API answers the cards show an em dash, and on failure an honest
+    error message instead of invented zeros."""
+    api = esc(site.url("api/visitors"))
+    return f"""<script>
+(function () {{
+  var status = document.getElementById("visitors-status");
+  if (!status || !window.fetch) return;
+  function fmt(n) {{ return Number(n || 0).toLocaleString(); }}
+  function set(id, value) {{
+    var el = document.getElementById(id);
+    if (el) el.textContent = value;
+  }}
+  function countryName(code, fallback) {{
+    if (code === "ZZ") return "Unknown";
+    try {{
+      return new Intl.DisplayNames(["en"], {{ type: "region" }}).of(code)
+        || fallback || code;
+    }} catch (e) {{ return fallback || code; }}
+  }}
+  function renderCountries(countries) {{
+    var box = document.getElementById("visitors-countries");
+    if (!box) return;
+    box.innerHTML = "";
+    if (!countries.length) {{
+      box.innerHTML = '<p class="visitors-empty">No visitors counted yet — '
+        + 'be the first.</p>';
+      return;
+    }}
+    var top = countries.slice(0, 10);
+    var rest = countries.slice(10).reduce(function (sum, c) {{
+      return sum + c.count;
+    }}, 0);
+    if (rest > 0) top.push({{ code: "", name: "Other countries", count: rest }});
+    var max = top[0].count || 1;
+    top.forEach(function (c) {{
+      var row = document.createElement("div");
+      row.className = "country-row";
+      var pct = Math.max(2, Math.round(c.count / max * 100));
+      row.innerHTML = '<span class="country-name"></span>'
+        + '<span class="country-bar" aria-hidden="true">'
+        + '<span class="country-fill" style="width:' + pct + '%"></span></span>'
+        + '<span class="country-count"></span>';
+      row.querySelector(".country-name").textContent =
+        countryName(c.code, c.name) + (c.code ? " (" + c.code + ")" : "");
+      row.querySelector(".country-count").textContent = fmt(c.count);
+      box.appendChild(row);
+    }});
+  }}
+  function renderDays(days) {{
+    var box = document.getElementById("visitors-days");
+    if (!box || !days.length) return;
+    var width = 720, height = 240, padBottom = 28, padTop = 18;
+    var max = Math.max.apply(null, days.map(function (d) {{
+      return d.count;
+    }}).concat([1]));
+    var slot = width / days.length;
+    var barW = Math.max(6, slot * 0.62);
+    var chartH = height - padBottom - padTop;
+    var svg = '<svg class="days-chart" viewBox="0 0 ' + width + ' ' + height
+      + '" role="img" aria-label="Bar chart of visitors per day for the '
+      + 'last 30 days, highest day ' + fmt(max) + ' visitors">';
+    svg += '<line x1="0" y1="' + (padTop + chartH) + '" x2="' + width
+      + '" y2="' + (padTop + chartH) + '" class="days-axis"/>';
+    days.forEach(function (d, i) {{
+      var h = d.count ? Math.max(3, d.count / max * chartH) : 0;
+      var x = i * slot + (slot - barW) / 2;
+      var y = padTop + chartH - h;
+      svg += '<rect class="days-bar" x="' + x.toFixed(1) + '" y="'
+        + y.toFixed(1) + '" width="' + barW.toFixed(1) + '" height="'
+        + h.toFixed(1) + '" rx="3"><title>' + d.date + ': '
+        + fmt(d.count) + ' visitors</title></rect>';
+      if (d.count === max && max > 0) {{
+        svg += '<text class="days-max" x="' + (x + barW / 2)
+          + '" y="' + (y - 6) + '" text-anchor="middle">'
+          + fmt(d.count) + '</text>';
+      }}
+    }});
+    [0, Math.floor(days.length / 2), days.length - 1].forEach(function (i) {{
+      var anchor = i === 0 ? "start" : (i === days.length - 1 ? "end" : "middle");
+      svg += '<text class="days-label" x="' + (i * slot + slot / 2)
+        + '" y="' + (height - 8) + '" text-anchor="' + anchor + '">'
+        + days[i].date.slice(5) + '</text>';
+    }});
+    svg += "</svg>";
+    box.innerHTML = svg;
+  }}
+  function load() {{
+    var ready = window.__visitorBeacon || Promise.resolve();
+    var timeout = new Promise(function (resolve) {{
+      setTimeout(resolve, 1500);
+    }});
+    Promise.race([ready, timeout]).then(function () {{
+      return fetch("{api}", {{ credentials: "same-origin" }});
+    }}).then(function (res) {{
+      if (!res.ok) throw new Error("statistics unavailable");
+      return res.json();
+    }}).then(function (data) {{
+      set("stat-total", fmt(data.total));
+      set("stat-today", fmt(data.today));
+      set("stat-now", fmt(data.now));
+      set("stat-countries", fmt((data.countries || []).length));
+      renderCountries(data.countries || []);
+      renderDays(data.days || []);
+      status.textContent = "Live statistics · counting since "
+        + "13 December 2026 · today is measured in Asia/Dhaka time · "
+        + "updated just now.";
+    }}).catch(function () {{
+      status.textContent = "Visitor statistics are temporarily "
+        + "unavailable. Please try again in a moment — no numbers "
+        + "are shown rather than showing invented ones.";
+      status.classList.add("visitors-status--error");
+    }});
+  }}
+  load();
+  setInterval(load, 30000);
+}})();
+</script>
+"""
+
+
+def render_visitors(site):
+    """Public /visitors statistics page. A-ADS header/footer only,
+    like the company pages (no Adsterra unit, so the one-atOptions
+    rule is untouched). All numbers come live from /api/visitors."""
+    body = f"""{breadcrumb(site, [("Home", ""), (VISITORS_TITLE, None)])}
+<article class="post page-article page-visitors">
+<header class="post-header">
+<p class="post-kicker"><span class="badge">{ORGANIZATION}</span></p>
+<h1>{VISITORS_TITLE}</h1>
+<p class="visitors-lede">How many people read ahyancreations.top, where
+they visit from, and how the audience grows — counted openly by
+{AUTHOR} and {ORGANIZATION}. Counting since 13 December 2026; there is
+no historical data before that date.</p>
+</header>
+<p class="visitors-status" id="visitors-status" aria-live="polite">Loading
+live visitor statistics…</p>
+<ul class="visitors-cards">
+<li class="visitors-card"><strong id="stat-total">—</strong><span>Total Visitors</span><small>since 13 Dec 2026</small></li>
+<li class="visitors-card"><strong id="stat-today">—</strong><span>Today Visitors</span><small>Asia/Dhaka day</small></li>
+<li class="visitors-card visitors-card--live"><strong id="stat-now">—</strong><span>Now Visitors</span><small>active in the last 5 minutes</small></li>
+<li class="visitors-card"><strong id="stat-countries">—</strong><span>Countries</span><small>visitors have come from</small></li>
+</ul>
+<section class="article-section visitors-section" aria-labelledby="visitors-by-country">
+<h2 id="visitors-by-country">Visitors by Country</h2>
+<div id="visitors-countries"><p class="visitors-empty">Loading country
+breakdown…</p></div>
+</section>
+<section class="article-section visitors-section" aria-labelledby="visitors-last-30-days">
+<h2 id="visitors-last-30-days">Last 30 Days</h2>
+<div id="visitors-days"><p class="visitors-empty">Loading daily chart…</p></div>
+<p class="meta">Daily visitors for the last 30 days (Asia/Dhaka dates).
+Hover or tap a bar for its exact count.</p>
+</section>
+<section class="article-section visitors-section" aria-labelledby="how-counting-works">
+<h2 id="how-counting-works">How Counting Works</h2>
+<p>Each browser session counts as one visitor, once, no matter how many
+guides it reads. While a page stays open, an anonymous heartbeat keeps
+that session in the \u201cNow Visitors\u201d number for five minutes.
+Country is recorded at country level only, from Cloudflare's request
+metadata. No IP address, name, email or browsing history is stored, and
+the statistics cannot identify any reader — see our
+<a href="{esc(site.url('privacy-policy'))}">Privacy Policy</a> for the
+details. Numbers update about every 30 seconds on this page.</p>
+</section>
+<noscript><p class="visitors-empty">Visitor statistics need JavaScript
+to load the live numbers.</p></noscript>
+</article>"""
+    canonical = site.absolute(VISITORS_SLUG)
+    web_page = {"@context": "https://schema.org", "@type": "WebPage",
+                "name": VISITORS_TITLE, "description": VISITORS_META,
+                "url": canonical, "inLanguage": "en",
+                "author": person(), "publisher": organization(site),
+                "isPartOf": {"@type": "WebSite",
+                             "name": site.config["site_name"],
+                             "url": site.absolute("")}}
+    structured = [web_page,
+                  breadcrumb_ld(site, [("Home", ""),
+                                       (VISITORS_TITLE, VISITORS_SLUG)])]
+    return layout(site, title=f"{VISITORS_TITLE} | {site.config['site_name']}",
+                  meta_description=VISITORS_META, path=VISITORS_SLUG,
+                  body=body, structured_data=structured,
+                  body_class="page-company page-visitors-page",
+                  body_end=visitors_script(site),
+                  og_image=default_thumb(site))
+
+
 def render_company_page(site, page):
     path = page["slug"]
     body = f"""{breadcrumb(site, [("Home", ""), (page['title'], None)])}
@@ -2306,6 +2578,8 @@ def main():
     (out / f"{FREE_LIMITS_SLUG}.json").write_text(
         json.dumps(free_limits_dataset(site, index_rows),
                    ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (out / f"{VISITORS_SLUG}.html").write_text(
+        render_visitors(site), encoding="utf-8")
     (out / "404.html").write_text(render_404(site), encoding="utf-8")
 
     (out / "robots.txt").write_text(
@@ -2320,6 +2594,7 @@ def main():
     plain_urls += [site.absolute(category_path(c)) for c in categories]
     plain_urls += [site.absolute(page["slug"]) for page in COMPANY_PAGES]
     plain_urls.append(site.absolute(FREE_LIMITS_SLUG))
+    plain_urls.append(site.absolute(VISITORS_SLUG))
     entries = [
         f"  <url><loc>{esc(u)}</loc><lastmod>{PUBLISH_DATE}</lastmod></url>"
         for u in plain_urls]

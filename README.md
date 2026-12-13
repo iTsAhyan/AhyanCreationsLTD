@@ -45,6 +45,9 @@ terms-of-service.html        ← generated company pages (footer-linked,
 free-limits-index.html       ← generated dataset page (/free-limits-index):
                                100 tools' free limits in one filterable
                                table + free-limits-index.csv/.json downloads
+visitors.html                ← generated statistics page (/visitors):
+                               total/today/now visitors, country chart,
+                               last-30-days chart (live from /api/visitors)
 404.html, sitemap.xml, robots.txt, feed.xml, posts.json,
 _headers, _redirects         ← generated site files (committed)
 config.json                  ← origin + base_path + ad slots (edit this)
@@ -56,10 +59,12 @@ content/posts-index.json     ← generated inventory of every post (see below)
 content-plan.md / .csv       ← 120-topic plan (keyword, slug, 3 internal links each)
 scripts/make_content_plan.py ← regenerates the content plan
 functions/api/views.js       ← real-time view counter (Pages Function, KV binding VIEWS)
+functions/api/visitors.js    ← visitor statistics (Pages Function, same VIEWS KV)
 content/thumbnails.json      ← external free-license thumbnail URL per post
                                (Pexels/Unsplash/Pixabay/Wikimedia; hotlinked,
                                verified; slug -> image_url/source_page/alt/credit)
 scripts/test_views.mjs       ← node tests for the view counter (mock KV)
+scripts/test_visitors.mjs    ← node tests for visitor statistics (mock KV)
 scripts/check.py             ← validates root .html site (links, meta, structure)
 scripts/seo_audit.py         ← full SEO audit of root site; writes SEO-AUDIT.md
 SEO-AUDIT.md                 ← latest audit report + post-deploy checklist
@@ -245,6 +250,36 @@ key. Beyond that the counter endpoint returns 503 and pages simply keep
 the count hidden for that view. Workers Paid ($5/mo) raises writes to
 1M/month if traffic outgrows the free tier.
 
+## Visitor statistics (/visitors)
+
+A public page at `/visitors` (linked from the header Menu and the
+footer Explore column) shows Total Visitors, Today Visitors, Now
+Visitors (active in the last 5 minutes), a visitors-by-country chart
+and a last-30-days daily chart, drawn with inline SVG/CSS only (no
+chart library). Counting starts at launch, **13 December 2026** —
+there is no historical data before that, and the page says so.
+
+- Every page carries a tiny beacon: once per browser session it counts
+  one visitor (`sessionStorage` flag + random anonymous session id),
+  then heartbeats every 60s while the page is visible.
+- `POST /api/visitors` `{ "sid": "...", "visit": true|false }` counts
+  (visit) or refreshes the active marker (heartbeat);
+  `GET /api/visitors` returns `{ total, today, now, countries, days,
+  since, timezone }`. Today/daily buckets use the **Asia/Dhaka** date;
+  country comes from Cloudflare request metadata
+  (`request.cf.country` / `CF-IPCountry`), stored only as an aggregate
+  per-country counter. No IP address or personal data is stored; the
+  active marker (`stats:active:<sid>`) expires after 5 minutes.
+- KV keys (same `VIEWS` binding, no extra setup): `stats:total`,
+  `stats:day:YYYY-MM-DD`, `stats:country:XX`, `stats:active:<sid>`.
+  Increments are read-modify-write on eventually-consistent KV, so
+  simultaneous visitors can occasionally lose a count — fine for
+  public display statistics, not billing-grade. Note the beacon adds
+  KV writes (1 visit + heartbeats per session); see the free-tier
+  note above if traffic grows.
+- If the API is unavailable the page shows an honest error message
+  instead of invented numbers. Tests: `node scripts/test_visitors.mjs`.
+
 ## Post thumbnails (external image links)
 
 Every post has a thumbnail image specific to its title/topic, hotlinked
@@ -311,8 +346,9 @@ units go missing from their slots.
 3. Attach the root domain `ahyancreations.top` to this Pages project in
    Cloudflare. This replaces the previous homepage at the root.
 4. After deploy, verify the domain in Google Search Console and submit
-   `https://ahyancreations.top/sitemap.xml` (145 URLs: home + 9
-   categories + 130 posts + 4 company pages + Free Limits Index, each with `<lastmod>`).
+   `https://ahyancreations.top/sitemap.xml` (146 URLs: home + 9
+   categories + 130 posts + 4 company pages + Free Limits Index +
+   Visitors, each with `<lastmod>`).
 
 ## Credit and contact
 
