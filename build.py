@@ -311,46 +311,78 @@ def validate(posts):
     return errors, warnings
 
 
-def ad_slot(site, slot_name, code=""):
+def ad_slot(site, slot_name, provider="a-ads", unit=""):
     """Display/native banner slot driven by config.json.
 
-    When ads are enabled with provider "a-ads", renders Ahyan's real
-    A-ADS Adaptive iframe unit (data-aa/src exactly as issued) inside a
-    uniquely-identified wrapper per slot, with a tasteful Advertisement
-    label. Legacy pasted code is still honoured if supplied. While
-    disabled, visitors see no empty placeholder box. No popunder,
-    redirect, pop-up or push code is ever generated here."""
+    Providers (both live, display/native ONLY — never popunder, social
+    bar, direct link, redirect, pop-up or push code):
+    - "a-ads": Ahyan's A-ADS Adaptive iframe unit 2465380, unique
+      wrapper id per slot (header / native / footer).
+    - "adsterra-native": Adsterra Native Banner unit 32828572
+      (post/guide in-content), issued script + container div verbatim.
+    - "adsterra-banner" with unit="banner_728x90" (homepage) or
+      unit="banner_300x250" (posts): issued atOptions + script verbatim.
+      atOptions is a page global, so at most ONE such banner is ever
+      placed on a page — homepage gets 728x90, posts get 300x250.
+    Every slot carries a tasteful Advertisement label and reserved
+    height (CSS) so layout shift stays away; wrappers cap width at
+    100% with overflow hidden so phones never scroll sideways.
+    While ads are disabled, visitors see no empty placeholder box."""
     ads = site.config.get("ads", {})
     if ads.get("enabled"):
-        if code.strip():
-            inner = code
-        elif ads.get("provider") == "a-ads":
-            unit = str(ads.get("a_ads", {}).get("unit_id", "")).strip()
-            size = str(ads.get("a_ads", {}).get("size", "Adaptive")).strip()
-            if not unit.isdigit():
-                inner = ""
-            else:
+        inner, extra_cls = "", ""
+        if provider == "a-ads" and "a-ads" in ads.get("providers", []):
+            cfg = ads.get("a_ads", {})
+            unit_id = str(cfg.get("unit_id", "")).strip()
+            size = str(cfg.get("size", "Adaptive")).strip()
+            if unit_id.isdigit():
                 loading = "eager" if slot_name == "header-banner" else "lazy"
                 inner = (
                     f'<div id="frame-{esc(slot_name)}" class="a-ads-frame" '
                     f'style="width: 100%;margin: auto;position: relative; '
                     f'z-index: 99998;">'
-                    f"<iframe data-aa='{unit}' "
-                    f"src='//acceptable.a-ads.com/{unit}/?size={esc(size)}' "
+                    f"<iframe data-aa='{unit_id}' "
+                    f"src='//acceptable.a-ads.com/{unit_id}/?size={esc(size)}' "
                     f'title="Advertisement" loading="{loading}" '
                     f"style='border:0; padding:0; width:70%; height:auto; "
                     f"overflow:hidden;display: block;margin: auto'>"
                     f"</iframe></div>")
-        else:
-            inner = ""
+        elif provider == "adsterra-native" and \
+                "adsterra" in ads.get("providers", []):
+            cfg = ads.get("adsterra", {}).get("native_banner", {})
+            src = str(cfg.get("script_src", "")).strip()
+            container = str(cfg.get("container_id", "")).strip()
+            if src.startswith("https://") and container:
+                extra_cls = " ad-slot--adsterra-native"
+                inner = (
+                    f'<div class="adsterra-native">'
+                    f'<script async fetchpriority="high" '
+                    f'data-cfasync="false" src="{esc(src)}"></script>'
+                    f'<div id="{esc(container)}"></div></div>')
+        elif provider == "adsterra-banner" and \
+                "adsterra" in ads.get("providers", []):
+            cfg = ads.get("adsterra", {}).get(unit, {})
+            key = str(cfg.get("key", "")).strip()
+            src = str(cfg.get("script_src", "")).strip()
+            width, height = int(cfg.get("width") or 0), int(cfg.get("height") or 0)
+            if key and src.startswith("https://") and width and height:
+                extra_cls = f" ad-slot--adsterra-{width}x{height}"
+                inner = (
+                    f'<div class="adsterra-banner '
+                    f'adsterra-banner--{width}x{height}">'
+                    f"<script>atOptions = {{'key': '{esc(key)}', "
+                    f"'format': 'iframe', 'height': {height}, "
+                    f"'width': {width}, 'params': {{}}}};</script>"
+                    f'<script data-cfasync="false" src="{esc(src)}">'
+                    f"</script></div>")
         if inner:
-            return (f'<aside class="ad-slot" data-ad-slot="{esc(slot_name)}" '
+            return (f'<aside class="ad-slot{extra_cls}" '
+                    f'data-ad-slot="{esc(slot_name)}" '
                     f'aria-label="Advertisement">'
                     f'<span class="ad-label">Advertisement</span>{inner}</aside>')
     return (f'<!-- ad slot "{esc(slot_name)}": disabled, hidden. '
             f'Enable in config.json with DISPLAY/NATIVE banner code only. '
             f'No popunders/redirects. -->')
-
 
 def json_ld(obj):
     """One <script type=application/ld+json> block. Structured data must
@@ -944,6 +976,8 @@ def render_home(site, posts, categories):
                        p["category"].lower(), p["title"].lower()))
     all_cards = "\n".join(
         post_card(site, p, eager=(i < 10)) for i, p in enumerate(ordered))
+    home_ad = ad_slot(site, "home-banner", provider="adsterra-banner",
+                      unit="banner_728x90")
     search_icon = ('<svg class="search-icon" viewBox="0 0 24 24" fill="none" '
                    'stroke="currentColor" stroke-width="2.2" '
                    'stroke-linecap="round" aria-hidden="true" '
@@ -972,6 +1006,7 @@ aria-describedby="search-hint">
 <li><strong>Verified</strong><span>free limits checked {PUBLISH_DATE_HUMAN}</span></li>
 </ul>
 </section>
+{home_ad}
 <section class="home-section all-posts" id="all-posts" aria-labelledby="all-posts-heading">
 <div class="section-head"><p class="section-eyebrow">The full library</p>
 <h2 id="all-posts-heading">All guides &amp; reviews</h2>
@@ -1091,8 +1126,11 @@ def post_faqs(post):
 def render_post(site, post, by_slug):
     if post_type(post) == "guide":
         return render_guide(site, post, by_slug)
-    in_content_ad = ad_slot(site, "in-content-banner")
+    in_content_ad = ad_slot(site, "in-content-native",
+                            provider="adsterra-native")
     native_ad = ad_slot(site, "native-banner")
+    banner_ad = ad_slot(site, "pre-related-banner",
+                        provider="adsterra-banner", unit="banner_300x250")
     intro = "\n".join(f"<p>{esc(p)}</p>" for p in post["intro"])
     steps = '<ol class="steps">\n' + "\n".join(f"<li>{esc(s)}</li>" for s in post["how_to_use"]) + "\n</ol>"
     alt_rows = []
@@ -1151,6 +1189,7 @@ def render_post(site, post, by_slug):
 <section class="article-section" aria-labelledby="faq"><h2 id="faq">Frequently Asked Questions</h2>
 {faq_html}
 </section>
+{banner_ad}
 <section class="article-section" aria-labelledby="related"><h2 id="related">Related Posts</h2>
 <div class="grid grid--related">
 {related_cards}
@@ -1196,8 +1235,11 @@ def render_guide(site, post, by_slug):
     """Listicle/how-to guide: intro, quick picks, recommended tools with
     honest free limits + internal review links + nofollow official links,
     steps, comparison table, choosing tips, FAQ, related posts."""
-    in_content_ad = ad_slot(site, "in-content-banner")
+    in_content_ad = ad_slot(site, "in-content-native",
+                            provider="adsterra-native")
     native_ad = ad_slot(site, "native-banner")
+    banner_ad = ad_slot(site, "pre-related-banner",
+                        provider="adsterra-banner", unit="banner_300x250")
     intro = "\n".join(f"<p>{esc(p)}</p>" for p in post["intro"])
     tool_blocks, rows = [], []
     for tool in post["tools"]:
@@ -1254,6 +1296,7 @@ def render_guide(site, post, by_slug):
 <section class="article-section" aria-labelledby="faq"><h2 id="faq">Frequently Asked Questions</h2>
 {faq_html}
 </section>
+{banner_ad}
 <section class="article-section" aria-labelledby="related"><h2 id="related">Related Posts</h2>
 <div class="grid grid--related">
 {related_cards}
@@ -1434,17 +1477,17 @@ mail app instead.</p>"""
                 "\u201cviewed:chatgpt\u201d) that disappears when the browser "
                 "session ends; it contains no personal information and is "
                 "never sent to us. Advertising is enabled on this site (see "
-                "below), and the advertising partner may set its own "
-                "cookies inside its ad frame. "
+                "below), and the advertising partners (A-ADS and "
+                "Adsterra) may set their own cookies inside their ad "
+                "frames and scripts. "
                 "You can block or delete cookies at any time in your "
                 "browser settings; the guides will still work normally."]),
             ("Advertising", [
-                "We show display banner advertising from A-ADS to support "
-                "the site, and may add Adsterra display or native "
-                "banners in future. We do not use "
+                "We show display and native banner advertising from "
+                "A-ADS and Adsterra to support the site. We do not use "
                 "intrusive ad formats that hijack the page or send "
                 "visitors elsewhere against their will. When "
-                "ads are shown, A-ADS (and any future partner) and their "
+                "ads are shown, A-ADS, Adsterra and their "
                 "advertisers may "
                 "use cookies or similar technologies to serve and measure "
                 "ads, including ads based on your visits to this and other "
@@ -1525,8 +1568,8 @@ mail app instead.</p>"""
             "for their content, availability, pricing or practices. "
             "External links in reviews are marked nofollow."]),
         ("Advertising disclosure", [
-            "This site may display advertising from partners such as A-ADS "
-            "and Adsterra (display and native banners only). Advertisers "
+            "This site displays advertising from A-ADS and Adsterra "
+            "(display and native banners only). Advertisers "
             "are responsible for their own ads and landing pages; seeing "
             "an ad here is not an endorsement of the advertised product."]),
         ("Acceptable use", [

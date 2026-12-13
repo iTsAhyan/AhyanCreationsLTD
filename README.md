@@ -267,16 +267,28 @@ ever needs replacing.
 
 ## Ads (A-ADS / Adsterra)
 
-Slots exist in the header, inside post content, as a native slot, and in
-the footer. **Ads are enabled**: Ahyan's real A-ADS Adaptive unit
-`2465380` (domain ahyancreations.top, Gambling + NSFW blocked) is set in
-`config.json` (`ads.provider: "a-ads"`, `ads.a_ads.unit_id`) and renders
-as an iframe with a tasteful Advertisement label and reserved height in
-every slot, with unique wrapper ids per slot. A-ADS verification can
-take up to ~30 minutes after the code first goes live.
-Never paste popunder, redirect, pop-up or push-notification code, and
-never invent unit IDs. `scripts/check.py` fails the build if banned ad
-patterns appear in the output.
+**Ads are enabled with two providers** (both recorded in `config.json`
+under `ads.providers`), display/native banners only, every slot with a
+tasteful Advertisement label, reserved height and phone-safe
+`max-width:100%` / `overflow:hidden` wrappers:
+
+- **A-ADS** Adaptive unit `2465380` (domain ahyancreations.top,
+  Gambling + NSFW blocked): header and footer slots on every page,
+  plus the native slot inside post/guide pages. Unique wrapper ids
+  per slot.
+- **Adsterra** website `6275534` (Approved, adult ads off):
+  Native Banner unit `32828572` in post/guide content; Banner
+  `728x90` unit `32828574` on the homepage below the hero; Banner
+  `300x250` unit `32828573` on post/guide pages before Related Posts.
+  Adsterra banner code uses the `atOptions` page global, so at most
+  ONE banner unit runs per page (728x90 home OR 300x250 posts) and
+  the global can never collide.
+
+Never paste popunder, social bar, direct link, redirect, pop-up or
+push-notification code, and never invent unit IDs. `scripts/check.py`
+and `scripts/seo_audit.py` fail if banned ad patterns appear, if a
+page carries more than one `atOptions` banner, or if either provider's
+units go missing from their slots.
 
 ## Deploying to Cloudflare Pages
 
@@ -316,7 +328,8 @@ collects and stores nothing.
 
 ## What Ahyan must supply
 
-- [x] A-ADS display banner unit 2465380 installed and enabled (Adsterra optional later)
+- [x] A-ADS display banner unit 2465380 installed and enabled
+- [x] Adsterra Native 32828572 + Banner 728x90 32828574 + Banner 300x250 32828573 installed and enabled (website 6275534)
 - [ ] Cloudflare Pages connection to the GitHub repo + domain routing
 - [ ] KV namespace + `VIEWS` binding for the view counter (steps above)
 - [ ] Go-ahead to deploy to the live root domain (replaces old homepage)

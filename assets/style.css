@@ -142,9 +142,11 @@ a.badge:hover{border-color:var(--accent)}
   .site-menu[open ] .menu-panel{animation:none}
   .menu-button:hover{transform:none}}
 
-/* ---------- Ad slots (A-ADS Adaptive iframe, enabled in config.json.
-   Reserved height keeps layout shift away; iframe is 70% wide per the
-   issued code and capped so phones never overflow.) ---------- */
+/* ---------- Ad slots (A-ADS Adaptive iframe + Adsterra Native/Banner,
+   enabled in config.json. Reserved height keeps layout shift away;
+   every wrapper caps at 100% width with overflow hidden so phones
+   never scroll sideways — the 728px banner clips symmetrically
+   inside its wrapper on narrow screens instead of overflowing.) --- */
 .ad-wrap{padding-top:1rem}
 .ad-wrap:empty{display:none}
 .ad-slot{display:flex;flex-direction:column;align-items:center;
@@ -155,6 +157,16 @@ a.badge:hover{border-color:var(--accent)}
 .a-ads-frame{max-width:100%}
 .a-ads-frame iframe{max-width:100%;min-height:6.25rem}
 .post .ad-slot{max-width:var(--measure);margin-block:1.8rem}
+.adsterra-native{width:100%;max-width:100%;overflow:hidden}
+.adsterra-native iframe,.adsterra-native img{max-width:100%}
+.ad-slot--adsterra-native{min-height:10rem}
+.adsterra-banner{display:flex;justify-content:center;align-items:center;
+  max-width:100%;overflow:hidden;margin-inline:auto}
+.adsterra-banner iframe{flex:none;max-width:none;border:0}
+.adsterra-banner--728x90{width:min(728px,100%);min-height:90px}
+.adsterra-banner--300x250{width:min(300px,100%);min-height:250px}
+.ad-slot--adsterra-728x90{min-height:calc(90px + 1.6rem);margin-block:1.2rem}
+.ad-slot--adsterra-300x250{min-height:calc(250px + 1.6rem)}
 
 /* ---------- Breadcrumb ---------- */
 .breadcrumb{font-size:.92rem;color:var(--muted);margin-bottom:1.1rem}

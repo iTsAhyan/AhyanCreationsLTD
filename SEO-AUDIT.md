@@ -65,8 +65,11 @@
 | feed.xml media:content thumbnails | 1 | 1 | PASS |
 | No orphan posts (linked from category page) | 120 | 120 | PASS |
 | A-ADS unit iframe on homepage (no placeholder boxes) | 1 | 1 | PASS |
+| Adsterra 728x90 banner on homepage (only atOptions unit) | 1 | 1 | PASS |
+| A-ADS header/native/footer + Adsterra Native/300x250 on sample post | 1 | 1 | PASS |
 | No popunder/redirect patterns | 142 | 142 | PASS |
 | No AI-authorship credit (Ahyan / Ahyan Creations LTD) | 143 | 143 | PASS |
+| At most one Adsterra atOptions banner per page | 142 | 142 | PASS |
 
 ## Failures
 
@@ -86,7 +89,7 @@ No one can guarantee a #1 ranking on Google or any other search engine. What is 
 - [ ] Earn backlinks: share guides where they genuinely help (communities, directories, guest posts) — no link schemes.
 - [ ] Update/refresh free-limit facts periodically; tool pricing and free tiers change often, and stale facts hurt trust and rankings.
 - [ ] Monitor impressions, CTR and queries in Search Console; rewrite titles/meta descriptions that get impressions but few clicks.
-- [ ] After enabling A-ADS/Adsterra display/native banners, watch ad placement for layout shift (CLS) and reserve space for banner slots.
+- [x] A-ADS + Adsterra display/native banners enabled with reserved slot space; keep watching ad placement for layout shift (CLS) and never add popunder/social-bar/direct-link formats.
 - [ ] Cloudflare Pages settings: no build command needed (generated .html files are committed in the repo root), build output directory `/` (repo root). Pages redirects `/page.html` to the extensionless `/page` by default (official Serving Pages behaviour), which is exactly why canonicals, sitemap, feed and internal links here are extensionless while the files on disk keep their .html names. After deploy, spot-check that a title URL returns 200 and its .html form 301s to it, and that an old short slug (e.g. `/chatgpt`) 301s to the title URL.
 - [ ] Check the canonical/domain redirect: www vs apex must resolve to one host (`https://ahyancreations.top`) with a permanent redirect, matching the canonical tags.
 - [ ] `feed.xml` and `posts.json` are informational only — submit them nowhere; the sitemap is the one file search engines need.
