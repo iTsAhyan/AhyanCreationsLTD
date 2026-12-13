@@ -47,7 +47,7 @@ except ImportError:  # pragma: no cover - build.py defines it
     WORD_TARGET = (750, 1000)
 
 AUDIT_DATE = "2026-12-13"
-EXPECTED_TOTAL_POSTS = 120
+EXPECTED_TOTAL_POSTS = 130
 META_MIN, META_MAX = 100, 170
 OG_REQUIRED = ("og:title", "og:description", "og:url", "og:type")
 TWITTER_REQUIRED = ("twitter:card", "twitter:title", "twitter:description")
@@ -1047,7 +1047,7 @@ def audit_site(audit, out, base_path, origin, published, categories,
     thumb_urls = [(thumbs.get(p["slug"]) or {}).get("image_url", "")
                   for p in published]
     audit.record(
-        "thumbnails.json covers 120/120 (free-license hosts, unique)",
+        "thumbnails.json covers 130/130 (free-license hosts, unique)",
         len(published) == EXPECTED_TOTAL_POSTS
         and all(u.startswith("https://") and
                 u.split("/")[2] in allowed_hosts for u in thumb_urls)
@@ -1200,14 +1200,14 @@ def write_report(audit, stats, origin):
         "`chatgpt-review-features-and-free-limits-explained.html`), "
         "served by Cloudflare Pages at the extensionless canonical "
         "`https://ahyancreations.top/<title-slug>` (100 tool-guide "
-        "reviews + 20 Guides & How-Tos listicle/how-to guides, "
+        "reviews + 30 Guides & How-Tos listicle/how-to guides, "
         "HowTo schema on the How-to guides); categories are "
         "`category/<category>.html` files at `/category/<category>`; "
         "home is `index.html` at `/`; company pages `about-us.html`, "
         "`contact-us.html` (Gmail compose form to "
         "support@ahyancreations.top), `privacy-policy.html` and "
         "`terms-of-service.html` are linked from every footer and in "
-        "the sitemap (134 URLs). All content is credited to Ahyan / "
+        "the sitemap (145 URLs). All content is credited to Ahyan / "
         "Ahyan Creations LTD (byline, Article Person author, footer "
         "copyright).",
         "",
