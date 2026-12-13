@@ -15,8 +15,8 @@
     "tool_count": 100,
     "date_checked": "2026-12-13"
   },
-  "total_posts": 120,
-  "published_count": 120,
+  "total_posts": 130,
+  "published_count": 130,
   "draft_count": 0,
   "categories": [
     {
@@ -76,8 +76,8 @@
     {
       "name": "Guides & How-Tos",
       "slug": "guides-how-tos",
-      "count": 20,
-      "published_count": 20,
+      "count": 30,
+      "published_count": 30,
       "draft_count": 0,
       "path": "/category/guides-how-tos",
       "canonical_url": "https://ahyancreations.top/category/guides-how-tos"
@@ -2950,6 +2950,58 @@
       "date_modified": "2026-12-13"
     },
     {
+      "slug": "guide-ai-chatbot-builders",
+      "title": "Best Free AI Chatbot Builders for Websites and Support",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-chatbot-builders-for-websites-and-support.html",
+      "path": "/best-free-ai-chatbot-builders-for-websites-and-support",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-chatbot-builders-for-websites-and-support",
+      "meta_description": "Compare Poe, ChatGPT, Claude, Gemini and Tidio for website chat and support, separating general chatbots from embeddable builders and free caps.",
+      "word_count": 969,
+      "official_url": null,
+      "related": [
+        "poe",
+        "chatgpt",
+        "guide-chatgpt-plus-alternatives"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Poe",
+          "slug": "poe",
+          "official_url": "https://poe.com"
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "official_url": "https://chatgpt.com"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "official_url": "https://claude.ai"
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "google-gemini",
+          "official_url": "https://gemini.google.com"
+        },
+        {
+          "name": "Tidio",
+          "slug": null,
+          "official_url": "https://www.tidio.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/7709195/pexels-photo-7709195.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Customer support agent wearing a headset and working on a laptop",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
       "slug": "guide-ai-image-generators",
       "title": "Best Free AI Image Generators with Generous Free Tiers",
       "tool_name": null,
@@ -3002,6 +3054,162 @@
       ],
       "thumbnail": "https://images.pexels.com/photos/14965845/pexels-photo-14965845/free-photo-of-abstract-colorful-painting.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "thumbnail_alt": "Vibrant abstract digital painting with bold colorful brushstrokes",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-ai-meeting-note-takers",
+      "title": "Best Free AI Meeting Note Takers for Zoom, Meet and Teams",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-meeting-note-takers-for-zoom-meet-and-teams.html",
+      "path": "/best-free-ai-meeting-note-takers-for-zoom-meet-and-teams",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-meeting-note-takers-for-zoom-meet-and-teams",
+      "meta_description": "Compare free AI meeting note takers for Zoom, Meet and Teams: Fathom, Granola, Otter.ai, Fireflies and Notion AI, with honest free limits.",
+      "word_count": 914,
+      "official_url": null,
+      "related": [
+        "guide-transcribe-audio-video",
+        "otter-ai",
+        "fireflies-ai"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Fathom",
+          "slug": null,
+          "official_url": "https://www.fathom.ai"
+        },
+        {
+          "name": "Granola",
+          "slug": null,
+          "official_url": "https://www.granola.ai"
+        },
+        {
+          "name": "Otter.ai",
+          "slug": "otter-ai",
+          "official_url": "https://otter.ai"
+        },
+        {
+          "name": "Fireflies.ai",
+          "slug": "fireflies-ai",
+          "official_url": "https://fireflies.ai"
+        },
+        {
+          "name": "Notion AI",
+          "slug": "notion-ai",
+          "official_url": "https://www.notion.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/4226140/pexels-photo-4226140.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Woman engaging in a video conference using a laptop at home, taking notes",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-ai-resume-builders",
+      "title": "Best Free AI Resume Builders for Job Seekers in 2026",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-resume-builders-for-job-seekers-in-2026.html",
+      "path": "/best-free-ai-resume-builders-for-job-seekers-in-2026",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-resume-builders-for-job-seekers-in-2026",
+      "meta_description": "Compare free AI resume builders for 2026: Kickresume, Teal, Canva, ChatGPT and Grammarly, by downloads, templates, AI credits and ATS checks.",
+      "word_count": 984,
+      "official_url": null,
+      "related": [
+        "canva",
+        "grammarly",
+        "guide-writing-paraphrasing"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Kickresume",
+          "slug": null,
+          "official_url": "https://www.kickresume.com"
+        },
+        {
+          "name": "Teal",
+          "slug": null,
+          "official_url": "https://www.tealhq.com"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "official_url": "https://www.canva.com"
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "official_url": "https://chatgpt.com"
+        },
+        {
+          "name": "Grammarly",
+          "slug": "grammarly",
+          "official_url": "https://www.grammarly.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Top view of a laptop, charts and a resume on a wooden desk for a job application",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-ai-website-builders",
+      "title": "Best Free AI Website Builders to Launch a Site Fast",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-website-builders-to-launch-a-site-fast.html",
+      "path": "/best-free-ai-website-builders-to-launch-a-site-fast",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-website-builders-to-launch-a-site-fast",
+      "meta_description": "Launch a site fast with Bolt.new, Lovable, v0, Netlify and Framer, compared honestly by free credits, deploy limits and custom domain rules.",
+      "word_count": 960,
+      "official_url": null,
+      "related": [
+        "bolt-new",
+        "lovable",
+        "guide-code-assistants"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Bolt.new",
+          "slug": "bolt-new",
+          "official_url": "https://bolt.new"
+        },
+        {
+          "name": "Lovable",
+          "slug": "lovable",
+          "official_url": "https://lovable.dev"
+        },
+        {
+          "name": "v0 by Vercel",
+          "slug": "v0-by-vercel",
+          "official_url": "https://v0.app"
+        },
+        {
+          "name": "Netlify",
+          "slug": "netlify",
+          "official_url": "https://www.netlify.com/"
+        },
+        {
+          "name": "Framer",
+          "slug": null,
+          "official_url": "https://www.framer.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/285814/pexels-photo-285814.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Laptop and monitors displaying a website design in a workspace",
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
@@ -3163,6 +3371,58 @@
       ],
       "thumbnail": "https://images.pexels.com/photos/6804604/pexels-photo-6804604.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "thumbnail_alt": "Developer coding at a computer in an office",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-compress-images",
+      "title": "How to Compress Images Without Losing Quality Free Online",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "how-to-compress-images-without-losing-quality-free-online.html",
+      "path": "/how-to-compress-images-without-losing-quality-free-online",
+      "canonical_url": "https://ahyancreations.top/how-to-compress-images-without-losing-quality-free-online",
+      "meta_description": "Compress images without losing quality free online with TinyPNG, Squoosh, Compressor.io, iLoveIMG and Photopea, compared by batch limits.",
+      "word_count": 951,
+      "official_url": null,
+      "related": [
+        "tinypng",
+        "squoosh",
+        "guide-image-resizers-converters"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "TinyPNG",
+          "slug": "tinypng",
+          "official_url": "https://tinypng.com"
+        },
+        {
+          "name": "Squoosh",
+          "slug": "squoosh",
+          "official_url": "https://squoosh.app"
+        },
+        {
+          "name": "Compressor.io",
+          "slug": null,
+          "official_url": "https://compressor.io"
+        },
+        {
+          "name": "iLoveIMG",
+          "slug": null,
+          "official_url": "https://www.iloveimg.com"
+        },
+        {
+          "name": "Photopea",
+          "slug": "photopea",
+          "official_url": "https://www.photopea.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/955405/pexels-photo-955405.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Person editing photos on a laptop in an office",
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
@@ -3626,6 +3886,58 @@
       "date_modified": "2026-12-13"
     },
     {
+      "slug": "guide-remove-video-background",
+      "title": "How to Remove Background from Videos Free Online",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "how-to-remove-background-from-videos-free-online.html",
+      "path": "/how-to-remove-background-from-videos-free-online",
+      "canonical_url": "https://ahyancreations.top/how-to-remove-background-from-videos-free-online",
+      "meta_description": "Remove a video background free online with CapCut, Unscreen, Kapwing, Runway and Canva, compared by watermarks, export caps and paid catches.",
+      "word_count": 924,
+      "official_url": null,
+      "related": [
+        "guide-background-removers",
+        "capcut",
+        "guide-trim-crop-compress-mp4"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "CapCut",
+          "slug": "capcut",
+          "official_url": "https://www.capcut.com"
+        },
+        {
+          "name": "Unscreen",
+          "slug": null,
+          "official_url": "https://www.unscreen.io"
+        },
+        {
+          "name": "Kapwing",
+          "slug": null,
+          "official_url": "https://www.kapwing.com"
+        },
+        {
+          "name": "Runway",
+          "slug": "runway",
+          "official_url": "https://runwayml.com"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "official_url": "https://www.canva.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/7865064/pexels-photo-7865064.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "TV studio setup featuring cameras and a green screen for video production",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
       "slug": "guide-remove-watermarks-objects",
       "title": "How to Remove Watermarks or Unwanted Objects from Images Free",
       "tool_name": null,
@@ -3730,6 +4042,58 @@
       "date_modified": "2026-12-13"
     },
     {
+      "slug": "guide-social-media-tools",
+      "title": "Best Free Social Media Management Tools for Small Teams",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-social-media-management-tools-for-small-teams.html",
+      "path": "/best-free-social-media-management-tools-for-small-teams",
+      "canonical_url": "https://ahyancreations.top/best-free-social-media-management-tools-for-small-teams",
+      "meta_description": "Buffer, Metricool, Canva, CapCut and Adobe Express compared for small teams by free channels, post caps, users and design limits.",
+      "word_count": 896,
+      "official_url": null,
+      "related": [
+        "buffer",
+        "canva",
+        "capcut"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Buffer",
+          "slug": "buffer",
+          "official_url": "https://buffer.com"
+        },
+        {
+          "name": "Metricool",
+          "slug": null,
+          "official_url": "https://metricool.com"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "official_url": "https://www.canva.com"
+        },
+        {
+          "name": "CapCut",
+          "slug": "capcut",
+          "official_url": "https://www.capcut.com"
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express",
+          "official_url": "https://www.adobe.com/express/"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/15635239/pexels-photo-15635239/free-photo-of-notes-and-tablet-on-a-desk.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Notebook, tablet and keyboard on a desk used for social media marketing planning",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
       "slug": "guide-summarize-pdfs",
       "title": "How to Summarize Long PDFs Free Using AI Tools",
       "tool_name": null,
@@ -3772,6 +4136,63 @@
       ],
       "thumbnail": "https://images.pexels.com/photos/5537544/pexels-photo-5537544.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "thumbnail_alt": "Person highlighting text in a printed document at a desk",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-text-to-video",
+      "title": "Best Free Text to Video AI Tools with Real Free Tiers",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-text-to-video-ai-tools-with-real-free-tiers.html",
+      "path": "/best-free-text-to-video-ai-tools-with-real-free-tiers",
+      "canonical_url": "https://ahyancreations.top/best-free-text-to-video-ai-tools-with-real-free-tiers",
+      "meta_description": "Compare Runway, Pika, Kling AI, Hailuo AI, HeyGen and Luma by real free credits, watermarks and commercial-use rules before you generate.",
+      "word_count": 968,
+      "official_url": null,
+      "related": [
+        "runway",
+        "heygen",
+        "guide-ai-image-generators"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Runway",
+          "slug": "runway",
+          "official_url": "https://runwayml.com"
+        },
+        {
+          "name": "Pika",
+          "slug": "pika",
+          "official_url": "https://pika.art"
+        },
+        {
+          "name": "Kling AI",
+          "slug": "kling-ai",
+          "official_url": "https://kling.ai"
+        },
+        {
+          "name": "Hailuo AI",
+          "slug": "hailuo-ai",
+          "official_url": "https://hailuoai.video"
+        },
+        {
+          "name": "HeyGen",
+          "slug": "heygen",
+          "official_url": "https://www.heygen.com"
+        },
+        {
+          "name": "Luma Dream Machine",
+          "slug": "luma-dream-machine",
+          "official_url": "https://lumalabs.ai"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/8880279/pexels-photo-8880279.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Cinematographer filming indoors with a camera rig in natural light",
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
@@ -3928,6 +4349,58 @@
       "date_modified": "2026-12-13"
     },
     {
+      "slug": "guide-word-to-pdf",
+      "title": "How to Convert Word to PDF Free Online Without Losing Formatting",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "how-to-convert-word-to-pdf-free-online-without-losing-formatting.html",
+      "path": "/how-to-convert-word-to-pdf-free-online-without-losing-formatting",
+      "canonical_url": "https://ahyancreations.top/how-to-convert-word-to-pdf-free-online-without-losing-formatting",
+      "meta_description": "Convert Word to PDF free online with iLovePDF, Smallpdf, Sejda, PDF24 and CloudConvert, compared by file limits, formatting tips and privacy.",
+      "word_count": 968,
+      "official_url": null,
+      "related": [
+        "ilovepdf",
+        "guide-pdf-merge-split-compress",
+        "cloudconvert"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "iLovePDF",
+          "slug": "ilovepdf",
+          "official_url": "https://www.ilovepdf.com"
+        },
+        {
+          "name": "Smallpdf",
+          "slug": "smallpdf",
+          "official_url": "https://smallpdf.com"
+        },
+        {
+          "name": "Sejda",
+          "slug": "sejda",
+          "official_url": "https://www.sejda.com"
+        },
+        {
+          "name": "PDF24 Tools",
+          "slug": "pdf24-tools",
+          "official_url": "https://tools.pdf24.org"
+        },
+        {
+          "name": "CloudConvert",
+          "slug": "cloudconvert",
+          "official_url": "https://cloudconvert.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/8441819/pexels-photo-8441819.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Laptop and paper documents on an office desk",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
       "slug": "guide-writing-paraphrasing",
       "title": "Best Free AI Writing and Paraphrasing Tools for Beginners",
       "tool_name": null,
@@ -3975,6 +4448,58 @@
       ],
       "thumbnail": "https://images.pexels.com/photos/8518655/pexels-photo-8518655.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "thumbnail_alt": "Person writing in a notebook beside an open laptop on a wooden table",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-13",
+      "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-youtube-creator-tools",
+      "title": "Best Free AI Tools for YouTube Creators: Script, Edit and Grow",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-tools-for-youtube-creators-script-edit-and-grow.html",
+      "path": "/best-free-ai-tools-for-youtube-creators-script-edit-and-grow",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-tools-for-youtube-creators-script-edit-and-grow",
+      "meta_description": "Compare CapCut, Descript, ElevenLabs, Canva and vidIQ for YouTube scripting, editing, thumbnails and growth, with honest free limits and licences.",
+      "word_count": 959,
+      "official_url": null,
+      "related": [
+        "capcut",
+        "guide-transcribe-audio-video",
+        "guide-voice-text-to-speech"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "CapCut",
+          "slug": "capcut",
+          "official_url": "https://www.capcut.com"
+        },
+        {
+          "name": "Descript",
+          "slug": "descript",
+          "official_url": "https://www.descript.com"
+        },
+        {
+          "name": "ElevenLabs",
+          "slug": "elevenlabs",
+          "official_url": "https://elevenlabs.io"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "official_url": "https://www.canva.com"
+        },
+        {
+          "name": "vidIQ",
+          "slug": null,
+          "official_url": "https://vidiq.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/6593773/pexels-photo-6593773.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Creator recording a vlog indoors with a mirrorless camera on a tripod",
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
