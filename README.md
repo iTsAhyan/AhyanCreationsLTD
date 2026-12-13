@@ -249,8 +249,10 @@ ever needs replacing.
 ## Ads (A-ADS / Adsterra)
 
 Slots exist in the header, inside post content, as a native slot, and in
-the footer. They are **disabled by default** and render as inert
-"Advertisement" placeholders. To enable, Ahyan must supply real unit
+the footer. They are **disabled by default** and render nothing visible
+(only an HTML comment marks each slot; no empty placeholder boxes).
+Enabling ads makes the slots appear with reserved height. To enable,
+Ahyan must supply real unit
 codes from his own A-ADS/Adsterra accounts, paste the display/native
 banner HTML into `config.json` under `ads`, and set `ads.enabled: true`.
 Never paste popunder, redirect, pop-up or push-notification code, and

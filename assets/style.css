@@ -142,14 +142,13 @@ a.badge:hover{border-color:var(--accent)}
   .site-menu[open ] .menu-panel{animation:none}
   .menu-button:hover{transform:none}}
 
-/* ---------- Ad slots (reserved space, no layout shift) ---------- */
+/* ---------- Ad slots (only rendered when ads are enabled in
+   config.json; while disabled no box is shown at all. Reserved height
+   keeps layout shift away once real banners serve.) ---------- */
 .ad-wrap{padding-top:1rem}
 .ad-wrap:empty{display:none}
-.ad-slot{margin:0 auto;text-align:center;max-width:100%}
-.ad-slot--placeholder{display:flex;align-items:center;justify-content:center;
-  min-height:6.25rem;border:1px dashed var(--border-strong);border-radius:var(--radius);
-  background:var(--surface-2);color:var(--faint);font-size:.78rem;font-weight:700;
-  letter-spacing:.14em;text-transform:uppercase}
+.ad-slot{display:flex;align-items:center;justify-content:center;
+  margin:0 auto;text-align:center;max-width:100%;min-height:6.25rem}
 .post .ad-slot{max-width:var(--measure);margin-block:1.8rem}
 
 /* ---------- Breadcrumb ---------- */

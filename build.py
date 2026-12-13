@@ -282,17 +282,17 @@ def validate(posts):
 
 
 def ad_slot(site, slot_name, code):
-    """Display/native banner slot. Inert placeholder unless ads are enabled
-    AND Ahyan has pasted real unit code into config.json. No popunder,
-    redirect, pop-up or push code is ever generated here."""
+    """Display/native banner slot. Renders nothing visible unless ads are
+    enabled AND Ahyan has pasted real unit code into config.json — while
+    disabled, visitors see no empty placeholder box (only an HTML comment
+    marking the slot). No popunder, redirect, pop-up or push code is ever
+    generated here."""
     ads = site.config.get("ads", {})
     if ads.get("enabled") and code.strip():
         return f'<aside class="ad-slot" data-ad-slot="{esc(slot_name)}">{code}</aside>'
-    return (f'<!-- ad slot "{esc(slot_name)}": disabled placeholder. '
+    return (f'<!-- ad slot "{esc(slot_name)}": disabled, hidden. '
             f'Enable in config.json and paste A-ADS/Adsterra DISPLAY/NATIVE '
-            f'banner code only. No popunders/redirects. -->\n'
-            f'<aside class="ad-slot ad-slot--placeholder" data-ad-slot="{esc(slot_name)}" '
-            f'aria-hidden="true">Advertisement</aside>')
+            f'banner code only. No popunders/redirects. -->')
 
 
 def json_ld(obj):
@@ -769,10 +769,14 @@ def home_search_script(total):
       card.style.order = String(i);
       card.classList.add('in');
     });
-    var label = 'Showing ' + matches.length + ' of ' + total + ' guides';
+    var label = matches.length === 0 ?
+      'Showing 0 of ' + total + ' guides' :
+      'Showing ' + (start + 1) + '\u2013' + (start + slice.length) +
+      ' of ' + matches.length + ' guides';
     if (count) count.textContent = label;
     var filtering = !!input.value.trim();
-    if (heroCount) heroCount.textContent = filtering ? label : '';
+    if (heroCount) heroCount.textContent = filtering ?
+      matches.length + ' of ' + total + ' guides match' : '';
     if (empty) empty.hidden = matches.length !== 0;
     if (clearBtn) clearBtn.hidden = !filtering;
     if (pager) pager.hidden = matches.length === 0;
@@ -898,7 +902,7 @@ def render_home(site, posts, categories):
 <div class="search-row">
 {search_icon}
 <input id="site-search" name="q" type="search" autocomplete="off"
-placeholder="Search {total} AI &amp; web tool guides\u2026"
+placeholder="Search {total} guides\u2026"
 aria-describedby="search-hint">
 <button type="submit" class="btn btn-primary search-submit">Search</button>
 </div>
@@ -965,7 +969,7 @@ def render_category(site, category, posts):
     description = (f"Best free tools and how-to guides: honest free limits, "
                    f"step-by-step instructions, comparisons and alternatives."
                    if category == "Guides & How-Tos" else
-                   f"Guides to {category.lower()} tools: features, how to use them, "
+                   f"{category} guides: features, how to use each tool, "
                    f"free limits, pros and cons, and free alternatives.")
     body = f"""{breadcrumb(site, [("Home", ""), (category, None)])}
 <header class="page-band">
