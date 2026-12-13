@@ -311,18 +311,45 @@ def validate(posts):
     return errors, warnings
 
 
-def ad_slot(site, slot_name, code):
-    """Display/native banner slot. Renders nothing visible unless ads are
-    enabled AND Ahyan has pasted real unit code into config.json — while
-    disabled, visitors see no empty placeholder box (only an HTML comment
-    marking the slot). No popunder, redirect, pop-up or push code is ever
-    generated here."""
+def ad_slot(site, slot_name, code=""):
+    """Display/native banner slot driven by config.json.
+
+    When ads are enabled with provider "a-ads", renders Ahyan's real
+    A-ADS Adaptive iframe unit (data-aa/src exactly as issued) inside a
+    uniquely-identified wrapper per slot, with a tasteful Advertisement
+    label. Legacy pasted code is still honoured if supplied. While
+    disabled, visitors see no empty placeholder box. No popunder,
+    redirect, pop-up or push code is ever generated here."""
     ads = site.config.get("ads", {})
-    if ads.get("enabled") and code.strip():
-        return f'<aside class="ad-slot" data-ad-slot="{esc(slot_name)}">{code}</aside>'
+    if ads.get("enabled"):
+        if code.strip():
+            inner = code
+        elif ads.get("provider") == "a-ads":
+            unit = str(ads.get("a_ads", {}).get("unit_id", "")).strip()
+            size = str(ads.get("a_ads", {}).get("size", "Adaptive")).strip()
+            if not unit.isdigit():
+                inner = ""
+            else:
+                loading = "eager" if slot_name == "header-banner" else "lazy"
+                inner = (
+                    f'<div id="frame-{esc(slot_name)}" class="a-ads-frame" '
+                    f'style="width: 100%;margin: auto;position: relative; '
+                    f'z-index: 99998;">'
+                    f"<iframe data-aa='{unit}' "
+                    f"src='//acceptable.a-ads.com/{unit}/?size={esc(size)}' "
+                    f'title="Advertisement" loading="{loading}" '
+                    f"style='border:0; padding:0; width:70%; height:auto; "
+                    f"overflow:hidden;display: block;margin: auto'>"
+                    f"</iframe></div>")
+        else:
+            inner = ""
+        if inner:
+            return (f'<aside class="ad-slot" data-ad-slot="{esc(slot_name)}" '
+                    f'aria-label="Advertisement">'
+                    f'<span class="ad-label">Advertisement</span>{inner}</aside>')
     return (f'<!-- ad slot "{esc(slot_name)}": disabled, hidden. '
-            f'Enable in config.json and paste A-ADS/Adsterra DISPLAY/NATIVE '
-            f'banner code only. No popunders/redirects. -->')
+            f'Enable in config.json with DISPLAY/NATIVE banner code only. '
+            f'No popunders/redirects. -->')
 
 
 def json_ld(obj):
@@ -574,11 +601,8 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
     canonical = site.absolute(path)
     robots = ("noindex,follow" if noindex else
               "index,follow,max-image-preview:large,max-snippet:-1")
-    ads = site.config.get("ads", {})
-    header_ad = ad_slot(site, "header-banner",
-                        ads.get("a_ads", {}).get("header_banner_html", ""))
-    footer_ad = ad_slot(site, "footer-banner",
-                        ads.get("adsterra", {}).get("footer_banner_html", ""))
+    header_ad = ad_slot(site, "header-banner")
+    footer_ad = ad_slot(site, "footer-banner")
     article_meta = ""
     if og_type == "article":
         article_meta = (
@@ -1067,11 +1091,8 @@ def post_faqs(post):
 def render_post(site, post, by_slug):
     if post_type(post) == "guide":
         return render_guide(site, post, by_slug)
-    ads = site.config.get("ads", {})
-    in_content_ad = ad_slot(site, "in-content-banner",
-                            ads.get("a_ads", {}).get("in_content_banner_html", ""))
-    native_ad = ad_slot(site, "native-banner",
-                        ads.get("adsterra", {}).get("native_banner_html", ""))
+    in_content_ad = ad_slot(site, "in-content-banner")
+    native_ad = ad_slot(site, "native-banner")
     intro = "\n".join(f"<p>{esc(p)}</p>" for p in post["intro"])
     steps = '<ol class="steps">\n' + "\n".join(f"<li>{esc(s)}</li>" for s in post["how_to_use"]) + "\n</ol>"
     alt_rows = []
@@ -1175,11 +1196,8 @@ def render_guide(site, post, by_slug):
     """Listicle/how-to guide: intro, quick picks, recommended tools with
     honest free limits + internal review links + nofollow official links,
     steps, comparison table, choosing tips, FAQ, related posts."""
-    ads = site.config.get("ads", {})
-    in_content_ad = ad_slot(site, "in-content-banner",
-                            ads.get("a_ads", {}).get("in_content_banner_html", ""))
-    native_ad = ad_slot(site, "native-banner",
-                        ads.get("adsterra", {}).get("native_banner_html", ""))
+    in_content_ad = ad_slot(site, "in-content-banner")
+    native_ad = ad_slot(site, "native-banner")
     intro = "\n".join(f"<p>{esc(p)}</p>" for p in post["intro"])
     tool_blocks, rows = [], []
     for tool in post["tools"]:
@@ -1415,16 +1433,19 @@ mail app instead.</p>"""
                 "sessionStorage flag in your browser (for example "
                 "\u201cviewed:chatgpt\u201d) that disappears when the browser "
                 "session ends; it contains no personal information and is "
-                "never sent to us. If advertising is enabled (see "
-                "below), advertising partners may set their own cookies. "
+                "never sent to us. Advertising is enabled on this site (see "
+                "below), and the advertising partner may set its own "
+                "cookies inside its ad frame. "
                 "You can block or delete cookies at any time in your "
                 "browser settings; the guides will still work normally."]),
             ("Advertising", [
-                "We may show display and native banner advertising from "
-                "A-ADS and Adsterra to support the site. We do not use "
+                "We show display banner advertising from A-ADS to support "
+                "the site, and may add Adsterra display or native "
+                "banners in future. We do not use "
                 "intrusive ad formats that hijack the page or send "
                 "visitors elsewhere against their will. When "
-                "ads are shown, those partners and their advertisers may "
+                "ads are shown, A-ADS (and any future partner) and their "
+                "advertisers may "
                 "use cookies or similar technologies to serve and measure "
                 "ads, including ads based on your visits to this and other "
                 "websites, under their own privacy policies: "

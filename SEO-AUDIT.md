@@ -64,6 +64,7 @@
 | Sitemap image:image entries (one per post) | 1 | 1 | PASS |
 | feed.xml media:content thumbnails | 1 | 1 | PASS |
 | No orphan posts (linked from category page) | 120 | 120 | PASS |
+| A-ADS unit iframe on homepage (no placeholder boxes) | 1 | 1 | PASS |
 | No popunder/redirect patterns | 142 | 142 | PASS |
 | No AI-authorship credit (Ahyan / Ahyan Creations LTD) | 143 | 143 | PASS |
 

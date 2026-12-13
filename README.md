@@ -268,12 +268,12 @@ ever needs replacing.
 ## Ads (A-ADS / Adsterra)
 
 Slots exist in the header, inside post content, as a native slot, and in
-the footer. They are **disabled by default** and render nothing visible
-(only an HTML comment marks each slot; no empty placeholder boxes).
-Enabling ads makes the slots appear with reserved height. To enable,
-Ahyan must supply real unit
-codes from his own A-ADS/Adsterra accounts, paste the display/native
-banner HTML into `config.json` under `ads`, and set `ads.enabled: true`.
+the footer. **Ads are enabled**: Ahyan's real A-ADS Adaptive unit
+`2465380` (domain ahyancreations.top, Gambling + NSFW blocked) is set in
+`config.json` (`ads.provider: "a-ads"`, `ads.a_ads.unit_id`) and renders
+as an iframe with a tasteful Advertisement label and reserved height in
+every slot, with unique wrapper ids per slot. A-ADS verification can
+take up to ~30 minutes after the code first goes live.
 Never paste popunder, redirect, pop-up or push-notification code, and
 never invent unit IDs. `scripts/check.py` fails the build if banned ad
 patterns appear in the output.
@@ -316,7 +316,7 @@ collects and stores nothing.
 
 ## What Ahyan must supply
 
-- [ ] A-ADS and/or Adsterra display/native banner unit codes (his accounts)
+- [x] A-ADS display banner unit 2465380 installed and enabled (Adsterra optional later)
 - [ ] Cloudflare Pages connection to the GitHub repo + domain routing
 - [ ] KV namespace + `VIEWS` binding for the view counter (steps above)
 - [ ] Go-ahead to deploy to the live root domain (replaces old homepage)
