@@ -966,5 +966,85 @@
     "credit": "Photo via Pexels",
     "width": 1200,
     "height": 800
+  },
+  "guide-ai-meeting-note-takers": {
+    "image_url": "https://images.pexels.com/photos/4226140/pexels-photo-4226140.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/people-on-a-video-call-4226140/",
+    "alt": "Woman engaging in a video conference using a laptop at home, taking notes",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-remove-video-background": {
+    "image_url": "https://images.pexels.com/photos/7865064/pexels-photo-7865064.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/photo-of-a-studio-set-up-7865064/",
+    "alt": "TV studio setup featuring cameras and a green screen for video production",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-ai-resume-builders": {
+    "image_url": "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/590016/",
+    "alt": "Top view of a laptop, charts and a resume on a wooden desk for a job application",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 795
+  },
+  "guide-compress-images": {
+    "image_url": "https://images.pexels.com/photos/955405/pexels-photo-955405.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/955405/",
+    "alt": "Person editing photos on a laptop in an office",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 801
+  },
+  "guide-youtube-creator-tools": {
+    "image_url": "https://images.pexels.com/photos/6593773/pexels-photo-6593773.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/man-filming-vlog-on-camera-6593773/",
+    "alt": "Creator recording a vlog indoors with a mirrorless camera on a tripod",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 804
+  },
+  "guide-ai-chatbot-builders": {
+    "image_url": "https://images.pexels.com/photos/7709195/pexels-photo-7709195.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/a-woman-working-as-a-call-center-agent-7709195/",
+    "alt": "Customer support agent wearing a headset and working on a laptop",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-word-to-pdf": {
+    "image_url": "https://images.pexels.com/photos/8441819/pexels-photo-8441819.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/a-laptop-and-documents-on-the-table-8441819/",
+    "alt": "Laptop and paper documents on an office desk",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-ai-website-builders": {
+    "image_url": "https://images.pexels.com/photos/285814/pexels-photo-285814.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/macbook-pro-displaying-website-version-2-on-table-285814/",
+    "alt": "Laptop and monitors displaying a website design in a workspace",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-text-to-video": {
+    "image_url": "https://images.pexels.com/photos/8880279/pexels-photo-8880279.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/man-holding-a-video-camera-filming-inside-a-room-8880279/",
+    "alt": "Cinematographer filming indoors with a camera rig in natural light",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-social-media-tools": {
+    "image_url": "https://images.pexels.com/photos/15635239/pexels-photo-15635239/free-photo-of-notes-and-tablet-on-a-desk.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/notes-and-tablet-on-a-desk-15635239/",
+    "alt": "Notebook, tablet and keyboard on a desk used for social media marketing planning",
+    "credit": "Photo via Pexels",
+    "width": 1200,
+    "height": 800
   }
 }
