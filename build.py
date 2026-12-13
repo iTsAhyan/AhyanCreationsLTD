@@ -67,6 +67,12 @@ FREE_PLAN_OVERRIDES = {
     "replit": "trial", "sudowrite": "trial", "surfer-seo": "trial",
     "writesonic": "trial",
 }
+# Flag overrides where pattern matching over mixed paid/free wording
+# would mislabel the free plan (verified against the review text).
+FLAG_OVERRIDES = {
+    "freepik-ai-image-generator": {"commercial_use": "Not on free plan"},
+    "recraft": {"commercial_use": "Not on free plan"},
+}
 FREE_PLAN_LABELS = {"free": "Free plan", "trial": "Trial / limited only",
                     "none": "No free plan"}
 
@@ -1580,6 +1586,8 @@ def _flag(post, keyword, negative, positive, labels):
     text = re.sub(r"non[- ]commercial (and|or) commercial", "commercial",
                   text)
     text = re.sub(r"commercial and non[- ]commercial", "commercial", text)
+    text = text.replace("without non-commercial restrictions",
+                        "for commercial use")
     has_neg = bool(re.search(negative, text))
     has_pos = bool(re.search(positive, text))
     if has_neg and has_pos:
@@ -1620,7 +1628,9 @@ def free_limits_rows(site, posts):
             r"commercial use (is )?(not|begins with paid|requires|"
             r"listed as)|reserve[^.]*commercial|"
             r"commercial (licen[cs]e|use) for (paid|starter|pro)|"
-            r"not publishable|no commercial (licen[cs]e|rights)",
+            r"not publishable|no commercial (licen[cs]e|rights)|"
+            r"not (cleared|licensed) for commercial|personal use only|"
+            r"does not include [^.]*commercial",
             r"commercial use (is )?(allowed|included|permitted)|"
             r"used commercially|use commercially|for commercial|"
             r"commercial purposes|including commercial|"
@@ -1630,6 +1640,8 @@ def free_limits_rows(site, posts):
             {"unstated": "Not stated", "mixed": "Mixed \u2014 see review",
              "negative": "Not on free plan", "positive": "Allowed",
              "mentioned": "Mentioned \u2014 see review"})
+        commercial = FLAG_OVERRIDES.get(post["slug"], {}).get(
+            "commercial_use", commercial)
         rows.append({
             "tool": post["tool_name"], "slug": post["slug"],
             "category": post["category"],
