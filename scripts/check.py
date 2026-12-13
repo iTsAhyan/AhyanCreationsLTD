@@ -26,9 +26,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from build import (AUTHOR, COMPANY_PAGES, ORGANIZATION, SUPPORT_EMAIL,  # noqa: E402
-                   load_posts, post_file, post_type, title_slug, word_count,
-                   WORD_TARGET)
+from build import (AUTHOR, COMPANY_PAGES, FREE_LIMITS_SLUG, ORGANIZATION,  # noqa: E402
+                   SUPPORT_EMAIL, Site, free_limits_rows, load_posts, post_file,
+                   post_type, title_slug, word_count, WORD_TARGET)
 
 
 class Page(HTMLParser):
@@ -142,7 +142,8 @@ def main():
             if f"{base_path}{company['slug']}" not in href_set:
                 errors.append(f"{label}: footer link to "
                               f"/{company['slug']} missing")
-        for extra in ("sitemap.xml", "feed.xml", "posts.json"):
+        for extra in ("sitemap.xml", "feed.xml", "posts.json",
+                      FREE_LIMITS_SLUG):
             if f"{base_path}{extra}" not in href_set:
                 errors.append(f"{label}: footer link to /{extra} missing")
         # Header Menu Bar: logo left, Menu right with 9 categories +
@@ -324,6 +325,50 @@ def main():
                 errors.append(f"{post['slug']}: draft page must be noindex")
         elif not in_sitemap:
             errors.append(f"{post['slug']}: published post missing from sitemap.xml")
+
+    # Free Limits Index dataset page + downloads.
+    index_file = out / f"{FREE_LIMITS_SLUG}.html"
+    if not index_file.exists():
+        errors.append(f"{FREE_LIMITS_SLUG}.html missing")
+    else:
+        raw = index_file.read_text(encoding="utf-8")
+        rows = free_limits_rows(Site(config), posts)
+        if raw.count('data-status="') != len(rows):
+            errors.append(f"{FREE_LIMITS_SLUG}: table rows "
+                          f"{raw.count('data-status=')} != {len(rows)} tools")
+        for needle, label in (
+                ('<h1>Free Limits Index</h1>', "H1"),
+                ('"Dataset"', "Dataset JSON-LD"),
+                ('"FAQPage"', "FAQPage JSON-LD"),
+                ('id="index-search"', "filter search"),
+                ('id="index-category"', "category filter"),
+                ('id="index-status"', "status filter"),
+                ('id="cite-snippet"', "cite snippet"),
+                (f'href="{base_path}{FREE_LIMITS_SLUG}.csv"', "CSV link"),
+                (f'href="{base_path}{FREE_LIMITS_SLUG}.json"', "JSON link"),
+                (f"By {AUTHOR}", "author credit")):
+            if needle not in raw:
+                errors.append(f"{FREE_LIMITS_SLUG}: missing {label}")
+        if f"/{FREE_LIMITS_SLUG}</loc>" not in sitemap:
+            errors.append(f"{FREE_LIMITS_SLUG}: missing from sitemap.xml")
+        for ext in ("csv", "json"):
+            data_file = out / f"{FREE_LIMITS_SLUG}.{ext}"
+            if not data_file.exists():
+                errors.append(f"{FREE_LIMITS_SLUG}.{ext} missing")
+        csv_file = out / f"{FREE_LIMITS_SLUG}.csv"
+        if csv_file.exists() and \
+                csv_file.read_text(encoding="utf-8").count("\n") != len(rows) + 1:
+            errors.append(f"{FREE_LIMITS_SLUG}.csv row count mismatch")
+        json_file = out / f"{FREE_LIMITS_SLUG}.json"
+        if json_file.exists():
+            dataset = json.loads(json_file.read_text(encoding="utf-8"))
+            if dataset.get("tool_count") != len(rows) or \
+                    len(dataset.get("tools", [])) != len(rows):
+                errors.append(f"{FREE_LIMITS_SLUG}.json tool count mismatch")
+    home_index_raw = (out / "index.html").read_text(
+        encoding="utf-8", errors="replace")
+    if f'href="{base_path}{FREE_LIMITS_SLUG}"' not in home_index_raw:
+        errors.append("index.html: Free Limits Index link missing")
 
     views_fn = ROOT / "functions" / "api" / "views.js"
     if not views_fn.exists() or "VIEWS" not in views_fn.read_text(

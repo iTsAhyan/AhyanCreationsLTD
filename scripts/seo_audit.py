@@ -37,8 +37,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from build import (AUTHOR, COMPANY_PAGES, ORGANIZATION, SUPPORT_EMAIL,  # noqa: E402
-                   load_posts, post_file, post_type, title_slug, word_count)
+from build import (AUTHOR, COMPANY_PAGES, FREE_LIMITS_SLUG, ORGANIZATION,  # noqa: E402
+                   SUPPORT_EMAIL, load_posts, post_file, post_type,
+                   title_slug, word_count)
 
 try:
     from build import WORD_TARGET
@@ -733,12 +734,51 @@ def audit_site(audit, out, base_path, origin, published, categories,
                          "ItemList", False,
                          f"category/{slug}: page missing")
 
+    # --- Free Limits Index dataset page --------------------------------
+    index_file = out / f"{FREE_LIMITS_SLUG}.html"
+    if not index_file.exists():
+        audit.record("Free Limits Index page + dataset", False,
+                     f"{FREE_LIMITS_SLUG}.html missing")
+    else:
+        ipage = parse_page(index_file)
+        iraw = index_file.read_text(encoding="utf-8", errors="replace")
+        tool_count = len([p for p in published
+                          if post_type(p) == "tool-guide"])
+        problems = []
+        if ipage.h1_texts != ["Free Limits Index"]:
+            problems.append(f"H1 {ipage.h1_texts}")
+        if ipage.canonicals != [f"{prefix}{FREE_LIMITS_SLUG}"]:
+            problems.append(f"canonical {ipage.canonicals}")
+        if not (100 <= len(ipage.metas.get("description", "")) <= 170):
+            problems.append("meta description length")
+        if any(not ipage.metas.get(k)
+               for k in OG_REQUIRED + TWITTER_REQUIRED):
+            problems.append("OG/Twitter meta")
+        if "index" not in ipage.metas.get("robots", ""):
+            problems.append("robots not index")
+        for needle in ('"Dataset"', '"WebPage"', '"BreadcrumbList"',
+                       '"FAQPage"', 'id="index-search"',
+                       'id="index-category"', 'id="cite-snippet"',
+                       f'href="{base_path}{FREE_LIMITS_SLUG}.csv"',
+                       f'href="{base_path}{FREE_LIMITS_SLUG}.json"'):
+            if needle not in iraw:
+                problems.append(f"missing {needle}")
+        if iraw.count('data-status="') != tool_count:
+            problems.append(f"table rows {iraw.count('data-status=')} "
+                            f"!= {tool_count} tools")
+        for ext in ("csv", "json"):
+            if not (out / f"{FREE_LIMITS_SLUG}.{ext}").exists():
+                problems.append(f"{FREE_LIMITS_SLUG}.{ext} missing")
+        audit.record("Free Limits Index page + dataset", not problems,
+                     f"{FREE_LIMITS_SLUG}: " + "; ".join(problems))
+
     # --- sitemap.xml -----------------------------------------------------
     expected_urls = {prefix}
     expected_urls |= {f"{prefix}category/{category_slug(c)}"
                       for c in categories}
     expected_urls |= {f"{prefix}{title_slug(p)}" for p in published}
     expected_urls |= {f"{prefix}{c['slug']}" for c in COMPANY_PAGES}
+    expected_urls.add(f"{prefix}{FREE_LIMITS_SLUG}")
     sitemap_urls = {}
     sitemap_file = out / "sitemap.xml"
     if not sitemap_file.exists():

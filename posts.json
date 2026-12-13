@@ -6,6 +6,15 @@
   "site": "Ahyan Creations — AI & Web Tools",
   "origin": "https://ahyancreations.top",
   "base_path": "/",
+  "free_limits_index": {
+    "title": "Free Limits Index: 100 AI & Web Tools Compared",
+    "path": "/free-limits-index",
+    "canonical_url": "https://ahyancreations.top/free-limits-index",
+    "csv_url": "https://ahyancreations.top/free-limits-index.csv",
+    "json_url": "https://ahyancreations.top/free-limits-index.json",
+    "tool_count": 100,
+    "date_checked": "2026-12-13"
+  },
   "total_posts": 120,
   "published_count": 120,
   "draft_count": 0,
