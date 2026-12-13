@@ -26,7 +26,7 @@
 <meta name="theme-color" content="#0a1633">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Ahyan Creations — AI &amp; Web Tools — latest tool guides" href="/feed.xml">
-<link rel="stylesheet" href="/assets/style.5bb971ec69.css">
+<link rel="stylesheet" href="/assets/style.60d37cf2b3.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Ahyan Creations — AI & Web Tools", "url": "https://ahyancreations.top/", "description": "Practical guides to AI and web tools: key features, how to use them, free limits, pros and cons, and free alternatives.", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Ahyan Creations LTD", "url": "https://ahyancreations.top/", "logo": "https://ahyancreations.top/assets/favicon.svg", "founder": {"@type": "Person", "name": "Ahyan"}, "email": "support@ahyancreations.top", "contactPoint": {"@type": "ContactPoint", "email": "support@ahyancreations.top", "contactType": "customer support"}}, "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://ahyancreations.top/?q={search_term_string}"}, "query-input": "required name=search_term_string"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Ahyan Creations LTD", "url": "https://ahyancreations.top/", "logo": "https://ahyancreations.top/assets/favicon.svg", "founder": {"@type": "Person", "name": "Ahyan"}, "email": "support@ahyancreations.top", "contactPoint": {"@type": "ContactPoint", "email": "support@ahyancreations.top", "contactType": "customer support"}}</script>
 </head>
@@ -79,16 +79,8 @@ placeholder="Search 120 AI &amp; web tool guides…"
 aria-describedby="search-hint">
 <button type="submit" class="btn btn-primary search-submit">Search</button>
 </div>
-<p class="search-hint" id="search-hint">Try a tool name, a job like “background remover”, or a category. <span id="search-count" class="search-count"></span></p>
-<ul class="popular-searches" aria-label="Popular searches">
-<li class="popular-label" aria-hidden="true">Popular:</li>
-<li><a href="/?q=ChatGPT">ChatGPT</a></li>
-<li><a href="/?q=background+remover">background remover</a></li>
-<li><a href="/?q=PDF">PDF</a></li>
-<li><a href="/?q=free+image+generator">free image generator</a></li>
-<li><a href="/?q=Notion+alternatives">Notion alternatives</a></li>
-<li><a href="/?q=transcribe">transcribe</a></li>
-</ul>
+<p class="search-hint" id="search-hint">Try a tool name, a job like “background remover”, or a category. <span id="search-count" class="search-count" aria-live="polite"></span>
+<button type="button" id="clear-filters" class="clear-filters" hidden>Clear search</button></p>
 </form>
 <ul class="hero-stats">
 <li><strong>120</strong><span>published guides</span></li>
@@ -97,41 +89,11 @@ aria-describedby="search-hint">
 <li><strong>Verified</strong><span>free limits checked 13 December 2026</span></li>
 </ul>
 </section>
-<section class="home-section" aria-labelledby="categories">
-<div class="section-head"><p class="section-eyebrow">Browse by job</p>
-<h2 id="categories">Categories</h2>
-<p>Start with the job you need done, then compare the free options honestly.</p></div>
-<ul class="category-grid">
-<li><a class="category-card" href="/category/ai-chat-writing" style="--cat:#6366f1"><span class="category-icon" style="--cat:#6366f1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span><span class="category-card-name">AI Chat &amp; Writing</span><span class="category-card-meta">15 guides <span aria-hidden="true">→</span></span></a></li>
-<li><a class="category-card" href="/category/ai-image-generation" style="--cat:#db2777"><span class="category-icon" style="--cat:#db2777" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></span><span class="category-card-name">AI Image Generation</span><span class="category-card-meta">12 guides <span aria-hidden="true">→</span></span></a></li>
-<li><a class="category-card" href="/category/ai-productivity-research" style="--cat:#0e7490"><span class="category-icon" style="--cat:#0e7490" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><span class="category-card-name">AI Productivity &amp; Research</span><span class="category-card-meta">12 guides <span aria-hidden="true">→</span></span></a></li>
-<li><a class="category-card" href="/category/ai-video-audio" style="--cat:#9333ea"><span class="category-icon" style="--cat:#9333ea" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><polygon points="6 3 20 12 6 21 6 3"/></svg></span><span class="category-card-name">AI Video &amp; Audio</span><span class="category-card-meta">12 guides <span aria-hidden="true">→</span></span></a></li>
-<li><a class="category-card" href="/category/design-media" style="--cat:#ea580c"><span class="category-icon" style="--cat:#ea580c" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><circle cx="11" cy="11" r="2"/></svg></span><span class="category-card-name">Design &amp; Media</span><span class="category-card-meta">12 guides <span aria-hidden="true">→</span></span></a></li>
-<li><a class="category-card" href="/category/file-utility-tools" style="--cat:#059669"><span class="category-icon" style="--cat:#059669" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h2"/></svg></span><span class="category-card-name">File &amp; Utility Tools</span><span class="category-card-meta">10 guides <span aria-hidden="true">→</span></span></a></li>
-<li><a class="category-card" href="/category/guides-how-tos" style="--cat:#b45309"><span class="category-icon" style="--cat:#b45309" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></span><span class="category-card-name">Guides &amp; How-Tos</span><span class="category-card-meta">20 guides <span aria-hidden="true">→</span></span></a></li>
-<li><a class="category-card" href="/category/seo-marketing" style="--cat:#2563eb"><span class="category-icon" style="--cat:#2563eb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></span><span class="category-card-name">SEO &amp; Marketing</span><span class="category-card-meta">12 guides <span aria-hidden="true">→</span></span></a></li>
-<li><a class="category-card" href="/category/web-development-tools" style="--cat:#0891b2"><span class="category-icon" style="--cat:#0891b2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span><span class="category-card-name">Web Development Tools</span><span class="category-card-meta">15 guides <span aria-hidden="true">→</span></span></a></li>
-</ul></section>
 <section class="home-section all-posts" id="all-posts" aria-labelledby="all-posts-heading">
 <div class="section-head"><p class="section-eyebrow">The full library</p>
 <h2 id="all-posts-heading">All guides &amp; reviews</h2>
-<p>Every one of the 120 published posts — 20 best-free and how-to guides first, then tool reviews by category. Search or filter to narrow it down.</p></div>
-<div class="filter-bar">
-<div class="filter-pills" role="group" aria-label="Filter by category">
-<button type="button" class="filter-pill is-active" data-filter="All" aria-pressed="true">All <span class="pill-count">120</span></button>
-<button type="button" class="filter-pill" data-filter="AI Chat &amp; Writing" aria-pressed="false">AI Chat &amp; Writing <span class="pill-count">15</span></button>
-<button type="button" class="filter-pill" data-filter="AI Image Generation" aria-pressed="false">AI Image Generation <span class="pill-count">12</span></button>
-<button type="button" class="filter-pill" data-filter="AI Productivity &amp; Research" aria-pressed="false">AI Productivity &amp; Research <span class="pill-count">12</span></button>
-<button type="button" class="filter-pill" data-filter="AI Video &amp; Audio" aria-pressed="false">AI Video &amp; Audio <span class="pill-count">12</span></button>
-<button type="button" class="filter-pill" data-filter="Design &amp; Media" aria-pressed="false">Design &amp; Media <span class="pill-count">12</span></button>
-<button type="button" class="filter-pill" data-filter="File &amp; Utility Tools" aria-pressed="false">File &amp; Utility Tools <span class="pill-count">10</span></button>
-<button type="button" class="filter-pill" data-filter="Guides &amp; How-Tos" aria-pressed="false">Guides &amp; How-Tos <span class="pill-count">20</span></button>
-<button type="button" class="filter-pill" data-filter="SEO &amp; Marketing" aria-pressed="false">SEO &amp; Marketing <span class="pill-count">12</span></button>
-<button type="button" class="filter-pill" data-filter="Web Development Tools" aria-pressed="false">Web Development Tools <span class="pill-count">15</span></button>
-</div>
-<p class="filter-meta"><span id="result-count" aria-live="polite">Showing 120 of 120 guides</span>
-<button type="button" id="clear-filters" class="clear-filters" hidden>Clear search &amp; filters</button></p>
-</div>
+<p>Every one of the 120 published posts — 20 best-free and how-to guides first, then tool reviews by category. Use the search bar above to narrow it down.</p></div>
+<p class="result-line"><span id="result-count" aria-live="polite">Showing 120 of 120 guides</span></p>
 <div class="grid" id="all-posts-grid">
 <article class="card" style="--cat:#b45309" data-category="Guides &amp; How-Tos" data-kind="guide" data-search="best free ai background removers for clean product photos guides &amp; how-tos guide  pixelcut photoroom photopea canva">
 <a class="card-media" href="/best-free-ai-background-removers-for-clean-product-photos" tabindex="-1" aria-hidden="true">
@@ -1461,7 +1423,7 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
 </nav>
 <div class="no-results" id="no-results" hidden>
 <h3>No guides match that search</h3>
-<p>Try a shorter word, a tool name like “Canva”, or clear the filters to see all 120 guides again.</p>
+<p>Try a shorter word, a tool name like “Canva”, or clear the search to see all 120 guides again.</p>
 </div>
 </section>
 <section class="cta-band" aria-labelledby="cta-heading">
@@ -1557,8 +1519,6 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
   var grid = document.getElementById('all-posts-grid');
   if (!input || !grid) return;
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
-  var pills = Array.prototype.slice.call(
-    document.querySelectorAll('.filter-pill'));
   var count = document.getElementById('result-count');
   var heroCount = document.getElementById('search-count');
   var clearBtn = document.getElementById('clear-filters');
@@ -1569,7 +1529,6 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
   var pageStatus = document.getElementById('page-status');
   var total = cards.length;
   var PER_PAGE = 10;
-  var activeCategory = 'All';
   var matches = cards.slice();
   var page = 1;
   var reduced = window.matchMedia &&
@@ -1595,7 +1554,7 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
     });
     var label = 'Showing ' + matches.length + ' of ' + total + ' guides';
     if (count) count.textContent = label;
-    var filtering = input.value.trim() || activeCategory !== 'All';
+    var filtering = !!input.value.trim();
     if (heroCount) heroCount.textContent = filtering ? label : '';
     if (empty) empty.hidden = matches.length !== 0;
     if (clearBtn) clearBtn.hidden = !filtering;
@@ -1613,12 +1572,9 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
     var query = input.value.trim().toLowerCase();
     var terms = query.split(/\s+/).filter(Boolean);
     matches = cards.filter(function (card) {
-      var okCat = activeCategory === 'All' ||
-        card.getAttribute('data-category') === activeCategory;
-      var okText = terms.every(function (t) {
+      return terms.every(function (t) {
         return card._haystack.indexOf(t) !== -1;
       });
-      return okCat && okText;
     });
     if (terms.length) {
       /* Relevance: title matches first, then tool/alternative
@@ -1665,25 +1621,8 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
     apply();
     scrollToGrid();
   });
-  pills.forEach(function (pill) {
-    pill.addEventListener('click', function () {
-      activeCategory = pill.getAttribute('data-filter');
-      pills.forEach(function (p) {
-        var on = p === pill;
-        p.classList.toggle('is-active', on);
-        p.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-      apply();
-    });
-  });
   if (clearBtn) clearBtn.addEventListener('click', function () {
     input.value = '';
-    activeCategory = 'All';
-    pills.forEach(function (p) {
-      var on = p.getAttribute('data-filter') === 'All';
-      p.classList.toggle('is-active', on);
-      p.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
     apply();
     input.focus();
   });
@@ -1697,7 +1636,7 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
      users and old browsers simply never get the .reveal class). */
   if (!reduced && 'IntersectionObserver' in window) {
     var targets = document.querySelectorAll(
-      '.home-section .section-head, .category-card, .cta-band');
+      '.home-section .section-head, .cta-band');
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
