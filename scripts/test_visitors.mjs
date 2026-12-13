@@ -11,6 +11,7 @@ import {
   onRequestPost,
   countryCode,
   dhakaDate,
+  parseUserAgent,
   isValidSid,
   lastDays,
 } from "../functions/api/visitors.js";
@@ -113,6 +114,11 @@ check(
   check("GET days has 30 entries", data.days.length === 30);
   check("GET since/timezone", data.since === "2026-12-13"
     && data.timezone === "Asia/Dhaka");
+  check("GET empty browsers/devices/os = [] + browserSince",
+    Array.isArray(data.browsers) && data.browsers.length === 0
+    && Array.isArray(data.devices) && data.devices.length === 0
+    && Array.isArray(data.os) && data.os.length === 0
+    && data.browserSince === "2026-12-13");
   check("GET empty posts = [] and totalPostViews = 0",
     Array.isArray(data.posts) && data.posts.length === 0
     && data.totalPostViews === 0);
@@ -173,6 +179,96 @@ check(
     && data.posts[1].slug === "chatgpt" && data.posts[1].views === 7);
   check("totalPostViews sums post views", data.totalPostViews === 19,
     String(data.totalPostViews));
+}
+
+// --- browser / app / device / OS parsing ---
+{
+  const cases = [
+    // [label, UA, browser, device, os]
+    ["Chrome Android",
+      "Mozilla/5.0 (Linux; Android 14; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36",
+      "chrome", "mobile", "android"],
+    ["Safari iPhone",
+      "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1",
+      "safari", "mobile", "ios"],
+    ["Facebook in-app Android",
+      "Mozilla/5.0 (Linux; Android 13; Pixel 7 Build/TQ3A; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/131.0.0.0 Mobile Safari/537.36 [FB_IAB/FB4A;FBAV/441.0.0.0.0;]",
+      "facebook-app", "mobile", "android"],
+    ["Instagram in-app iPhone",
+      "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Instagram 324.0.0.0.0 (iPhone15,2; iOS 17_5; en_US)",
+      "instagram-app", "mobile", "ios"],
+    ["Messenger iOS",
+      "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 [FBAN/MessengerForiOS;FBAV/441.0.0.0.0;]",
+      "messenger", "mobile", "ios"],
+    ["WhatsApp Android",
+      "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36 WhatsApp/2.24.0.0",
+      "whatsapp", "mobile", "android"],
+    ["Telegram Android",
+      "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36 Telegram-Android/10.0.0",
+      "telegram", "mobile", "android"],
+    ["TikTok Android",
+      "Mozilla/5.0 (Linux; Android 13; SM-A536E) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36 musical_ly_2024",
+      "tiktok", "mobile", "android"],
+    ["Edge desktop Windows",
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0",
+      "edge", "desktop", "windows"],
+    ["Firefox desktop Linux",
+      "Mozilla/5.0 (X11; Linux x86_64; rv:133.0) Gecko/20100101 Firefox/133.0",
+      "firefox", "desktop", "linux"],
+    ["Samsung Internet",
+      "Mozilla/5.0 (Linux; Android 14; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/26.0 Chrome/122.0.0.0 Mobile Safari/537.36",
+      "samsung-internet", "mobile", "android"],
+    ["Safari macOS",
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15",
+      "safari", "desktop", "macos"],
+    ["iPad Safari",
+      "Mozilla/5.0 (iPad; CPU OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1",
+      "safari", "tablet", "ios"],
+    ["unknown UA -> other buckets",
+      "curl/8.0.0",
+      "other-browser", "desktop", "other-os"],
+    ["empty UA -> other buckets", "",
+      "other-browser", "desktop", "other-os"],
+  ];
+  for (const [label, ua, browser, device, os] of cases) {
+    const got = parseUserAgent(ua);
+    check(`UA ${label}`,
+      got.browser === browser && got.device === device && got.os === os,
+      JSON.stringify(got));
+  }
+}
+
+// --- browser aggregates counted on visit, not heartbeat ---
+{
+  const kv = mockKv();
+  const env = { VIEWS: kv };
+  const chromeUa = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/131.0.0.0 Mobile Safari/537.36";
+  await onRequestPost({
+    request: postRequest({ sid: "session-dddd4444", visit: true },
+      { "User-Agent": chromeUa }, { country: "BD" }),
+    env,
+  });
+  await onRequestPost({
+    request: postRequest({ sid: "session-dddd4444", visit: false },
+      { "User-Agent": chromeUa }, { country: "BD" }),
+    env,
+  });
+  const data = await bodyOf(await onRequestGet({
+    request: new Request(BASE),
+    env,
+  }));
+  check("browsers counted once (Chrome 1)",
+    data.browsers.length === 1 && data.browsers[0].name === "Chrome"
+    && data.browsers[0].count === 1, JSON.stringify(data.browsers));
+  check("devices counted (Mobile 1)",
+    data.devices.length === 1 && data.devices[0].name === "Mobile"
+    && data.devices[0].count === 1);
+  check("os counted (Android 1)",
+    data.os.length === 1 && data.os[0].name === "Android"
+    && data.os[0].count === 1);
+  check("no raw UA stored in KV",
+    ![...kv.store.keys(), ...kv.store.values()]
+      .some((v) => v.includes("Mozilla")));
 }
 
 // --- errors ---

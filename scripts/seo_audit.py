@@ -812,6 +812,8 @@ def audit_site(audit, out, base_path, origin, published, categories,
         if not visitors_fn.exists() or "stats:total" not in \
                 visitors_fn.read_text(encoding="utf-8", errors="replace") \
                 or "totalPostViews" not in \
+                visitors_fn.read_text(encoding="utf-8", errors="replace") \
+                or "stats:browser:" not in \
                 visitors_fn.read_text(encoding="utf-8", errors="replace"):
             problems.append("functions/api/visitors.js missing")
         home_raw = (out / "index.html").read_text(

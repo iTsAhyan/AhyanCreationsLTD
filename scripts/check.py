@@ -397,6 +397,12 @@ def main():
                 ('id="post-views-search"', "post search box"),
                 ('id="post-views-toggle"', "show-all toggle"),
                 ('id="post-views-total"', "total post views"),
+                ('id="visitors-browsers"', "browser/app chart"),
+                ("Browsers &amp; Apps", "browsers heading"),
+                ('id="visitors-devices"', "device breakdown"),
+                ('id="visitors-os"', "OS breakdown"),
+                ("Browser/app counting since 13 December 2026",
+                 "browser counting start note"),
                 ('id="visitors-countries"', "country chart"),
                 ('id="visitors-days"', "30-day chart"),
                 ("Total Visitors", "total label"),
@@ -422,6 +428,12 @@ def main():
             "stats:total" not in visitors_fn.read_text(
                 encoding="utf-8", errors="replace") or \
             "totalPostViews" not in visitors_fn.read_text(
+                encoding="utf-8", errors="replace") or \
+            "stats:browser:" not in visitors_fn.read_text(
+                encoding="utf-8", errors="replace") or \
+            "stats:device:" not in visitors_fn.read_text(
+                encoding="utf-8", errors="replace") or \
+            "stats:os:" not in visitors_fn.read_text(
                 encoding="utf-8", errors="replace"):
         errors.append("functions/api/visitors.js missing or lacks the "
                       "VIEWS KV binding / stats keys")
@@ -439,10 +451,13 @@ def main():
                       "view counting + sessionStorage")
     if "visitor statistics" not in privacy_raw or \
             "anonymous session" not in privacy_raw or \
-            "country-level only" not in privacy_raw:
+            "country-level only" not in privacy_raw or \
+            "browser or app" not in privacy_raw or \
+            "no raw user-agent string is stored" not in privacy_raw:
         errors.append("privacy-policy.html must disclose aggregate "
                       "visitor statistics (anonymous session, "
-                      "country-level only)")
+                      "country-level only, browser/app aggregates, "
+                      "no raw user-agent stored)")
     thumbs_file = ROOT / "content" / "thumbnails.json"
     thumbs = json.loads(thumbs_file.read_text(encoding="utf-8")) \
         if thumbs_file.exists() else {}
