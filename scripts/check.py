@@ -392,6 +392,11 @@ def main():
                 ('id="stat-total"', "total card"),
                 ('id="stat-today"', "today card"),
                 ('id="stat-now"', "now card"),
+                ('id="visitors-posts"', "most read posts list"),
+                ("Most Read Posts", "most read heading"),
+                ('id="post-views-search"', "post search box"),
+                ('id="post-views-toggle"', "show-all toggle"),
+                ('id="post-views-total"', "total post views"),
                 ('id="visitors-countries"', "country chart"),
                 ('id="visitors-days"', "30-day chart"),
                 ("Total Visitors", "total label"),
@@ -415,6 +420,8 @@ def main():
     if not visitors_fn.exists() or "VIEWS" not in visitors_fn.read_text(
             encoding="utf-8", errors="replace") or \
             "stats:total" not in visitors_fn.read_text(
+                encoding="utf-8", errors="replace") or \
+            "totalPostViews" not in visitors_fn.read_text(
                 encoding="utf-8", errors="replace"):
         errors.append("functions/api/visitors.js missing or lacks the "
                       "VIEWS KV binding / stats keys")

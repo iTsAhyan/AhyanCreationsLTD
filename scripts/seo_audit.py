@@ -796,7 +796,9 @@ def audit_site(audit, out, base_path, origin, published, categories,
             problems.append("robots not index")
         for needle in ('"WebPage"', '"BreadcrumbList"',
                        'id="stat-total"', 'id="stat-today"',
-                       'id="stat-now"', 'id="visitors-countries"',
+                       'id="stat-now"', 'id="visitors-posts"',
+                       "Most Read Posts", 'id="post-views-toggle"',
+                       'id="visitors-countries"',
                        'id="visitors-days"',
                        "Counting since 13 December 2026",
                        f"{base_path}api/visitors",
@@ -808,6 +810,8 @@ def audit_site(audit, out, base_path, origin, published, categories,
                             "(A-ADS header/footer only)")
         visitors_fn = ROOT / "functions" / "api" / "visitors.js"
         if not visitors_fn.exists() or "stats:total" not in \
+                visitors_fn.read_text(encoding="utf-8", errors="replace") \
+                or "totalPostViews" not in \
                 visitors_fn.read_text(encoding="utf-8", errors="replace"):
             problems.append("functions/api/visitors.js missing")
         home_raw = (out / "index.html").read_text(

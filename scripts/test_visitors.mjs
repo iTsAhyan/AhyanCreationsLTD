@@ -113,6 +113,9 @@ check(
   check("GET days has 30 entries", data.days.length === 30);
   check("GET since/timezone", data.since === "2026-12-13"
     && data.timezone === "Asia/Dhaka");
+  check("GET empty posts = [] and totalPostViews = 0",
+    Array.isArray(data.posts) && data.posts.length === 0
+    && data.totalPostViews === 0);
 }
 
 // --- visit + heartbeat flow ---
@@ -151,6 +154,25 @@ check(
     kv.ttls.get("stats:active:session-aaaa1111") === 300);
   check("no IP-like keys stored",
     ![...kv.store.keys()].some((k) => /\d+\.\d+\.\d+\.\d+/.test(k)));
+}
+
+// --- per-post read counts (views:<slug> from the view counter) ---
+{
+  const kv = mockKv();
+  kv.store.set("views:chatgpt", "7");
+  kv.store.set("views:guide-background-removers", "12");
+  kv.store.set("views:canva", "0");
+  const data = await bodyOf(await onRequestGet({
+    request: new Request(BASE),
+    env: { VIEWS: kv },
+  }));
+  check("posts sorted desc, zero-view excluded",
+    data.posts.length === 2
+    && data.posts[0].slug === "guide-background-removers"
+    && data.posts[0].views === 12
+    && data.posts[1].slug === "chatgpt" && data.posts[1].views === 7);
+  check("totalPostViews sums post views", data.totalPostViews === 19,
+    String(data.totalPostViews));
 }
 
 // --- errors ---
