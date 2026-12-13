@@ -1083,6 +1083,23 @@ def audit_site(audit, out, base_path, origin, published, categories,
             f"{base_path}{title_slug(post)}" in cat_hrefs,
             f"{post['slug']}: not linked from its category page")
 
+    # --- A-ADS unit present (ads enabled) -------------------------------
+    import json as _json
+    _cfg = _json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+    _ads = _cfg.get("ads", {})
+    if _ads.get("enabled") and _ads.get("provider") == "a-ads":
+        _unit = str(_ads.get("a_ads", {}).get("unit_id", ""))
+        _home = (out / "index.html").read_text(encoding="utf-8",
+                                              errors="replace")
+        audit.record(
+            "A-ADS unit iframe on homepage (no placeholder boxes)",
+            f"data-aa='{_unit}'" in _home
+            and f"acceptable.a-ads.com/{_unit}/?size=Adaptive" in _home
+            and "ad-slot--placeholder" not in _home
+            and 'id="frame"' not in _home,
+            f"homepage missing A-ADS unit {_unit} or has placeholder/"
+            f"duplicate frame id")
+
     # --- banned ad patterns ----------------------------------------------
     scanned = 0
     if out.exists():

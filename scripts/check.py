@@ -476,12 +476,35 @@ def main():
                           flags=re.DOTALL)
             if banned.search(text):
                 errors.append(f"{path.relative_to(out)}: banned ad pattern found")
-            # While ad slots are disabled they must render nothing
-            # visible — no empty "Advertisement" placeholder boxes.
-            if "ad-slot--placeholder" in text or ">Advertisement<" in text:
+            # No empty placeholder boxes ever; with ads enabled the real
+            # A-ADS unit must be present instead (asserted below).
+            if "ad-slot--placeholder" in text:
                 errors.append(f"{path.relative_to(out)}: visible ad "
-                              f"placeholder box (slots must stay hidden "
-                              f"while ads are disabled)")
+                              f"placeholder box")
+
+    # Ads enabled: Ahyan's real A-ADS unit in every slot, unique ids.
+    ads_cfg = config.get("ads", {})
+    if ads_cfg.get("enabled") and ads_cfg.get("provider") == "a-ads":
+        unit = str(ads_cfg.get("a_ads", {}).get("unit_id", ""))
+        for name in ("index.html",):
+            raw = (out / name).read_text(encoding="utf-8", errors="replace")
+            if f"data-aa='{unit}'" not in raw or \
+                    f"acceptable.a-ads.com/{unit}/?size=Adaptive" not in raw:
+                errors.append(f"{name}: A-ADS unit {unit} iframe missing")
+            if raw.count('id="frame"') or 'id="frame-' not in raw:
+                errors.append(f"{name}: ad wrapper ids must be unique "
+                              f"(frame-<slot>), never bare id=frame")
+            ids = re.findall(r'id="(frame-[^"]+)"', raw)
+            if len(ids) != len(set(ids)):
+                errors.append(f"{name}: duplicate ad wrapper ids {ids}")
+        sample_post = next((p for p in published_posts
+                            if post_type(p) == "tool-guide"), None)
+        if sample_post is not None:
+            raw = (out / post_file(sample_post)).read_text(
+                encoding="utf-8", errors="replace")
+            if raw.count(f"data-aa='{unit}'") < 3:
+                errors.append("sample post: expected A-ADS iframe in "
+                              "header/in-content/native/footer slots")
 
     authorship = re.compile(
         r"\bAira\b|written by (an? )?AI\b|AI[- ]written|"
