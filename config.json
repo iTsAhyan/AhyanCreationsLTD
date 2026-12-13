@@ -1,9 +1,12 @@
 {
   "_placement_note": "PLACEMENT RESOLVED by Ahyan (2026-12-13): fresh root site, everything created anew, old homepage not preserved in this build. base_path=/ and canonical origin https://ahyancreations.top. Values stay configurable here only for future moves.",
   "ads": {
-    "_policy": "Display/native banners ONLY (A-ADS / Adsterra). Never add popunder, redirect, pop-up, push-notification or auto-redirect code. A-ADS unit 2465380 (Adaptive, ahyancreations.top, Gambling+NSFW blocked by Ahyan) renders in header/in-content/native/footer slots.",
+    "_policy": "Display/native banners ONLY (A-ADS + Adsterra). Never add popunder, social bar, direct link, redirect, pop-up, push-notification or auto-redirect code. At most ONE Adsterra atOptions banner unit per page (728x90 on homepage OR 300x250 on posts) so the atOptions global never collides; Adsterra Native runs on post/guide pages only.",
     "enabled": true,
-    "provider": "a-ads",
+    "providers": [
+      "a-ads",
+      "adsterra"
+    ],
     "a_ads": {
       "unit_id": "2465380",
       "size": "Adaptive",
@@ -11,12 +14,36 @@
       "blocked_categories": [
         "Gambling",
         "NSFW"
-      ]
+      ],
+      "slots": "header + native (posts) + footer"
     },
     "adsterra": {
-      "_placeholder": "PASTE ADSTERRA NATIVE/DISPLAY BANNER CODE HERE (supplied by Ahyan) — do not invent unit IDs",
-      "footer_banner_html": "",
-      "native_banner_html": ""
+      "website_id": "6275534",
+      "domain": "ahyancreations.top",
+      "status": "Approved",
+      "adult_ads": "off",
+      "native_banner": {
+        "unit_id": "32828572",
+        "script_src": "https://bauval.org/21/7544bc68aaea6dd439bcbc3d95705548",
+        "container_id": "container-7544bc68aaea6dd439bcbc3d95705548",
+        "slot": "post/guide in-content"
+      },
+      "banner_300x250": {
+        "unit_id": "32828573",
+        "key": "ce49304b5903db8bebbf8d1671526d16",
+        "width": 300,
+        "height": 250,
+        "script_src": "https://bauval.org/22/ce49304b5903db8bebbf8d1671526d16",
+        "slot": "post/guide before Related Posts"
+      },
+      "banner_728x90": {
+        "unit_id": "32828574",
+        "key": "1ec92617daf0b32071840e44c24850ec",
+        "width": 728,
+        "height": 90,
+        "script_src": "https://bauval.org/22/1ec92617daf0b32071840e44c24850ec",
+        "slot": "homepage below hero"
+      }
     }
   },
   "base_path": "/",
