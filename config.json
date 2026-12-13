@@ -1,7 +1,7 @@
 {
   "_placement_note": "PLACEMENT RESOLVED by Ahyan (2026-12-13): fresh root site, everything created anew, old homepage not preserved in this build. base_path=/ and canonical origin https://ahyancreations.top. Values stay configurable here only for future moves.",
   "ads": {
-    "_policy": "Display/native banners ONLY (A-ADS / Adsterra). Never add popunder, redirect, pop-up, push-notification or auto-redirect code. Slots render as inert placeholders while enabled is false.",
+    "_policy": "Display/native banners ONLY (A-ADS / Adsterra). Never add popunder, redirect, pop-up, push-notification or auto-redirect code. Slots render nothing visible while enabled is false; enabling shows them with reserved height.",
     "a_ads": {
       "_placeholder": "PASTE A-ADS DISPLAY BANNER CODE HERE (supplied by Ahyan) — do not invent unit IDs",
       "header_banner_html": "",
