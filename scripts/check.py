@@ -370,7 +370,7 @@ def main():
             errors.append(f"{post['slug']}: orphan post, not linked "
                           f"from its category page")
 
-    # Homepage: ALL published posts as cards + live search/filter.
+    # Homepage: ALL published posts as cards + live search (no filter pills).
     home_raw = (out / "index.html").read_text(encoding="utf-8",
                                               errors="replace")
     published_posts = [p for p in posts if p["status"] == "published"]
@@ -385,11 +385,18 @@ def main():
     if card_count != len(published_posts):
         errors.append(f"index.html: {card_count} post cards, expected "
                       f"{len(published_posts)} (all published posts)")
-    home_categories = {p["category"] for p in published_posts}
-    pill_count = home_raw.count('data-filter="')
-    if pill_count != len(home_categories) + 1:
-        errors.append(f"index.html: {pill_count} category filter pills, "
-                      f"expected {len(home_categories) + 1} (All + categories)")
+    # Ahyan: homepage keeps ONLY the search bar on top — no category
+    # showcase section, no category filter pills (categories live in
+    # the header Menu and Footer, verified sitewide elsewhere).
+    for banned_home, label in (
+            ('data-filter="', "category filter pills"),
+            ('class="category-grid"', "category showcase grid"),
+            ('class="category-card"', "category showcase cards"),
+            ("Browse by job", "category showcase heading"),
+            ('class="popular-searches"', "popular search chips")):
+        if banned_home in home_raw:
+            errors.append(f"index.html: {label} must be removed "
+                          f"(search bar only on top)")
     for needle, label in (
             ('id="search-form"', "search form"),
             ('id="site-search" name="q" type="search"', "search input"),

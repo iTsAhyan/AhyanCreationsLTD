@@ -637,10 +637,11 @@ def audit_site(audit, out, base_path, origin, published, categories,
             f'"founder": {{"@type": "Person", "name": "{AUTHOR}"}}'
             in home_raw and SUPPORT_EMAIL in home_raw,
             "home: Organization founder Ahyan / support email missing")
-        # Homepage carries ALL published posts + live search/filter:
-        # every post linked once as a card, search input, category
-        # pills (All + one per category), SearchAction schema whose
-        # ?q= target the page script actually honours.
+        # Homepage carries ALL published posts + live search only:
+        # every post linked once as a card, one search bar on top,
+        # NO category showcase/filter pills (categories are in the
+        # header Menu and Footer), SearchAction schema whose ?q=
+        # target the page script actually honours.
         home_problems = []
         card_count = home_raw.count('class="card"')
         if card_count != len(published):
@@ -651,11 +652,14 @@ def audit_site(audit, out, base_path, origin, published, categories,
         if missing:
             home_problems.append(
                 f"{len(missing)} post(s) not linked: {missing[:3]}")
-        pill_count = home_raw.count('data-filter="')
-        if pill_count != len(categories) + 1:
-            home_problems.append(
-                f"{pill_count} filter pills, expected "
-                f"{len(categories) + 1}")
+        for banned_home, label in (
+                ('data-filter="', "category filter pills present"),
+                ('class="category-grid"', "category showcase present"),
+                ('class="category-card"', "category cards present"),
+                ("Browse by job", "category showcase heading present"),
+                ('class="popular-searches"', "popular chips present")):
+            if banned_home in home_raw:
+                home_problems.append(label)
         for needle, label in (
                 ('id="site-search" name="q" type="search"', "search input"),
                 ('id="all-posts-grid"', "all-posts grid"),
@@ -671,7 +675,7 @@ def audit_site(audit, out, base_path, origin, published, categories,
             if needle not in home_raw:
                 home_problems.append(f"missing {label}")
         audit.record(
-            "Homepage all posts + search/filter/pager + SearchAction",
+            "Homepage all posts + search/pager (no category filter) + SearchAction",
             not home_problems,
             "home: " + "; ".join(home_problems))
     for company in COMPANY_PAGES:
