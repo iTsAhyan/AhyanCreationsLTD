@@ -46,8 +46,8 @@ free-limits-index.html       ← generated dataset page (/free-limits-index):
                                100 tools' free limits in one filterable
                                table + free-limits-index.csv/.json downloads
 visitors.html                ← generated statistics page (/visitors):
-                               total/today/now visitors, country chart,
-                               last-30-days chart (live from /api/visitors)
+                               total/today/now visitors, most read posts,
+                               country + last-30-days charts (/api/visitors)
 404.html, sitemap.xml, robots.txt, feed.xml, posts.json,
 _headers, _redirects         ← generated site files (committed)
 config.json                  ← origin + base_path + ad slots (edit this)
@@ -254,8 +254,9 @@ the count hidden for that view. Workers Paid ($5/mo) raises writes to
 
 A public page at `/visitors` (linked from the header Menu and the
 footer Explore column) shows Total Visitors, Today Visitors, Now
-Visitors (active in the last 5 minutes), a visitors-by-country chart
-and a last-30-days daily chart, drawn with inline SVG/CSS only (no
+Visitors (active in the last 5 minutes), a Most Read Posts list
+(every post's read count, top 20 with a show-all toggle and search),
+a visitors-by-country chart and a last-30-days daily chart, drawn with inline SVG/CSS only (no
 chart library). Counting starts at launch, **13 December 2026** —
 there is no historical data before that, and the page says so.
 
@@ -265,13 +266,17 @@ there is no historical data before that, and the page says so.
 - `POST /api/visitors` `{ "sid": "...", "visit": true|false }` counts
   (visit) or refreshes the active marker (heartbeat);
   `GET /api/visitors` returns `{ total, today, now, countries, days,
-  since, timezone }`. Today/daily buckets use the **Asia/Dhaka** date;
+  posts, totalPostViews, since, timezone }`, where `posts` is
+  `[{ slug, views }]` read from the view counter's `views:<slug>`
+  keys (only posts read at least once; the page fills in 0 for the
+  rest from its embedded post list). Today/daily buckets use the **Asia/Dhaka** date;
   country comes from Cloudflare request metadata
   (`request.cf.country` / `CF-IPCountry`), stored only as an aggregate
   per-country counter. No IP address or personal data is stored; the
   active marker (`stats:active:<sid>`) expires after 5 minutes.
 - KV keys (same `VIEWS` binding, no extra setup): `stats:total`,
-  `stats:day:YYYY-MM-DD`, `stats:country:XX`, `stats:active:<sid>`.
+  `stats:day:YYYY-MM-DD`, `stats:country:XX`, `stats:active:<sid>`,
+  plus the view counter's `views:<slug>` read counts.
   Increments are read-modify-write on eventually-consistent KV, so
   simultaneous visitors can occasionally lose a count — fine for
   public display statistics, not billing-grade. Note the beacon adds

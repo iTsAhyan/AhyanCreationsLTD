@@ -577,3 +577,17 @@ tbody tr+tr th,tbody tr+tr td{border-top:1px solid var(--border)}
 .days-axis{stroke:var(--border-strong);stroke-width:1}
 .days-label{fill:var(--muted);font-size:13px}
 .days-max{fill:var(--text);font-size:14px;font-weight:800}
+
+/* Most Read Posts list on /visitors */
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.post-views-search-wrap{margin:.8rem 0 1rem}
+#post-views-search{width:100%;max-width:26rem;padding:.65rem .9rem;border-radius:.8rem;border:1px solid var(--border-strong);background:var(--surface);color:var(--text);font:inherit}
+.post-views-row{display:grid;grid-template-columns:2.2rem 1fr 3.5rem;align-items:center;gap:.8rem;padding-block:.5rem;border-bottom:1px solid var(--border)}
+.post-views-rank{font-weight:800;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+.post-views-main{display:flex;flex-direction:column;gap:.18rem;min-width:0}
+.post-views-title{font-weight:700;overflow-wrap:anywhere}
+.post-views-category{color:var(--muted);font-size:.82rem}
+.post-views-row .country-bar{height:.55rem}
+.post-views-toggle{padding:.6rem 1.1rem;border-radius:999px;border:1px solid var(--border-strong);background:var(--surface);color:var(--text);font:inherit;font-weight:700;cursor:pointer;min-height:44px}
+.post-views-toggle:hover{border-color:var(--accent)}
+@media (max-width:32rem){.post-views-row{grid-template-columns:1.7rem 1fr 2.8rem;gap:.55rem}}

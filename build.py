@@ -58,9 +58,9 @@ FREE_LIMITS_META = ("Free Limits Index by Ahyan Creations LTD: free plans, "
 # last-30-days, counted from launch by functions/api/visitors.js.
 VISITORS_SLUG = "visitors"
 VISITORS_TITLE = "Visitors"
-VISITORS_META = ("Live visitor statistics for ahyancreations.top by Ahyan "
-                 "Creations LTD: total visitors, today's visitors, visitors "
-                 "online now, countries and a 30-day chart.")
+VISITORS_META = ("Live visitor statistics for ahyancreations.top: total "
+                 "visitors, visitors today and online now, most read "
+                 "posts, countries and a 30-day chart.")
 # Tools whose own review says there is no permanent free plan. Everything
 # not listed here has a real free plan/tier per its review. "trial" =
 # trial or limited complimentary access only; "none" = no free option
@@ -2060,13 +2060,20 @@ def render_free_limits_index(site, posts):
                   body_end=FREE_LIMITS_SCRIPT)
 
 
-def visitors_script(site):
+def visitors_script(site, posts):
     """Visitors page: fetch /api/visitors and draw the stat cards,
-    country bars and 30-day SVG chart. Inline SVG/CSS only — no
-    external chart library. Numbers are never hard-coded: until the
-    API answers the cards show an em dash, and on failure an honest
-    error message instead of invented zeros."""
+    most-read-posts list, country bars and 30-day SVG chart. Inline
+    SVG/CSS only — no external chart library. Numbers are never
+    hard-coded: until the API answers the cards show an em dash, and
+    on failure an honest error message instead of invented zeros.
+    The post list (slug/title/category/path) is embedded at build
+    time; the API only supplies the live per-slug view counts."""
     api = esc(site.url("api/visitors"))
+    post_rows = [[post["slug"], post["title"], post["category"],
+                  site.url(post_path(post))]
+                 for post in posts if post["status"] == "published"]
+    posts_json = json.dumps(post_rows, ensure_ascii=False,
+                            separators=(",", ":")).replace("<", "\\u003c")
     return f"""<script>
 (function () {{
   var status = document.getElementById("visitors-status");
@@ -2082,6 +2089,65 @@ def visitors_script(site):
       return new Intl.DisplayNames(["en"], {{ type: "region" }}).of(code)
         || fallback || code;
     }} catch (e) {{ return fallback || code; }}
+  }}
+  var POSTS = {posts_json};
+  var postViews = null;
+  var showAllPosts = false;
+  function renderPosts() {{
+    var box = document.getElementById("visitors-posts");
+    if (!box || !postViews) return;
+    var search = document.getElementById("post-views-search");
+    var query = search ? search.value.trim().toLowerCase() : "";
+    var rows = POSTS.map(function (p) {{
+      return {{ slug: p[0], title: p[1], category: p[2], path: p[3],
+               views: postViews[p[0]] || 0 }};
+    }}).sort(function (a, b) {{
+      return b.views - a.views || a.title.localeCompare(b.title);
+    }});
+    var totalViews = rows.reduce(function (sum, r) {{
+      return sum + r.views;
+    }}, 0);
+    set("post-views-total", fmt(totalViews) + " total post views across "
+      + fmt(rows.length) + " posts");
+    var max = rows.length ? rows[0].views : 0;
+    var shown = query
+      ? rows.filter(function (r) {{
+          return (r.title + " " + r.category).toLowerCase()
+            .indexOf(query) !== -1;
+        }})
+      : (showAllPosts ? rows : rows.slice(0, 20));
+    box.innerHTML = "";
+    if (!shown.length) {{
+      box.innerHTML = '<p class="visitors-empty">No posts match your '
+        + 'search.</p>';
+    }}
+    shown.forEach(function (r, i) {{
+      var row = document.createElement("div");
+      row.className = "post-views-row";
+      var pct = max ? Math.max(r.views ? 2 : 0,
+        Math.round(r.views / max * 100)) : 0;
+      row.innerHTML = '<span class="post-views-rank"></span>'
+        + '<span class="post-views-main"><a class="post-views-title"></a>'
+        + '<small class="post-views-category"></small>'
+        + '<span class="country-bar" aria-hidden="true">'
+        + '<span class="country-fill" style="width:' + pct + '%"></span>'
+        + '</span></span>'
+        + '<span class="country-count"></span>';
+      row.querySelector(".post-views-rank").textContent = fmt(i + 1);
+      var link = row.querySelector(".post-views-title");
+      link.textContent = r.title;
+      link.href = r.path;
+      row.querySelector(".post-views-category").textContent = r.category;
+      row.querySelector(".country-count").textContent = fmt(r.views);
+      box.appendChild(row);
+    }});
+    var toggle = document.getElementById("post-views-toggle");
+    if (toggle) {{
+      toggle.hidden = !!query || rows.length <= 20;
+      toggle.textContent = showAllPosts
+        ? "Show top 20 posts"
+        : "Show all " + fmt(rows.length) + " posts";
+    }}
   }}
   function renderCountries(countries) {{
     var box = document.getElementById("visitors-countries");
@@ -2165,6 +2231,11 @@ def visitors_script(site):
       set("stat-today", fmt(data.today));
       set("stat-now", fmt(data.now));
       set("stat-countries", fmt((data.countries || []).length));
+      postViews = {{}};
+      (data.posts || []).forEach(function (p) {{
+        postViews[p.slug] = p.views;
+      }});
+      renderPosts();
       renderCountries(data.countries || []);
       renderDays(data.days || []);
       status.textContent = "Live statistics · counting since "
@@ -2177,6 +2248,13 @@ def visitors_script(site):
       status.classList.add("visitors-status--error");
     }});
   }}
+  var searchBox = document.getElementById("post-views-search");
+  if (searchBox) searchBox.addEventListener("input", renderPosts);
+  var toggleBtn = document.getElementById("post-views-toggle");
+  if (toggleBtn) toggleBtn.addEventListener("click", function () {{
+    showAllPosts = !showAllPosts;
+    renderPosts();
+  }});
   load();
   setInterval(load, 30000);
 }})();
@@ -2184,7 +2262,7 @@ def visitors_script(site):
 """
 
 
-def render_visitors(site):
+def render_visitors(site, posts):
     """Public /visitors statistics page. A-ADS header/footer only,
     like the company pages (no Adsterra unit, so the one-atOptions
     rule is untouched). All numbers come live from /api/visitors."""
@@ -2206,6 +2284,18 @@ live visitor statistics…</p>
 <li class="visitors-card visitors-card--live"><strong id="stat-now">—</strong><span>Now Visitors</span><small>active in the last 5 minutes</small></li>
 <li class="visitors-card"><strong id="stat-countries">—</strong><span>Countries</span><small>visitors have come from</small></li>
 </ul>
+<section class="article-section visitors-section" aria-labelledby="most-read-posts">
+<h2 id="most-read-posts">Most Read Posts</h2>
+<p class="meta" id="post-views-total">Loading post view counts…</p>
+<p class="post-views-search-wrap"><label class="visually-hidden" for="post-views-search">Search posts by title or category</label>
+<input type="search" id="post-views-search" placeholder="Search posts…" autocomplete="off"></p>
+<div id="visitors-posts"><p class="visitors-empty">Loading most read
+posts…</p></div>
+<p><button type="button" class="post-views-toggle" id="post-views-toggle" hidden>Show all posts</button></p>
+<p class="meta">Reads per post, counted once per browser session per
+post since 13 December 2026. Posts with no reads yet show 0 under
+\u201cShow all\u201d.</p>
+</section>
 <section class="article-section visitors-section" aria-labelledby="visitors-by-country">
 <h2 id="visitors-by-country">Visitors by Country</h2>
 <div id="visitors-countries"><p class="visitors-empty">Loading country
@@ -2246,7 +2336,7 @@ to load the live numbers.</p></noscript>
                   meta_description=VISITORS_META, path=VISITORS_SLUG,
                   body=body, structured_data=structured,
                   body_class="page-company page-visitors-page",
-                  body_end=visitors_script(site),
+                  body_end=visitors_script(site, posts),
                   og_image=default_thumb(site))
 
 
@@ -2579,7 +2669,7 @@ def main():
         json.dumps(free_limits_dataset(site, index_rows),
                    ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (out / f"{VISITORS_SLUG}.html").write_text(
-        render_visitors(site), encoding="utf-8")
+        render_visitors(site, posts), encoding="utf-8")
     (out / "404.html").write_text(render_404(site), encoding="utf-8")
 
     (out / "robots.txt").write_text(
