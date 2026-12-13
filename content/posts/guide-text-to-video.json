@@ -1,0 +1,96 @@
+{
+  "slug": "guide-text-to-video",
+  "type": "guide",
+  "title": "Best Free Text to Video AI Tools with Real Free Tiers",
+  "meta_description": "Compare Runway, Pika, Kling AI, Hailuo AI, HeyGen and Luma by real free credits, watermarks and commercial-use rules before you generate.",
+  "category": "Guides & How-Tos",
+  "breadcrumb_label": "Text to Video AI Tools",
+  "status": "published",
+  "intro": [
+    "Text to video tools look generous until you read the credit table. Some give a small allowance that renews every month, some give a one-time starter balance, and some publish a free plan with no recurring generation credits at all. That difference decides whether a tool is a repeatable free workflow or just a short test drive.",
+    "This guide separates those cases honestly, tool by tool, including watermarks and commercial-use limits, because a clip you cannot publish for a client or a monetised channel is not really free output. Free limits were checked on December 13, 2026. Promotions and login bonuses change often, so treat any bonus credits shown in your account as a bonus, not as a promised monthly allowance.",
+    "Plan your prompts before you spend anything. Free balances are small, failed generations still cost credits on most platforms, and short clips are the norm. Write one clear shot per prompt, describe the subject, movement, camera and lighting, and keep a note of which settings produced a usable result so you do not pay twice for the same experiment."
+  ],
+  "quick_picks": [
+    "Best recurring free allowance: HeyGen, with three watermarked presenter videos a month, up to one minute each.",
+    "Best one-time starter balance: Runway, with 125 one-time credits that do not expire, but watermarked free exports.",
+    "Use with caution: Pika and Kling AI list free plans with no recurring monthly or daily generation credits.",
+    "Trial only, not a free tier: Luma Dream Machine has no $0 plan, only trial credits for internal evaluation."
+  ],
+  "tools": [
+    {
+      "name": "Runway",
+      "slug": "runway",
+      "official_url": "https://runwayml.com",
+      "best_for": "Testing cinematic text to video and image to video shots in a polished editor, especially if you want camera control and a path into a fuller creative suite later.",
+      "free_limits": "Free includes 125 credits one time, a limited set of generative tools and 5GB of storage. The credits do not expire but never renew, cannot be topped up on Free, and every free video carries a Runway watermark."
+    },
+    {
+      "name": "Pika",
+      "slug": "pika",
+      "official_url": "https://pika.art",
+      "best_for": "Playful effects and short social clips, with access to all models and two video generations in parallel, if you are willing to buy credit packs.",
+      "free_limits": "The official pricing table lists monthly credits on Free as zero, credit packs only, so there is no recurring free generation allowance. Free exports have no watermark, but the commercial licence is reserved for paid plans."
+    },
+    {
+      "name": "Kling AI",
+      "slug": "kling-ai",
+      "official_url": "https://kling.ai",
+      "best_for": "Realistic motion and character consistency in short clips, and for comparing its models against rivals before committing to a subscription.",
+      "free_limits": "Basic is $0 and free forever, but includes no monthly credits and no daily free credits; those are subscriber benefits. Watermark removal and 1080p or 4K generation are paid, and Basic output is not for commercial use."
+    },
+    {
+      "name": "Hailuo AI",
+      "slug": "hailuo-ai",
+      "official_url": "https://hailuoai.video",
+      "best_for": "Trying MiniMax video models for expressive short clips, with up to three queued tasks and one video generating at a time on the free side.",
+      "free_limits": "New users get a one-time welcome package of free credits that expires three days after being granted, and the official terms do not publish a fixed amount. Downloads include a watermark, and no standing daily or monthly allowance is published."
+    },
+    {
+      "name": "HeyGen",
+      "slug": "heygen",
+      "official_url": "https://www.heygen.com",
+      "best_for": "Presenter-led explainers, training clips and product updates from a script, using ready-made presenters or one custom video avatar in many languages.",
+      "free_limits": "Free includes three videos a month, up to one minute each, watermarked, with no credit card required. Free output is licensed for personal, non-commercial and internal evaluation use only, not advertising or client work."
+    },
+    {
+      "name": "Luma Dream Machine",
+      "slug": "luma-dream-machine",
+      "official_url": "https://lumalabs.ai",
+      "best_for": "Evaluating Luma's video models before paying, if you understand that this is a trial route rather than a permanent free tier for publishing.",
+      "free_limits": "No $0 free plan is listed; individual plans start at paid Plus. Free trial credits are included on plans without a published amount, trials last no more than 14 days, and trial output is for internal evaluation and testing only."
+    }
+  ],
+  "steps": [
+    "Decide what the clip is for first: a presenter explainer points to HeyGen, a cinematic shot to Runway, and client or monetised work rules out most free output.",
+    "Check your actual credit balance and the per-second cost of the model you picked, then storyboard each shot on paper before generating anything.",
+    "Write one prompt per shot with subject, action, camera movement and lighting, and generate the cheapest acceptable resolution while you test wording.",
+    "Review motion, hands, faces and text carefully, change one variable at a time, and stop re-rolling once a clip is good enough for its purpose.",
+    "Download promptly, note the licence and watermark status of each clip, and edit, caption and add sound in a separate editor before publishing anywhere."
+  ],
+  "choosing_tips": [
+    "Separate renewing allowances from one-time balances; only HeyGen here renews monthly, while Runway and Hailuo credits are spent once and gone.",
+    "Read the commercial-use line before the credit line, because Pika, Kling AI and HeyGen all restrict what free output can be used for.",
+    "Assume a watermark on free exports unless the pricing page says otherwise, and never plan a client delivery around removing one later.",
+    "Budget for failed generations, since hands, faces and on-screen text still go wrong and every retry usually costs the same as the first attempt."
+  ],
+  "faqs": [
+    {
+      "a": "HeyGen is the clearest case here, with three watermarked videos a month on its Free plan. Runway gives a one-time balance instead, and Pika and Kling AI publish no recurring free generation credits.",
+      "q": "Which text to video tool is genuinely free every month?"
+    },
+    {
+      "a": "Often not. Kling AI and HeyGen restrict free output to non-commercial or evaluation use, and Pika reserves its commercial licence for paid plans. Check each tool's terms for your exact use before publishing.",
+      "q": "Can I use free AI video clips commercially?"
+    },
+    {
+      "a": "Video is priced per generation or per second, retries usually cost again, and welcome credits can expire quickly, as with Hailuo AI's three-day window. Test prompts at low settings and keep notes on what worked.",
+      "q": "Why did my free credits disappear so fast?"
+    }
+  ],
+  "related": [
+    "runway",
+    "heygen",
+    "guide-ai-image-generators"
+  ]
+}

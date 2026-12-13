@@ -1,0 +1,89 @@
+{
+  "slug": "guide-ai-chatbot-builders",
+  "type": "guide",
+  "title": "Best Free AI Chatbot Builders for Websites and Support",
+  "meta_description": "Compare Poe, ChatGPT, Claude, Gemini and Tidio for website chat and support, separating general chatbots from embeddable builders and free caps.",
+  "category": "Guides & How-Tos",
+  "breadcrumb_label": "AI Chatbot Builders",
+  "status": "published",
+  "intro": [
+    "Search for a free AI chatbot builder and you will mostly find general chatbots: assistants you talk to in their own app, not a widget you embed on your website to answer customers. That distinction decides everything. A general chatbot is excellent for drafting your FAQ, testing answers and shaping tone, but it does not sit on your pricing page, hand over to your team, or log support conversations.",
+    "This guide is honest about that split. Poe, ChatGPT, Claude and Google Gemini are compared as free assistants for building and testing the content behind a support bot, while Tidio is the embeddable website chat product in the list, with a real free plan and a one-time allowance of AI conversations. Free limits were checked on December 13, 2026.",
+    "The practical route for a small website is to prototype answers with a free assistant, publish the clearest ones as a help page or FAQ, then add an embeddable chat tool only when visitor questions justify it. That order prevents the common mistake of installing a bot before you know what people actually ask, and it keeps a human route visible for anything the bot cannot handle."
+  ],
+  "quick_picks": [
+    "Best embeddable free website chat: Tidio, with 50 human conversations a month and 50 one-time Lyro AI conversations.",
+    "Best for comparing models in one place: Poe, where free daily compute points are shared across many bots at different costs.",
+    "Best general assistant for drafting support answers: ChatGPT or Claude, depending on whether you value volume or careful long-form writing.",
+    "Best if you already live in Google services: Gemini, free with a Google Account, with compute-based limits that refresh every five hours."
+  ],
+  "tools": [
+    {
+      "best_for": "Trying many models and user-created bots in one interface, useful for comparing how different assistants answer the same customer question.",
+      "free_limits": "Non-paying users receive compute points daily, resetting every 24 hours with no rollover. Poe does not publish the exact free point count, and each bot charges a different cost, so there is no single honest messages-per-day figure.",
+      "name": "Poe",
+      "official_url": "https://poe.com",
+      "slug": "poe"
+    },
+    {
+      "best_for": "Drafting FAQ answers, rewriting help articles in a friendlier tone and role-playing difficult customer questions before your bot ever meets a visitor.",
+      "free_limits": "OpenAI lists unlimited text chats on Free, subject to abuse guardrails, while uploads, image creation, voice and deep research are limited. No exact daily cap for those limited tools is published, so plan around the word limited.",
+      "name": "ChatGPT",
+      "official_url": "https://chatgpt.com",
+      "slug": "chatgpt"
+    },
+    {
+      "best_for": "Careful, well-structured support content from long source material, such as turning a manual or policy document into clear customer-facing answers.",
+      "free_limits": "Free usage is limited every five hours and every week, and Anthropic publishes no exact message count; how fast you hit the cap depends on model, chat length and file size. It suits focused drafting sessions, not all-day volume.",
+      "name": "Claude",
+      "official_url": "https://claude.ai",
+      "slug": "claude"
+    },
+    {
+      "best_for": "Drafting and testing answers inside a Google Account workflow, alongside Gmail, Drive and Docs where your support material may already live.",
+      "free_limits": "Free is $0 with a Google Account. Limits are compute-based rather than a message count, refresh every five hours until a weekly limit, and Google publishes no exact daily prompt cap.",
+      "name": "Google Gemini",
+      "official_url": "https://gemini.google.com",
+      "slug": "google-gemini"
+    },
+    {
+      "best_for": "An actual embeddable website chat widget with a shared inbox and the Lyro AI agent answering first, then handing over to your team when needed.",
+      "free_limits": "Its official pricing help lists Free at $0 with 50 conversations handled by your team and 100 Flows visitors reached each month, renewing monthly. Every account also gets 50 Lyro AI conversations once, and that quota does not renew.",
+      "name": "Tidio",
+      "official_url": "https://www.tidio.com",
+      "slug": null
+    }
+  ],
+  "steps": [
+    "Collect real questions first: search your inbox, comments and search queries, and list the twenty questions visitors ask most often.",
+    "Draft answers with ChatGPT, Claude, Gemini or Poe, feeding in your own policies and prices, then edit every answer yourself for accuracy and tone.",
+    "Publish those answers as an FAQ or help page. This alone resolves many questions and gives any future bot clean source material to work from.",
+    "Add Tidio to your site, connect the inbox your team actually checks, and set a clear human handover path with honest response-time expectations.",
+    "Watch the first conversations closely, fix wrong or vague answers at the source, and track how fast you spend the 50 one-time Lyro conversations. That burn rate tells you whether a paid AI plan would pay for itself or whether human chat plus a good FAQ is enough."
+  ],
+  "choosing_tips": [
+    "Do not confuse a chatbot you chat with and a chatbot builder for your website; only the second embeds, logs conversations and hands over to staff.",
+    "Treat one-time AI allowances as a trial, not a plan. Fifty Lyro conversations can vanish in a busy week on a popular page.",
+    "Never let a bot improvise prices, refunds, delivery times or legal terms. Constrain answers to approved content and escalate anything sensitive to a person.",
+    "Check what happens at the cap before installing anything: does chat stop, fall back to humans, or start billing? The answer matters more than feature lists. Also test on a phone, since most visitors will meet your widget on a small screen where it must not cover the checkout button."
+  ],
+  "faqs": [
+    {
+      "a": "Not as a ready-made support widget from their free plans. They are general assistants for drafting and testing answers. For an embeddable chat with inbox and handover, use a product built for websites, such as Tidio.",
+      "q": "Can I embed ChatGPT, Claude or Gemini on my website free?"
+    },
+    {
+      "a": "Often yes at first: 50 human conversations a month, 100 Flows visitors reached monthly and 50 one-time Lyro AI conversations. The AI part is a trial allowance, so budget for a paid plan if Lyro proves useful.",
+      "q": "Is Tidio free plan enough for a small website?"
+    },
+    {
+      "a": "Anything involving payments, refunds, account security, medical or legal advice, or an angry customer. Give the bot approved factual answers, show a human contact route clearly, and review transcripts regularly for mistakes.",
+      "q": "What should a support chatbot never answer alone?"
+    }
+  ],
+  "related": [
+    "poe",
+    "chatgpt",
+    "guide-chatgpt-plus-alternatives"
+  ]
+}

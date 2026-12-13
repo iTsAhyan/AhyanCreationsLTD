@@ -1,0 +1,89 @@
+{
+  "slug": "guide-youtube-creator-tools",
+  "type": "guide",
+  "title": "Best Free AI Tools for YouTube Creators: Script, Edit and Grow",
+  "meta_description": "Compare CapCut, Descript, ElevenLabs, Canva and vidIQ for YouTube scripting, editing, thumbnails and growth, with honest free limits and licences.",
+  "category": "Guides & How-Tos",
+  "breadcrumb_label": "YouTube Creator Tools",
+  "status": "published",
+  "intro": [
+    "A small YouTube channel does not need one expensive all-in-one platform. It needs help at four separate points: finding a topic worth filming, shaping a script, editing the video without losing a whole day, and packaging it with a title and thumbnail people actually click. The five tools below each cover a different part of that workflow, and their free plans are useful in very different ways.",
+    "The catch is that free rarely means publishable without conditions. Watermarks, export caps, credit allowances and, most importantly, commercial licences decide whether a free tool can sit inside a monetised channel. Free limits were checked on December 13, 2026. Read the licence line for each tool before building a series around it, especially for voiceovers.",
+    "Used together, a sensible free stack looks like this: research and title ideas in vidIQ, a script you write and tighten yourself, editing and captions in CapCut or Descript, a thumbnail in Canva, and voice tools only for testing or non-commercial projects until you pay. That keeps costs at zero while you learn what your audience responds to, and it shows you exactly which upgrade would earn its money first."
+  ],
+  "quick_picks": [
+    "Best free editing and captions: CapCut, with basic tools and templates, but check premium assets before exporting.",
+    "Best editing by transcript: Descript, although free exports are watermarked, capped at 720p and limited to one media hour a month.",
+    "Best voice quality to test: ElevenLabs, but free audio has no commercial licence, so it cannot go in monetised videos.",
+    "Best thumbnails and channel research: Canva for design, vidIQ for ideas and growth tips within 150 AI credits a month."
+  ],
+  "tools": [
+    {
+      "best_for": "Fast everyday editing on phone, desktop or web: trimming, auto captions, music, stickers, transitions and templates for Shorts and regular uploads.",
+      "free_limits": "Free includes basic editing tools and free templates, but no monthly AI credit allowance is listed for Free. Watermark-free export is conditional, since templates can add an ending logo and premium assets may prompt an upgrade.",
+      "name": "CapCut",
+      "official_url": "https://www.capcut.com",
+      "slug": "capcut"
+    },
+    {
+      "best_for": "Talking-head videos, tutorials and podcasts where deleting words from the transcript is faster than hunting through a timeline for pauses and mistakes.",
+      "free_limits": "Free includes one media hour a month and 100 AI credits one time, not monthly. Video exports are capped at 720p and carry a Descript watermark, so treat it as a workflow test rather than a publishing plan.",
+      "name": "Descript",
+      "official_url": "https://www.descript.com",
+      "slug": "descript"
+    },
+    {
+      "best_for": "Testing natural-sounding narration, character voices and dubbing ideas before deciding whether voice generation belongs in your channel at all.",
+      "free_limits": "Free includes 10,000 credits a month, roughly 10 minutes of text-to-speech, but free-plan content has no commercial licence and needs attribution if published non-commercially. Monetised videos require a paid plan.",
+      "name": "ElevenLabs",
+      "official_url": "https://elevenlabs.io",
+      "slug": "elevenlabs"
+    },
+    {
+      "best_for": "Thumbnails, channel banners, end screens and community posts, starting from templates sized for YouTube and swapping in your text and photos.",
+      "free_limits": "Free is a permanent plan with the editor, a large free template and stock library and 5GB of storage. Premium elements stay watermarked until licensed or upgraded, AI use is limited monthly, and Background Remover is a Pro feature.",
+      "name": "Canva",
+      "official_url": "https://www.canva.com",
+      "slug": "canva"
+    },
+    {
+      "best_for": "Topic research, niche trends, data-backed video ideas and AI Coach growth tips, so you film videos with evidence of demand behind them.",
+      "free_limits": "Its official plans page lists Free at $0 with 150 AI credits every month, shared across AI Coach, thumbnails, Script Writer, clipping and MCP. An AI Coach message costs 10 credits, a thumbnail generation 22, and unused credits do not roll over.",
+      "name": "vidIQ",
+      "official_url": "https://vidiq.com",
+      "slug": null
+    }
+  ],
+  "steps": [
+    "Start with demand, not editing: check niche trends and video ideas in vidIQ, then pick one topic you can explain better or faster than existing videos.",
+    "Write the hook and script yourself, using AI suggestions only to tighten structure, titles and descriptions. Read it aloud and cut anything you would not naturally say.",
+    "Film or record, then edit in CapCut for captions and pace, or test Descript if your video is mostly speech and transcript editing suits you.",
+    "Design two or three thumbnail options in Canva using only free elements, keeping text to a few large words that stay readable on a phone.",
+    "Before publishing, check every asset: premium templates, stock, music and generated voice. If any licence excludes commercial use, replace it or upgrade first. Then review retention and click-through in YouTube Studio after a few days and let that data, not guesswork, choose your next topic."
+  ],
+  "choosing_tips": [
+    "Licence beats quality: a slightly worse voice you may legally monetise is worth more than a perfect free voice you cannot use commercially.",
+    "Budget credits like money. On vidIQ, a few thumbnail generations and coach chats can spend most of the free monthly allowance.",
+    "Export a complete test video before committing to a series, so watermarks, resolution caps and premium-asset prompts appear early, not on deadline.",
+    "Upgrade the bottleneck, not everything. If editing time is the problem, pay for the editor; if clicks are the problem, research and thumbnails matter more. Keep a simple note of hours spent and results per video, because that record shows which limit actually costs you growth."
+  ],
+  "faqs": [
+    {
+      "a": "Yes, if every asset is licensed for commercial use. CapCut and Canva free content can work when you avoid premium elements, but ElevenLabs free audio cannot be used in monetised videos, and Descript free exports carry a watermark.",
+      "q": "Can I monetise a YouTube channel using only free tools?"
+    },
+    {
+      "a": "CapCut is the natural starting point, with vertical templates, captions and fast trimming on phone or desktop. Check templates and premium assets at export so no logo or upgrade prompt surprises you.",
+      "q": "Which free tool is best for YouTube Shorts?"
+    },
+    {
+      "a": "For a few videos a month, usually yes. The 150 monthly AI credits cover a limited number of coach messages, ideas and thumbnail generations, so spend them on decisions that change what you film, not on trivia.",
+      "q": "Is vidIQ free plan enough for a new channel?"
+    }
+  ],
+  "related": [
+    "capcut",
+    "guide-transcribe-audio-video",
+    "guide-voice-text-to-speech"
+  ]
+}

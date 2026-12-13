@@ -1,0 +1,89 @@
+{
+  "breadcrumb_label": "Compress Images",
+  "category": "Guides & How-Tos",
+  "choosing_tips": [
+    "Resize before you compress; correct dimensions save more weight than aggressive quality settings ever will.",
+    "Use lossless compression for logos and screenshots with text, and lossy settings for photographs where small changes hide easily.",
+    "Keep sensitive images local with Squoosh or Photopea instead of uploading them to a server-based compressor.",
+    "Watch batch and daily caps before a big job, and split folders into sessions rather than paying in a hurry. Keep a short note of the format and quality that worked for each image type, so next month's uploads stay consistent without repeating the same experiments."
+  ],
+  "faqs": [
+    {
+      "a": "Resize it to its display size first, choose the right format, then use a tool such as Squoosh or TinyPNG and compare at full size. Lossless mode changes nothing visible; mild lossy settings usually look identical too.",
+      "q": "How can I compress an image without losing quality?"
+    },
+    {
+      "a": "TinyPNG handles 20 images per session free at up to 5 MB each, while Compressor.io allows 50 compressions a day for files up to 10 MB. iLoveIMG is handy when compression is one step in a bulk workflow.",
+      "q": "What is the best free tool for compressing many images at once?"
+    },
+    {
+      "a": "WebP is widely supported and usually smaller than JPEG or PNG, so it is a safe default for websites. AVIF can be smaller again, but check support for your audience and keep a fallback for older browsers.",
+      "q": "Should I convert images to WebP or AVIF?"
+    }
+  ],
+  "intro": [
+    "Compressing an image well means removing file weight your visitors cannot see, not shrinking a photo until it looks tired. The right free tool depends on the job: a batch compressor for a folder of blog images, a careful one-by-one tool for a hero photo, or an editor when you also need to resize, crop or convert the file.",
+    "This guide compares five free routes with their real caps on file size, batch counts and daily use, because those limits decide whether a tool fits your workflow. Free limits were checked on December 13, 2026. Always keep the original file untouched and compress a copy, since lossy compression cannot be undone once you overwrite the only version you have.",
+    "Format matters as much as the slider. Photographs usually compress best as JPEG or WebP, screenshots and logos with sharp edges suit PNG, and modern formats such as AVIF can be smaller still where your audience's browsers support them. Resize to the size the image will actually display before compressing, because a 4000-pixel photo shown at 800 pixels wastes far more weight than any quality setting can save. Check the result at full size, especially around text, faces and smooth gradients."
+  ],
+  "meta_description": "Compress images without losing quality free online with TinyPNG, Squoosh, Compressor.io, iLoveIMG and Photopea, compared by batch limits.",
+  "quick_picks": [
+    "Best free batch compression: TinyPNG, with 20 images per session at up to 5 MB each and no account.",
+    "Best quality control and privacy: Squoosh, which compresses one image locally in your browser.",
+    "Best daily allowance: Compressor.io, with 50 free compressions a day for files up to 10 MB.",
+    "Best when you also need edits: Photopea for resizing and exporting, or iLoveIMG for bulk tasks."
+  ],
+  "related": [
+    "tinypng",
+    "squoosh",
+    "guide-image-resizers-converters"
+  ],
+  "slug": "guide-compress-images",
+  "status": "published",
+  "steps": [
+    "Keep the original safe, work on a copy, and resize the image to the largest size it will actually be displayed at.",
+    "Choose by batch: TinyPNG or iLoveIMG for many files, Squoosh for one hero image, Compressor.io for files over 5 MB.",
+    "Pick the format for the content: JPEG or WebP for photographs, PNG for sharp graphics, and test AVIF where support allows.",
+    "Compress, then compare the result with the original at full size, checking text, faces, edges and smooth colour gradients closely.",
+    "Rename the smaller file descriptively, upload it, and confirm the page still looks sharp on a phone as well as a desktop screen. If the saving is tiny, your image was probably already well compressed, and pushing quality lower will only damage detail for almost no benefit in loading speed."
+  ],
+  "title": "How to Compress Images Without Losing Quality Free Online",
+  "tools": [
+    {
+      "best_for": "Dropping in a batch of website, blog or shop images and getting visibly identical smaller files back, without learning compression settings or creating an account.",
+      "free_limits": "Its official pricing lists Web Free at $0 with up to 20 images per session, a maximum of 5 MB per image, ads and no folder uploads. Free format conversions are tighter, at up to 3 per session.",
+      "name": "TinyPNG",
+      "official_url": "https://tinypng.com",
+      "slug": "tinypng"
+    },
+    {
+      "best_for": "One important image at a time, comparing original and compressed versions side by side and testing modern formats such as WebP and AVIF before you commit.",
+      "free_limits": "Squoosh is free and open source with no paid tier, account or upload, since compression happens locally in your browser. No official file-size or daily quota is published; practical limits are your device speed and memory.",
+      "name": "Squoosh",
+      "official_url": "https://squoosh.app",
+      "slug": "squoosh"
+    },
+    {
+      "best_for": "Larger files and a choice of lossy or lossless compression across JPEG, PNG, SVG, GIF and WebP, when TinyPNG's 5 MB free ceiling is too small.",
+      "free_limits": "Its official pricing page lists Free with a 10 MB maximum file size and 50 compressions a day. Selecting compression quality, resizing and auto-renaming are Pro features, and uploaded images are deleted after compression.",
+      "name": "Compressor.io",
+      "official_url": "https://compressor.io",
+      "slug": null
+    },
+    {
+      "best_for": "Bulk image jobs that chain together, such as compressing JPG, PNG, SVG or GIF files and then resizing, cropping or converting them in the same toolbox.",
+      "free_limits": "iLoveIMG offers its compress tool free in the browser, while Premium is listed with unlimited document processing and no ads. Its official premium page does not publish an exact free file-count or file-size cap, so test your batch size first.",
+      "name": "iLoveIMG",
+      "official_url": "https://www.iloveimg.com",
+      "slug": null
+    },
+    {
+      "best_for": "Images that need real editing before compression, such as resizing to exact pixels, cropping, flattening layers or exporting a PSD to a web format.",
+      "free_limits": "The full editor is free for anyone, including commercial work, supported by advertisements, with no account needed to start. Premium mainly removes ads and adds storage and AI credits rather than unlocking normal editing or export.",
+      "name": "Photopea",
+      "official_url": "https://www.photopea.com",
+      "slug": "photopea"
+    }
+  ],
+  "type": "guide"
+}
