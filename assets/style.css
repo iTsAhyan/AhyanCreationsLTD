@@ -591,3 +591,12 @@ tbody tr+tr th,tbody tr+tr td{border-top:1px solid var(--border)}
 .post-views-toggle{padding:.6rem 1.1rem;border-radius:999px;border:1px solid var(--border-strong);background:var(--surface);color:var(--text);font:inherit;font-weight:700;cursor:pointer;min-height:44px}
 .post-views-toggle:hover{border-color:var(--accent)}
 @media (max-width:32rem){.post-views-row{grid-template-columns:1.7rem 1fr 2.8rem;gap:.55rem}}
+
+/* Browsers & Apps breakdown on /visitors */
+.breakdown-row{grid-template-columns:minmax(7.5rem,12rem) 1fr 6.5rem}
+@media (max-width:32rem){.breakdown-row{grid-template-columns:minmax(6rem,8.5rem) 1fr 5.2rem}}
+.breakdown-cols{display:grid;grid-template-columns:1fr;gap:0 2.5rem;margin-top:1.2rem}
+@media (min-width:48rem){.breakdown-cols{grid-template-columns:1fr 1fr}}
+.breakdown-cols h3{margin:.4rem 0 .3rem;font-size:1rem}
+.breakdown-cols .country-row{grid-template-columns:minmax(5.5rem,8rem) 1fr 5.6rem}
+@media (max-width:32rem){.breakdown-cols .country-row{grid-template-columns:minmax(4.8rem,6.5rem) 1fr 5rem}}

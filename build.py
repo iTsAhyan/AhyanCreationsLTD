@@ -60,7 +60,7 @@ VISITORS_SLUG = "visitors"
 VISITORS_TITLE = "Visitors"
 VISITORS_META = ("Live visitor statistics for ahyancreations.top: total "
                  "visitors, visitors today and online now, most read "
-                 "posts, countries and a 30-day chart.")
+                 "posts, countries, browsers and apps, and a 30-day chart.")
 # Tools whose own review says there is no permanent free plan. Everything
 # not listed here has a real free plan/tier per its review. "trial" =
 # trial or limited complimentary access only; "none" = no free option
@@ -1516,15 +1516,22 @@ mail app instead.</p>"""
                 "also publish aggregate visitor statistics on our "
                 f'<a href="{esc(site.url(VISITORS_SLUG))}">Visitors</a> '
                 "page: total visitors, today's visitors, how many "
-                "visitors are on the site now, visitors by country and "
-                "a last-30-days chart, counting from 13 December 2026. "
+                "visitors are on the site now, visitors by country, "
+                "visitors by browser or app, device type and operating "
+                "system, and a last-30-days chart, counting from "
+                "13 December 2026. "
                 "Once per browser session your browser sends a random "
                 "anonymous session identifier to our own counting "
                 "endpoint, which adds one to those aggregate totals; "
                 "your country is taken from Cloudflare's request "
                 "metadata and stored only as a per-country total "
                 "(country-level only, never a city or precise "
-                "location). While a page is open, a small heartbeat "
+                "location). The browser or app, device type and "
+                "operating system are worked out from the standard "
+                "user-agent string your browser sends and stored only "
+                "as aggregate counts per category (for example "
+                "\u201cChrome: 12\u201d); no raw user-agent string is stored. "
+                "While a page is open, a small heartbeat "
                 "keeps that anonymous identifier marked active for "
                 "five minutes so the \u201cvisitors now\u201d number is "
                 "real; it then expires automatically. No IP address "
@@ -2062,7 +2069,8 @@ def render_free_limits_index(site, posts):
 
 def visitors_script(site, posts):
     """Visitors page: fetch /api/visitors and draw the stat cards,
-    most-read-posts list, country bars and 30-day SVG chart. Inline
+    most-read-posts list, browser/app/device/OS breakdowns, country
+    bars and 30-day SVG chart. Inline
     SVG/CSS only — no external chart library. Numbers are never
     hard-coded: until the API answers the cards show an em dash, and
     on failure an honest error message instead of invented zeros.
@@ -2148,6 +2156,34 @@ def visitors_script(site, posts):
         ? "Show top 20 posts"
         : "Show all " + fmt(rows.length) + " posts";
     }}
+  }}
+  function renderBreakdown(boxId, rows, emptyText) {{
+    var box = document.getElementById(boxId);
+    if (!box) return;
+    box.innerHTML = "";
+    var total = (rows || []).reduce(function (sum, r) {{
+      return sum + r.count;
+    }}, 0);
+    if (!rows || !rows.length || !total) {{
+      box.innerHTML = '<p class="visitors-empty"></p>';
+      box.firstChild.textContent = emptyText;
+      return;
+    }}
+    var max = rows[0].count || 1;
+    rows.forEach(function (r) {{
+      var row = document.createElement("div");
+      row.className = "country-row breakdown-row";
+      var pct = Math.max(2, Math.round(r.count / max * 100));
+      var share = Math.round(r.count / total * 100);
+      row.innerHTML = '<span class="country-name"></span>'
+        + '<span class="country-bar" aria-hidden="true">'
+        + '<span class="country-fill" style="width:' + pct + '%"></span></span>'
+        + '<span class="country-count"></span>';
+      row.querySelector(".country-name").textContent = r.name;
+      row.querySelector(".country-count").textContent =
+        fmt(r.count) + " \u00b7 " + share + "%";
+      box.appendChild(row);
+    }});
   }}
   function renderCountries(countries) {{
     var box = document.getElementById("visitors-countries");
@@ -2236,6 +2272,13 @@ def visitors_script(site, posts):
         postViews[p.slug] = p.views;
       }});
       renderPosts();
+      renderBreakdown("visitors-browsers", data.browsers || [],
+        "No browser or app data counted yet \u2014 counting started "
+        + "13 December 2026, so this fills in as new visitors arrive.");
+      renderBreakdown("visitors-devices", data.devices || [],
+        "No device data counted yet.");
+      renderBreakdown("visitors-os", data.os || [],
+        "No operating-system data counted yet.");
       renderCountries(data.countries || []);
       renderDays(data.days || []);
       status.textContent = "Live statistics · counting since "
@@ -2296,6 +2339,22 @@ posts…</p></div>
 post since 13 December 2026. Posts with no reads yet show 0 under
 \u201cShow all\u201d.</p>
 </section>
+<section class="article-section visitors-section" aria-labelledby="visitors-by-browser">
+<h2 id="visitors-by-browser">Browsers &amp; Apps</h2>
+<div id="visitors-browsers"><p class="visitors-empty">Loading browser
+and app breakdown\u2026</p></div>
+<div class="breakdown-cols">
+<div><h3>Devices</h3>
+<div id="visitors-devices"><p class="visitors-empty">Loading\u2026</p></div></div>
+<div><h3>Operating Systems</h3>
+<div id="visitors-os"><p class="visitors-empty">Loading\u2026</p></div></div>
+</div>
+<p class="meta">Which browser or app visitors read with, counted once
+per browser session. Browser/app counting since 13 December 2026;
+visitors counted before this breakdown was added are not included, so
+percentages are of visitors counted with browser data. Only aggregate
+category counts are stored \u2014 never the raw user-agent string.</p>
+</section>
 <section class="article-section visitors-section" aria-labelledby="visitors-by-country">
 <h2 id="visitors-by-country">Visitors by Country</h2>
 <div id="visitors-countries"><p class="visitors-empty">Loading country
@@ -2313,7 +2372,10 @@ Hover or tap a bar for its exact count.</p>
 guides it reads. While a page stays open, an anonymous heartbeat keeps
 that session in the \u201cNow Visitors\u201d number for five minutes.
 Country is recorded at country level only, from Cloudflare's request
-metadata. No IP address, name, email or browsing history is stored, and
+metadata, and the browser/app, device and operating-system breakdowns
+are aggregate category counts worked out from the user-agent string
+(the raw string itself is never stored). No IP address, name, email or
+browsing history is stored, and
 the statistics cannot identify any reader — see our
 <a href="{esc(site.url('privacy-policy'))}">Privacy Policy</a> for the
 details. Numbers update about every 30 seconds on this page.</p>
