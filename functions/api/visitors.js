@@ -7,6 +7,11 @@
 //     total, today, now,
 //     countries: [{ code, name, count }, ...]   (desc by count),
 //     days: [{ date: "YYYY-MM-DD", count }, ...] (last 30 days, oldest first),
+//     posts: [{ slug, views }, ...]  (per-post read counts from the
+//            view counter's views:<slug> keys, desc by views; only
+//            posts read at least once — the page fills in 0 for the
+//            rest from its embedded post list),
+//     totalPostViews: <n>  (sum of posts[].views),
 //     since: "2026-12-13", timezone: "Asia/Dhaka" }
 //   POST /api/visitors { sid: "<anonymous session id>", visit: true|false }
 //        visit=true  -> counts one visitor (total + today + country)
@@ -29,6 +34,8 @@
 //   stats:country:XX       -> decimal integer string (ISO country code,
 //                             ZZ = unknown)
 //   stats:active:<sid>     -> "1" with a 300s TTL (auto-pruned by KV)
+//   views:<slug>           -> per-post read count (written by
+//                             functions/api/views.js, read here)
 //
 // Consistency note: like the view counter, increments are
 // read-modify-write against eventually-consistent Workers KV, so two
@@ -139,6 +146,19 @@ async function increment(kv, key) {
   return next;
 }
 
+// KV list is paginated (1000 keys/page); follow the cursor so the
+// per-post counts stay complete as the library grows.
+async function listAllKeys(kv, prefix) {
+  const names = [];
+  let cursor;
+  do {
+    const page = await kv.list(cursor ? { prefix, cursor } : { prefix });
+    for (const key of page.keys) names.push(key.name);
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+  return names;
+}
+
 // --- Handlers ---
 
 async function handleGet({ request, env }) {
@@ -150,13 +170,14 @@ async function handleGet({ request, env }) {
   const kv = env.VIEWS;
   try {
     const dates = lastDays(30);
-    const [totalRaw, dayRaws, countryList, activeList] = await Promise.all([
-      kv.get("stats:total"),
-      Promise.all(dates.map((date) => kv.get(`stats:day:${date}`))),
-      kv.list({ prefix: "stats:country:" }),
-      kv.list({ prefix: "stats:active:" }),
-    ]);
-    const countryKeys = countryList.keys.map((k) => k.name);
+    const [totalRaw, dayRaws, countryKeys, activeKeys, viewKeys] =
+      await Promise.all([
+        kv.get("stats:total"),
+        Promise.all(dates.map((date) => kv.get(`stats:day:${date}`))),
+        listAllKeys(kv, "stats:country:"),
+        listAllKeys(kv, "stats:active:"),
+        listAllKeys(kv, "views:"),
+      ]);
     const countryRaws = await Promise.all(
       countryKeys.map((key) => kv.get(key)),
     );
@@ -171,12 +192,23 @@ async function handleGet({ request, env }) {
       date,
       count: parseStoredCount(dayRaws[i]),
     }));
+    const viewRaws = await Promise.all(viewKeys.map((key) => kv.get(key)));
+    const posts = viewKeys
+      .map((key, i) => ({
+        slug: key.slice("views:".length),
+        views: parseStoredCount(viewRaws[i]),
+      }))
+      .filter((post) => post.views > 0)
+      .sort((a, b) => b.views - a.views || a.slug.localeCompare(b.slug));
+    const totalPostViews = posts.reduce((sum, post) => sum + post.views, 0);
     return jsonResponse({
       total: parseStoredCount(totalRaw),
       today: days[days.length - 1].count,
-      now: activeList.keys.length,
+      now: activeKeys.length,
       countries,
       days,
+      posts,
+      totalPostViews,
       since: SINCE,
       timezone: TIME_ZONE,
     });
