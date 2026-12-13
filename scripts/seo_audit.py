@@ -37,7 +37,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from build import (AUTHOR, COMPANY_PAGES, FREE_LIMITS_SLUG, ORGANIZATION,  # noqa: E402
+from build import (AUTHOR, COMPANY_PAGES, FREE_LIMITS_SLUG, ORGANIZATION,
+                   VISITORS_SLUG,  # noqa: E402
                    SUPPORT_EMAIL, load_posts, post_file, post_type,
                    title_slug, word_count)
 
@@ -773,6 +774,51 @@ def audit_site(audit, out, base_path, origin, published, categories,
         audit.record("Free Limits Index page + dataset", not problems,
                      f"{FREE_LIMITS_SLUG}: " + "; ".join(problems))
 
+    # --- Visitors statistics page ---------------------------------------
+    visitors_file = out / f"{VISITORS_SLUG}.html"
+    if not visitors_file.exists():
+        audit.record("Visitors statistics page + API", False,
+                     f"{VISITORS_SLUG}.html missing")
+    else:
+        vpage = parse_page(visitors_file)
+        vraw = visitors_file.read_text(encoding="utf-8", errors="replace")
+        problems = []
+        if vpage.h1_texts != ["Visitors"]:
+            problems.append(f"H1 {vpage.h1_texts}")
+        if vpage.canonicals != [f"{prefix}{VISITORS_SLUG}"]:
+            problems.append(f"canonical {vpage.canonicals}")
+        if not (100 <= len(vpage.metas.get("description", "")) <= 170):
+            problems.append("meta description length")
+        if any(not vpage.metas.get(k)
+               for k in OG_REQUIRED + TWITTER_REQUIRED):
+            problems.append("OG/Twitter meta")
+        if "index" not in vpage.metas.get("robots", ""):
+            problems.append("robots not index")
+        for needle in ('"WebPage"', '"BreadcrumbList"',
+                       'id="stat-total"', 'id="stat-today"',
+                       'id="stat-now"', 'id="visitors-countries"',
+                       'id="visitors-days"',
+                       "Counting since 13 December 2026",
+                       f"{base_path}api/visitors",
+                       f'href="{base_path}{VISITORS_SLUG}"'):
+            if needle not in vraw:
+                problems.append(f"missing {needle}")
+        if vraw.count("atOptions") != 0:
+            problems.append("Adsterra banner on visitors page "
+                            "(A-ADS header/footer only)")
+        visitors_fn = ROOT / "functions" / "api" / "visitors.js"
+        if not visitors_fn.exists() or "stats:total" not in \
+                visitors_fn.read_text(encoding="utf-8", errors="replace"):
+            problems.append("functions/api/visitors.js missing")
+        home_raw = (out / "index.html").read_text(
+            encoding="utf-8", errors="replace") \
+            if (out / "index.html").exists() else ""
+        if f"{base_path}api/visitors" not in home_raw or \
+                "visitor-counted" not in home_raw:
+            problems.append("visitor beacon missing from homepage")
+        audit.record("Visitors statistics page + API", not problems,
+                     f"{VISITORS_SLUG}: " + "; ".join(problems))
+
     # --- sitemap.xml -----------------------------------------------------
     expected_urls = {prefix}
     expected_urls |= {f"{prefix}category/{category_slug(c)}"
@@ -780,6 +826,7 @@ def audit_site(audit, out, base_path, origin, published, categories,
     expected_urls |= {f"{prefix}{title_slug(p)}" for p in published}
     expected_urls |= {f"{prefix}{c['slug']}" for c in COMPANY_PAGES}
     expected_urls.add(f"{prefix}{FREE_LIMITS_SLUG}")
+    expected_urls.add(f"{prefix}{VISITORS_SLUG}")
     sitemap_urls = {}
     sitemap_file = out / "sitemap.xml"
     if not sitemap_file.exists():
@@ -1207,7 +1254,8 @@ def write_report(audit, stats, origin):
         "`contact-us.html` (Gmail compose form to "
         "support@ahyancreations.top), `privacy-policy.html` and "
         "`terms-of-service.html` are linked from every footer and in "
-        "the sitemap (145 URLs). All content is credited to Ahyan / "
+        "the sitemap (146 URLs, including the /visitors statistics "
+        "page). All content is credited to Ahyan / "
         "Ahyan Creations LTD (byline, Article Person author, footer "
         "copyright).",
         "",
@@ -1330,6 +1378,9 @@ def main():
         company_file = out / f"{company['slug']}.html"
         if company_file.exists():
             indexable_pages[company["slug"]] = parse_page(company_file)
+    visitors_file = out / f"{VISITORS_SLUG}.html"
+    if visitors_file.exists():
+        indexable_pages[VISITORS_SLUG] = parse_page(visitors_file)
 
     by_slug = {p["slug"]: p for p in posts}
     for post in published:

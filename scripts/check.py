@@ -26,7 +26,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from build import (AUTHOR, COMPANY_PAGES, FREE_LIMITS_SLUG, ORGANIZATION,  # noqa: E402
+from build import (AUTHOR, COMPANY_PAGES, FREE_LIMITS_SLUG, ORGANIZATION,
+                   VISITORS_SLUG,  # noqa: E402
                    SUPPORT_EMAIL, Site, free_limits_rows, load_posts, post_file,
                    post_type, title_slug, word_count, WORD_TARGET)
 
@@ -143,7 +144,7 @@ def main():
                 errors.append(f"{label}: footer link to "
                               f"/{company['slug']} missing")
         for extra in ("sitemap.xml", "feed.xml", "posts.json",
-                      FREE_LIMITS_SLUG):
+                      FREE_LIMITS_SLUG, VISITORS_SLUG):
             if f"{base_path}{extra}" not in href_set:
                 errors.append(f"{label}: footer link to /{extra} missing")
         # Header Menu Bar: logo left, Menu right with 9 categories +
@@ -156,6 +157,7 @@ def main():
                 (">About Us</span>", "menu About Us"),
                 (">Privacy Policy</span>", "menu Privacy Policy"),
                 (">Terms and Conditions</span>", "menu Terms and Conditions"),
+                (">Visitors</span>", "menu Visitors"),
                 (">Contact Us</span>", "menu Contact Us")):
             if needle not in raw_page:
                 errors.append(f"{label}: {what} missing")
@@ -164,6 +166,9 @@ def main():
         if menu_cats != 9:
             errors.append(f"{label}: {menu_cats} menu category links, "
                           f"expected 9")
+        if f"{base_path}api/visitors" not in raw_page or \
+                "visitor-counted" not in raw_page:
+            errors.append(f"{label}: visitor beacon missing")
         if f"© 2026 {ORGANIZATION}. All rights reserved." not in raw_page:
             errors.append(f"{label}: copyright credit missing")
         if f"Founded by {AUTHOR}" not in raw_page:
@@ -370,6 +375,50 @@ def main():
     if f'href="{base_path}{FREE_LIMITS_SLUG}"' not in home_index_raw:
         errors.append("index.html: Free Limits Index link missing")
 
+    # Visitors statistics page + API.
+    visitors_file = out / f"{VISITORS_SLUG}.html"
+    if not visitors_file.exists():
+        errors.append(f"{VISITORS_SLUG}.html missing")
+    else:
+        vraw = visitors_file.read_text(encoding="utf-8")
+        vpage = pages[visitors_file]
+        if vpage.canonical != f"{origin}{base_path}{VISITORS_SLUG}":
+            errors.append(f"{VISITORS_SLUG}: canonical {vpage.canonical} "
+                          f"!= {origin}{base_path}{VISITORS_SLUG}")
+        for needle, label in (
+                ("<h1>Visitors</h1>", "H1"),
+                ('"WebPage"', "WebPage JSON-LD"),
+                ('"BreadcrumbList"', "BreadcrumbList JSON-LD"),
+                ('id="stat-total"', "total card"),
+                ('id="stat-today"', "today card"),
+                ('id="stat-now"', "now card"),
+                ('id="visitors-countries"', "country chart"),
+                ('id="visitors-days"', "30-day chart"),
+                ("Total Visitors", "total label"),
+                ("Today Visitors", "today label"),
+                ("Now Visitors", "now label"),
+                ("Counting since 13 December 2026", "honest start note"),
+                (f"{base_path}api/visitors", "statistics API fetch")):
+            if needle not in vraw:
+                errors.append(f"{VISITORS_SLUG}: missing {label}")
+        if "index" not in vpage.metas.get("robots", ""):
+            errors.append(f"{VISITORS_SLUG}: must be indexable")
+        if f"/{VISITORS_SLUG}</loc>" not in sitemap:
+            errors.append(f"{VISITORS_SLUG}: missing from sitemap.xml")
+        if vraw.count("atOptions") != 0:
+            errors.append(f"{VISITORS_SLUG}: no Adsterra banner allowed "
+                          f"(A-ADS header/footer only)")
+    if sitemap.count("<url>") != 146:
+        errors.append(f"sitemap.xml has {sitemap.count('<url>')} URLs, "
+                      f"expected 146")
+    visitors_fn = ROOT / "functions" / "api" / "visitors.js"
+    if not visitors_fn.exists() or "VIEWS" not in visitors_fn.read_text(
+            encoding="utf-8", errors="replace") or \
+            "stats:total" not in visitors_fn.read_text(
+                encoding="utf-8", errors="replace"):
+        errors.append("functions/api/visitors.js missing or lacks the "
+                      "VIEWS KV binding / stats keys")
+
     views_fn = ROOT / "functions" / "api" / "views.js"
     if not views_fn.exists() or "VIEWS" not in views_fn.read_text(
             encoding="utf-8", errors="replace"):
@@ -381,6 +430,12 @@ def main():
     if "view count" not in privacy_raw or "sessionStorage" not in privacy_raw:
         errors.append("privacy-policy.html must disclose aggregate "
                       "view counting + sessionStorage")
+    if "visitor statistics" not in privacy_raw or \
+            "anonymous session" not in privacy_raw or \
+            "country-level only" not in privacy_raw:
+        errors.append("privacy-policy.html must disclose aggregate "
+                      "visitor statistics (anonymous session, "
+                      "country-level only)")
     thumbs_file = ROOT / "content" / "thumbnails.json"
     thumbs = json.loads(thumbs_file.read_text(encoding="utf-8")) \
         if thumbs_file.exists() else {}
