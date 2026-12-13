@@ -25,7 +25,9 @@ entry derives from them.
 Usage:  python3 build.py [--out .]   (--out preview-dir also works)
 """
 import argparse
+import csv
 import hashlib
+import io
 import html
 import json
 import re
@@ -46,6 +48,27 @@ PUBLISH_DATE_HUMAN = "13 December 2026"
 ORGANIZATION = "Ahyan Creations LTD"
 AUTHOR = "Ahyan"
 SUPPORT_EMAIL = "support@ahyancreations.top"
+# Linkable dataset page: every tool-guide's free limits in one table.
+FREE_LIMITS_SLUG = "free-limits-index"
+FREE_LIMITS_TITLE = "Free Limits Index: 100 AI & Web Tools Compared"
+FREE_LIMITS_META = ("Free Limits Index by Ahyan Creations LTD: free plans, "
+                    "trial-only tools, caps, watermarks and commercial-use "
+                    "rules for 100 AI and web tools, checked 13 December 2026.")
+# Tools whose own review says there is no permanent free plan. Everything
+# not listed here has a real free plan/tier per its review. "trial" =
+# trial or limited complimentary access only; "none" = no free option
+# for a new user (hosted service; local/open-weight notes stay in the
+# summary text).
+FREE_PLAN_OVERRIDES = {
+    "beautiful-ai": "trial", "copy-ai": "none", "flux-ai": "none",
+    "frase": "trial", "ideogram": "none", "jasper-ai": "trial",
+    "luma-dream-machine": "trial", "midjourney": "none",
+    "motion": "trial", "murf-ai": "trial", "notion-ai": "trial",
+    "replit": "trial", "sudowrite": "trial", "surfer-seo": "trial",
+    "writesonic": "trial",
+}
+FREE_PLAN_LABELS = {"free": "Free plan", "trial": "Trial / limited only",
+                    "none": "No free plan"}
 
 # Company pages: title-named .html files in the root, extensionless
 # canonicals, linked from every footer, included in the sitemap.
@@ -180,7 +203,8 @@ def validate(posts):
         dupes = sorted({t for t in title_slugs if title_slugs.count(t) > 1})
         errors.append(f"Duplicate title-derived page names: {dupes}")
     reserved = {"index", "404", "category", "assets", "feed", "sitemap",
-                "robots", "posts"} | {p["slug"] for p in COMPANY_PAGES}
+                "robots", "posts", FREE_LIMITS_SLUG} | \
+        {p["slug"] for p in COMPANY_PAGES}
     for post, tslug in zip(posts, title_slugs):
         if not tslug:
             errors.append(f"{post.get('_file')}: title slugifies to empty")
@@ -531,6 +555,7 @@ def site_menu(site):
 <li><a class="menu-link" href="{esc(site.url('about-us'))}"><span class="menu-link-text">About Us</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
 <li><a class="menu-link" href="{esc(site.url('privacy-policy'))}"><span class="menu-link-text">Privacy Policy</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
 <li><a class="menu-link" href="{esc(site.url('terms-of-service'))}"><span class="menu-link-text">Terms and Conditions</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
+<li><a class="menu-link" href="{esc(site.url(FREE_LIMITS_SLUG))}"><span class="menu-link-text">Free Limits Index</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
 <li><a class="menu-link menu-link--cta" href="{esc(site.url('contact-us'))}"><span class="menu-link-text">Contact Us</span><span class="menu-count" aria-hidden="true">\u2192</span></a></li>
 </ul>
 </nav>
@@ -642,6 +667,7 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 <li><a href="{esc(site.url('contact-us'))}">Contact Us</a></li>
 </ul></nav>
 <div class="footer-col"><h2>Explore</h2><ul class="footer-list">
+<li><a href="{esc(site.url(FREE_LIMITS_SLUG))}">Free Limits Index</a></li>
 <li><a href="{esc(site.url())}#all-posts">Search all guides</a></li>
 <li><a href="{esc(site.url('sitemap.xml'))}">Sitemap</a></li>
 <li><a href="{esc(site.url('feed.xml'))}">RSS feed</a></li>
@@ -938,7 +964,8 @@ aria-describedby="search-hint">
 <h2 id="cta-heading">Honest limits, before you pay</h2>
 <p>Every guide states what the free plan really includes \u2014 watermarks, caps and commercial-use rules included \u2014 checked against the tool\u2019s official pages.</p>
 <p class="hero-actions">
-<a class="btn btn-light" href="{esc(site.url('about-us'))}">About {ORGANIZATION}</a>
+<a class="btn btn-light" href="{esc(site.url(FREE_LIMITS_SLUG))}">Free Limits Index</a>
+<a class="btn btn-outline-light" href="{esc(site.url('about-us'))}">About {ORGANIZATION}</a>
 <a class="btn btn-outline-light" href="{esc(site.url('contact-us'))}">Contact Us</a>
 </p>
 </section>"""
@@ -1501,6 +1528,380 @@ mail app instead.</p>"""
     return _sections_html(sections)
 
 
+# ---------------------------------------------------------------------
+# Free Limits Index: linkable dataset page built from the 100 tool
+# reviews' own verified free_limits sections. Nothing here invents a
+# cap: summaries are condensed from the review text, and watermark /
+# commercial-use flags appear only where the review states them.
+# ---------------------------------------------------------------------
+
+def _sentences(text):
+    return [s.strip() for s in re.split(
+        r"(?<=[.!?])\s+(?=[A-Z0-9\u201c\"])", str(text)) if s.strip()]
+
+
+def _clean_limit_item(text):
+    """Drop the 'Verified <date> against ...:' preamble of a review's
+    first free-limits item, keeping the factual remainder."""
+    text = str(text).strip()
+    if re.match(r"(Verified|Checked)\b", text):
+        colon = text.find(": ")
+        semi = text.find("; ")
+        cut = colon if 0 < colon <= 200 else (semi if 0 < semi <= 200 else -1)
+        if cut > 0:
+            text = text[cut + 2:].strip()
+    return text[:1].upper() + text[1:] if text else text
+
+
+def _limit_summary(post):
+    parts = []
+    for item in post["free_limits"][:2]:
+        parts.extend(_sentences(_clean_limit_item(item)))
+    if parts and re.match(r"(Verified|Checked)\b", parts[0]) \
+            and "official" in parts[0].lower():
+        parts = parts[1:]
+    summary = ""
+    for sentence in parts:
+        candidate = f"{summary} {sentence}".strip()
+        if summary and len(candidate) > 300:
+            break
+        summary = candidate
+        if len(summary) >= 180:
+            break
+    return summary
+
+
+def _flag(post, keyword, negative, positive, labels):
+    sentences = [s for item in post["free_limits"]
+                  for s in _sentences(item) if keyword in s.lower()]
+    if not sentences:
+        return labels["unstated"], ""
+    text = " ".join(sentences).lower()
+    text = re.sub(r"non[- ]commercial (and|or) commercial", "commercial",
+                  text)
+    text = re.sub(r"commercial and non[- ]commercial", "commercial", text)
+    has_neg = bool(re.search(negative, text))
+    has_pos = bool(re.search(positive, text))
+    if has_neg and has_pos:
+        label = labels["mixed"]
+    elif has_neg:
+        label = labels["negative"]
+    elif has_pos:
+        label = labels["positive"]
+    else:
+        label = labels["mentioned"]
+    note = sentences[0]
+    if len(note) > 240:
+        note = note[:237].rsplit(" ", 1)[0] + "\u2026"
+    return label, note
+
+
+def free_limits_rows(site, posts):
+    """One dataset row per published tool-guide, category then tool."""
+    tools = [p for p in posts if p["status"] == "published"
+             and post_type(p) == "tool-guide"]
+    tools.sort(key=lambda p: (p["category"].lower(),
+                              p["tool_name"].lower()))
+    rows = []
+    for post in tools:
+        status = FREE_PLAN_OVERRIDES.get(post["slug"], "free")
+        watermark, watermark_note = _flag(
+            post, "watermark",
+            r"no (brand[- ])?watermark|without (a )?watermark|"
+            r"exports? (have|has) no watermark|no watermark on",
+            r"watermarked|includes? a watermark|carry [^.]*watermark|"
+            r"watermark removal[^.]*paid|branding",
+            {"unstated": "Not stated", "mixed": "Mixed \u2014 see review",
+             "negative": "No watermark", "positive": "Watermarked",
+             "mentioned": "Mentioned \u2014 see review"})
+        commercial, commercial_note = _flag(
+            post, "commercial",
+            r"not for commercial|no commercial|non[- ]commercial|"
+            r"commercial use (is )?(not|begins with paid|requires|"
+            r"listed as)|reserve[^.]*commercial|"
+            r"commercial (licen[cs]e|use) for (paid|starter|pro)|"
+            r"not publishable|no commercial (licen[cs]e|rights)",
+            r"commercial use (is )?(allowed|included|permitted)|"
+            r"used commercially|use commercially|for commercial|"
+            r"commercial purposes|including commercial|"
+            r"commercial projects|sell it|commercial work|"
+            r"covering [^.]*commercial|allowing free commercial|"
+            r"may be used in [^.]*commercial",
+            {"unstated": "Not stated", "mixed": "Mixed \u2014 see review",
+             "negative": "Not on free plan", "positive": "Allowed",
+             "mentioned": "Mentioned \u2014 see review"})
+        rows.append({
+            "tool": post["tool_name"], "slug": post["slug"],
+            "category": post["category"],
+            "free_plan_status": status,
+            "free_plan": FREE_PLAN_LABELS[status],
+            "key_free_limits": _limit_summary(post),
+            "watermark": watermark, "watermark_note": watermark_note,
+            "commercial_use": commercial,
+            "commercial_note": commercial_note,
+            "checked_date": PUBLISH_DATE,
+            "review_url": site.absolute(post_path(post)),
+            "official_url": post["official_url"],
+        })
+    return rows
+
+
+def free_limits_dataset(site, rows):
+    counts = Counter(r["free_plan_status"] for r in rows)
+    return {
+        "name": FREE_LIMITS_TITLE,
+        "description": FREE_LIMITS_META,
+        "url": site.absolute(FREE_LIMITS_SLUG),
+        "author": AUTHOR, "publisher": ORGANIZATION,
+        "contact_email": SUPPORT_EMAIL,
+        "date_checked": PUBLISH_DATE,
+        "tool_count": len(rows),
+        "counts": {"free_plan": counts.get("free", 0),
+                   "trial_or_limited_only": counts.get("trial", 0),
+                   "no_free_plan": counts.get("none", 0)},
+        "methodology": ("Each row condenses the free-limits section of "
+                        "the linked review, checked against the tool's "
+                        "official pages on the checked date. Watermark "
+                        "and commercial-use flags appear only where the "
+                        "review states them; 'Not stated' means the "
+                        "official pages checked did not say."),
+        "tools": rows,
+    }
+
+
+def free_limits_csv(rows):
+    fields = ["tool", "category", "free_plan", "key_free_limits",
+              "watermark", "watermark_note", "commercial_use",
+              "commercial_note", "checked_date", "review_url",
+              "official_url"]
+    buffer = io.StringIO()
+    writer = csv.DictWriter(buffer, fieldnames=fields,
+                            extrasaction="ignore", lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(rows)
+    return buffer.getvalue()
+
+
+FREE_LIMITS_SCRIPT = """<script>
+(function () {
+  var search = document.getElementById('index-search');
+  var category = document.getElementById('index-category');
+  var status = document.getElementById('index-status');
+  var count = document.getElementById('index-count');
+  var tbody = document.querySelector('#free-limits-table tbody');
+  if (!search || !tbody) return;
+  var rows = Array.prototype.slice.call(tbody.querySelectorAll('tr'));
+  function apply() {
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    rows.forEach(function (row) {
+      var ok = (!q || row.getAttribute('data-search').indexOf(q) !== -1)
+        && (!category.value
+            || row.getAttribute('data-category') === category.value)
+        && (!status.value
+            || row.getAttribute('data-status') === status.value);
+      row.hidden = !ok;
+      if (ok) shown += 1;
+    });
+    count.textContent = 'Showing ' + shown + ' of ' + rows.length + ' tools';
+  }
+  [search, category, status].forEach(function (el) {
+    el.addEventListener('input', apply);
+    el.addEventListener('change', apply);
+  });
+  var sortState = {};
+  document.querySelectorAll('[data-sort]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var key = btn.getAttribute('data-sort');
+      var dir = sortState[key] === 'asc' ? -1 : 1;
+      sortState = {}; sortState[key] = dir === 1 ? 'asc' : 'desc';
+      rows.sort(function (a, b) {
+        return dir * a.getAttribute('data-' + key)
+          .localeCompare(b.getAttribute('data-' + key));
+      });
+      rows.forEach(function (row) { tbody.appendChild(row); });
+    });
+  });
+  var copyBtn = document.getElementById('copy-snippet');
+  var snippet = document.getElementById('cite-snippet');
+  if (copyBtn && snippet) {
+    copyBtn.addEventListener('click', function () {
+      snippet.select();
+      function done() { copyBtn.textContent = 'Copied'; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(snippet.value).then(done, done);
+      } else {
+        try { document.execCommand('copy'); } catch (e) {}
+        done();
+      }
+    });
+  }
+  apply();
+})();
+</script>
+"""
+
+
+def render_free_limits_index(site, posts):
+    rows = free_limits_rows(site, posts)
+    counts = Counter(r["free_plan_status"] for r in rows)
+    categories = sorted({r["category"] for r in rows})
+    canonical = site.absolute(FREE_LIMITS_SLUG)
+    cat_options = "\n".join(
+        f'<option value="{esc(c)}">{esc(c)}</option>' for c in categories)
+    body_rows = []
+    for r in rows:
+        search_text = " ".join([r["tool"], r["category"], r["free_plan"],
+                                r["key_free_limits"]]).lower()
+        flags = (f'<span class="flag-line">Watermark: '
+                 f'<strong>{esc(r["watermark"])}</strong></span>'
+                 f'<span class="flag-line">Commercial use: '
+                 f'<strong>{esc(r["commercial_use"])}</strong></span>')
+        body_rows.append(
+            f'<tr data-category="{esc(r["category"])}" '
+            f'data-status="{esc(r["free_plan_status"])}" '
+            f'data-tool="{esc(r["tool"].lower())}" '
+            f'data-search="{esc(search_text)}">'
+            f'<th scope="row">{esc(r["tool"])}</th>'
+            f'<td>{esc(r["category"])}</td>'
+            f'<td><span class="plan-pill plan-pill--{esc(r["free_plan_status"])}">'
+            f'{esc(r["free_plan"])}</span></td>'
+            f'<td>{esc(r["key_free_limits"])}</td>'
+            f'<td>{flags}</td>'
+            f'<td><a href="{esc(r["review_url"].replace(site.origin, ""))}">'
+            f'Read review</a></td></tr>')
+    faqs = [
+        ("How many of these tools have a real free plan?",
+         f'Of the {len(rows)} tools in this index, '
+         f'{counts.get("free", 0)} have a real free plan or free tier, '
+         f'{counts.get("trial", 0)} are trial or limited complimentary '
+         f'access only, and {counts.get("none", 0)} have no free option '
+         f'for a new user. Every row links to the full review.'),
+        ("When were these free limits checked?",
+         f'All limits were checked against each tool\u2019s official '
+         f'pages on {PUBLISH_DATE_HUMAN}. Free plans change often, so '
+         f'confirm on the official pricing page before you rely on a cap '
+         f'for client or commercial work.'),
+        ("What does \u201cNot stated\u201d mean for watermark or "
+         "commercial use?",
+         "It means the official pages checked for that review did not "
+         "state a watermark or commercial-use rule for the free plan. "
+         "We do not guess: check the tool\u2019s terms before publishing "
+         "free-plan output commercially."),
+        ("Can I reuse this data?",
+         "Yes \u2014 download the CSV or JSON and cite the Free Limits "
+         "Index by Ahyan Creations LTD with a link to this page. The "
+         "copyable citation snippet is in the Cite this index section "
+         "below the table."),
+    ]
+    snippet = (f'<p>Free limits data: <a href="{canonical}">'
+               f'Free Limits Index</a> by {ORGANIZATION} '
+               f'(checked {PUBLISH_DATE_HUMAN}).</p>')
+    body = f"""{breadcrumb(site, [("Home", ""), ("Free Limits Index", None)])}
+<header class="page-band index-band">
+<p class="post-kicker"><span class="badge">Dataset \u00b7 {ORGANIZATION}</span></p>
+<h1>Free Limits Index</h1>
+<p class="page-band-lede">What {len(rows)} AI &amp; web tools really give you for free \u2014 permanent free plans, trial-only traps, caps, watermarks and commercial-use rules, checked against official pages.</p>
+<p class="page-band-meta">By {AUTHOR} \u00b7 {ORGANIZATION} \u00b7 Checked <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time></p>
+<ul class="index-stats">
+<li><strong>{len(rows)}</strong><span>tools compared</span></li>
+<li><strong>{counts.get("free", 0)}</strong><span>with a real free plan</span></li>
+<li><strong>{counts.get("trial", 0)}</strong><span>trial / limited only</span></li>
+<li><strong>{counts.get("none", 0)}</strong><span>no free plan</span></li>
+</ul>
+<p class="index-downloads"><a class="btn btn-primary" href="{esc(site.url(FREE_LIMITS_SLUG + ".csv"))}" download>Download CSV</a>
+<a class="btn btn-ghost" href="{esc(site.url(FREE_LIMITS_SLUG + ".json"))}" download>Download JSON</a></p>
+</header>
+<section class="index-controls" aria-label="Filter the index">
+<div class="index-control">
+<label for="index-search">Search tools</label>
+<input id="index-search" type="search" autocomplete="off" placeholder="Search {len(rows)} tools\u2026">
+</div>
+<div class="index-control">
+<label for="index-category">Category</label>
+<select id="index-category"><option value="">All categories</option>
+{cat_options}
+</select>
+</div>
+<div class="index-control">
+<label for="index-status">Free plan</label>
+<select id="index-status"><option value="">All</option>
+<option value="free">Free plan</option>
+<option value="trial">Trial / limited only</option>
+<option value="none">No free plan</option>
+</select>
+</div>
+<p class="index-count" id="index-count" aria-live="polite">Showing {len(rows)} of {len(rows)} tools</p>
+</section>
+<noscript><p class="index-noscript">Filtering needs JavaScript; the full table of {len(rows)} tools is shown below.</p></noscript>
+<div class="table-wrap index-table-wrap">
+<table id="free-limits-table">
+<caption>Free plan limits for {len(rows)} AI &amp; web tools, checked {PUBLISH_DATE_HUMAN}. Click Tool, Category or Free plan to sort.</caption>
+<thead><tr>
+<th scope="col"><button type="button" class="sort-btn" data-sort="tool">Tool</button></th>
+<th scope="col"><button type="button" class="sort-btn" data-sort="category">Category</button></th>
+<th scope="col"><button type="button" class="sort-btn" data-sort="status">Free plan</button></th>
+<th scope="col">Key free limits</th>
+<th scope="col">Watermark / commercial use</th>
+<th scope="col">Full review</th>
+</tr></thead>
+<tbody>
+{"".join(body_rows)}
+</tbody>
+</table>
+</div>
+<section class="article-section index-section" aria-labelledby="methodology">
+<h2 id="methodology">How this index is made</h2>
+<p>Every row condenses the free-limits section of our full review of that tool, checked against the tool\u2019s official pricing and help pages on {PUBLISH_DATE_HUMAN}. Where an official page does not publish an exact cap, the summary says so instead of inventing a number. Watermark and commercial-use flags appear only where the review states them; \u201cNot stated\u201d means the official pages checked did not say. Free plans change \u2014 spots a change? Tell us at <a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> and we will re-check the row.</p>
+</section>
+<section class="article-section index-section" aria-labelledby="cite">
+<h2 id="cite">Cite this index</h2>
+<p>Writing about free AI or web tools? You are welcome to reuse this data with credit. Copy this snippet into your page:</p>
+<label class="cite-label" for="cite-snippet">Citation snippet (HTML)</label>
+<textarea id="cite-snippet" class="cite-snippet" rows="3" readonly>{esc(snippet)}</textarea>
+<p><button type="button" class="btn btn-primary" id="copy-snippet">Copy snippet</button></p>
+<p>Plain text: Free Limits Index by {ORGANIZATION}, checked {PUBLISH_DATE_HUMAN} \u2014 {canonical}</p>
+</section>
+<section class="article-section index-section" aria-labelledby="index-faq">
+<h2 id="index-faq">Frequently Asked Questions</h2>
+{faq_items(faqs)}
+</section>"""
+    structured = [
+        {"@context": "https://schema.org", "@type": "Dataset",
+         "name": FREE_LIMITS_TITLE, "description": FREE_LIMITS_META,
+         "url": canonical, "inLanguage": "en",
+         "datePublished": PUBLISH_DATE, "dateModified": PUBLISH_DATE,
+         "creator": person(), "publisher": organization(site),
+         "isPartOf": {"@type": "WebSite",
+                      "name": site.config["site_name"],
+                      "url": site.absolute("")},
+         "variableMeasured": ["free plan availability", "free limits",
+                              "watermark", "commercial use"],
+         "distribution": [
+             {"@type": "DataDownload", "encodingFormat": "text/csv",
+              "contentUrl": site.absolute(FREE_LIMITS_SLUG + ".csv")},
+             {"@type": "DataDownload", "encodingFormat": "application/json",
+              "contentUrl": site.absolute(FREE_LIMITS_SLUG + ".json")}]},
+        {"@context": "https://schema.org", "@type": "WebPage",
+         "@id": canonical, "url": canonical, "name": FREE_LIMITS_TITLE,
+         "description": FREE_LIMITS_META, "inLanguage": "en",
+         "datePublished": PUBLISH_DATE, "dateModified": PUBLISH_DATE,
+         "author": person(), "publisher": organization(site)},
+        breadcrumb_ld(site, [("Home", ""),
+                             ("Free Limits Index", FREE_LIMITS_SLUG)]),
+        {"@context": "https://schema.org", "@type": "FAQPage",
+         "mainEntity": [
+             {"@type": "Question", "name": q,
+              "acceptedAnswer": {"@type": "Answer", "text": a}}
+             for q, a in faqs]},
+    ]
+    return layout(site, title=f"{FREE_LIMITS_TITLE} | {site.config['site_name']}",
+                  meta_description=FREE_LIMITS_META, path=FREE_LIMITS_SLUG,
+                  body=body, structured_data=structured,
+                  body_class="page-index", og_image=default_thumb(site),
+                  body_end=FREE_LIMITS_SCRIPT)
+
+
 def render_company_page(site, page):
     path = page["slug"]
     body = f"""{breadcrumb(site, [("Home", ""), (page['title'], None)])}
@@ -1569,6 +1970,15 @@ def posts_index(site, posts, categories):
         "site": site.config["site_name"],
         "origin": site.origin,
         "base_path": site.base_path,
+        "free_limits_index": {
+            "title": FREE_LIMITS_TITLE,
+            "path": site.url(FREE_LIMITS_SLUG),
+            "canonical_url": site.absolute(FREE_LIMITS_SLUG),
+            "csv_url": site.absolute(FREE_LIMITS_SLUG + ".csv"),
+            "json_url": site.absolute(FREE_LIMITS_SLUG + ".json"),
+            "tool_count": len(free_limits_rows(site, posts)),
+            "date_checked": PUBLISH_DATE,
+        },
         "total_posts": len(posts),
         "published_count": status_counts.get("published", 0),
         "draft_count": status_counts.get("draft", 0),
@@ -1812,6 +2222,14 @@ def main():
     for page in COMPANY_PAGES:
         (out / f"{page['slug']}.html").write_text(
             render_company_page(site, page), encoding="utf-8")
+    index_rows = free_limits_rows(site, posts)
+    (out / f"{FREE_LIMITS_SLUG}.html").write_text(
+        render_free_limits_index(site, posts), encoding="utf-8")
+    (out / f"{FREE_LIMITS_SLUG}.csv").write_text(
+        free_limits_csv(index_rows), encoding="utf-8")
+    (out / f"{FREE_LIMITS_SLUG}.json").write_text(
+        json.dumps(free_limits_dataset(site, index_rows),
+                   ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (out / "404.html").write_text(render_404(site), encoding="utf-8")
 
     (out / "robots.txt").write_text(
@@ -1825,6 +2243,7 @@ def main():
     plain_urls = [site.absolute("")]
     plain_urls += [site.absolute(category_path(c)) for c in categories]
     plain_urls += [site.absolute(page["slug"]) for page in COMPANY_PAGES]
+    plain_urls.append(site.absolute(FREE_LIMITS_SLUG))
     entries = [
         f"  <url><loc>{esc(u)}</loc><lastmod>{PUBLISH_DATE}</lastmod></url>"
         for u in plain_urls]

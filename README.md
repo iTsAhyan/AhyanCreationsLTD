@@ -42,6 +42,9 @@ about-us.html, contact-us.html, privacy-policy.html,
 terms-of-service.html        ← generated company pages (footer-linked,
                                in sitemap; contact form opens Gmail
                                compose to support@ahyancreations.top)
+free-limits-index.html       ← generated dataset page (/free-limits-index):
+                               100 tools' free limits in one filterable
+                               table + free-limits-index.csv/.json downloads
 404.html, sitemap.xml, robots.txt, feed.xml, posts.json,
 _headers, _redirects         ← generated site files (committed)
 config.json                  ← origin + base_path + ad slots (edit this)
@@ -144,6 +147,22 @@ Categories follow the same rule (`category/<category>.html` file at
 `_redirects` (209 rules: 100 tool posts × bare+slash + 9 category folder forms;
 guides are new and need no old-slug redirect); no rule points extensionless → `.html`,
 which would loop against Pages' own redirect.
+
+## Free Limits Index
+
+`/free-limits-index` is the site's linkable dataset: one row per
+tool-guide (100 tools) with free-plan status (free plan / trial or
+limited only / no free plan), a key-free-limits summary condensed from
+that review's verified free-limits section, and watermark /
+commercial-use flags only where the review states them ("Not stated"
+otherwise — never guessed). The table filters by search text,
+category and status in the browser and shows all rows without JS.
+`free-limits-index.csv` and `free-limits-index.json` in the repo root
+are the downloadable dataset; the page carries a copyable "Cite this
+index" attribution snippet crediting Ahyan Creations LTD. Rows are
+derived in `build.py` (`free_limits_rows`); tools with no permanent
+free plan are listed in `FREE_PLAN_OVERRIDES` there — update that map
+when a review's free-plan verdict changes, then rebuild.
 
 ## SEO features
 

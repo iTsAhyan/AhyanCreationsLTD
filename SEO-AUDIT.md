@@ -4,8 +4,8 @@
 - **Origin:** https://ahyancreations.top
 - **Result:** PASS — 0 error(s), 0 warning(s)
 - **Posts checked:** 120 published
-- **HTML pages in repo root:** 135
-- **Sitemap URLs:** 134
+- **HTML pages in repo root:** 136
+- **Sitemap URLs:** 135
 - **Feed items:** 120
 - **Structure:** every post is a separate committed .html file in the repo root named from its full title (`<title-slug>.html`, e.g. `chatgpt-review-features-and-free-limits-explained.html`), served by Cloudflare Pages at the extensionless canonical `https://ahyancreations.top/<title-slug>` (100 tool-guide reviews + 20 Guides & How-Tos listicle/how-to guides, HowTo schema on the How-to guides); categories are `category/<category>.html` files at `/category/<category>`; home is `index.html` at `/`; company pages `about-us.html`, `contact-us.html` (Gmail compose form to support@ahyancreations.top), `privacy-policy.html` and `terms-of-service.html` are linked from every footer and in the sitemap (134 URLs). All content is credited to Ahyan / Ahyan Creations LTD (byline, Article Person author, footer copyright).
 
@@ -46,8 +46,9 @@
 | Company pages (About/Contact/Privacy/Terms) | 4 | 4 | PASS |
 | Contact form opens Gmail compose (Subject/Message/Send) | 1 | 1 | PASS |
 | Category JSON-LD CollectionPage+BreadcrumbList+ItemList | 9 | 9 | PASS |
+| Free Limits Index page + dataset | 1 | 1 | PASS |
 | Sitemap exact URL set | 1 | 1 | PASS |
-| Sitemap lastmod on every URL | 134 | 134 | PASS |
+| Sitemap lastmod on every URL | 135 | 135 | PASS |
 | robots.txt Sitemap line | 1 | 1 | PASS |
 | posts.json counts | 1 | 1 | PASS |
 | posts.json entries match content | 120 | 120 | PASS |
@@ -63,8 +64,8 @@
 | Sitemap image:image entries (one per post) | 1 | 1 | PASS |
 | feed.xml media:content thumbnails | 1 | 1 | PASS |
 | No orphan posts (linked from category page) | 120 | 120 | PASS |
-| No popunder/redirect patterns | 141 | 141 | PASS |
-| No AI-authorship credit (Ahyan / Ahyan Creations LTD) | 142 | 142 | PASS |
+| No popunder/redirect patterns | 142 | 142 | PASS |
+| No AI-authorship credit (Ahyan / Ahyan Creations LTD) | 143 | 143 | PASS |
 
 ## Failures
 
