@@ -30,7 +30,7 @@
 <meta name="theme-color" content="#0a1633">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Ahyan Creations — AI &amp; Web Tools — latest tool guides" href="/feed.xml">
-<link rel="stylesheet" href="/assets/style.9470f9be36.css">
+<link rel="stylesheet" href="/assets/style.c76679e2df.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://ahyancreations.top/midjourney-review-features-and-free-limits-explained", "url": "https://ahyancreations.top/midjourney-review-features-and-free-limits-explained", "name": "Midjourney Review: Features and Free Limits Explained", "description": "Midjourney review: features and free limits, paid plans from Basic, how to use it on web and Discord, honest pros and cons, and free alternatives.", "inLanguage": "en", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Person", "name": "Ahyan"}, "publisher": {"@type": "Organization", "name": "Ahyan Creations LTD", "url": "https://ahyancreations.top/", "logo": "https://ahyancreations.top/assets/favicon.svg", "founder": {"@type": "Person", "name": "Ahyan"}, "email": "support@ahyancreations.top", "contactPoint": {"@type": "ContactPoint", "email": "support@ahyancreations.top", "contactType": "customer support"}}, "isPartOf": {"@type": "WebSite", "name": "Ahyan Creations — AI & Web Tools", "url": "https://ahyancreations.top/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Midjourney Review: Features and Free Limits Explained", "description": "Midjourney review: features and free limits, paid plans from Basic, how to use it on web and Discord, honest pros and cons, and free alternatives.", "author": {"@type": "Person", "name": "Ahyan"}, "publisher": {"@type": "Organization", "name": "Ahyan Creations LTD", "url": "https://ahyancreations.top/", "logo": "https://ahyancreations.top/assets/favicon.svg", "founder": {"@type": "Person", "name": "Ahyan"}, "email": "support@ahyancreations.top", "contactPoint": {"@type": "ContactPoint", "email": "support@ahyancreations.top", "contactType": "customer support"}}, "datePublished": "2026-12-13", "dateModified": "2026-12-13", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://ahyancreations.top/midjourney-review-features-and-free-limits-explained"}, "image": {"@type": "ImageObject", "url": "https://images.pexels.com/photos/13846240/pexels-photo-13846240.png?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=675", "width": 1200, "height": 675, "caption": "Surreal digital painting of alien landscape under multiple celestial bodies"}, "articleSection": "AI Image Generation", "inLanguage": "en"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ahyancreations.top/"}, {"@type": "ListItem", "position": 2, "name": "AI Image Generation", "item": "https://ahyancreations.top/category/ai-image-generation"}, {"@type": "ListItem", "position": 3, "name": "Midjourney", "item": "https://ahyancreations.top/midjourney-review-features-and-free-limits-explained"}]}</script>
@@ -64,6 +64,7 @@
 <li><a class="menu-link" href="/privacy-policy"><span class="menu-link-text">Privacy Policy</span><span class="menu-count" aria-hidden="true">→</span></a></li>
 <li><a class="menu-link" href="/terms-of-service"><span class="menu-link-text">Terms and Conditions</span><span class="menu-count" aria-hidden="true">→</span></a></li>
 <li><a class="menu-link" href="/free-limits-index"><span class="menu-link-text">Free Limits Index</span><span class="menu-count" aria-hidden="true">→</span></a></li>
+<li><a class="menu-link" href="/visitors"><span class="menu-link-text">Visitors</span><span class="menu-count" aria-hidden="true">→</span></a></li>
 <li><a class="menu-link menu-link--cta" href="/contact-us"><span class="menu-link-text">Contact Us</span><span class="menu-count" aria-hidden="true">→</span></a></li>
 </ul>
 </nav>
@@ -249,6 +250,7 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
 </ul></nav>
 <div class="footer-col"><h2>Explore</h2><ul class="footer-list">
 <li><a href="/free-limits-index">Free Limits Index</a></li>
+<li><a href="/visitors">Visitors</a></li>
 <li><a href="/#all-posts">Search all guides</a></li>
 <li><a href="/sitemap.xml">Sitemap</a></li>
 <li><a href="/feed.xml">RSS feed</a></li>
@@ -283,6 +285,41 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
   });
   menu.querySelectorAll('a').forEach(function (link) {
     link.addEventListener('click', function () { menu.open = false; });
+  });
+})();
+</script>
+<script>
+(function () {
+  if (!window.fetch) return;
+  var sid = null, counted = false;
+  try {
+    sid = sessionStorage.getItem("visitor-sid");
+    counted = sessionStorage.getItem("visitor-counted") === "1";
+    if (!sid) {
+      sid = (window.crypto && crypto.randomUUID)
+        ? crypto.randomUUID()
+        : "s" + Date.now().toString(36) + Math.random().toString(36).slice(2, 12);
+      sessionStorage.setItem("visitor-sid", sid);
+    }
+  } catch (e) {}
+  if (!sid) return;
+  function ping(visit) {
+    return fetch("/api/visitors", { method: "POST", credentials: "same-origin",
+      keepalive: true, headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ sid: sid, visit: visit }) })
+      .then(function (res) {
+        if (visit && res.ok) {
+          try { sessionStorage.setItem("visitor-counted", "1"); } catch (e) {}
+        }
+        return res;
+      }).catch(function () { /* statistics offline: stay silent */ });
+  }
+  window.__visitorBeacon = ping(!counted);
+  setInterval(function () {
+    if (document.visibilityState === "visible") ping(false);
+  }, 60000);
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "visible") ping(false);
   });
 })();
 </script>

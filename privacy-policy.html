@@ -26,7 +26,7 @@
 <meta name="theme-color" content="#0a1633">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Ahyan Creations — AI &amp; Web Tools — latest tool guides" href="/feed.xml">
-<link rel="stylesheet" href="/assets/style.9470f9be36.css">
+<link rel="stylesheet" href="/assets/style.c76679e2df.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy Policy", "description": "Privacy Policy for ahyancreations.top by Ahyan Creations LTD: what we collect, cookies, advertising partners, external links and your choices.", "url": "https://ahyancreations.top/privacy-policy", "inLanguage": "en", "author": {"@type": "Person", "name": "Ahyan"}, "publisher": {"@type": "Organization", "name": "Ahyan Creations LTD", "url": "https://ahyancreations.top/", "logo": "https://ahyancreations.top/assets/favicon.svg", "founder": {"@type": "Person", "name": "Ahyan"}, "email": "support@ahyancreations.top", "contactPoint": {"@type": "ContactPoint", "email": "support@ahyancreations.top", "contactType": "customer support"}}, "isPartOf": {"@type": "WebSite", "name": "Ahyan Creations — AI & Web Tools", "url": "https://ahyancreations.top/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ahyancreations.top/"}, {"@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://ahyancreations.top/privacy-policy"}]}</script>
 </head>
@@ -58,6 +58,7 @@
 <li><a class="menu-link" href="/privacy-policy"><span class="menu-link-text">Privacy Policy</span><span class="menu-count" aria-hidden="true">→</span></a></li>
 <li><a class="menu-link" href="/terms-of-service"><span class="menu-link-text">Terms and Conditions</span><span class="menu-count" aria-hidden="true">→</span></a></li>
 <li><a class="menu-link" href="/free-limits-index"><span class="menu-link-text">Free Limits Index</span><span class="menu-count" aria-hidden="true">→</span></a></li>
+<li><a class="menu-link" href="/visitors"><span class="menu-link-text">Visitors</span><span class="menu-count" aria-hidden="true">→</span></a></li>
 <li><a class="menu-link menu-link--cta" href="/contact-us"><span class="menu-link-text">Contact Us</span><span class="menu-count" aria-hidden="true">→</span></a></li>
 </ul>
 </nav>
@@ -76,13 +77,13 @@
 <p>This Privacy Policy explains how Ahyan Creations LTD (“we”, “us”) handles information when you visit ahyancreations.top. It is effective from 13 December 2026. The short version: this is a static information website. We do not run user accounts, we do not sell personal information, and we do not collect or store the messages you write on our contact page.</p>
 </section>
 <section class="article-section" aria-labelledby="information-we-collect-directly"><h2 id="information-we-collect-directly">Information we collect directly</h2>
-<p>We collect no personal information directly through this website. There are no accounts, no comment forms, no newsletter sign-ups and no third-party analytics trackers installed by us. Each guide page shows a view count: when you open a guide, your browser sends that guide's identifier to our own counting endpoint, which adds one to an aggregate per-page total stored in Cloudflare KV. Only the running total per page is stored — no name, email, IP address or browsing history is recorded by the counter, and it cannot be used to identify or profile you. The contact form does not send anything to our servers: it opens your own Gmail compose window with the message pre-filled, and the email reaches us only if you choose to press send in Gmail. If you email us, we receive your email address and whatever you write, and we use it only to reply and to improve our guides.</p>
+<p>We collect no personal information directly through this website. There are no accounts, no comment forms, no newsletter sign-ups and no third-party analytics trackers installed by us. Each guide page shows a view count: when you open a guide, your browser sends that guide's identifier to our own counting endpoint, which adds one to an aggregate per-page total stored in Cloudflare KV. Only the running total per page is stored — no name, email, IP address or browsing history is recorded by the counter, and it cannot be used to identify or profile you. We also publish aggregate visitor statistics on our <a href="/visitors">Visitors</a> page: total visitors, today's visitors, how many visitors are on the site now, visitors by country and a last-30-days chart, counting from 13 December 2026. Once per browser session your browser sends a random anonymous session identifier to our own counting endpoint, which adds one to those aggregate totals; your country is taken from Cloudflare's request metadata and stored only as a per-country total (country-level only, never a city or precise location). While a page is open, a small heartbeat keeps that anonymous identifier marked active for five minutes so the “visitors now” number is real; it then expires automatically. No IP address or other personal data is stored by this counting, and it cannot be used to identify or profile you. The contact form does not send anything to our servers: it opens your own Gmail compose window with the message pre-filled, and the email reaches us only if you choose to press send in Gmail. If you email us, we receive your email address and whatever you write, and we use it only to reply and to improve our guides.</p>
 </section>
 <section class="article-section" aria-labelledby="server-and-cdn-logs"><h2 id="server-and-cdn-logs">Server and CDN logs</h2>
 <p>This site is served through Cloudflare's content delivery network. Like most hosting and CDN providers, Cloudflare processes standard technical log data when your browser requests a page, such as your IP address, browser type, the page requested and the time of the request. This is used to deliver the site, keep it secure and prevent abuse, under Cloudflare's own privacy policy. We do not use these logs to build profiles of individual readers.</p>
 </section>
 <section class="article-section" aria-labelledby="cookies-and-local-storage"><h2 id="cookies-and-local-storage">Cookies and local storage</h2>
-<p>This website itself does not set cookies and does not use local storage to track you. To avoid counting the same reading session twice, guide pages store a small sessionStorage flag in your browser (for example “viewed:chatgpt”) that disappears when the browser session ends; it contains no personal information and is never sent to us. Advertising is enabled on this site (see below), and the advertising partners (A-ADS and Adsterra) may set their own cookies inside their ad frames and scripts. You can block or delete cookies at any time in your browser settings; the guides will still work normally.</p>
+<p>This website itself does not set cookies and does not use local storage to track you. To avoid counting the same reading session twice, guide pages store a small sessionStorage flag in your browser (for example “viewed:chatgpt”) that disappears when the browser session ends; it contains no personal information and is never sent to us. The visitor statistics use two similar sessionStorage values: a random anonymous session identifier (sent to our counting endpoint only to mark the session active for five minutes, as described above) and a flag that you have been counted once this session. Both disappear when the browser session ends. Advertising is enabled on this site (see below), and the advertising partners (A-ADS and Adsterra) may set their own cookies inside their ad frames and scripts. You can block or delete cookies at any time in your browser settings; the guides will still work normally.</p>
 </section>
 <section class="article-section" aria-labelledby="advertising"><h2 id="advertising">Advertising</h2>
 <p>We show display and native banner advertising from A-ADS and Adsterra to support the site. We do not use intrusive ad formats that hijack the page or send visitors elsewhere against their will. When ads are shown, A-ADS, Adsterra and their advertisers may use cookies or similar technologies to serve and measure ads, including ads based on your visits to this and other websites, under their own privacy policies: <a href="https://a-ads.com/" rel="nofollow noopener" target="_blank">A-ADS</a> and <a href="https://adsterra.com/privacy-policy-managed/" rel="nofollow noopener" target="_blank">Adsterra Privacy Policy</a>. You can limit ad personalisation through your browser's cookie controls and the choices those partners offer.</p>
@@ -144,6 +145,7 @@
 </ul></nav>
 <div class="footer-col"><h2>Explore</h2><ul class="footer-list">
 <li><a href="/free-limits-index">Free Limits Index</a></li>
+<li><a href="/visitors">Visitors</a></li>
 <li><a href="/#all-posts">Search all guides</a></li>
 <li><a href="/sitemap.xml">Sitemap</a></li>
 <li><a href="/feed.xml">RSS feed</a></li>
@@ -178,6 +180,41 @@
   });
   menu.querySelectorAll('a').forEach(function (link) {
     link.addEventListener('click', function () { menu.open = false; });
+  });
+})();
+</script>
+<script>
+(function () {
+  if (!window.fetch) return;
+  var sid = null, counted = false;
+  try {
+    sid = sessionStorage.getItem("visitor-sid");
+    counted = sessionStorage.getItem("visitor-counted") === "1";
+    if (!sid) {
+      sid = (window.crypto && crypto.randomUUID)
+        ? crypto.randomUUID()
+        : "s" + Date.now().toString(36) + Math.random().toString(36).slice(2, 12);
+      sessionStorage.setItem("visitor-sid", sid);
+    }
+  } catch (e) {}
+  if (!sid) return;
+  function ping(visit) {
+    return fetch("/api/visitors", { method: "POST", credentials: "same-origin",
+      keepalive: true, headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ sid: sid, visit: visit }) })
+      .then(function (res) {
+        if (visit && res.ok) {
+          try { sessionStorage.setItem("visitor-counted", "1"); } catch (e) {}
+        }
+        return res;
+      }).catch(function () { /* statistics offline: stay silent */ });
+  }
+  window.__visitorBeacon = ping(!counted);
+  setInterval(function () {
+    if (document.visibilityState === "visible") ping(false);
+  }, 60000);
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "visible") ping(false);
   });
 })();
 </script>
