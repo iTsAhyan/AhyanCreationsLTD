@@ -26,7 +26,7 @@
 <meta name="theme-color" content="#0a1633">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Ahyan Creations — AI &amp; Web Tools — latest tool guides" href="/feed.xml">
-<link rel="stylesheet" href="/assets/style.60d37cf2b3.css">
+<link rel="stylesheet" href="/assets/style.06536e3dbf.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Ahyan Creations — AI & Web Tools", "url": "https://ahyancreations.top/", "description": "Practical guides to AI and web tools: key features, how to use them, free limits, pros and cons, and free alternatives.", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Ahyan Creations LTD", "url": "https://ahyancreations.top/", "logo": "https://ahyancreations.top/assets/favicon.svg", "founder": {"@type": "Person", "name": "Ahyan"}, "email": "support@ahyancreations.top", "contactPoint": {"@type": "ContactPoint", "email": "support@ahyancreations.top", "contactType": "customer support"}}, "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://ahyancreations.top/?q={search_term_string}"}, "query-input": "required name=search_term_string"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Ahyan Creations LTD", "url": "https://ahyancreations.top/", "logo": "https://ahyancreations.top/assets/favicon.svg", "founder": {"@type": "Person", "name": "Ahyan"}, "email": "support@ahyancreations.top", "contactPoint": {"@type": "ContactPoint", "email": "support@ahyancreations.top", "contactType": "customer support"}}</script>
 </head>
@@ -63,8 +63,7 @@
 </details>
 </div>
 </header>
-<div class="ad-wrap"><!-- ad slot "header-banner": disabled placeholder. Enable in config.json and paste A-ADS/Adsterra DISPLAY/NATIVE banner code only. No popunders/redirects. -->
-<aside class="ad-slot ad-slot--placeholder" data-ad-slot="header-banner" aria-hidden="true">Advertisement</aside></div>
+<div class="ad-wrap"><!-- ad slot "header-banner": disabled, hidden. Enable in config.json and paste A-ADS/Adsterra DISPLAY/NATIVE banner code only. No popunders/redirects. --></div>
 <main id="main" class="site-main">
 <section class="hero">
 <p class="hero-eyebrow"><span class="badge">AI &amp; Web Tools</span></p>
@@ -75,7 +74,7 @@
 <div class="search-row">
 <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
 <input id="site-search" name="q" type="search" autocomplete="off"
-placeholder="Search 120 AI &amp; web tool guides…"
+placeholder="Search 120 guides…"
 aria-describedby="search-hint">
 <button type="submit" class="btn btn-primary search-submit">Search</button>
 </div>
@@ -1435,8 +1434,7 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
 </p>
 </section>
 </main>
-<div class="ad-wrap"><!-- ad slot "footer-banner": disabled placeholder. Enable in config.json and paste A-ADS/Adsterra DISPLAY/NATIVE banner code only. No popunders/redirects. -->
-<aside class="ad-slot ad-slot--placeholder" data-ad-slot="footer-banner" aria-hidden="true">Advertisement</aside></div>
+<div class="ad-wrap"><!-- ad slot "footer-banner": disabled, hidden. Enable in config.json and paste A-ADS/Adsterra DISPLAY/NATIVE banner code only. No popunders/redirects. --></div>
 <footer class="site-footer">
 <div class="footer-inner">
 <div class="footer-grid">
@@ -1552,10 +1550,14 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
       card.style.order = String(i);
       card.classList.add('in');
     });
-    var label = 'Showing ' + matches.length + ' of ' + total + ' guides';
+    var label = matches.length === 0 ?
+      'Showing 0 of ' + total + ' guides' :
+      'Showing ' + (start + 1) + '–' + (start + slice.length) +
+      ' of ' + matches.length + ' guides';
     if (count) count.textContent = label;
     var filtering = !!input.value.trim();
-    if (heroCount) heroCount.textContent = filtering ? label : '';
+    if (heroCount) heroCount.textContent = filtering ?
+      matches.length + ' of ' + total + ' guides match' : '';
     if (empty) empty.hidden = matches.length !== 0;
     if (clearBtn) clearBtn.hidden = !filtering;
     if (pager) pager.hidden = matches.length === 0;
