@@ -3,40 +3,40 @@
 - **Date:** 2026-12-13
 - **Origin:** https://ahyancreations.top
 - **Result:** PASS — 0 error(s), 0 warning(s)
-- **Posts checked:** 120 published
-- **HTML pages in repo root:** 136
-- **Sitemap URLs:** 135
-- **Feed items:** 120
-- **Structure:** every post is a separate committed .html file in the repo root named from its full title (`<title-slug>.html`, e.g. `chatgpt-review-features-and-free-limits-explained.html`), served by Cloudflare Pages at the extensionless canonical `https://ahyancreations.top/<title-slug>` (100 tool-guide reviews + 20 Guides & How-Tos listicle/how-to guides, HowTo schema on the How-to guides); categories are `category/<category>.html` files at `/category/<category>`; home is `index.html` at `/`; company pages `about-us.html`, `contact-us.html` (Gmail compose form to support@ahyancreations.top), `privacy-policy.html` and `terms-of-service.html` are linked from every footer and in the sitemap (134 URLs). All content is credited to Ahyan / Ahyan Creations LTD (byline, Article Person author, footer copyright).
+- **Posts checked:** 130 published
+- **HTML pages in repo root:** 146
+- **Sitemap URLs:** 145
+- **Feed items:** 130
+- **Structure:** every post is a separate committed .html file in the repo root named from its full title (`<title-slug>.html`, e.g. `chatgpt-review-features-and-free-limits-explained.html`), served by Cloudflare Pages at the extensionless canonical `https://ahyancreations.top/<title-slug>` (100 tool-guide reviews + 30 Guides & How-Tos listicle/how-to guides, HowTo schema on the How-to guides); categories are `category/<category>.html` files at `/category/<category>`; home is `index.html` at `/`; company pages `about-us.html`, `contact-us.html` (Gmail compose form to support@ahyancreations.top), `privacy-policy.html` and `terms-of-service.html` are linked from every footer and in the sitemap (145 URLs). All content is credited to Ahyan / Ahyan Creations LTD (byline, Article Person author, footer copyright).
 
 ## Check summary
 
 | Check | Passed | Total | Result |
 | --- | ---: | ---: | --- |
-| Post page exists (title-named file) | 120 | 120 | PASS |
-| Page filename from full title | 120 | 120 | PASS |
-| Exactly one H1 (= title) | 120 | 120 | PASS |
-| Canonical self-referencing (extensionless) | 120 | 120 | PASS |
-| Meta description 100-170 chars | 120 | 120 | PASS |
-| OpenGraph meta | 120 | 120 | PASS |
-| Twitter meta | 120 | 120 | PASS |
-| Meta robots index,follow | 120 | 120 | PASS |
-| JSON-LD WebPage+Article+BreadcrumbList+FAQPage | 120 | 120 | PASS |
-| JSON-LD URLs extensionless | 120 | 120 | PASS |
-| Internal links extensionless, no old slugs | 120 | 120 | PASS |
-| FAQ visible in HTML | 120 | 120 | PASS |
-| Exactly 3 related links resolving | 120 | 120 | PASS |
-| Alternatives/comparison table (caption + rows) | 120 | 120 | PASS |
-| Official link rel=nofollow | 120 | 120 | PASS |
-| Visible publish date | 120 | 120 | PASS |
-| Byline + author credit (Ahyan / Ahyan Creations LTD) | 120 | 120 | PASS |
-| Header menu (9 categories + About/Privacy/Terms/Contact) | 120 | 120 | PASS |
-| Footer company links + copyright credit | 120 | 120 | PASS |
-| Real-time view counter (placeholder + script, no fake count) | 120 | 120 | PASS |
-| Thumbnail hero image + og:image/twitter:image | 120 | 120 | PASS |
-| Word count 750-1000 | 120 | 120 | PASS |
-| Guide internal tool links >= 3 | 20 | 20 | PASS |
-| HowTo schema on How-to guides | 5 | 5 | PASS |
+| Post page exists (title-named file) | 130 | 130 | PASS |
+| Page filename from full title | 130 | 130 | PASS |
+| Exactly one H1 (= title) | 130 | 130 | PASS |
+| Canonical self-referencing (extensionless) | 130 | 130 | PASS |
+| Meta description 100-170 chars | 130 | 130 | PASS |
+| OpenGraph meta | 130 | 130 | PASS |
+| Twitter meta | 130 | 130 | PASS |
+| Meta robots index,follow | 130 | 130 | PASS |
+| JSON-LD WebPage+Article+BreadcrumbList+FAQPage | 130 | 130 | PASS |
+| JSON-LD URLs extensionless | 130 | 130 | PASS |
+| Internal links extensionless, no old slugs | 130 | 130 | PASS |
+| FAQ visible in HTML | 130 | 130 | PASS |
+| Exactly 3 related links resolving | 130 | 130 | PASS |
+| Alternatives/comparison table (caption + rows) | 130 | 130 | PASS |
+| Official link rel=nofollow | 130 | 130 | PASS |
+| Visible publish date | 130 | 130 | PASS |
+| Byline + author credit (Ahyan / Ahyan Creations LTD) | 130 | 130 | PASS |
+| Header menu (9 categories + About/Privacy/Terms/Contact) | 130 | 130 | PASS |
+| Footer company links + copyright credit | 130 | 130 | PASS |
+| Real-time view counter (placeholder + script, no fake count) | 130 | 130 | PASS |
+| Thumbnail hero image + og:image/twitter:image | 130 | 130 | PASS |
+| Word count 750-1000 | 130 | 130 | PASS |
+| Guide internal tool links >= 3 | 30 | 30 | PASS |
+| HowTo schema on How-to guides | 8 | 8 | PASS |
 | Titles unique across site | 1 | 1 | PASS |
 | Meta descriptions unique across site | 1 | 1 | PASS |
 | Canonicals unique across site | 1 | 1 | PASS |
@@ -48,10 +48,10 @@
 | Category JSON-LD CollectionPage+BreadcrumbList+ItemList | 9 | 9 | PASS |
 | Free Limits Index page + dataset | 1 | 1 | PASS |
 | Sitemap exact URL set | 1 | 1 | PASS |
-| Sitemap lastmod on every URL | 135 | 135 | PASS |
+| Sitemap lastmod on every URL | 145 | 145 | PASS |
 | robots.txt Sitemap line | 1 | 1 | PASS |
 | posts.json counts | 1 | 1 | PASS |
-| posts.json entries match content | 120 | 120 | PASS |
+| posts.json entries match content | 130 | 130 | PASS |
 | content/posts-index.json matches posts.json | 1 | 1 | PASS |
 | feed.xml links extensionless title URLs | 1 | 1 | PASS |
 | feed.xml items | 1 | 1 | PASS |
@@ -60,16 +60,16 @@
 | assets/favicon.svg exists | 1 | 1 | PASS |
 | View counter Pages Function (KV binding VIEWS) | 1 | 1 | PASS |
 | Privacy Policy discloses aggregate view counting | 1 | 1 | PASS |
-| thumbnails.json covers 120/120 (free-license hosts, unique) | 1 | 1 | PASS |
+| thumbnails.json covers 130/130 (free-license hosts, unique) | 1 | 1 | PASS |
 | Sitemap image:image entries (one per post) | 1 | 1 | PASS |
 | feed.xml media:content thumbnails | 1 | 1 | PASS |
-| No orphan posts (linked from category page) | 120 | 120 | PASS |
+| No orphan posts (linked from category page) | 130 | 130 | PASS |
 | A-ADS unit iframe on homepage (no placeholder boxes) | 1 | 1 | PASS |
 | Adsterra 728x90 banner on homepage (only atOptions unit) | 1 | 1 | PASS |
 | A-ADS header/native/footer + Adsterra Native/300x250 on sample post | 1 | 1 | PASS |
-| No popunder/redirect patterns | 142 | 142 | PASS |
-| No AI-authorship credit (Ahyan / Ahyan Creations LTD) | 143 | 143 | PASS |
-| At most one Adsterra atOptions banner per page | 142 | 142 | PASS |
+| No popunder/redirect patterns | 152 | 152 | PASS |
+| No AI-authorship credit (Ahyan / Ahyan Creations LTD) | 153 | 153 | PASS |
+| At most one Adsterra atOptions banner per page | 152 | 152 | PASS |
 
 ## Failures
 

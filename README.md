@@ -9,8 +9,8 @@ GitHub and connecting Cloudflare Pages are separate, later steps.
 - **Stack:** Static HTML/CSS (no JS needed) + Python stdlib generator +
   GitHub + Cloudflare Pages
 - **Category:** AI & Web Tools
-- **Content:** 120 published SEO posts (750–1000 words each, 9 categories:
-  100 single-tool reviews + 20 listicle/how-to guides in
+- **Content:** 130 published SEO posts (750–1000 words each, 9 categories:
+  100 single-tool reviews + 30 listicle/how-to guides in
   **Guides & How-Tos**),
   each as its own separate `.html` file in the repo root named from its
   full title (`<title-slug>.html`, e.g.
@@ -35,7 +35,7 @@ GitHub and connecting Cloudflare Pages are separate, later steps.
 
 ```
 index.html                   ← generated home page (committed)
-<title-slug>.html  (×120)    ← generated post pages, filename = slugified
+<title-slug>.html  (×130)    ← generated post pages, filename = slugified
                                full post title, one .html file per post
 category/<category>.html (×9)← generated category pages
 about-us.html, contact-us.html, privacy-policy.html,
@@ -186,7 +186,7 @@ Implemented legitimate on-page/technical SEO throughout:
   internal links per post, skip-to-content link, table captions; the audit
   also verifies no orphan posts (every post linked from its category page)
 - `sitemap.xml` with `<lastmod>`, `robots.txt`, RSS at `/feed.xml`
-  (120 items), favicon, theme-color
+  (130 items), favicon, theme-color
 - Content-hashed CSS filename with 1-year immutable cache via the
   generated Cloudflare `_headers` file (plus security headers and
   `Cache-Control: no-store` for `/api/*`; deliberately no strict CSP,
@@ -311,8 +311,8 @@ units go missing from their slots.
 3. Attach the root domain `ahyancreations.top` to this Pages project in
    Cloudflare. This replaces the previous homepage at the root.
 4. After deploy, verify the domain in Google Search Console and submit
-   `https://ahyancreations.top/sitemap.xml` (134 URLs: home + 9
-   categories + 120 posts + 4 company pages, each with `<lastmod>`).
+   `https://ahyancreations.top/sitemap.xml` (145 URLs: home + 9
+   categories + 130 posts + 4 company pages + Free Limits Index, each with `<lastmod>`).
 
 ## Credit and contact
 
@@ -343,7 +343,7 @@ header with the site logo on the left and a Menu Bar on the right
 (native `<details>` dropdown — all 9 categories with counts, About Us,
 Privacy Policy, Terms and Conditions, Contact Us; Esc/click-outside
 close, links reachable without JS), hero homepage with a glass search
-card — the only element on top, per Ahyan (live search over all 120
+card — the only element on top, per Ahyan (live search over all 130
 posts — title, tool name, category and the tools named inside each
 post, relevance-ranked, `?q=` deep links + SearchAction schema; no
 category showcase or filter pills on the homepage, categories live in
@@ -351,7 +351,7 @@ the header Menu and Footer), then an "All guides &
 reviews" grid carrying every published post in the HTML (guides first,
 then reviews by category) shown 10 at a time with Load More / Previous
 pagination that also applies to filtered results (thumbnails
-lazy-loaded, first page eager; without JS all 120 stay visible). Card
+lazy-loaded, first page eager; without JS all 130 stay visible). Card
 grids are 1 column phone / 2 tablet / 3 desktop; readable article
 column with byline, numbered sections, pros/cons cards, comparison
 tables and FAQ cards; premium multi-column footer (brand + stats,

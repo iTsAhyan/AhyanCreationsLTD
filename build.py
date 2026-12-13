@@ -711,7 +711,7 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 <p class="footer-tagline">Clear, honest guides to AI &amp; web tools — what each free plan really includes, checked against official pages before you pay.</p>
 <p class="footer-email"><a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a></p>
 <ul class="footer-stats">
-<li><strong>{sum(counts.values()) or 120}</strong><span>guides</span></li>
+<li><strong>{sum(counts.values()) or 130}</strong><span>guides</span></li>
 <li><strong>{len(site.categories) or 9}</strong><span>categories</span></li>
 <li><strong>Free limits</strong><span>verified {PUBLISH_DATE_HUMAN}</span></li>
 </ul>
@@ -968,7 +968,7 @@ def render_home(site, posts, categories):
     guides = [p for p in published if post_type(p) == "guide"]
     counts = Counter(p["category"] for p in published)
     total = len(published)
-    # Every published post on the homepage: the 20 Best-Free/How-To
+    # Every published post on the homepage: the Best-Free/How-To
     # guides first, then reviews grouped by category, title order inside.
     ordered = sorted(
         published,
@@ -1017,7 +1017,7 @@ aria-describedby="search-hint">
 </div>
 <nav class="pager" id="posts-pager" aria-label="Posts pages" hidden>
 <button type="button" class="btn btn-ghost pager-btn pager-prev" id="prev-page" disabled>Previous</button>
-<p class="pager-status" id="page-status" aria-live="polite">Page 1 of 12 \u00b7 Showing 1\u201310 of {total} guides</p>
+<p class="pager-status" id="page-status" aria-live="polite">Page 1 of {(total + 9) // 10} \u00b7 Showing 1\u201310 of {total} guides</p>
 <button type="button" class="btn btn-primary pager-btn pager-next" id="next-page">Load More</button>
 </nav>
 <div class="no-results" id="no-results" hidden>
@@ -1380,7 +1380,7 @@ def company_page_body(site, page):
                 "whether the free plan is actually usable. Our guides put "
                 "that answer on one page, in plain language."]),
             ("What we cover", [
-                "Our library currently holds 120 published guides across nine "
+                "Our library currently holds 130 published guides across nine "
                 "categories: AI chat and writing, AI image generation, AI "
                 "video and audio, AI productivity and research, SEO and "
                 "marketing, web development tools, design and media, file and "
