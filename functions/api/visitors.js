@@ -38,16 +38,25 @@
 // aggregate categories; the raw User-Agent string is never stored.
 //
 // Storage (KV binding VIEWS, shared with the view counter):
-//   stats:total            -> decimal integer string
-//   stats:day:YYYY-MM-DD   -> decimal integer string (Asia/Dhaka date)
-//   stats:country:XX       -> decimal integer string (ISO country code,
-//                             ZZ = unknown)
-//   stats:browser:<slug>   -> aggregate browser / in-app-app counter
-//   stats:device:<slug>    -> aggregate Mobile/Desktop/Tablet counter
-//   stats:os:<slug>        -> aggregate operating-system counter
+//   stats:agg              -> one JSON aggregate { total, days,
+//                             countries, browsers, devices, os } —
+//                             a counted visit is ONE write to this
+//                             key (plus the active marker), keeping
+//                             the site inside the KV free tier
+//                             (1,000 writes/day). Legacy per-counter
+//                             keys (stats:total, stats:day:*,
+//                             stats:country:*, stats:browser:*,
+//                             stats:device:*, stats:os:*) are read
+//                             once and migrated into stats:agg on
+//                             first use, so no count is lost; the
+//                             legacy keys are then left untouched.
 //   stats:active:<sid>     -> "1" with a 300s TTL (auto-pruned by KV)
 //   views:<slug>           -> per-post read count (written by
 //                             functions/api/views.js, read here)
+//
+// GET responses are edge-cached for 60s (Cache-Control: public,
+// s-maxage=60 + Cache API), so the /visitors page refreshing cannot
+// burn the KV list quota; numbers can lag by up to ~1 minute.
 //
 // Consistency note: like the view counter, increments are
 // read-modify-write against eventually-consistent Workers KV, so two
@@ -63,6 +72,9 @@ const SINCE = "2026-12-13";
 const BROWSER_SINCE = "2026-12-13";
 const TIME_ZONE = "Asia/Dhaka";
 const ACTIVE_TTL_SECONDS = 300; // "Now" = active within the last 5 minutes
+export const AGG_KEY = "stats:agg";
+const GET_CACHE_SECONDS = 60; // edge cache for GET /api/visitors
+const DAY_KEEP = 90; // daily buckets kept in the aggregate JSON
 const SID_PATTERN = /^[A-Za-z0-9-]{8,64}$/;
 const COUNTRY_PATTERN = /^[A-Z]{2}$/;
 
@@ -250,12 +262,6 @@ function parseStoredCount(raw) {
   return n;
 }
 
-async function increment(kv, key) {
-  const next = parseStoredCount(await kv.get(key)) + 1;
-  await kv.put(key, String(next));
-  return next;
-}
-
 // KV list is paginated (1000 keys/page); follow the cursor so the
 // per-post counts stay complete as the library grows.
 async function listAllKeys(kv, prefix) {
@@ -269,58 +275,142 @@ async function listAllKeys(kv, prefix) {
   return names;
 }
 
-// Read one aggregate category prefix (stats:browser: etc.) back as
-// [{ name, count }] desc by count. Unknown slugs are ignored, so a
-// stray KV key can never inject a label into the public page.
-async function readCategories(kv, prefix, categories) {
+// --- Aggregate JSON (stats:agg) ---
+//
+// One key holds every counter, so a counted visit costs one KV
+// write instead of six. Shape:
+//   { total, days: {"YYYY-MM-DD": n}, countries: {XX: n},
+//     browsers: {slug: n}, devices: {slug: n}, os: {slug: n} }
+function emptyAgg() {
+  return { total: 0, days: {}, countries: {}, browsers: {}, devices: {}, os: {} };
+}
+
+function cleanCountMap(raw, validKey) {
+  const out = {};
+  if (raw && typeof raw === "object" && !Array.isArray(raw)) {
+    for (const [key, value] of Object.entries(raw)) {
+      const n = Number.isSafeInteger(value) && value > 0 ? value : 0;
+      if (n > 0 && validKey(key)) out[key] = n;
+    }
+  }
+  return out;
+}
+
+// Validate whatever is stored so a corrupt/foreign value can never
+// inject labels or nonsense counts into the public page.
+export function sanitizeAgg(raw) {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
+  const agg = emptyAgg();
+  agg.total = Number.isSafeInteger(raw.total) && raw.total > 0 ? raw.total : 0;
+  agg.days = cleanCountMap(raw.days, (k) => /^\d{4}-\d{2}-\d{2}$/.test(k));
+  agg.countries = cleanCountMap(raw.countries, (k) => COUNTRY_PATTERN.test(k));
+  agg.browsers = cleanCountMap(raw.browsers, (k) => Boolean(BROWSER_CATEGORIES[k]));
+  agg.devices = cleanCountMap(raw.devices, (k) => Boolean(DEVICE_CATEGORIES[k]));
+  agg.os = cleanCountMap(raw.os, (k) => Boolean(OS_CATEGORIES[k]));
+  return agg;
+}
+
+async function readLegacyPrefix(kv, prefix, validKey) {
   const keys = await listAllKeys(kv, prefix);
   const raws = await Promise.all(keys.map((key) => kv.get(key)));
-  return keys
-    .map((key, i) => ({
-      slug: key.slice(prefix.length),
-      count: parseStoredCount(raws[i]),
-    }))
-    .filter((row) => row.count > 0 && categories[row.slug])
-    .map((row) => ({ name: categories[row.slug], count: row.count }))
+  const out = {};
+  keys.forEach((key, i) => {
+    const name = key.slice(prefix.length);
+    const n = parseStoredCount(raws[i]);
+    if (n > 0 && validKey(name)) out[name] = n;
+  });
+  return out;
+}
+
+// One-time migration: fold the legacy per-counter keys into the
+// aggregate shape. Nothing is deleted; after stats:agg exists the
+// legacy keys are never read again.
+async function migrateLegacyAgg(kv) {
+  const [totalRaw, days, countries, browsers, devices, os] =
+    await Promise.all([
+      kv.get("stats:total"),
+      readLegacyPrefix(kv, "stats:day:", (k) => /^\d{4}-\d{2}-\d{2}$/.test(k)),
+      readLegacyPrefix(kv, "stats:country:", (k) => COUNTRY_PATTERN.test(k)),
+      readLegacyPrefix(kv, "stats:browser:", (k) => Boolean(BROWSER_CATEGORIES[k])),
+      readLegacyPrefix(kv, "stats:device:", (k) => Boolean(DEVICE_CATEGORIES[k])),
+      readLegacyPrefix(kv, "stats:os:", (k) => Boolean(OS_CATEGORIES[k])),
+    ]);
+  return {
+    total: parseStoredCount(totalRaw),
+    days, countries, browsers, devices, os,
+  };
+}
+
+// Load the aggregate, migrating legacy counters on first use.
+// persist=false lets a counted POST fold migration + increment
+// into its single write; a GET persists best-effort (if the daily
+// write quota is already exhausted the migrated numbers are still
+// served, and migration retries on a later request).
+async function loadAgg(kv, persist) {
+  const raw = await kv.get(AGG_KEY);
+  if (raw !== null && raw !== undefined) {
+    try {
+      const agg = sanitizeAgg(JSON.parse(raw));
+      if (agg) return agg;
+    } catch { /* fall through to migration */ }
+  }
+  const agg = await migrateLegacyAgg(kv);
+  if (persist) {
+    try { await kv.put(AGG_KEY, JSON.stringify(agg)); } catch { /* serve anyway */ }
+  }
+  return agg;
+}
+
+function bump(map, key) {
+  map[key] = (map[key] || 0) + 1;
+}
+
+function pruneDays(agg) {
+  const cutoff = lastDays(DAY_KEEP)[0];
+  for (const date of Object.keys(agg.days)) {
+    if (date < cutoff) delete agg.days[date];
+  }
+}
+
+// Aggregate category map -> [{ name, count }] desc by count.
+function categoriesFromAgg(map, categories) {
+  return Object.entries(map)
+    .filter(([slug, count]) => count > 0 && categories[slug])
+    .map(([slug, count]) => ({ name: categories[slug], count }))
     .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 }
 
 // --- Handlers ---
 
-async function handleGet({ request, env }) {
+async function handleGet(context) {
+  const { request, env } = context;
   const rejected = crossOriginRejection(request);
   if (rejected) return rejected;
   if (!env || !env.VIEWS) {
     return errorResponse(503, "visitor statistics are not configured");
   }
+  // Edge cache: repeat GETs within a minute never touch KV, so an
+  // open /visitors page cannot burn the daily list quota.
+  const cache = typeof caches !== "undefined" ? caches.default : null;
+  if (cache) {
+    try {
+      const hit = await cache.match(request);
+      if (hit) return hit;
+    } catch { /* cache unavailable: fall through to KV */ }
+  }
   const kv = env.VIEWS;
   try {
     const dates = lastDays(30);
-    const [totalRaw, dayRaws, countryKeys, activeKeys, viewKeys,
-      browsers, devices, os] = await Promise.all([
-        kv.get("stats:total"),
-        Promise.all(dates.map((date) => kv.get(`stats:day:${date}`))),
-        listAllKeys(kv, "stats:country:"),
-        listAllKeys(kv, "stats:active:"),
-        listAllKeys(kv, "views:"),
-        readCategories(kv, "stats:browser:", BROWSER_CATEGORIES),
-        readCategories(kv, "stats:device:", DEVICE_CATEGORIES),
-        readCategories(kv, "stats:os:", OS_CATEGORIES),
-      ]);
-    const countryRaws = await Promise.all(
-      countryKeys.map((key) => kv.get(key)),
-    );
-    const countries = countryKeys
-      .map((key, i) => {
-        const code = key.slice("stats:country:".length);
-        return { code, name: countryName(code), count: parseStoredCount(countryRaws[i]) };
-      })
-      .filter((c) => c.count > 0)
+    const [agg, activeKeys, viewKeys] = await Promise.all([
+      loadAgg(kv, true),
+      listAllKeys(kv, "stats:active:"),
+      listAllKeys(kv, "views:"),
+    ]);
+    const countries = Object.entries(agg.countries)
+      .filter(([, count]) => count > 0)
+      .map(([code, count]) => ({ code, name: countryName(code), count }))
       .sort((a, b) => b.count - a.count || a.code.localeCompare(b.code));
-    const days = dates.map((date, i) => ({
-      date,
-      count: parseStoredCount(dayRaws[i]),
-    }));
+    const days = dates.map((date) => ({ date, count: agg.days[date] || 0 }));
     const viewRaws = await Promise.all(viewKeys.map((key) => kv.get(key)));
     const posts = viewKeys
       .map((key, i) => ({
@@ -330,21 +420,29 @@ async function handleGet({ request, env }) {
       .filter((post) => post.views > 0)
       .sort((a, b) => b.views - a.views || a.slug.localeCompare(b.slug));
     const totalPostViews = posts.reduce((sum, post) => sum + post.views, 0);
-    return jsonResponse({
-      total: parseStoredCount(totalRaw),
+    const response = jsonResponse({
+      total: agg.total,
       today: days[days.length - 1].count,
       now: activeKeys.length,
       countries,
       days,
       posts,
       totalPostViews,
-      browsers,
-      devices,
-      os,
+      browsers: categoriesFromAgg(agg.browsers, BROWSER_CATEGORIES),
+      devices: categoriesFromAgg(agg.devices, DEVICE_CATEGORIES),
+      os: categoriesFromAgg(agg.os, OS_CATEGORIES),
       browserSince: BROWSER_SINCE,
       since: SINCE,
       timezone: TIME_ZONE,
+    }, 200, {
+      "Cache-Control": `public, max-age=${GET_CACHE_SECONDS}, s-maxage=${GET_CACHE_SECONDS}`,
     });
+    if (cache) {
+      const put = cache.put(request, response.clone()).catch(() => {});
+      if (context.waitUntil) context.waitUntil(put);
+      else await put;
+    }
+    return response;
   } catch {
     return errorResponse(503, "visitor statistics are unavailable");
   }
@@ -373,15 +471,17 @@ async function handlePost({ request, env }) {
       expirationTtl: ACTIVE_TTL_SECONDS,
     });
     if (counted) {
+      // One aggregate write for every counter (was six writes).
       const ua = userAgentCategories(request);
-      await Promise.all([
-        increment(kv, "stats:total"),
-        increment(kv, `stats:day:${dhakaDate()}`),
-        increment(kv, `stats:country:${countryCode(request)}`),
-        increment(kv, `stats:browser:${ua.browser}`),
-        increment(kv, `stats:device:${ua.device}`),
-        increment(kv, `stats:os:${ua.os}`),
-      ]);
+      const agg = await loadAgg(kv, false);
+      agg.total += 1;
+      bump(agg.days, dhakaDate());
+      bump(agg.countries, countryCode(request));
+      bump(agg.browsers, ua.browser);
+      bump(agg.devices, ua.device);
+      bump(agg.os, ua.os);
+      pruneDays(agg);
+      await kv.put(AGG_KEY, JSON.stringify(agg));
     }
   } catch {
     return errorResponse(503, "visitor statistics are unavailable");
