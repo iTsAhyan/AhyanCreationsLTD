@@ -526,7 +526,7 @@ def visitor_beacon_script(site):
     """Tiny sitewide visitor beacon (every page, via layout()).
 
     Counts one visitor per browser session (sessionStorage flag) for
-    the public /visitors statistics, then heartbeats every 60s while
+    the public /visitors statistics, then heartbeats every 240s while
     the page is visible so "visitors now" (active in the last
     5 minutes) stays honest. The session id is a random anonymous
     token kept only in sessionStorage; the server stores aggregate
@@ -563,7 +563,7 @@ def visitor_beacon_script(site):
   window.__visitorBeacon = ping(!counted);
   setInterval(function () {{
     if (document.visibilityState === "visible") ping(false);
-  }}, 60000);
+  }}, 240000);
   document.addEventListener("visibilitychange", function () {{
     if (document.visibilityState === "visible") ping(false);
   }});
@@ -2299,7 +2299,7 @@ def visitors_script(site, posts):
     renderPosts();
   }});
   load();
-  setInterval(load, 30000);
+  setInterval(load, 120000);
 }})();
 </script>
 """
@@ -2378,7 +2378,7 @@ are aggregate category counts worked out from the user-agent string
 browsing history is stored, and
 the statistics cannot identify any reader — see our
 <a href="{esc(site.url('privacy-policy'))}">Privacy Policy</a> for the
-details. Numbers update about every 30 seconds on this page.</p>
+details. Numbers update about every two minutes on this page.</p>
 </section>
 <noscript><p class="visitors-empty">Visitor statistics need JavaScript
 to load the live numbers.</p></noscript>

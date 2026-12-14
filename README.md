@@ -264,7 +264,7 @@ there is no historical data before that, and the page says so.
 
 - Every page carries a tiny beacon: once per browser session it counts
   one visitor (`sessionStorage` flag + random anonymous session id),
-  then heartbeats every 60s while the page is visible.
+  then heartbeats every 240s while the page is visible.
 - `POST /api/visitors` `{ "sid": "...", "visit": true|false }` counts
   (visit) or refreshes the active marker (heartbeat);
   `GET /api/visitors` returns `{ total, today, now, countries, days,
@@ -284,15 +284,20 @@ there is no historical data before that, and the page says so.
   and the page says so (percentages are of visitors counted with
   browser data). No IP address or personal data is stored; the
   active marker (`stats:active:<sid>`) expires after 5 minutes.
-- KV keys (same `VIEWS` binding, no extra setup): `stats:total`,
-  `stats:day:YYYY-MM-DD`, `stats:country:XX`, `stats:browser:<slug>`,
-  `stats:device:<slug>`, `stats:os:<slug>`, `stats:active:<sid>`,
-  plus the view counter's `views:<slug>` read counts.
-  Increments are read-modify-write on eventually-consistent KV, so
-  simultaneous visitors can occasionally lose a count — fine for
-  public display statistics, not billing-grade. Note the beacon adds
-  KV writes (1 visit + heartbeats per session); see the free-tier
-  note above if traffic grows.
+- KV keys (same `VIEWS` binding, no extra setup): one aggregate
+  JSON key `stats:agg` (`{ total, days, countries, browsers,
+  devices, os }`), `stats:active:<sid>`, plus the view counter's
+  `views:<slug>` read counts. Legacy per-counter keys
+  (`stats:total`, `stats:day:*`, `stats:country:*`,
+  `stats:browser:*`, `stats:device:*`, `stats:os:*`) are migrated
+  into `stats:agg` once on first use and then ignored. A counted
+  visit costs 2 KV writes (aggregate + active marker), heartbeats
+  run every 240s, and `GET /api/visitors` is edge-cached for 60s —
+  all to stay inside the KV free tier (1,000 writes + 1,000 lists
+  per day). Increments are read-modify-write on
+  eventually-consistent KV, so simultaneous visitors can
+  occasionally lose a count — fine for public display statistics,
+  not billing-grade.
 - If the API is unavailable the page shows an honest error message
   instead of invented numbers. Tests: `node scripts/test_visitors.mjs`.
 
