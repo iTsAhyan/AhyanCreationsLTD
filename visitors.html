@@ -136,7 +136,7 @@ are aggregate category counts worked out from the user-agent string
 browsing history is stored, and
 the statistics cannot identify any reader — see our
 <a href="/privacy-policy">Privacy Policy</a> for the
-details. Numbers update about every 30 seconds on this page.</p>
+details. Numbers update about every two minutes on this page.</p>
 </section>
 <noscript><p class="visitors-empty">Visitor statistics need JavaScript
 to load the live numbers.</p></noscript>
@@ -249,7 +249,7 @@ to load the live numbers.</p></noscript>
   window.__visitorBeacon = ping(!counted);
   setInterval(function () {
     if (document.visibilityState === "visible") ping(false);
-  }, 60000);
+  }, 240000);
   document.addEventListener("visibilitychange", function () {
     if (document.visibilityState === "visible") ping(false);
   });
@@ -472,7 +472,7 @@ to load the live numbers.</p></noscript>
     renderPosts();
   });
   load();
-  setInterval(load, 30000);
+  setInterval(load, 120000);
 })();
 </script>
 </body>

@@ -34,13 +34,16 @@ function check(name, condition, detail = "") {
 function mockKv() {
   const store = new Map();
   const ttls = new Map();
+  const puts = [];
   return {
     store,
     ttls,
+    puts,
     async get(key) {
       return store.has(key) ? store.get(key) : null;
     },
     async put(key, value, options = {}) {
+      puts.push(key);
       store.set(key, String(value));
       if (options.expirationTtl) ttls.set(key, options.expirationTtl);
     },
@@ -269,6 +272,76 @@ check(
   check("no raw UA stored in KV",
     ![...kv.store.keys(), ...kv.store.values()]
       .some((v) => v.includes("Mozilla")));
+}
+
+// --- aggregate storage: write budget + legacy migration + cache ---
+{
+  const kv = mockKv();
+  const env = { VIEWS: kv };
+  await onRequestPost({
+    request: postRequest({ sid: "session-eeee5555", visit: true }, {}, { country: "BD" }),
+    env,
+  });
+  check("counted visit = 2 KV writes (agg + active)",
+    kv.puts.length === 2 && kv.puts.includes("stats:agg")
+    && kv.puts.includes("stats:active:session-eeee5555"),
+    kv.puts.join(","));
+  kv.puts.length = 0;
+  await onRequestPost({
+    request: postRequest({ sid: "session-eeee5555", visit: false }, {}, { country: "BD" }),
+    env,
+  });
+  check("heartbeat = 1 KV write (active only)",
+    kv.puts.length === 1 && kv.puts[0] === "stats:active:session-eeee5555",
+    kv.puts.join(","));
+  const res = await onRequestGet({ request: new Request(BASE), env });
+  check("GET is edge-cacheable for 60s",
+    (res.headers.get("Cache-Control") || "").includes("s-maxage=60"),
+    res.headers.get("Cache-Control") || "");
+}
+{
+  // Legacy per-counter keys migrate into stats:agg with no loss.
+  const kv = mockKv();
+  const today = dhakaDate();
+  kv.store.set("stats:total", "147");
+  kv.store.set(`stats:day:${today}`, "95");
+  kv.store.set("stats:country:CN", "84");
+  kv.store.set("stats:country:BD", "36");
+  kv.store.set("stats:browser:chrome", "109");
+  kv.store.set("stats:browser:facebook-app", "13");
+  kv.store.set("stats:device:desktop", "101");
+  kv.store.set("stats:os:windows", "88");
+  kv.store.set("views:chatgpt", "3");
+  const env = { VIEWS: kv };
+  const data = await bodyOf(await onRequestGet({
+    request: new Request(BASE),
+    env,
+  }));
+  check("migration preserves total/today",
+    data.total === 147 && data.today === 95,
+    `${data.total}/${data.today}`);
+  check("migration preserves countries/browsers/devices/os",
+    data.countries[0].code === "CN" && data.countries[0].count === 84
+    && data.browsers[0].name === "Chrome" && data.browsers[0].count === 109
+    && data.devices[0].count === 101 && data.os[0].count === 88);
+  check("migration writes stats:agg once", kv.store.has("stats:agg"));
+  check("migration keeps most-read posts",
+    data.posts.length === 1 && data.totalPostViews === 3);
+  // A visit after migration increments the aggregate, not legacy keys.
+  await onRequestPost({
+    request: postRequest({ sid: "session-ffff6666", visit: true }, {}, { country: "BD" }),
+    env,
+  });
+  const after = await bodyOf(await onRequestGet({
+    request: new Request(BASE),
+    env,
+  }));
+  check("post-migration visit increments aggregate",
+    after.total === 148 && after.today === 96
+    && after.countries.find((c) => c.code === "BD").count === 37,
+    `${after.total}/${after.today}`);
+  check("legacy keys untouched after migration",
+    kv.store.get("stats:total") === "147");
 }
 
 // --- errors ---

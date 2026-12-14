@@ -809,7 +809,7 @@ def audit_site(audit, out, base_path, origin, published, categories,
             problems.append("Adsterra banner on visitors page "
                             "(A-ADS header/footer only)")
         visitors_fn = ROOT / "functions" / "api" / "visitors.js"
-        if not visitors_fn.exists() or "stats:total" not in \
+        if not visitors_fn.exists() or "stats:agg" not in \
                 visitors_fn.read_text(encoding="utf-8", errors="replace") \
                 or "totalPostViews" not in \
                 visitors_fn.read_text(encoding="utf-8", errors="replace") \

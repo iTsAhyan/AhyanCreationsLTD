@@ -425,7 +425,7 @@ def main():
     visitors_fn = ROOT / "functions" / "api" / "visitors.js"
     if not visitors_fn.exists() or "VIEWS" not in visitors_fn.read_text(
             encoding="utf-8", errors="replace") or \
-            "stats:total" not in visitors_fn.read_text(
+            "stats:agg" not in visitors_fn.read_text(
                 encoding="utf-8", errors="replace") or \
             "totalPostViews" not in visitors_fn.read_text(
                 encoding="utf-8", errors="replace") or \
