@@ -202,7 +202,7 @@ mail app instead.</p>
   window.__visitorBeacon = ping(!counted);
   setInterval(function () {
     if (document.visibilityState === "visible") ping(false);
-  }, 60000);
+  }, 240000);
   document.addEventListener("visibilitychange", function () {
     if (document.visibilityState === "visible") ping(false);
   });

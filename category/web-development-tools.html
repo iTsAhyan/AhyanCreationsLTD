@@ -350,7 +350,7 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
   window.__visitorBeacon = ping(!counted);
   setInterval(function () {
     if (document.visibilityState === "visible") ping(false);
-  }, 60000);
+  }, 240000);
   document.addEventListener("visibilitychange", function () {
     if (document.visibilityState === "visible") ping(false);
   });
