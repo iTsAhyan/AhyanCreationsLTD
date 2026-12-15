@@ -45,6 +45,18 @@ WORD_TARGET = (750, 1000)
 # the posts index. Bump per-post in the data if a post is later refreshed.
 PUBLISH_DATE = "2026-12-13"
 PUBLISH_DATE_HUMAN = "13 December 2026"
+LATEST_DATE = "2026-12-15"
+LATEST_DATE_HUMAN = "15 December 2026"
+
+
+def post_date(post):
+    return post.get("published_date") or PUBLISH_DATE
+
+
+def post_date_human(post):
+    d = post_date(post)
+    return {"2026-12-13": "13 December 2026",
+            "2026-12-15": "15 December 2026"}.get(d, d)
 ORGANIZATION = "Ahyan Creations LTD"
 AUTHOR = "Ahyan"
 SUPPORT_EMAIL = "support@ahyancreations.top"
@@ -475,8 +487,8 @@ def post_header(site, post):
 <span class="avatar" aria-hidden="true">A</span>
 <div class="byline-text">
 <p class="byline-name">By {AUTHOR} · {ORGANIZATION}</p>
-<p class="meta">Published <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time> ·
-Updated <time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time><span class="view-count" data-view-count data-slug="{esc(post['slug'])}" aria-hidden="true">{EYE_SVG}<span data-view-number></span> views</span></p>
+<p class="meta">Published <time datetime="{post_date(post)}">{post_date_human(post)}</time> ·
+Updated <time datetime="{post_date(post)}">{post_date_human(post)}</time><span class="view-count" data-view-count data-slug="{esc(post['slug'])}" aria-hidden="true">{EYE_SVG}<span data-view-number></span> views</span></p>
 </div>
 </div>
 </header>"""
@@ -610,7 +622,7 @@ def web_page_ld(site, post, canonical):
     return {"@context": "https://schema.org", "@type": "WebPage",
             "@id": canonical, "url": canonical, "name": post["title"],
             "description": post["meta_description"], "inLanguage": "en",
-            "datePublished": PUBLISH_DATE, "dateModified": PUBLISH_DATE,
+            
             "author": person(), "publisher": organization(site),
             "isPartOf": {"@type": "WebSite",
                          "name": site.config["site_name"],
@@ -687,7 +699,7 @@ def site_menu(site):
 
 def layout(site, *, title, meta_description, path, body, noindex=False,
            og_type="website", structured_data=(), article_section=None,
-           body_class="", body_end="", og_image=None):
+           body_class="", body_end="", og_image=None, article_date=None):
     canonical = site.absolute(path)
     robots = ("noindex,follow" if noindex else
               "index,follow,max-image-preview:large,max-snippet:-1")
@@ -697,9 +709,9 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
     if og_type == "article":
         article_meta = (
             f'<meta property="article:published_time" '
-            f'content="{PUBLISH_DATE}T00:00:00+00:00">\n'
+            f'content="{article_date or PUBLISH_DATE}T00:00:00+00:00">\n'
             f'<meta property="article:modified_time" '
-            f'content="{PUBLISH_DATE}T00:00:00+00:00">\n'
+            f'content="{article_date or PUBLISH_DATE}T00:00:00+00:00">\n'
             f'<meta property="article:section" content="{esc(article_section or "")}">\n'
             f'<meta property="article:author" content="{AUTHOR}">\n')
     og_image_meta = ""
@@ -769,7 +781,7 @@ def layout(site, *, title, meta_description, path, body, noindex=False,
 <p class="footer-tagline">Clear, honest guides to AI &amp; web tools — what each free plan really includes, checked against official pages before you pay.</p>
 <p class="footer-email"><a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a></p>
 <ul class="footer-stats">
-<li><strong>{sum(counts.values()) or 130}</strong><span>guides</span></li>
+<li><strong>{sum(counts.values()) or 140}</strong><span>guides</span></li>
 <li><strong>{len(site.categories) or 9}</strong><span>categories</span></li>
 <li><strong>Free limits</strong><span>verified {PUBLISH_DATE_HUMAN}</span></li>
 </ul>
@@ -863,7 +875,7 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
 {media}<p class="card-kicker"><span class="badge">{esc(post['category'])}</span>{badge}</p>
 <h3><a href="{esc(site.url(post_path(post)))}">{esc(post['title'])}</a></h3>
 <p class="card-desc">{esc(post['meta_description'])}</p>
-<p class="card-meta"><span class="card-kind">{kind}</span><span aria-hidden="true">·</span><time datetime="{PUBLISH_DATE}">{PUBLISH_DATE_HUMAN}</time></p>
+<p class="card-meta"><span class="card-kind">{kind}</span><span aria-hidden="true">·</span><time datetime="{post_date(post)}">{post_date_human(post)}</time></p>
 </article>"""
 
 
@@ -1261,7 +1273,7 @@ def render_post(site, post, by_slug):
         {"@context": "https://schema.org", "@type": "Article",
          "headline": post["title"], "description": post["meta_description"],
          "author": person(), "publisher": organization(site),
-         "datePublished": PUBLISH_DATE, "dateModified": PUBLISH_DATE,
+         "datePublished": post_date(post), "dateModified": post_date(post),
          "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
          "image": ({"@type": "ImageObject",
                     "url": thumb_for(site, post)["image_url"],
@@ -1286,7 +1298,7 @@ def render_post(site, post, by_slug):
                   structured_data=structured, article_section=post["category"],
                   body_class="page-post",
                   body_end=view_counter_script(site),
-                  og_image=thumb_for(site, post))
+                  og_image=thumb_for(site, post), article_date=post_date(post))
 
 
 
@@ -1343,7 +1355,7 @@ def render_guide(site, post, by_slug):
 {native_ad}
 <section class="article-section" aria-labelledby="comparison"><h2 id="comparison">Comparison Table</h2>
 <div class="table-wrap"><table>
-<caption>Recommended tools compared: best use and free limits (verified {PUBLISH_DATE_HUMAN})</caption>
+<caption>Recommended tools compared: best use and free limits (verified {post_date_human(post)})</caption>
 <thead><tr><th scope="col">Tool</th><th scope="col">Best for</th><th scope="col">Free limits</th></tr></thead>
 <tbody>
 {chr(10).join(rows)}
@@ -1368,7 +1380,7 @@ def render_guide(site, post, by_slug):
         {"@context": "https://schema.org", "@type": "Article",
          "headline": post["title"], "description": post["meta_description"],
          "author": person(), "publisher": organization(site),
-         "datePublished": PUBLISH_DATE, "dateModified": PUBLISH_DATE,
+         "datePublished": post_date(post), "dateModified": post_date(post),
          "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
          "image": ({"@type": "ImageObject",
                     "url": thumb_for(site, post)["image_url"],
@@ -1400,7 +1412,7 @@ def render_guide(site, post, by_slug):
                   structured_data=structured, article_section=post["category"],
                   body_class="page-post",
                   body_end=view_counter_script(site),
-                  og_image=thumb_for(site, post))
+                  og_image=thumb_for(site, post), article_date=post_date(post))
 
 
 def _sections_html(sections):
@@ -1439,7 +1451,7 @@ def company_page_body(site, page):
                 "whether the free plan is actually usable. Our guides put "
                 "that answer on one page, in plain language."]),
             ("What we cover", [
-                "Our library currently holds 130 published guides across nine "
+                "Our library currently holds 140 published guides across nine "
                 "categories: AI chat and writing, AI image generation, AI "
                 "video and audio, AI productivity and research, SEO and "
                 "marketing, web development tools, design and media, file and "
@@ -2035,7 +2047,7 @@ def render_free_limits_index(site, posts):
         {"@context": "https://schema.org", "@type": "Dataset",
          "name": FREE_LIMITS_TITLE, "description": FREE_LIMITS_META,
          "url": canonical, "inLanguage": "en",
-         "datePublished": PUBLISH_DATE, "dateModified": PUBLISH_DATE,
+         
          "creator": person(), "publisher": organization(site),
          "isPartOf": {"@type": "WebSite",
                       "name": site.config["site_name"],
@@ -2463,7 +2475,7 @@ def posts_index(site, posts, categories):
             "canonical_url": site.absolute(category_path(category)),
         })
     return {
-        "generated_date": PUBLISH_DATE,
+        "generated_date": LATEST_DATE,
         "author": AUTHOR,
         "publisher": ORGANIZATION,
         "contact_email": SUPPORT_EMAIL,
@@ -2502,8 +2514,8 @@ def posts_index(site, posts, categories):
             "thumbnail": (site.thumbnails.get(p["slug"]) or {}).get("image_url"),
             "thumbnail_alt": (site.thumbnails.get(p["slug"]) or {}).get("alt"),
             "thumbnail_credit": (site.thumbnails.get(p["slug"]) or {}).get("credit"),
-            "date_published": PUBLISH_DATE,
-            "date_modified": PUBLISH_DATE,
+            "date_published": post_date(p),
+            "date_modified": post_date(p),
         } for p in ordered],
     }
 
@@ -2512,7 +2524,7 @@ def render_feed(site, posts):
     published = sorted((p for p in posts if p["status"] == "published"),
                        key=lambda p: (p["category"], p["slug"]))
     pub_date = format_datetime(
-        datetime(2026, 12, 13, tzinfo=timezone.utc))
+        datetime(2026, 12, 15, tzinfo=timezone.utc))
     items = []
     for p in published:
         link = site.absolute(post_path(p))
@@ -2523,7 +2535,7 @@ def render_feed(site, posts):
             f'    <guid isPermaLink="true">{esc(link)}</guid>\n'
             f"    <description>{esc(p['meta_description'])}</description>\n"
             f"    <category>{esc(p['category'])}</category>\n"
-            f"    <pubDate>{pub_date}</pubDate>\n"
+            f"    <pubDate>{format_datetime(datetime.fromisoformat(post_date(p)).replace(tzinfo=timezone.utc))}</pubDate>\n"
             + (f'    <media:content url="{esc(thumb_for(site, p)["image_url"])}" '
                f'medium="image" width="{int(thumb_for(site, p).get("width") or 1200)}" '
                f'height="{int(thumb_for(site, p).get("height") or 630)}"/>\n'
@@ -2762,7 +2774,7 @@ def main():
                      f"</image:image>")
         entries.append(
             f"  <url><loc>{esc(site.absolute(post_path(p)))}</loc>"
-            f"<lastmod>{PUBLISH_DATE}</lastmod>{image}</url>")
+            f"<lastmod>{post_date(p)}</lastmod>{image}</url>")
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
