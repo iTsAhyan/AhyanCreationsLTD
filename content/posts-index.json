@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-13",
+  "generated_date": "2026-12-15",
   "author": "Ahyan",
   "publisher": "Ahyan Creations LTD",
   "contact_email": "support@ahyancreations.top",
@@ -15,8 +15,8 @@
     "tool_count": 100,
     "date_checked": "2026-12-13"
   },
-  "total_posts": 130,
-  "published_count": 130,
+  "total_posts": 140,
+  "published_count": 140,
   "draft_count": 0,
   "categories": [
     {
@@ -76,8 +76,8 @@
     {
       "name": "Guides & How-Tos",
       "slug": "guides-how-tos",
-      "count": 30,
-      "published_count": 30,
+      "count": 40,
+      "published_count": 40,
       "draft_count": 0,
       "path": "/category/guides-how-tos",
       "canonical_url": "https://ahyancreations.top/category/guides-how-tos"
@@ -3002,6 +3002,110 @@
       "date_modified": "2026-12-13"
     },
     {
+      "slug": "guide-ai-data-analysis-tools",
+      "title": "Best Free AI Tools for Data Analysis and Spreadsheets",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-tools-for-data-analysis-and-spreadsheets.html",
+      "path": "/best-free-ai-tools-for-data-analysis-and-spreadsheets",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-tools-for-data-analysis-and-spreadsheets",
+      "meta_description": "Compare ChatGPT, Claude, Google Gemini, Perplexity and WolframAlpha for free spreadsheet analysis, formulas, charts and research, with honest limits.",
+      "word_count": 888,
+      "official_url": null,
+      "related": [
+        "guide-research-study-assistants",
+        "chatgpt",
+        "perplexity-ai"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "official_url": "https://chatgpt.com"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "official_url": "https://claude.ai"
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "google-gemini",
+          "official_url": "https://gemini.google.com"
+        },
+        {
+          "name": "Perplexity",
+          "slug": "perplexity-ai",
+          "official_url": "https://perplexity.ai"
+        },
+        {
+          "name": "WolframAlpha",
+          "slug": "wolframalpha",
+          "official_url": "https://wolframalpha.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/669612/pexels-photo-669612.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Charts and bar graphs beside a laptop for data analysis",
+      "thumbnail_credit": "Photo via Pexels (Pexels License)",
+      "date_published": "2026-12-15",
+      "date_modified": "2026-12-15"
+    },
+    {
+      "slug": "guide-ai-email-writers",
+      "title": "Best Free AI Email Writers for Faster Replies",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-email-writers-for-faster-replies.html",
+      "path": "/best-free-ai-email-writers-for-faster-replies",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-email-writers-for-faster-replies",
+      "meta_description": "Compare free AI email writers including ChatGPT, Claude, Gemini, Grammarly and Rytr, with honest free limits for drafting faster replies.",
+      "word_count": 918,
+      "official_url": null,
+      "related": [
+        "guide-writing-paraphrasing",
+        "grammarly",
+        "chatgpt"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "official_url": "https://chatgpt.com"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "official_url": "https://claude.ai"
+        },
+        {
+          "name": "Google Gemini",
+          "slug": "google-gemini",
+          "official_url": "https://gemini.google.com"
+        },
+        {
+          "name": "Grammarly",
+          "slug": "grammarly",
+          "official_url": "https://www.grammarly.com"
+        },
+        {
+          "name": "Rytr",
+          "slug": "rytr",
+          "official_url": "https://rytr.me"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/6325980/pexels-photo-6325980.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Person writing notes beside a laptop, illustrating AI email writing",
+      "thumbnail_credit": "Photo via Pexels (Pexels License)",
+      "date_published": "2026-12-15",
+      "date_modified": "2026-12-15"
+    },
+    {
       "slug": "guide-ai-image-generators",
       "title": "Best Free AI Image Generators with Generous Free Tiers",
       "tool_name": null,
@@ -3109,6 +3213,58 @@
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-ai-music-generators",
+      "title": "Best Free AI Music Generators to Create Songs Online",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-music-generators-to-create-songs-online.html",
+      "path": "/best-free-ai-music-generators-to-create-songs-online",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-music-generators-to-create-songs-online",
+      "meta_description": "Compare free AI music generators including Suno, Udio, ElevenLabs, CapCut and Descript, with honest credits, download and ownership limits.",
+      "word_count": 973,
+      "official_url": null,
+      "related": [
+        "guide-voice-text-to-speech",
+        "suno",
+        "elevenlabs"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Suno",
+          "slug": "suno",
+          "official_url": "https://suno.com"
+        },
+        {
+          "name": "Udio",
+          "slug": "udio",
+          "official_url": "https://www.udio.com"
+        },
+        {
+          "name": "ElevenLabs",
+          "slug": "elevenlabs",
+          "official_url": "https://elevenlabs.io"
+        },
+        {
+          "name": "CapCut",
+          "slug": "capcut",
+          "official_url": "https://www.capcut.com"
+        },
+        {
+          "name": "Descript",
+          "slug": "descript",
+          "official_url": "https://www.descript.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/3916376/pexels-photo-3916376.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Music producer wearing headphones in a recording studio",
+      "thumbnail_credit": "Photo via Pexels (Pexels License)",
+      "date_published": "2026-12-15",
+      "date_modified": "2026-12-15"
     },
     {
       "slug": "guide-ai-resume-builders",
@@ -3473,6 +3629,370 @@
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-free-email-marketing-tools",
+      "title": "Best Free Email Marketing Tools for Small Businesses",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-email-marketing-tools-for-small-businesses.html",
+      "path": "/best-free-email-marketing-tools-for-small-businesses",
+      "canonical_url": "https://ahyancreations.top/best-free-email-marketing-tools-for-small-businesses",
+      "meta_description": "Compare free email marketing tools for small businesses, led by Mailchimp, plus Buffer, Canva, ChatGPT and Grammarly for the supporting workflow.",
+      "word_count": 963,
+      "official_url": null,
+      "related": [
+        "mailchimp",
+        "guide-social-media-tools",
+        "buffer"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Mailchimp",
+          "slug": "mailchimp",
+          "official_url": "https://mailchimp.com"
+        },
+        {
+          "name": "Buffer",
+          "slug": "buffer",
+          "official_url": "https://buffer.com"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "official_url": "https://www.canva.com"
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "official_url": "https://chatgpt.com"
+        },
+        {
+          "name": "Grammarly",
+          "slug": "grammarly",
+          "official_url": "https://www.grammarly.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/2773507/pexels-photo-2773507.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Freelancer writing notes beside a laptop and smartphone",
+      "thumbnail_credit": "Photo via Pexels (Pexels License)",
+      "date_published": "2026-12-15",
+      "date_modified": "2026-12-15"
+    },
+    {
+      "slug": "guide-free-grammar-checkers",
+      "title": "Best Free Grammar Checkers for Students and Writers",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-grammar-checkers-for-students-and-writers.html",
+      "path": "/best-free-grammar-checkers-for-students-and-writers",
+      "canonical_url": "https://ahyancreations.top/best-free-grammar-checkers-for-students-and-writers",
+      "meta_description": "Compare Grammarly, QuillBot, ChatGPT, Claude and LanguageTool for free grammar checking, proofreading and rewriting, with honest student-friendly limits.",
+      "word_count": 896,
+      "official_url": null,
+      "related": [
+        "guide-writing-paraphrasing",
+        "grammarly",
+        "quillbot"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Grammarly",
+          "slug": "grammarly",
+          "official_url": "https://www.grammarly.com"
+        },
+        {
+          "name": "QuillBot",
+          "slug": "quillbot",
+          "official_url": "https://quillbot.com"
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "official_url": "https://chatgpt.com"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude",
+          "official_url": "https://claude.ai"
+        },
+        {
+          "name": "LanguageTool",
+          "slug": null,
+          "official_url": "https://languagetool.org"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/4067126/pexels-photo-4067126.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Person writing in a notebook beside a laptop at home",
+      "thumbnail_credit": "Photo via Pexels (Pexels License)",
+      "date_published": "2026-12-15",
+      "date_modified": "2026-12-15"
+    },
+    {
+      "slug": "guide-free-keyword-research-tools",
+      "title": "Best Free Keyword Research Tools for SEO Beginners",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-keyword-research-tools-for-seo-beginners.html",
+      "path": "/best-free-keyword-research-tools-for-seo-beginners",
+      "canonical_url": "https://ahyancreations.top/best-free-keyword-research-tools-for-seo-beginners",
+      "meta_description": "Compare free keyword research tools for SEO beginners, including Keyword Planner, Ubersuggest, Mangools, AnswerThePublic and AlsoAsked.",
+      "word_count": 966,
+      "official_url": null,
+      "related": [
+        "ahrefs",
+        "semrush",
+        "ubersuggest"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Google Keyword Planner",
+          "slug": "google-keyword-planner",
+          "official_url": "https://ads.google.com"
+        },
+        {
+          "name": "Ubersuggest",
+          "slug": "ubersuggest",
+          "official_url": "https://neilpatel.com/ubersuggest"
+        },
+        {
+          "name": "Mangools",
+          "slug": "mangools",
+          "official_url": "https://mangools.com"
+        },
+        {
+          "name": "AnswerThePublic",
+          "slug": "answerthepublic",
+          "official_url": "https://answerthepublic.com"
+        },
+        {
+          "name": "AlsoAsked",
+          "slug": "alsoasked",
+          "official_url": "https://alsoasked.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/577210/pexels-photo-577210.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Laptop showing analytics graphs, illustrating keyword research",
+      "thumbnail_credit": "Photo via Pexels (Pexels License)",
+      "date_published": "2026-12-15",
+      "date_modified": "2026-12-15"
+    },
+    {
+      "slug": "guide-free-video-editors-no-watermark",
+      "title": "Best Free Video Editors Without Watermark for Creators",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-video-editors-without-watermark-for-creators.html",
+      "path": "/best-free-video-editors-without-watermark-for-creators",
+      "canonical_url": "https://ahyancreations.top/best-free-video-editors-without-watermark-for-creators",
+      "meta_description": "Compare CapCut, Descript, Canva, Adobe Express and Clipchamp for free video editing, with honest watermark, asset and export limits for creators.",
+      "word_count": 908,
+      "official_url": null,
+      "related": [
+        "guide-youtube-creator-tools",
+        "capcut",
+        "guide-trim-crop-compress-mp4"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "CapCut",
+          "slug": "capcut",
+          "official_url": "https://www.capcut.com"
+        },
+        {
+          "name": "Descript",
+          "slug": "descript",
+          "official_url": "https://www.descript.com"
+        },
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "official_url": "https://www.canva.com"
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express",
+          "official_url": "https://www.adobe.com/express"
+        },
+        {
+          "name": "Clipchamp",
+          "slug": null,
+          "official_url": "https://clipchamp.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/7679465/pexels-photo-7679465.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Close-up of video editing software timeline on a laptop",
+      "thumbnail_credit": "Photo via Pexels (Pexels License)",
+      "date_published": "2026-12-15",
+      "date_modified": "2026-12-15"
+    },
+    {
+      "slug": "guide-free-website-analytics-seo-audit",
+      "title": "Best Free SEO Audit Tools to Check Your Website",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-seo-audit-tools-to-check-your-website.html",
+      "path": "/best-free-seo-audit-tools-to-check-your-website",
+      "canonical_url": "https://ahyancreations.top/best-free-seo-audit-tools-to-check-your-website",
+      "meta_description": "Compare Ahrefs, Semrush, PageSpeed Insights, GTmetrix and Screaming Frog for free website SEO audits, speed checks and technical fixes.",
+      "word_count": 885,
+      "official_url": null,
+      "related": [
+        "ahrefs",
+        "semrush",
+        "guide-free-keyword-research-tools"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Ahrefs",
+          "slug": "ahrefs",
+          "official_url": "https://ahrefs.com"
+        },
+        {
+          "name": "Semrush",
+          "slug": "semrush",
+          "official_url": "https://semrush.com"
+        },
+        {
+          "name": "PageSpeed Insights",
+          "slug": "pagespeed-insights",
+          "official_url": "https://pagespeed.web.dev"
+        },
+        {
+          "name": "GTmetrix",
+          "slug": "gtmetrix",
+          "official_url": "https://gtmetrix.com"
+        },
+        {
+          "name": "Screaming Frog",
+          "slug": "screaming-frog",
+          "official_url": "https://www.screamingfrog.co.uk"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/12969403/pexels-photo-12969403.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Laptop displaying an analytics dashboard for an SEO audit",
+      "thumbnail_credit": "Photo via Pexels (Pexels License)",
+      "date_published": "2026-12-15",
+      "date_modified": "2026-12-15"
+    },
+    {
+      "slug": "guide-how-to-make-thumbnail",
+      "title": "How to Make a YouTube Thumbnail Free Online",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "how-to-make-a-youtube-thumbnail-free-online.html",
+      "path": "/how-to-make-a-youtube-thumbnail-free-online",
+      "canonical_url": "https://ahyancreations.top/how-to-make-a-youtube-thumbnail-free-online",
+      "meta_description": "Learn how to make a free YouTube thumbnail online with Canva, Adobe Express, Photopea, Pixelcut and Pexels, including size, text and export tips.",
+      "word_count": 887,
+      "official_url": null,
+      "related": [
+        "guide-youtube-creator-tools",
+        "canva",
+        "guide-background-removers"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Canva",
+          "slug": "canva",
+          "official_url": "https://www.canva.com"
+        },
+        {
+          "name": "Adobe Express",
+          "slug": "adobe-express",
+          "official_url": "https://www.adobe.com/express"
+        },
+        {
+          "name": "Photopea",
+          "slug": "photopea",
+          "official_url": "https://www.photopea.com"
+        },
+        {
+          "name": "Pixelcut",
+          "slug": "pixelcut",
+          "official_url": "https://www.pixelcut.ai"
+        },
+        {
+          "name": "Pexels",
+          "slug": "pexels",
+          "official_url": "https://www.pexels.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/695730/pexels-photo-695730.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Video editing software interface on a computer monitor",
+      "thumbnail_credit": "Photo via Pexels (Pexels License)",
+      "date_published": "2026-12-15",
+      "date_modified": "2026-12-15"
+    },
+    {
+      "slug": "guide-how-to-write-seo-article",
+      "title": "How to Write an SEO Article Free With AI Tools",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "how-to-write-an-seo-article-free-with-ai-tools.html",
+      "path": "/how-to-write-an-seo-article-free-with-ai-tools",
+      "canonical_url": "https://ahyancreations.top/how-to-write-an-seo-article-free-with-ai-tools",
+      "meta_description": "Learn how to write an SEO article free with AI tools: research with Perplexity, questions, drafting, proofreading and honest free limits.",
+      "word_count": 944,
+      "official_url": null,
+      "related": [
+        "guide-writing-paraphrasing",
+        "perplexity-ai",
+        "ubersuggest"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Perplexity",
+          "slug": "perplexity-ai",
+          "official_url": "https://www.perplexity.ai"
+        },
+        {
+          "name": "AnswerThePublic",
+          "slug": "answerthepublic",
+          "official_url": "https://answerthepublic.com"
+        },
+        {
+          "name": "ChatGPT",
+          "slug": "chatgpt",
+          "official_url": "https://chatgpt.com"
+        },
+        {
+          "name": "Grammarly",
+          "slug": "grammarly",
+          "official_url": "https://www.grammarly.com"
+        },
+        {
+          "name": "Ubersuggest",
+          "slug": "ubersuggest",
+          "official_url": "https://neilpatel.com/ubersuggest"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/4405367/pexels-photo-4405367.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Analyst typing on a laptop displaying data charts",
+      "thumbnail_credit": "Photo via Pexels (Pexels License)",
+      "date_published": "2026-12-15",
+      "date_modified": "2026-12-15"
     },
     {
       "slug": "guide-image-resizers-converters",
