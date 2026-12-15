@@ -292,7 +292,7 @@ there is no historical data before that, and the page says so.
   `stats:browser:*`, `stats:device:*`, `stats:os:*`) are migrated
   into `stats:agg` once on first use and then ignored. A counted
   visit costs 2 KV writes (aggregate + active marker), heartbeats
-  run every 240s, and `GET /api/visitors` is edge-cached for 60s —
+  run every 240s, and `GET /api/visitors` is edge-cached for 300s —
   all to stay inside the KV free tier (1,000 writes + 1,000 lists
   per day). Increments are read-modify-write on
   eventually-consistent KV, so simultaneous visitors can

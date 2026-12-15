@@ -562,6 +562,13 @@ def visitor_beacon_script(site):
   }} catch (e) {{}}
   if (!sid) return;
   function ping(visit) {{
+    if (!visit) {{
+      try {{
+        var last = Number(sessionStorage.getItem("visitor-last-ping") || 0);
+        if (Date.now() - last < 180000) return Promise.resolve(null);
+      }} catch (e) {{}}
+    }}
+    try {{ sessionStorage.setItem("visitor-last-ping", String(Date.now())); }} catch (e) {{}}
     return fetch("{api}", {{ method: "POST", credentials: "same-origin",
       keepalive: true, headers: {{ "Content-Type": "application/json" }},
       body: JSON.stringify({{ sid: sid, visit: visit }}) }})
@@ -2311,7 +2318,7 @@ def visitors_script(site, posts):
     renderPosts();
   }});
   load();
-  setInterval(load, 120000);
+  setInterval(load, 300000);
 }})();
 </script>
 """
@@ -2390,7 +2397,7 @@ are aggregate category counts worked out from the user-agent string
 browsing history is stored, and
 the statistics cannot identify any reader — see our
 <a href="{esc(site.url('privacy-policy'))}">Privacy Policy</a> for the
-details. Numbers update about every two minutes on this page.</p>
+details. Numbers update about every five minutes on this page.</p>
 </section>
 <noscript><p class="visitors-empty">Visitor statistics need JavaScript
 to load the live numbers.</p></noscript>

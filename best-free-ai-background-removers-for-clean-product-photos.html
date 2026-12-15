@@ -296,6 +296,13 @@ referrerpolicy="no-referrer" onerror="this.closest('.card-media').style.display=
   } catch (e) {}
   if (!sid) return;
   function ping(visit) {
+    if (!visit) {
+      try {
+        var last = Number(sessionStorage.getItem("visitor-last-ping") || 0);
+        if (Date.now() - last < 180000) return Promise.resolve(null);
+      } catch (e) {}
+    }
+    try { sessionStorage.setItem("visitor-last-ping", String(Date.now())); } catch (e) {}
     return fetch("/api/visitors", { method: "POST", credentials: "same-origin",
       keepalive: true, headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ sid: sid, visit: visit }) })
