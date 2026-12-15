@@ -1046,5 +1046,85 @@
     "credit": "Photo via Pexels",
     "width": 1200,
     "height": 800
+  },
+  "guide-ai-email-writers": {
+    "image_url": "https://images.pexels.com/photos/6325980/pexels-photo-6325980.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/6325980/",
+    "alt": "Person writing notes beside a laptop, illustrating AI email writing",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-free-keyword-research-tools": {
+    "image_url": "https://images.pexels.com/photos/577210/pexels-photo-577210.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/577210/",
+    "alt": "Laptop showing analytics graphs, illustrating keyword research",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-ai-music-generators": {
+    "image_url": "https://images.pexels.com/photos/3916376/pexels-photo-3916376.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/3916376/",
+    "alt": "Music producer wearing headphones in a recording studio",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-free-email-marketing-tools": {
+    "image_url": "https://images.pexels.com/photos/2773507/pexels-photo-2773507.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/2773507/",
+    "alt": "Freelancer writing notes beside a laptop and smartphone",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-how-to-write-seo-article": {
+    "image_url": "https://images.pexels.com/photos/4405367/pexels-photo-4405367.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/4405367/",
+    "alt": "Analyst typing on a laptop displaying data charts",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-free-video-editors-no-watermark": {
+    "image_url": "https://images.pexels.com/photos/7679465/pexels-photo-7679465.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/7679465/",
+    "alt": "Close-up of video editing software timeline on a laptop",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-ai-data-analysis-tools": {
+    "image_url": "https://images.pexels.com/photos/669612/pexels-photo-669612.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/669612/",
+    "alt": "Charts and bar graphs beside a laptop for data analysis",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-how-to-make-thumbnail": {
+    "image_url": "https://images.pexels.com/photos/695730/pexels-photo-695730.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/695730/",
+    "alt": "Video editing software interface on a computer monitor",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-free-grammar-checkers": {
+    "image_url": "https://images.pexels.com/photos/4067126/pexels-photo-4067126.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/4067126/",
+    "alt": "Person writing in a notebook beside a laptop at home",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
+  },
+  "guide-free-website-analytics-seo-audit": {
+    "image_url": "https://images.pexels.com/photos/12969403/pexels-photo-12969403.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "source_page": "https://www.pexels.com/photo/12969403/",
+    "alt": "Laptop displaying an analytics dashboard for an SEO audit",
+    "credit": "Photo via Pexels (Pexels License)",
+    "width": 1200,
+    "height": 800
   }
 }
