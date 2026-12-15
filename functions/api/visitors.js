@@ -55,7 +55,7 @@
 //                             functions/api/views.js, read here)
 //
 // GET responses are edge-cached for 60s (Cache-Control: public,
-// s-maxage=60 + Cache API), so the /visitors page refreshing cannot
+// s-maxage=300 + Cache API), so the /visitors page refreshing cannot
 // burn the KV list quota; numbers can lag by up to ~1 minute.
 //
 // Consistency note: like the view counter, increments are
@@ -73,7 +73,7 @@ const BROWSER_SINCE = "2026-12-13";
 const TIME_ZONE = "Asia/Dhaka";
 const ACTIVE_TTL_SECONDS = 300; // "Now" = active within the last 5 minutes
 export const AGG_KEY = "stats:agg";
-const GET_CACHE_SECONDS = 60; // edge cache for GET /api/visitors
+const GET_CACHE_SECONDS = 300; // edge cache for GET /api/visitors
 const DAY_KEEP = 90; // daily buckets kept in the aggregate JSON
 const SID_PATTERN = /^[A-Za-z0-9-]{8,64}$/;
 const COUNTRY_PATTERN = /^[A-Z]{2}$/;
@@ -467,9 +467,10 @@ async function handlePost({ request, env }) {
   const kv = env.VIEWS;
   const counted = body.visit === true;
   try {
-    await kv.put(`stats:active:${sid}`, "1", {
-      expirationTtl: ACTIVE_TTL_SECONDS,
-    });
+    const activeKey = `stats:active:${sid}`;
+    if (counted || !(await kv.get(activeKey))) {
+      await kv.put(activeKey, "1", { expirationTtl: ACTIVE_TTL_SECONDS });
+    }
     if (counted) {
       // One aggregate write for every counter (was six writes).
       const ua = userAgentCategories(request);
