@@ -47,8 +47,8 @@ try:
 except ImportError:  # pragma: no cover - build.py defines it
     WORD_TARGET = (750, 1000)
 
-AUDIT_DATE = "2026-12-13"
-EXPECTED_TOTAL_POSTS = 130
+AUDIT_DATE = "2026-12-15"
+EXPECTED_TOTAL_POSTS = 140
 META_MIN, META_MAX = 100, 170
 OG_REQUIRED = ("og:title", "og:description", "og:url", "og:type")
 TWITTER_REQUIRED = ("twitter:card", "twitter:title", "twitter:description")
@@ -547,8 +547,8 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url,
 
         audit.record(
             "Visible publish date",
-            any(t.startswith(AUDIT_DATE) for t in page.times),
-            f"{slug}: no visible <time datetime=\"{AUDIT_DATE}...\"> "
+            any(t.startswith(post.get("published_date") or "2026-12-13") for t in page.times),
+            f"{slug}: no visible publish <time> "
             f"(found: {page.times or 'none'})")
 
         raw = page_file.read_text(encoding="utf-8", errors="replace")
@@ -872,7 +872,7 @@ def audit_site(audit, out, base_path, origin, published, categories,
                              bool(sitemap_urls.get(loc)),
                              f"sitemap.xml: {loc} has no <lastmod>")
             odd = sorted({v for v in sitemap_urls.values()
-                          if v and not v.startswith(AUDIT_DATE)})
+                          if v and v not in ("2026-12-13", "2026-12-15")})
             if odd:
                 audit.warnings.append(
                     f"sitemap.xml: lastmod value(s) {odd} differ from "
@@ -1100,7 +1100,7 @@ def audit_site(audit, out, base_path, origin, published, categories,
     thumb_urls = [(thumbs.get(p["slug"]) or {}).get("image_url", "")
                   for p in published]
     audit.record(
-        "thumbnails.json covers 130/130 (free-license hosts, unique)",
+        "thumbnails.json covers 140/140 (free-license hosts, unique)",
         len(published) == EXPECTED_TOTAL_POSTS
         and all(u.startswith("https://") and
                 u.split("/")[2] in allowed_hosts for u in thumb_urls)
@@ -1253,14 +1253,14 @@ def write_report(audit, stats, origin):
         "`chatgpt-review-features-and-free-limits-explained.html`), "
         "served by Cloudflare Pages at the extensionless canonical "
         "`https://ahyancreations.top/<title-slug>` (100 tool-guide "
-        "reviews + 30 Guides & How-Tos listicle/how-to guides, "
+        "reviews + 40 Guides & How-Tos listicle/how-to guides, "
         "HowTo schema on the How-to guides); categories are "
         "`category/<category>.html` files at `/category/<category>`; "
         "home is `index.html` at `/`; company pages `about-us.html`, "
         "`contact-us.html` (Gmail compose form to "
         "support@ahyancreations.top), `privacy-policy.html` and "
         "`terms-of-service.html` are linked from every footer and in "
-        "the sitemap (146 URLs, including the /visitors statistics "
+        "the sitemap (156 URLs, including the /visitors statistics "
         "page). All content is credited to Ahyan / "
         "Ahyan Creations LTD (byline, Article Person author, footer "
         "copyright).",

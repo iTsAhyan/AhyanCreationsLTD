@@ -419,9 +419,9 @@ def main():
         if vraw.count("atOptions") != 0:
             errors.append(f"{VISITORS_SLUG}: no Adsterra banner allowed "
                           f"(A-ADS header/footer only)")
-    if sitemap.count("<url>") != 146:
+    if sitemap.count("<url>") != 156:
         errors.append(f"sitemap.xml has {sitemap.count('<url>')} URLs, "
-                      f"expected 146")
+                      f"expected 156")
     visitors_fn = ROOT / "functions" / "api" / "visitors.js"
     if not visitors_fn.exists() or "VIEWS" not in visitors_fn.read_text(
             encoding="utf-8", errors="replace") or \
