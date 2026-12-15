@@ -291,12 +291,12 @@ check(
     request: postRequest({ sid: "session-eeee5555", visit: false }, {}, { country: "BD" }),
     env,
   });
-  check("heartbeat = 1 KV write (active only)",
-    kv.puts.length === 1 && kv.puts[0] === "stats:active:session-eeee5555",
+  check("repeat heartbeat = 0 KV writes (marker present)",
+    kv.puts.length === 0,
     kv.puts.join(","));
   const res = await onRequestGet({ request: new Request(BASE), env });
-  check("GET is edge-cacheable for 60s",
-    (res.headers.get("Cache-Control") || "").includes("s-maxage=60"),
+  check("GET is edge-cacheable for 300s",
+    (res.headers.get("Cache-Control") || "").includes("s-maxage=300"),
     res.headers.get("Cache-Control") || "");
 }
 {
