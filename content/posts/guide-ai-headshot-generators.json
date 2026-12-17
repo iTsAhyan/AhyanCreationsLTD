@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "AI Headshot Generators",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Likeness beats polish. A slightly plain real photo that looks like you builds more trust than a glamorous stranger.",
+  "Read the export rules before uploading: watermarks, resolution and commercial use decide whether free is actually usable.",
+  "Protect your face data. Upload only what a tool needs, review its privacy terms, and delete uploads where the service allows.",
+  "Watch weekly billing. Several headshot apps advertise a small weekly price that costs far more over a year than a one-time pack."
+ ],
+ "faqs": [
+  {
+   "a": "Sometimes, with limits. Free tiers may watermark exports, cap daily use, reduce resolution or show previews only. Remini is a reasonable free test from your own selfies, while general generators such as Leonardo AI, Canva and Adobe Firefly are better for experiments than for a faithful likeness. Always inspect the actual exported file before relying on it.",
+   "q": "Can I really get a professional AI headshot for free?"
+  },
+  {
+   "a": "Follow the tool's guidance, and favour quality over quantity: clear, recent, front-facing photos in good light, with varied but natural expressions. Blurry group photos, sunglasses and heavy beauty filters give the model poor information and usually produce a face that looks less like you.",
+   "q": "How many selfies should I upload?"
+  },
+  {
+   "a": "Use one only if it genuinely looks like you and the platform or employer allows edited profile photos. Avoid changing your age, features or identity, and never use a generated person who is not you. For formal applications, a clean real photograph remains the safest choice.",
+   "q": "Is it okay to use an AI headshot on LinkedIn or a CV?"
+  }
+ ],
+ "intro": [
+  "A clear, professional headshot helps on LinkedIn, a portfolio, a marketplace profile and a team page. Dedicated AI headshot services usually charge for a pack of images, so the honest question is what you can genuinely get for free: sometimes a limited, watermarked result, sometimes daily credits in a general image tool, and sometimes only a preview before payment.",
+  "This guide compares five routes checked in December 2026, and it is deliberately blunt about limits. Remini and Fotor work from your own photos. Leonardo AI, Canva Magic Media and Adobe Firefly are general image generators: useful for style tests and backgrounds, but a prompt alone will not reliably reproduce your face, so never use a generated stranger as your profile photo.",
+  "If likeness matters, start with a tool that uses your selfies and check the free export before investing time. If the free result is watermarked or too small, a clean photo taken against a plain wall in daylight, cropped square, often beats a distorted generated face."
+ ],
+ "meta_description": "Compare free AI headshot options including Remini, Fotor, Leonardo AI, Canva and Adobe Firefly, with honest watermarks, credits and likeness limits.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best phone-first start: Remini, for studio-style portraits from selfies, with a limited ad-supported free tier.",
+  "Best editor plus headshots: Fotor, with a free Basic plan and paid one-time headshot packs if you upgrade.",
+  "Best free daily credits: Leonardo AI, with about 150 fast tokens a day for portrait experiments.",
+  "Best inside design work: Canva Magic Media, for profile graphics and backgrounds within a monthly AI allowance."
+ ],
+ "related": [
+  "guide-ai-image-generators",
+  "leonardo-ai",
+  "canva-magic-media"
+ ],
+ "slug": "guide-ai-headshot-generators",
+ "status": "published",
+ "steps": [
+  "Choose five to ten clear selfies in daylight, facing the camera, without sunglasses, heavy filters or other people in frame.",
+  "Decide what free must deliver: a usable unwatermarked export, or only a preview that helps you judge quality before paying.",
+  "Generate a small test first and zoom in on eyes, teeth, ears, hands and jewellery, where generated portraits most often go wrong.",
+  "Compare the result with a simple real photo cropped square. If the generated face does not look like you, do not use it professionally.",
+  "Download the largest clean version available, keep the original selfies, and note which tool and settings produced the keeper."
+ ],
+ "title": "Best Free AI Headshot Generators for Professional Profiles",
+ "tools": [
+  {
+   "best_for": "Phone users who want AI Photos headshots from a set of selfies without learning a desktop editor, plus face enhancement for soft portraits.",
+   "free_limits": "Remini has a free tier with limited daily use, ads and watermarked exports; exact allowances vary by platform and region. Treat free results as a quality test, check whether the watermark and resolution suit your profile, and beware weekly subscription prices before tapping subscribe.",
+   "name": "Remini",
+   "official_url": "https://remini.ai",
+   "slug": null
+  },
+  {
+   "best_for": "People who want a photo editor and a dedicated AI headshot generator in one web workspace, starting from one clear selfie.",
+   "free_limits": "The Basic plan is free with limited credits and normal-quality exports, while dedicated headshot packs are paid one-time packages. Do not assume the free plan includes a full headshot pack; confirm what your account can export before uploading a batch of photos.",
+   "name": "Fotor",
+   "official_url": "https://www.fotor.com",
+   "slug": null
+  },
+  {
+   "best_for": "Creators testing portrait styles, lighting and backgrounds, and comparing models before deciding whether a paid headshot service is worth it.",
+   "free_limits": "The free plan provides about 150 fast tokens a day, and free creations are public. That is generous for experiments, but privacy matters with face photos: avoid uploading sensitive images to a public free workspace, and expect likeness features to sit on paid plans.",
+   "name": "Leonardo AI",
+   "official_url": "https://leonardo.ai",
+   "slug": "leonardo-ai"
+  },
+  {
+   "best_for": "Profile banners, speaker graphics and social posts where the portrait is one element in a design you are already building in Canva.",
+   "free_limits": "Canva Free includes a monthly AI usage allowance that resets each month; the exact remaining allowance is shown in your account settings rather than as one universal number. Magic Media works from prompts, so it is better for backgrounds and concepts than for reproducing your own face.",
+   "name": "Canva Magic Media",
+   "official_url": "https://www.canva.com",
+   "slug": "canva-magic-media"
+  },
+  {
+   "best_for": "Users who want Adobe's image tools for portrait concepts and edits, especially if they already use Adobe Express or other Adobe apps.",
+   "free_limits": "Firefly Free gives limited daily generations on a curated set of models, refreshed each day, and Adobe does not publish an exact free number; older pages quoting a fixed monthly credit count may be out of date. Check your own account before planning a batch of images around it.",
+   "name": "Adobe Firefly",
+   "official_url": "https://firefly.adobe.com",
+   "slug": "adobe-firefly"
+  }
+ ],
+ "type": "guide"
+}

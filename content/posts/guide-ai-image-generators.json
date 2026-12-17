@@ -1,98 +1,98 @@
 {
-  "slug": "guide-ai-image-generators",
-  "type": "guide",
-  "title": "Best Free AI Image Generators with Generous Free Tiers",
-  "meta_description": "Compare AI image generators with genuinely generous free tiers, including daily allowances and licence limits checked in December 2026.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "AI Image Generators",
-  "status": "published",
-  "intro": [
-    "Many image generators advertise a free plan that turns out to be a handful of trial credits. This guide only includes tools with a recurring free allowance worth using, and it is honest about public galleries and licence restrictions. Free limits were checked on December 13, 2026, because daily allowances and commercial terms change often.",
-    "Generous does not mean unrestricted. Some free images are public, some are personal-use only, and token costs vary by model and size, so a daily allowance is not a guaranteed image count. Read the licence line for each tool before using a free image in client or business work.",
-    "It also helps to match the generator to the image you need. Some tools are better for illustration, some for product-style scenes, and some for quick social graphics. A generous allowance is most valuable when it lets you iterate on prompts, compare variations, and discard the weak results instead of settling for the first image a tiny trial produced."
-  ],
-  "quick_picks": [
-    "Most generous daily tokens: Leonardo AI, with 150 Fast Tokens per day free.",
-    "Best daily compute allowance: Krea AI, with 100 compute units per day free.",
-    "Clearest daily image count: Magnific, formerly Freepik, with up to 20 generations per day.",
-    "Best rolling allowance: Playground AI, with up to five v3 images every three hours.",
-    "Best commercial-safety story: Adobe Firefly, with limited free daily generations."
-  ],
-  "tools": [
-    {
-      "name": "Leonardo AI",
-      "slug": "leonardo-ai",
-      "official_url": "https://leonardo.ai",
-      "best_for": "Regular experimentation with presets and basic quality settings, refreshed every day rather than as a one-off trial.",
-      "free_limits": "Free accounts receive 150 Fast Tokens per day, resetting daily, with Auto model access only and public creations. Token costs vary by action, so there is no fixed guaranteed number of free images."
-    },
-    {
-      "name": "Krea AI",
-      "slug": "krea-ai",
-      "official_url": "https://www.krea.ai",
-      "best_for": "Fast, playful generation including real-time models, where a daily refill suits short creative sessions.",
-      "free_limits": "Free gives 100 compute units per day with no credit card required, plus limited upscaling. It excludes some models, LoRA training, and a commercial licence, so paid work needs a paid plan."
-    },
-    {
-      "name": "Magnific (formerly Freepik) AI Image Generator",
-      "slug": "freepik-ai-image-generator",
-      "official_url": "https://www.magnific.com/ai/image-generator",
-      "best_for": "A predictable daily batch of images with the in-house model, alongside limited free stock downloads.",
-      "free_limits": "Free includes up to 20 AI image generations per day and 10 stock downloads per day. The free licence is personal use only with attribution required, so it does not cover commercial projects."
-    },
-    {
-      "name": "Playground AI",
-      "slug": "playground-ai",
-      "official_url": "https://playgroundai.com",
-      "best_for": "Casual creation spread through the day, using a rolling window instead of one daily reset.",
-      "free_limits": "Free allows up to five Playground v3 images every three hours, plus six monthly credits for other models and tools. Downloads are limited to two per day, and upscaling is a paid feature."
-    },
-    {
-      "name": "Adobe Firefly",
-      "slug": "adobe-firefly",
-      "official_url": "https://firefly.adobe.com",
-      "best_for": "Images where Adobe's training and commercial-use position matters, plus built-in image and video editors.",
-      "free_limits": "Free includes limited daily generations for images and video, but Adobe does not publish an exact number. Outputs from Adobe's own models are described as safe for commercial use; partner models are your responsibility."
-    },
-    {
-      "name": "Microsoft Designer Image Creator",
-      "slug": "microsoft-designer-image-creator",
-      "official_url": "https://designer.microsoft.com",
-      "best_for": "Quick, simple images inside a familiar Microsoft design tool if you already have a Microsoft account.",
-      "free_limits": "Designer is free with a Microsoft account, but free AI creation is limited and no exact image cap is published. It is licensed for personal, non-commercial use, which rules out most business projects."
-    }
-  ],
-  "steps": [
-    "Write a specific prompt covering subject, style, lighting, and composition, then generate a small batch rather than one image.",
-    "Pick the strongest result and refine that direction with a revised prompt instead of starting over each time.",
-    "Check hands, text, logos, and faces at full size, because small previews hide the usual AI flaws.",
-    "Download the best version promptly, noting any daily download cap, and keep the prompt with the file.",
-    "Before publishing, confirm the licence for your plan covers that use, especially for business or client work."
-  ],
-  "choosing_tips": [
-    "Skip tools with no real free tier: new Ideogram accounts start with zero free credits, and Midjourney has no free plan or current free trial, so neither belongs in a free guide.",
-    "Public free galleries mean competitors can see your prompts and images; do not test confidential product ideas there.",
-    "Personal-use and attribution terms, as on Magnific and Microsoft Designer, are deal-breakers for commercial work.",
-    "Daily allowances reward spreading sessions out; a generator that refills every few hours can beat a larger monthly cap.",
-    "Save prompts that worked, including style and composition details, so a good result is repeatable rather than a one-off accident."
-  ],
-  "faqs": [
-    {
-      "q": "Which free generator gives the most images?",
-      "a": "Leonardo's 150 daily Fast Tokens and Krea's 100 daily compute units are the most generous allowances, but costs vary by model and size. Magnific is clearest, at up to 20 generations per day. Spreading work across two daily allowances is also a sensible way to compare styles without paying for either tool."
-    },
-    {
-      "q": "Can I use free AI images commercially?",
-      "a": "Only where the licence allows it. Adobe describes its own Firefly model outputs as safe for commercial use, while Magnific free and Microsoft Designer are personal-use only and Krea Free excludes a commercial licence."
-    },
-    {
-      "q": "Why are Ideogram and Midjourney not included?",
-      "a": "Because they are not genuinely free for new users: Ideogram new accounts start with zero free credits, and Midjourney offers no free plan and no current free trial on its main service."
-    }
-  ],
-  "related": [
-    "leonardo-ai",
-    "guide-background-removers",
-    "microsoft-designer-image-creator"
-  ]
+ "breadcrumb_label": "AI Image Generators",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Skip tools with no real free tier: new Ideogram accounts start with zero free credits, and Midjourney has no free plan or current free trial, so neither belongs in a free guide.",
+  "Public free galleries mean competitors can see your prompts and images; do not test confidential product ideas there.",
+  "Personal-use and attribution terms, as on Magnific and Microsoft Designer, are deal-breakers for commercial work.",
+  "Daily allowances reward spreading sessions out; a generator that refills every few hours can beat a larger monthly cap.",
+  "Save prompts that worked, including style and composition details, so a good result is repeatable rather than a one-off accident."
+ ],
+ "faqs": [
+  {
+   "a": "Leonardo's 150 daily Fast Tokens and Krea's 100 daily compute units are the most generous allowances, but costs vary by model and size. Magnific is clearest, at up to 20 generations per day. Spreading work across two daily allowances is also a sensible way to compare styles without paying for either tool.",
+   "q": "Which free generator gives the most images?"
+  },
+  {
+   "a": "Only where the licence allows it. Adobe describes its own Firefly model outputs as safe for commercial use, while Magnific free and Microsoft Designer are personal-use only and Krea Free excludes a commercial licence.",
+   "q": "Can I use free AI images commercially?"
+  },
+  {
+   "a": "Because they are not genuinely free for new users: Ideogram new accounts start with zero free credits, and Midjourney offers no free plan and no current free trial on its main service.",
+   "q": "Why are Ideogram and Midjourney not included?"
+  }
+ ],
+ "intro": [
+  "Many image generators advertise a free plan that turns out to be a handful of trial credits. This guide only includes tools with a recurring free allowance worth using, and it is honest about public galleries and licence restrictions. Free limits were checked on December 13, 2026, because daily allowances and commercial terms change often.",
+  "Generous does not mean unrestricted. Some free images are public, some are personal-use only, and token costs vary by model and size, so a daily allowance is not a guaranteed image count. Read the licence line for each tool before using a free image in client or business work.",
+  "It also helps to match the generator to the image you need. Some tools are better for illustration, some for product-style scenes, and some for quick social graphics. A generous allowance is most valuable when it lets you iterate on prompts, compare variations, and discard the weak results instead of settling for the first image a tiny trial produced."
+ ],
+ "meta_description": "Compare AI image generators with genuinely generous free tiers, including daily allowances and licence limits checked in December 2026.",
+ "quick_picks": [
+  "Most generous daily tokens: Leonardo AI, with 150 Fast Tokens per day free.",
+  "Best daily compute allowance: Krea AI, with 100 compute units per day free.",
+  "Clearest daily image count: Magnific, formerly Freepik, with up to 20 generations per day.",
+  "Best rolling allowance: Playground AI, with up to five v3 images every three hours.",
+  "Best commercial-safety story: Adobe Firefly, with limited free daily generations."
+ ],
+ "related": [
+  "leonardo-ai",
+  "guide-background-removers",
+  "microsoft-designer-image-creator"
+ ],
+ "slug": "guide-ai-image-generators",
+ "status": "published",
+ "steps": [
+  "Write a specific prompt covering subject, style, lighting, and composition, then generate a small batch rather than one image.",
+  "Pick the strongest result and refine that direction with a revised prompt instead of starting over each time.",
+  "Check hands, text, logos, and faces at full size, because small previews hide the usual AI flaws.",
+  "Download the best version promptly, noting any daily download cap, and keep the prompt with the file.",
+  "Before publishing, confirm the licence for your plan covers that use, especially for business or client work."
+ ],
+ "title": "Best Free AI Image Generators with Generous Free Tiers",
+ "tools": [
+  {
+   "best_for": "Regular experimentation with presets and basic quality settings, refreshed every day rather than as a one-off trial.",
+   "free_limits": "Free accounts receive 150 Fast Tokens per day, resetting daily, with Auto model access only and public creations. Token costs vary by action, so there is no fixed guaranteed number of free images.",
+   "name": "Leonardo AI",
+   "official_url": "https://leonardo.ai",
+   "slug": "leonardo-ai"
+  },
+  {
+   "best_for": "Fast, playful generation including real-time models, where a daily refill suits short creative sessions.",
+   "free_limits": "Free gives 100 compute units per day with no credit card required, plus limited upscaling. It excludes some models, LoRA training, and a commercial licence, so paid work needs a paid plan.",
+   "name": "Krea AI",
+   "official_url": "https://www.krea.ai",
+   "slug": "krea-ai"
+  },
+  {
+   "best_for": "A predictable daily batch of images with the in-house model, alongside limited free stock downloads.",
+   "free_limits": "Free includes up to 20 AI image generations per day and 10 stock downloads per day. The free licence is personal use only with attribution required, so it does not cover commercial projects.",
+   "name": "Magnific (formerly Freepik) AI Image Generator",
+   "official_url": "https://www.magnific.com/ai/image-generator",
+   "slug": null
+  },
+  {
+   "best_for": "Casual creation spread through the day, using a rolling window instead of one daily reset.",
+   "free_limits": "Free allows up to five Playground v3 images every three hours, plus six monthly credits for other models and tools. Downloads are limited to two per day, and upscaling is a paid feature.",
+   "name": "Playground AI",
+   "official_url": "https://playgroundai.com",
+   "slug": "playground-ai"
+  },
+  {
+   "best_for": "Images where Adobe's training and commercial-use position matters, plus built-in image and video editors.",
+   "free_limits": "Free includes limited daily generations for images and video, but Adobe does not publish an exact number. Outputs from Adobe's own models are described as safe for commercial use; partner models are your responsibility.",
+   "name": "Adobe Firefly",
+   "official_url": "https://firefly.adobe.com",
+   "slug": "adobe-firefly"
+  },
+  {
+   "best_for": "Quick, simple images inside a familiar Microsoft design tool if you already have a Microsoft account.",
+   "free_limits": "Designer is free with a Microsoft account, but free AI creation is limited and no exact image cap is published. It is licensed for personal, non-commercial use, which rules out most business projects.",
+   "name": "Microsoft Designer Image Creator",
+   "official_url": "https://designer.microsoft.com",
+   "slug": "microsoft-designer-image-creator"
+  }
+ ],
+ "type": "guide"
 }
