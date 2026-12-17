@@ -1,41 +1,41 @@
 # SEO Audit — Ahyan Creations (ahyancreations.top)
 
-- **Date:** 2026-12-15
+- **Date:** 2026-12-17
 - **Origin:** https://ahyancreations.top
-- **Result:** PASS — 0 error(s), 0 warning(s)
-- **Posts checked:** 140 published
-- **HTML pages in repo root:** 157
-- **Sitemap URLs:** 156
-- **Feed items:** 140
+- **Result:** PASS — 0 error(s), 1 warning(s)
+- **Posts checked:** 160 published
+- **HTML pages in repo root:** 177
+- **Sitemap URLs:** 176
+- **Feed items:** 160
 - **Structure:** every post is a separate committed .html file in the repo root named from its full title (`<title-slug>.html`, e.g. `chatgpt-review-features-and-free-limits-explained.html`), served by Cloudflare Pages at the extensionless canonical `https://ahyancreations.top/<title-slug>` (100 tool-guide reviews + 40 Guides & How-Tos listicle/how-to guides, HowTo schema on the How-to guides); categories are `category/<category>.html` files at `/category/<category>`; home is `index.html` at `/`; company pages `about-us.html`, `contact-us.html` (Gmail compose form to support@ahyancreations.top), `privacy-policy.html` and `terms-of-service.html` are linked from every footer and in the sitemap (156 URLs, including the /visitors statistics page). All content is credited to Ahyan / Ahyan Creations LTD (byline, Article Person author, footer copyright).
 
 ## Check summary
 
 | Check | Passed | Total | Result |
 | --- | ---: | ---: | --- |
-| Post page exists (title-named file) | 140 | 140 | PASS |
-| Page filename from full title | 140 | 140 | PASS |
-| Exactly one H1 (= title) | 140 | 140 | PASS |
-| Canonical self-referencing (extensionless) | 140 | 140 | PASS |
-| Meta description 100-170 chars | 140 | 140 | PASS |
-| OpenGraph meta | 140 | 140 | PASS |
-| Twitter meta | 140 | 140 | PASS |
-| Meta robots index,follow | 140 | 140 | PASS |
-| JSON-LD WebPage+Article+BreadcrumbList+FAQPage | 140 | 140 | PASS |
-| JSON-LD URLs extensionless | 140 | 140 | PASS |
-| Internal links extensionless, no old slugs | 140 | 140 | PASS |
-| FAQ visible in HTML | 140 | 140 | PASS |
-| Exactly 3 related links resolving | 140 | 140 | PASS |
-| Alternatives/comparison table (caption + rows) | 140 | 140 | PASS |
-| Official link rel=nofollow | 140 | 140 | PASS |
-| Visible publish date | 140 | 140 | PASS |
-| Byline + author credit (Ahyan / Ahyan Creations LTD) | 140 | 140 | PASS |
-| Header menu (9 categories + About/Privacy/Terms/Contact) | 140 | 140 | PASS |
-| Footer company links + copyright credit | 140 | 140 | PASS |
-| Real-time view counter (placeholder + script, no fake count) | 140 | 140 | PASS |
-| Thumbnail hero image + og:image/twitter:image | 140 | 140 | PASS |
-| Word count 750-1000 | 140 | 140 | PASS |
-| Guide internal tool links >= 3 | 40 | 40 | PASS |
+| Post page exists (title-named file) | 160 | 160 | PASS |
+| Page filename from full title | 160 | 160 | PASS |
+| Exactly one H1 (= title) | 160 | 160 | PASS |
+| Canonical self-referencing (extensionless) | 160 | 160 | PASS |
+| Meta description 100-170 chars | 160 | 160 | PASS |
+| OpenGraph meta | 160 | 160 | PASS |
+| Twitter meta | 160 | 160 | PASS |
+| Meta robots index,follow | 160 | 160 | PASS |
+| JSON-LD WebPage+Article+BreadcrumbList+FAQPage | 160 | 160 | PASS |
+| JSON-LD URLs extensionless | 160 | 160 | PASS |
+| Internal links extensionless, no old slugs | 160 | 160 | PASS |
+| FAQ visible in HTML | 160 | 160 | PASS |
+| Exactly 3 related links resolving | 160 | 160 | PASS |
+| Alternatives/comparison table (caption + rows) | 160 | 160 | PASS |
+| Official link rel=nofollow | 160 | 160 | PASS |
+| Visible publish date | 160 | 160 | PASS |
+| Byline + author credit (Ahyan / Ahyan Creations LTD) | 160 | 160 | PASS |
+| Header menu (9 categories + About/Privacy/Terms/Contact) | 160 | 160 | PASS |
+| Footer company links + copyright credit | 160 | 160 | PASS |
+| Real-time view counter (placeholder + script, no fake count) | 160 | 160 | PASS |
+| Thumbnail hero image + og:image/twitter:image | 160 | 160 | PASS |
+| Word count 750-1000 | 160 | 160 | PASS |
+| Guide internal links >= 3 (tools + related) | 60 | 60 | PASS |
 | HowTo schema on How-to guides | 10 | 10 | PASS |
 | Titles unique across site | 1 | 1 | PASS |
 | Meta descriptions unique across site | 1 | 1 | PASS |
@@ -49,10 +49,10 @@
 | Free Limits Index page + dataset | 1 | 1 | PASS |
 | Visitors statistics page + API | 1 | 1 | PASS |
 | Sitemap exact URL set | 1 | 1 | PASS |
-| Sitemap lastmod on every URL | 156 | 156 | PASS |
+| Sitemap lastmod on every URL | 176 | 176 | PASS |
 | robots.txt Sitemap line | 1 | 1 | PASS |
 | posts.json counts | 1 | 1 | PASS |
-| posts.json entries match content | 140 | 140 | PASS |
+| posts.json entries match content | 160 | 160 | PASS |
 | content/posts-index.json matches posts.json | 1 | 1 | PASS |
 | feed.xml links extensionless title URLs | 1 | 1 | PASS |
 | feed.xml items | 1 | 1 | PASS |
@@ -61,23 +61,23 @@
 | assets/favicon.svg exists | 1 | 1 | PASS |
 | View counter Pages Function (KV binding VIEWS) | 1 | 1 | PASS |
 | Privacy Policy discloses aggregate view counting | 1 | 1 | PASS |
-| thumbnails.json covers 140/140 (free-license hosts, unique) | 1 | 1 | PASS |
+| thumbnails.json covers all posts (free-license hosts, unique) | 1 | 1 | PASS |
 | Sitemap image:image entries (one per post) | 1 | 1 | PASS |
 | feed.xml media:content thumbnails | 1 | 1 | PASS |
-| No orphan posts (linked from category page) | 140 | 140 | PASS |
+| No orphan posts (linked from category page) | 160 | 160 | PASS |
 | A-ADS unit iframe on homepage (no placeholder boxes) | 1 | 1 | PASS |
 | Adsterra 728x90 banner on homepage (only atOptions unit) | 1 | 1 | PASS |
 | A-ADS header/native/footer + Adsterra Native/300x250 on sample post | 1 | 1 | PASS |
-| No popunder/redirect patterns | 163 | 163 | PASS |
-| No AI-authorship credit (Ahyan / Ahyan Creations LTD) | 164 | 164 | PASS |
-| At most one Adsterra atOptions banner per page | 163 | 163 | PASS |
+| No popunder/redirect patterns | 183 | 183 | PASS |
+| No AI-authorship credit (Ahyan / Ahyan Creations LTD) | 184 | 184 | PASS |
+| At most one Adsterra atOptions banner per page | 183 | 183 | PASS |
 
 ## Failures
 
 None. Every check passed.
 ## Warnings
 
-None.
+- sitemap.xml: lastmod value(s) ['2026-12-17'] differ from 2026-12-17
 
 ## Honest note on rankings
 
