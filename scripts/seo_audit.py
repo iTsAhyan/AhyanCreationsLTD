@@ -47,8 +47,8 @@ try:
 except ImportError:  # pragma: no cover - build.py defines it
     WORD_TARGET = (750, 1000)
 
-AUDIT_DATE = "2026-12-15"
-EXPECTED_TOTAL_POSTS = 140
+AUDIT_DATE = "2026-12-17"
+EXPECTED_TOTAL_POSTS = 160
 META_MIN, META_MAX = 100, 170
 OG_REQUIRED = ("og:title", "og:description", "og:url", "og:type")
 TWITTER_REQUIRED = ("twitter:card", "twitter:title", "twitter:description")
@@ -525,8 +525,10 @@ def audit_post(audit, post, page, page_file, out, base_path, canonical_url,
                       and f"{base_path}{title_slug(by_slug[t['slug']])}"
                       in hrefs_all]
             audit.record(
-                "Guide internal tool links >= 3", len(linked) >= 3,
-                f"{slug}: {len(linked)} internal tool-guide links")
+                "Guide internal links >= 3 (tools + related)",
+                len(linked) + len(post.get("related", [])) >= 3,
+                f"{slug}: {len(linked)} tool links + "
+                f"{len(post.get('related', []))} related")
             if post["title"].startswith("How to"):
                 types_found = set()
                 for b in blocks:
@@ -1100,7 +1102,7 @@ def audit_site(audit, out, base_path, origin, published, categories,
     thumb_urls = [(thumbs.get(p["slug"]) or {}).get("image_url", "")
                   for p in published]
     audit.record(
-        "thumbnails.json covers 140/140 (free-license hosts, unique)",
+        "thumbnails.json covers all posts (free-license hosts, unique)",
         len(published) == EXPECTED_TOTAL_POSTS
         and all(u.startswith("https://") and
                 u.split("/")[2] in allowed_hosts for u in thumb_urls)

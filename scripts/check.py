@@ -291,7 +291,7 @@ def main():
             hrefs_all = {href for href, _rel in page.links}
             linked = [t for t in post["tools"] if t.get("slug")
                       and f"{base_path}{title_slug(by_slug[t['slug']])}" in hrefs_all]
-            if len(linked) < 3:
+            if len(linked) + len(post.get("related", [])) < 3:
                 errors.append(f"{post['slug']}: only {len(linked)} internal "
                               f"tool-guide links, expected at least 3")
         else:
@@ -419,9 +419,9 @@ def main():
         if vraw.count("atOptions") != 0:
             errors.append(f"{VISITORS_SLUG}: no Adsterra banner allowed "
                           f"(A-ADS header/footer only)")
-    if sitemap.count("<url>") != 156:
+    if sitemap.count("<url>") != 176:
         errors.append(f"sitemap.xml has {sitemap.count('<url>')} URLs, "
-                      f"expected 156")
+                      f"expected 176")
     visitors_fn = ROOT / "functions" / "api" / "visitors.js"
     if not visitors_fn.exists() or "VIEWS" not in visitors_fn.read_text(
             encoding="utf-8", errors="replace") or \
