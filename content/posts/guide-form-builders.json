@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "Form Builders",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Estimate monthly responses before choosing. Ten free responses is a trial, 100 suits a small club, and public lead forms need Tally, Google or Fillout.",
+  "Check where answers go. A form that feeds your spreadsheet, inbox or customer database automatically saves manual copying and missed enquiries.",
+  "Look at branding and trust. Free badges are fine for surveys, but a payment or application form may deserve your own domain and logo.",
+  "Respect privacy from the start: collect the minimum personal data, say why you need it, and delete old responses you no longer have a reason to keep."
+ ],
+ "faqs": [
+  {
+   "a": "Tally for most public forms, because unlimited responses with logic and payments free is hard to beat. Choose Google Forms for the simplest internal surveys, Fillout for database workflows, and Jotform when a ready-made template saves you design time.",
+   "q": "Which free form builder is best for most people?"
+  },
+  {
+   "a": "As few as the job allows. Lead forms often work with three to five questions, while detailed applications may need more. If a question will not change what you do next, cut it, and watch completion rates improve.",
+   "q": "How many questions should a form have?"
+  },
+  {
+   "a": "Yes with some builders: Tally and Fillout include Stripe payments on free plans, and Jotform allows a limited number of payment submissions. Payment processing fees still apply, and you should test a small real payment before launching publicly.",
+   "q": "Can I take payments through a free form?"
+  }
+ ],
+ "intro": [
+  "A good form quietly does serious work: collecting leads, registering event guests, gathering feedback or taking orders while you sleep. Modern form builders need no coding, work well on phones and send answers straight to a spreadsheet or inbox, so the hard part is choosing one whose free limits fit your volume.",
+  "This guide compares five options checked in December 2026. Response caps vary wildly, from unlimited to just ten a month, and that single number decides whether a free plan is a real tool or a demo. Features like logic, payments and file uploads also move between free and paid tiers.",
+  "For most people, Tally is the strongest free builder, with unlimited forms and responses. Google Forms is the simple default inside a Google account, Fillout suits database-driven workflows, Jotform offers huge templates within tighter caps, and Typeform looks beautiful but its free allowance suits testing only."
+ ],
+ "meta_description": "Compare free form builders including Tally, Google Forms, Fillout, Jotform and Typeform, with honest free response limits.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best overall free: Tally, with unlimited forms and responses, logic, payments and file uploads included free.",
+  "Best simple default: Google Forms, free with any Google account and answers flowing into Google Sheets.",
+  "Best for workflows: Fillout, with 1,000 free responses a month, logic, payments and database connections.",
+  "Best templates: Jotform, with a vast template library, capped at five forms and 100 submissions a month free."
+ ],
+ "related": [
+  "guide-free-email-marketing-tools",
+  "mailchimp",
+  "guide-ai-website-builders"
+ ],
+ "slug": "guide-form-builders",
+ "status": "published",
+ "steps": [
+  "Decide the one job of the form first, then ask only questions whose answers you will actually use. Every extra field costs you responses.",
+  "Put easy questions first and contact details near the end, once people are invested, and mark clearly which fields are required and why.",
+  "Use multiple choice, dropdowns and ratings where possible. Tidy answers are far easier to sort, chart and act on than paragraphs of free text.",
+  "Test the form on your own phone, submit a dummy answer, and check the notification, spreadsheet row and thank-you message all arrive correctly.",
+  "Share the link where your audience already is, explain how long it takes and what happens next, then close or update the form when the job is done."
+ ],
+ "title": "Best Free Form Builders for Surveys and Lead Capture",
+ "tools": [
+  {
+   "best_for": "Lead capture, surveys, registrations and order forms where you expect real volume and want a clean, document-style builder that feels fast to write in.",
+   "free_limits": "Tally's free plan includes unlimited forms, questions and responses within fair use, plus conditional logic, calculations, Stripe payments, signatures and file uploads up to 10MB. Free forms carry Tally branding; removing it and using custom domains need Pro.",
+   "name": "Tally",
+   "official_url": "https://tally.so",
+   "slug": null
+  },
+  {
+   "best_for": "Quick surveys, class quizzes, RSVPs and internal requests, especially when respondents already use Google accounts and you want answers in Sheets.",
+   "free_limits": "Google Forms is free with a Google account, with unlimited forms and up to 500,000 responses per form. Logic is limited to section branching, there are no payment fields, and file uploads require respondents to sign in to Google.",
+   "name": "Google Forms",
+   "official_url": "https://forms.google.com",
+   "slug": null
+  },
+  {
+   "best_for": "Forms connected to Airtable, Notion or a customer database, where each answer should update records, trigger workflows or take a payment.",
+   "free_limits": "Fillout's free plan includes unlimited forms and seats with 1,000 responses a month, conditional logic, multi-page forms, payments and file uploads up to 20MB each. Passing 1,000 responses in a month means upgrading or waiting for the reset.",
+   "name": "Fillout",
+   "official_url": "https://www.fillout.com",
+   "slug": null
+  },
+  {
+   "best_for": "Anyone who wants to start from a ready-made template for bookings, applications, payments or surveys instead of designing a form from blank.",
+   "free_limits": "Jotform's free Starter plan allows five active forms and 100 submissions a month, with 100MB of upload storage, 500 stored submissions and Jotform branding. It is feature-rich, but a successful form can outgrow the cap quickly.",
+   "name": "Jotform",
+   "official_url": "https://www.jotform.com",
+   "slug": null
+  },
+  {
+   "best_for": "Polished, conversational surveys and quizzes where one question at a time and strong design matter more than free volume.",
+   "free_limits": "Typeform's free plan allows unlimited forms but only ten responses a month across all of them, with no payments or file uploads. That suits testing a design; any live lead or survey form will need a paid plan almost immediately.",
+   "name": "Typeform",
+   "official_url": "https://www.typeform.com",
+   "slug": null
+  }
+ ],
+ "type": "guide"
+}

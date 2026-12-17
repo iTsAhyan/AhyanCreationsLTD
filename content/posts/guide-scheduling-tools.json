@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "Scheduling Tools",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Count your meeting types honestly. One standard call fits most free plans; a menu of services points straight to Cal.com's unlimited links.",
+  "Check reminders before choosing. No-shows drop when guests get an automatic email or text, and some free plans leave reminding entirely to you.",
+  "Think about payments and questions. Paid consultations, intake forms and routing to teammates are common reasons a free plan stops being enough.",
+  "Test the guest experience on a phone. If booking takes more than a minute or the time zone looks unclear, people will email you instead."
+ ],
+ "faqs": [
+  {
+   "a": "Cal.com for most individuals, because unlimited booking links and calendar connections remove the limits other free plans impose. Choose Calendly if one meeting type is enough and familiarity matters, or Google Calendar if you want everything inside your existing Google account.",
+   "q": "Which free scheduling tool is best for most people?"
+  },
+  {
+   "a": "Not if you connect all your calendars and keep them updated. The tool checks busy times before offering slots, but events you never added, or a second calendar you forgot to connect, can still cause clashes, so review your setup monthly.",
+   "q": "Will a scheduling link double-book me?"
+  },
+  {
+   "a": "Send a confirmation immediately, remind guests the day before and an hour before where your plan allows, include the video link in every message, and ask one question at booking so guests have invested a little effort in showing up.",
+   "q": "How do I reduce no-shows from booked meetings?"
+  }
+ ],
+ "intro": [
+  "Booking a meeting by email can eat six messages: you propose times, they counter, someone forgets the time zone. A scheduling tool fixes that with one link showing your real availability, so the other person picks a slot and both calendars update automatically with the meeting details attached.",
+  "This guide compares five free options checked in December 2026. Most free plans allow just one event type or booking page, which is fine for one kind of call. One tool here is far more generous for individuals, so read the limits before printing a link in your email signature.",
+  "For most solo professionals, Cal.com is the strongest free pick, with unlimited booking links and calendars. Calendly remains the familiar name for a single meeting type, Google Calendar suits Google users, Doodle handles group polls, and HubSpot ties bookings to a free customer database."
+ ],
+ "meta_description": "Compare free scheduling tools including Cal.com, Calendly, Google Calendar, Doodle and HubSpot, with honest free booking limits.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best free plan overall: Cal.com, with unlimited event types and calendars for one user, plus payment options.",
+  "Best known name: Calendly, simple and trusted, but free use stops at one event type and one calendar.",
+  "Best for Google users: Google Calendar appointment schedules, with one booking page on a personal account.",
+  "Best for group decisions: Doodle, whose free plan includes one group poll for finding a time everyone can make."
+ ],
+ "related": [
+  "guide-ai-meeting-note-takers",
+  "fireflies-ai",
+  "guide-social-media-tools"
+ ],
+ "slug": "guide-scheduling-tools",
+ "status": "published",
+ "steps": [
+  "Connect every calendar that holds real commitments, including personal ones, so the tool never offers a slot when you are already busy elsewhere.",
+  "Set working hours, buffers between meetings and a minimum notice period. Fifteen minutes of breathing room prevents back-to-back calls running late all day.",
+  "Write a clear event title, duration and description, and add questions that save time later, such as what the meeting is about and a phone number.",
+  "Book a test meeting with yourself from a different email address and check the confirmation, calendar invite, time zone and video link all read correctly.",
+  "Share the link where bookings start: your email signature, website contact page and social profiles, with one line explaining what the call is for."
+ ],
+ "title": "Best Free Calendar Scheduling Tools to Book Meetings Faster",
+ "tools": [
+  {
+   "best_for": "Solo consultants, freelancers and coaches who offer several meeting lengths or services and want every calendar checked for conflicts before anyone books.",
+   "free_limits": "The free plan is free forever for one user with unlimited event types and calendars, email and SMS notifications, many integrations and Stripe or PayPal payments. Teams, round-robin routing and removing branding need a paid plan.",
+   "name": "Cal.com",
+   "official_url": "https://cal.com",
+   "slug": null
+  },
+  {
+   "best_for": "Anyone who wants the booking link clients already recognise, for one standard call such as a 30-minute introduction or consultation.",
+   "free_limits": "Calendly's free plan includes one event type, one calendar connection, one-to-one scheduling and a customisable booking page, with no stated cap on meetings. A second meeting length, group events or payment collection means upgrading.",
+   "name": "Calendly",
+   "official_url": "https://calendly.com",
+   "slug": null
+  },
+  {
+   "best_for": "People who already live in Google Calendar and want a simple booking page without adding another account or learning a new service.",
+   "free_limits": "A personal Google account can create a single booking page. More schedules, automatic email reminders, checking availability across several calendars and accepting payments need an eligible Google Workspace or Google One subscription, so free use stays basic.",
+   "name": "Google Calendar Appointment Schedules",
+   "official_url": "https://calendar.google.com",
+   "slug": null
+  },
+  {
+   "best_for": "Organising a group meeting where no single host controls the time, such as a committee, class reunion or project kickoff across companies.",
+   "free_limits": "Doodle's free plan includes one group poll, one booking page, one one-to-one and a basic sign-up sheet, with ads shown. That covers occasional use; regular organisers will want unlimited polls, deadlines and reminders on a paid plan.",
+   "name": "Doodle",
+   "official_url": "https://doodle.com",
+   "slug": null
+  },
+  {
+   "best_for": "Salespeople and small businesses who want each booked call saved against a contact record in HubSpot's free customer relationship tools.",
+   "free_limits": "HubSpot's free tools cover up to two users with a maximum of one personal meetings link, and the page carries HubSpot branding. Team links, custom questions and removing branding need a paid Sales Hub seat.",
+   "name": "HubSpot Meetings",
+   "official_url": "https://www.hubspot.com",
+   "slug": null
+  }
+ ],
+ "type": "guide"
+}

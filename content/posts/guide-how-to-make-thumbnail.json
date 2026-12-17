@@ -1,1 +1,90 @@
-{"breadcrumb_label":"Make a YouTube Thumbnail","category":"Guides & How-Tos","choosing_tips":["Avoid tiny screenshots, paragraphs of text and more than three competing objects; clarity beats decoration at small sizes.","Use an expressive real frame or photo where possible, and do not promise a result the video never delivers, because disappointed clicks hurt trust.","Keep faces, logos and key words away from edges and the bottom-right corner where YouTube overlays the video duration.","Check every stock image and font licence before commercial use, and replace premium-marked elements instead of exporting a watermark."],"faqs":[{"a":"Use 1280 by 720 pixels with a 16:9 ratio. That gives YouTube a sharp image for large screens while keeping the design simple enough to remain readable when reduced on phones and sidebars.","q":"What size should a YouTube thumbnail be?"},{"a":"Yes, if you use free templates and elements. Canva and Adobe Express watermark or restrict premium assets on free plans, while Photopea is free with ads and Pixelcut offers limited watermark-free exports.","q":"Can I make thumbnails free without a watermark?"},{"a":"Three to five large words is a practical target. Let the title explain the topic and use thumbnail text for the result, surprise or contrast, such as a before-and-after promise viewers can read instantly.","q":"How many words should a thumbnail have?"}],"intro":["A good thumbnail has one clear subject, a few large words and enough contrast to survive being shrunk beside competing videos on a phone. You do not need expensive software: a template editor, a photo editor for cutouts, and a properly licensed background image are enough for most channels.","Free limits were checked on December 15, 2026. Design for YouTube's recommended 1280 by 720 pixel size, keep important faces and words away from the bottom-right duration badge, and test the finished image at a very small size before uploading it to the video.","Start in Canva or Adobe Express if you want templates, move to Photopea when you need layers and precise masking, use Pixelcut to remove a background quickly, and search Pexels for free photos you can legally build into the design. Save a reusable layout so each new video looks like part of the same channel. A consistent face position, font and colour palette also helps returning viewers recognise your videos before they read a single word in the feed."],"meta_description":"Learn how to make a free YouTube thumbnail online with Canva, Adobe Express, Photopea, Pixelcut and Pexels, including size, text and export tips.","published_date":"2026-12-15","quick_picks":["Fastest for beginners: Canva, using a YouTube thumbnail template, free elements and large text you can duplicate for every upload.","Best polished templates: Adobe Express, with free templates, fonts and stock, while premium assets require care before export.","Best precise control: Photopea, a free browser photo editor for layers, masks, cutouts and exact placement without installing software.","Best supporting tools: Pixelcut for background removal and Pexels for free background photos that can be used commercially inside a design."],"related":["guide-youtube-creator-tools","canva","guide-background-removers"],"slug":"guide-how-to-make-thumbnail","status":"published","steps":["Choose one promise from the video and write three to five thumbnail words that add curiosity instead of repeating the full title.","Create a 1280 by 720 canvas, place one large face, product or result on one side, and leave clean space for the words.","Remove the subject background if needed, add a thick outline or shadow, then set text in a heavy font with strong contrast.","Shrink the design to phone size, squint at it, and remove any element that does not help a viewer understand the video instantly.","Export as JPG or PNG, keep the file under YouTube's upload limit, save the editable master, and reuse the layout with fresh colours next time."],"title":"How to Make a YouTube Thumbnail Free Online","tools":[{"best_for":"Beginners and busy creators who want ready-made YouTube thumbnail templates, drag-and-drop text, shapes, stickers and a layout they can copy for future videos.","free_limits":"Canva Free costs $0 for one person, with 1.6M+ templates, millions of free assets and 5GB storage. Premium templates and elements are watermarked for free users, and Background Remover and most Magic Studio tools are Pro features.","name":"Canva","official_url":"https://www.canva.com","slug":"canva"},{"best_for":"Creators who prefer Adobe-style templates, fonts and stock, and who may reuse the same design system for Shorts covers, community posts and channel banners.","free_limits":"Free costs $0 with no credit card, 5GB storage, 345,000+ templates and 1M+ royalty-free Adobe Stock assets listed. Premium templates and assets need Premium, and free generative AI is only described as limited, with no exact daily number published.","name":"Adobe Express","official_url":"https://www.adobe.com/express","slug":"adobe-express"},{"best_for":"Detailed thumbnails with layered cutouts, outlines, shadows, colour correction and exact control over a face, product or screenshot taken from the video itself.","free_limits":"The editor is free for any purpose, including commercial work, and the free version shows advertisements. Premium mainly removes ads and adds more Peadrive storage, history steps and AI credits; save your master file locally before closing the tab.","name":"Photopea","official_url":"https://www.photopea.com","slug":"photopea"},{"best_for":"Removing the background from a presenter, product or object so it can sit on a bold colour or scene, plus quick image cleanup before assembling the thumbnail.","free_limits":"Free costs $0 with limited background removal, limited upscaling and exports without a watermark. Free full-resolution downloads are limited by device and sign-in, commonly 2 a day in a phone browser or 3 a day with a free sign-in.","name":"Pixelcut","official_url":"https://www.pixelcut.ai","slug":"pixelcut"},{"best_for":"Finding a strong background photo, texture, workplace, city or object image when you do not have a suitable still frame from your own recording.","free_limits":"Photos and videos can be downloaded and used free for personal and commercial purposes without attribution, and no paid tier or ordinary daily download cap was found. Do not resell content standalone or imply endorsement by identifiable people or brands.","name":"Pexels","official_url":"https://www.pexels.com","slug":"pexels"}],"type":"guide"}
+{
+ "breadcrumb_label": "Make a YouTube Thumbnail",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Avoid tiny screenshots, paragraphs of text and more than three competing objects; clarity beats decoration at small sizes.",
+  "Use an expressive real frame or photo where possible, and do not promise a result the video never delivers, because disappointed clicks hurt trust.",
+  "Keep faces, logos and key words away from edges and the bottom-right corner where YouTube overlays the video duration.",
+  "Check every stock image and font licence before commercial use, and replace premium-marked elements instead of exporting a watermark."
+ ],
+ "faqs": [
+  {
+   "a": "Use 1280 by 720 pixels with a 16:9 ratio. That gives YouTube a sharp image for large screens while keeping the design simple enough to remain readable when reduced on phones and sidebars.",
+   "q": "What size should a YouTube thumbnail be?"
+  },
+  {
+   "a": "Yes, if you use free templates and elements. Canva and Adobe Express watermark or restrict premium assets on free plans, while Photopea is free with ads and Pixelcut offers limited watermark-free exports.",
+   "q": "Can I make thumbnails free without a watermark?"
+  },
+  {
+   "a": "Three to five large words is a practical target. Let the title explain the topic and use thumbnail text for the result, surprise or contrast, such as a before-and-after promise viewers can read instantly.",
+   "q": "How many words should a thumbnail have?"
+  }
+ ],
+ "intro": [
+  "A good thumbnail has one clear subject, a few large words and enough contrast to survive being shrunk beside competing videos on a phone. You do not need expensive software: a template editor, a photo editor for cutouts, and a properly licensed background image are enough for most channels.",
+  "Free limits were checked on December 15, 2026. Design for YouTube's recommended 1280 by 720 pixel size, keep important faces and words away from the bottom-right duration badge, and test the finished image at a very small size before uploading it to the video.",
+  "Start in Canva or Adobe Express if you want templates, move to Photopea when you need layers and precise masking, use Pixelcut to remove a background quickly, and search Pexels for free photos you can legally build into the design. Save a reusable layout so each new video looks like part of the same channel. A consistent face position, font and colour palette also helps returning viewers recognise your videos before they read a single word in the feed."
+ ],
+ "meta_description": "Learn how to make a free YouTube thumbnail online with Canva, Adobe Express, Photopea, Pixelcut and Pexels, including size, text and export tips.",
+ "published_date": "2026-12-15",
+ "quick_picks": [
+  "Fastest for beginners: Canva, using a YouTube thumbnail template, free elements and large text you can duplicate for every upload.",
+  "Best polished templates: Adobe Express, with free templates, fonts and stock, while premium assets require care before export.",
+  "Best precise control: Photopea, a free browser photo editor for layers, masks, cutouts and exact placement without installing software.",
+  "Best supporting tools: Pixelcut for background removal and Pexels for free background photos that can be used commercially inside a design."
+ ],
+ "related": [
+  "guide-youtube-creator-tools",
+  "canva",
+  "guide-background-removers"
+ ],
+ "slug": "guide-how-to-make-thumbnail",
+ "status": "published",
+ "steps": [
+  "Choose one promise from the video and write three to five thumbnail words that add curiosity instead of repeating the full title.",
+  "Create a 1280 by 720 canvas, place one large face, product or result on one side, and leave clean space for the words.",
+  "Remove the subject background if needed, add a thick outline or shadow, then set text in a heavy font with strong contrast.",
+  "Shrink the design to phone size, squint at it, and remove any element that does not help a viewer understand the video instantly.",
+  "Export as JPG or PNG, keep the file under YouTube's upload limit, save the editable master, and reuse the layout with fresh colours next time."
+ ],
+ "title": "How to Make a YouTube Thumbnail Free Online",
+ "tools": [
+  {
+   "best_for": "Beginners and busy creators who want ready-made YouTube thumbnail templates, drag-and-drop text, shapes, stickers and a layout they can copy for future videos.",
+   "free_limits": "Canva Free costs $0 for one person, with 1.6M+ templates, millions of free assets and 5GB storage. Premium templates and elements are watermarked for free users, and Background Remover and most Magic Studio tools are Pro features.",
+   "name": "Canva",
+   "official_url": "https://www.canva.com",
+   "slug": "canva"
+  },
+  {
+   "best_for": "Creators who prefer Adobe-style templates, fonts and stock, and who may reuse the same design system for Shorts covers, community posts and channel banners.",
+   "free_limits": "Free costs $0 with no credit card, 5GB storage, 345,000+ templates and 1M+ royalty-free Adobe Stock assets listed. Premium templates and assets need Premium, and free generative AI is only described as limited, with no exact daily number published.",
+   "name": "Adobe Express",
+   "official_url": "https://www.adobe.com/express",
+   "slug": "adobe-express"
+  },
+  {
+   "best_for": "Detailed thumbnails with layered cutouts, outlines, shadows, colour correction and exact control over a face, product or screenshot taken from the video itself.",
+   "free_limits": "The editor is free for any purpose, including commercial work, and the free version shows advertisements. Premium mainly removes ads and adds more Peadrive storage, history steps and AI credits; save your master file locally before closing the tab.",
+   "name": "Photopea",
+   "official_url": "https://www.photopea.com",
+   "slug": "photopea"
+  },
+  {
+   "best_for": "Removing the background from a presenter, product or object so it can sit on a bold colour or scene, plus quick image cleanup before assembling the thumbnail.",
+   "free_limits": "Free costs $0 with limited background removal, limited upscaling and exports without a watermark. Free full-resolution downloads are limited by device and sign-in, commonly 2 a day in a phone browser or 3 a day with a free sign-in.",
+   "name": "Pixelcut",
+   "official_url": "https://www.pixelcut.ai",
+   "slug": "pixelcut"
+  },
+  {
+   "best_for": "Finding a strong background photo, texture, workplace, city or object image when you do not have a suitable still frame from your own recording.",
+   "free_limits": "Photos and videos can be downloaded and used free for personal and commercial purposes without attribution, and no paid tier or ordinary daily download cap was found. Do not resell content standalone or imply endorsement by identifiable people or brands.",
+   "name": "Pexels",
+   "official_url": "https://www.pexels.com",
+   "slug": "pexels"
+  }
+ ],
+ "type": "guide"
+}

@@ -1,81 +1,81 @@
 {
-  "slug": "guide-summarize-pdfs",
-  "type": "guide",
-  "title": "How to Summarize Long PDFs Free Using AI Tools",
-  "meta_description": "Summarize long PDFs free with NotebookLM, ChatGPT, Claude or Smallpdf, with upload limits and a step-by-step method checked on December 13, 2026.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "Summarize PDFs",
-  "status": "published",
-  "intro": [
-    "A 200-page report, textbook chapter or contract does not need to be read cover to cover before you know whether it matters. Modern AI tools can summarise a PDF, answer questions about it and pull out action points, but they differ in upload size, citations and how often free users hit a limit. We checked the free limits below on December 13, 2026, including which popular PDF sites actually summarise for free.",
-    "Google NotebookLM is the strongest free starting point for long documents because answers are grounded in your sources with citations. ChatGPT and Claude are better when you want a summary in a particular style or follow-up writing help. Smallpdf has an AI summarizer with free limits, while iLovePDF's AI Summarizer is Premium-only, so do not plan a free workflow around it."
-  ],
-  "quick_picks": [
-    "Google NotebookLM: best free choice for long PDFs, research and cited answers from your own sources.",
-    "ChatGPT: best for flexible summaries, tables and follow-up questions in everyday language.",
-    "Claude: best for careful reading, structured briefs and working through dense documents section by section.",
-    "Smallpdf: best for a quick AI summary inside a familiar PDF toolkit, within tight free limits."
-  ],
-  "tools": [
-    {
-      "name": "Google NotebookLM",
-      "slug": "google-notebooklm",
-      "official_url": "https://notebook.google.com",
-      "best_for": "NotebookLM (now also called Gemini Notebook) answers from documents you add, with citations back to the source, plus source summaries, reports, mind maps and Audio Overviews. It is ideal for study, research and comparing several PDFs together.",
-      "free_limits": "Free with a Google account and no AI plan: up to 100 notebooks, 50 sources per notebook, and each source up to 500,000 words or 200 MB for uploads. Chat and generation have compute-based limits that refresh every 5 hours up to a weekly limit, with no fixed daily count published."
-    },
-    {
-      "name": "ChatGPT",
-      "slug": "chatgpt",
-      "official_url": "https://chatgpt.com",
-      "best_for": "ChatGPT suits readers who want control over the output: a one-paragraph brief, bullet points by chapter, a table of figures, or questions answered in plain language. It is also handy for turning a summary into an email or study notes.",
-      "free_limits": "The free plan includes unlimited text chats subject to abuse guardrails, but messages with uploads are limited, as are image creation and voice. OpenAI does not publish an exact daily cap for uploads, so very long or repeated PDF work can hit the limit without warning."
-    },
-    {
-      "name": "Claude",
-      "slug": "claude",
-      "official_url": "https://claude.ai",
-      "best_for": "Claude is a good choice for dense reports, academic papers and long documents where structure matters, producing clear headings, key arguments, evidence and caveats. Its writing style makes final briefs easy to share.",
-      "free_limits": "The free plan costs $0 and includes web search and file creation, but usage is limited every five hours and every week. Anthropic publishes no exact message count, and long chats or large files use up the allowance faster."
-    },
-    {
-      "name": "Smallpdf",
-      "slug": "smallpdf",
-      "official_url": "https://smallpdf.com",
-      "best_for": "Smallpdf bundles an AI summarizer and Chat with PDF alongside its merge, compress and convert tools, so it fits people already using it for document jobs. It is convenient for one-off summaries rather than a research library.",
-      "free_limits": "AI tools are limited on the free plan, with a 50 MB AI file-size limit on every plan and a 25,000 to 35,000 word document limit free versus 100,000 words on Pro. Most free tools also have a daily download limit, reported as about 2 conversions a day."
-    }
-  ],
-  "steps": [
-    "Choose the tool by length: NotebookLM for long or multiple PDFs, ChatGPT or Claude for a single document you will discuss, Smallpdf for a quick one-off.",
-    "Create a notebook or new chat and upload the PDF, checking it is text-based; scanned pages may need OCR first so the AI can read them.",
-    "Ask for a structured summary first: purpose, main findings, key numbers, conclusions and anything the document does not cover.",
-    "Follow up with specific questions, such as deadlines, risks or definitions, and ask for page references or citations for important claims.",
-    "Spot-check quotes, figures and dates against the original PDF before relying on the summary for study, work or decisions."
-  ],
-  "choosing_tips": [
-    "Never upload confidential contracts, medical records or client files to a free AI tool without checking its privacy terms and your obligations.",
-    "Ask for caveats and disagreements, not just conclusions, so the summary does not flatten a nuanced document.",
-    "Split very large PDFs into chapters if uploads fail, then summarise each part and combine the results.",
-    "Keep the original PDF linked beside your notes so every claim in the summary can be traced back quickly."
-  ],
-  "faqs": [
-    {
-      "q": "What is the best free tool for a very long PDF?",
-      "a": "Google NotebookLM, because free sources can hold up to 500,000 words or 200 MB per uploaded file, and answers cite your documents. Its chat limits are compute-based rather than a simple daily count, so heavy use can still pause until the quota refreshes."
-    },
-    {
-      "q": "Can iLovePDF summarize a PDF for free?",
-      "a": "No. In iLovePDF's official comparison, AI Summarizer and Translate PDF are Premium-only features, even though many organise and convert tools are free with per-task limits. Use NotebookLM, ChatGPT, Claude or Smallpdf's limited free AI tools instead."
-    },
-    {
-      "q": "Are AI summaries accurate enough to trust?",
-      "a": "They are good for orientation, structure and finding relevant sections, but numbers, dates and legal wording must be checked in the original. Prefer tools with citations, ask where a claim appears, and verify anything you will quote or act on."
-    }
-  ],
-  "related": [
-    "ilovepdf",
-    "guide-pdf-merge-split-compress",
-    "google-notebooklm"
-  ]
+ "breadcrumb_label": "Summarize PDFs",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Never upload confidential contracts, medical records or client files to a free AI tool without checking its privacy terms and your obligations.",
+  "Ask for caveats and disagreements, not just conclusions, so the summary does not flatten a nuanced document.",
+  "Split very large PDFs into chapters if uploads fail, then summarise each part and combine the results.",
+  "Keep the original PDF linked beside your notes so every claim in the summary can be traced back quickly."
+ ],
+ "faqs": [
+  {
+   "a": "Google NotebookLM, because free sources can hold up to 500,000 words or 200 MB per uploaded file, and answers cite your documents. Its chat limits are compute-based rather than a simple daily count, so heavy use can still pause until the quota refreshes.",
+   "q": "What is the best free tool for a very long PDF?"
+  },
+  {
+   "a": "No. In iLovePDF's official comparison, AI Summarizer and Translate PDF are Premium-only features, even though many organise and convert tools are free with per-task limits. Use NotebookLM, ChatGPT, Claude or Smallpdf's limited free AI tools instead.",
+   "q": "Can iLovePDF summarize a PDF for free?"
+  },
+  {
+   "a": "They are good for orientation, structure and finding relevant sections, but numbers, dates and legal wording must be checked in the original. Prefer tools with citations, ask where a claim appears, and verify anything you will quote or act on.",
+   "q": "Are AI summaries accurate enough to trust?"
+  }
+ ],
+ "intro": [
+  "A 200-page report, textbook chapter or contract does not need to be read cover to cover before you know whether it matters. Modern AI tools can summarise a PDF, answer questions about it and pull out action points, but they differ in upload size, citations and how often free users hit a limit. We checked the free limits below on December 13, 2026, including which popular PDF sites actually summarise for free.",
+  "Google NotebookLM is the strongest free starting point for long documents because answers are grounded in your sources with citations. ChatGPT and Claude are better when you want a summary in a particular style or follow-up writing help. Smallpdf has an AI summarizer with free limits, while iLovePDF's AI Summarizer is Premium-only, so do not plan a free workflow around it."
+ ],
+ "meta_description": "Summarize long PDFs free with NotebookLM, ChatGPT, Claude or Smallpdf, with upload limits and a step-by-step method checked on December 13, 2026.",
+ "quick_picks": [
+  "Google NotebookLM: best free choice for long PDFs, research and cited answers from your own sources.",
+  "ChatGPT: best for flexible summaries, tables and follow-up questions in everyday language.",
+  "Claude: best for careful reading, structured briefs and working through dense documents section by section.",
+  "Smallpdf: best for a quick AI summary inside a familiar PDF toolkit, within tight free limits."
+ ],
+ "related": [
+  "ilovepdf",
+  "guide-pdf-merge-split-compress",
+  "google-notebooklm"
+ ],
+ "slug": "guide-summarize-pdfs",
+ "status": "published",
+ "steps": [
+  "Choose the tool by length: NotebookLM for long or multiple PDFs, ChatGPT or Claude for a single document you will discuss, Smallpdf for a quick one-off.",
+  "Create a notebook or new chat and upload the PDF, checking it is text-based; scanned pages may need OCR first so the AI can read them.",
+  "Ask for a structured summary first: purpose, main findings, key numbers, conclusions and anything the document does not cover.",
+  "Follow up with specific questions, such as deadlines, risks or definitions, and ask for page references or citations for important claims.",
+  "Spot-check quotes, figures and dates against the original PDF before relying on the summary for study, work or decisions."
+ ],
+ "title": "How to Summarize Long PDFs Free Using AI Tools",
+ "tools": [
+  {
+   "best_for": "NotebookLM (now also called Gemini Notebook) answers from documents you add, with citations back to the source, plus source summaries, reports, mind maps and Audio Overviews. It is ideal for study, research and comparing several PDFs together.",
+   "free_limits": "Free with a Google account and no AI plan: up to 100 notebooks, 50 sources per notebook, and each source up to 500,000 words or 200 MB for uploads. Chat and generation have compute-based limits that refresh every 5 hours up to a weekly limit, with no fixed daily count published.",
+   "name": "Google NotebookLM",
+   "official_url": "https://notebook.google.com",
+   "slug": "google-notebooklm"
+  },
+  {
+   "best_for": "ChatGPT suits readers who want control over the output: a one-paragraph brief, bullet points by chapter, a table of figures, or questions answered in plain language. It is also handy for turning a summary into an email or study notes.",
+   "free_limits": "The free plan includes unlimited text chats subject to abuse guardrails, but messages with uploads are limited, as are image creation and voice. OpenAI does not publish an exact daily cap for uploads, so very long or repeated PDF work can hit the limit without warning.",
+   "name": "ChatGPT",
+   "official_url": "https://chatgpt.com",
+   "slug": "chatgpt"
+  },
+  {
+   "best_for": "Claude is a good choice for dense reports, academic papers and long documents where structure matters, producing clear headings, key arguments, evidence and caveats. Its writing style makes final briefs easy to share.",
+   "free_limits": "The free plan costs $0 and includes web search and file creation, but usage is limited every five hours and every week. Anthropic publishes no exact message count, and long chats or large files use up the allowance faster.",
+   "name": "Claude",
+   "official_url": "https://claude.ai",
+   "slug": "claude"
+  },
+  {
+   "best_for": "Smallpdf bundles an AI summarizer and Chat with PDF alongside its merge, compress and convert tools, so it fits people already using it for document jobs. It is convenient for one-off summaries rather than a research library.",
+   "free_limits": "AI tools are limited on the free plan, with a 50 MB AI file-size limit on every plan and a 25,000 to 35,000 word document limit free versus 100,000 words on Pro. Most free tools also have a daily download limit, reported as about 2 conversions a day.",
+   "name": "Smallpdf",
+   "official_url": "https://smallpdf.com",
+   "slug": "smallpdf"
+  }
+ ],
+ "type": "guide"
 }

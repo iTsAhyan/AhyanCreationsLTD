@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "File Transfer Tools",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Match the tool to the deadline. A queued free transfer is fine overnight, but a client waiting now needs a service that starts immediately.",
+  "Check link lifetime against the recipient's habits. Three days suits an office; thirty days suits family members who check email once a week.",
+  "Think about privacy before uploading sensitive files. Prefer passwords, short expiry and services that state where files are stored and when they are deleted.",
+  "Keep your own master copy. Transfer links expire by design, so never treat them as backup storage for the only version of important work."
+ ],
+ "faqs": [
+  {
+   "a": "SwissTransfer for most large sends, because 50GB per transfer, no account and up to 30 days of link life cover almost everything. Use Smash for files beyond that if you can wait, and TransferNow for quick everyday sends under 5GB.",
+   "q": "Which free file sharing tool is best for most people?"
+  },
+  {
+   "a": "Safer with precautions: compress files with a strong password, share the password separately, choose the shortest expiry that works and delete the transfer after download. For highly sensitive documents, use an encrypted service your organisation has approved instead.",
+   "q": "Is it safe to send sensitive files with these tools?"
+  },
+  {
+   "a": "Free links expire by time or download count, and some services delete files after the first download. Ask the sender for a fresh link, and next time download promptly and save the files somewhere you control rather than relying on the link.",
+   "q": "Why did my transfer link stop working?"
+  }
+ ],
+ "intro": [
+  "Email attachments fail exactly when the file matters: a video edit, a photo set, a design archive. File transfer tools solve this by uploading your files once and giving you a download link to share, with no need for the recipient to install anything or create an account.",
+  "This guide compares five free services checked in December 2026. Limits have changed a lot recently, especially at WeTransfer, so ignore old articles quoting its former allowance. Size caps, link expiry and queues differ enough that the right pick depends on how big and urgent your file is.",
+  "For most large sends, SwissTransfer is the easiest generous option, with up to 50GB per transfer and no account. Smash suits enormous files if you can wait in a queue, TransferNow is clean for everyday 5GB sends, Send Anywhere moves files device to device, and WeTransfer now suits only light use."
+ ],
+ "meta_description": "Compare free file sharing tools including SwissTransfer, Smash, TransferNow, Send Anywhere and WeTransfer, with honest size and expiry limits.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best overall free: SwissTransfer, sending up to 50GB per transfer with no account and links lasting up to 30 days.",
+  "Best for enormous files: Smash, with no stated size limit, though free transfers over 2GB wait in a queue.",
+  "Best everyday option: TransferNow, with 5GB per transfer, no sign-up and password protection included free.",
+  "Best device to device: Send Anywhere, moving up to 50GB with a six-digit key while both devices are online."
+ ],
+ "related": [
+  "guide-pdf-merge-split-compress",
+  "cloudconvert",
+  "guide-compress-images"
+ ],
+ "slug": "guide-file-transfer-tools",
+ "status": "published",
+ "steps": [
+  "Gather everything into one folder and compress it into a single archive, so the recipient downloads one file instead of chasing dozens of pieces.",
+  "Check the total size before uploading and pick a service whose free cap comfortably covers it, rather than discovering the limit at 90 percent.",
+  "Add a password for anything client-related or personal, and send that password through a different channel from the download link itself.",
+  "Write a short message with the link naming the contents, the file size and the expiry date, so the recipient downloads promptly instead of losing it.",
+  "Confirm the recipient has the files, then delete the transfer early if the service allows it, especially for contracts, identification or financial documents."
+ ],
+ "title": "Best Free File Sharing Tools to Send Large Files Online",
+ "tools": [
+  {
+   "best_for": "Sending big videos, photo sets and project archives to clients or family who should not need an account, with a link that lasts weeks not days.",
+   "free_limits": "SwissTransfer is free for transfers up to 50GB, with no account needed for sender or recipient, a choice of link lifetime from 1 to 30 days and up to 250 downloads. Files are hosted in Switzerland by Infomaniak.",
+   "name": "SwissTransfer",
+   "official_url": "https://www.swisstransfer.com",
+   "slug": null
+  },
+  {
+   "best_for": "Very large files that exceed other free caps, when the recipient can wait and you would rather queue than split an archive into pieces.",
+   "free_limits": "Smash states no file-size limit on its free plan, and links last up to seven days. The catch is priority: free transfers over 2GB wait in a queue behind paid transfers, which can delay processing by hours on busy days.",
+   "name": "Smash",
+   "official_url": "https://fromsmash.com",
+   "slug": null
+  },
+  {
+   "best_for": "Routine client deliveries under 5GB where you want a tidy link, password protection and virus scanning without registering an account first.",
+   "free_limits": "TransferNow sends up to 5GB per transfer for free with no sign-up, keeps files for up to seven days and includes password protection and antivirus scanning. Bigger or longer-lived transfers need a premium plan.",
+   "name": "TransferNow",
+   "official_url": "https://www.transfernow.net",
+   "slug": null
+  },
+  {
+   "best_for": "Moving files between your own phone and computer, or to someone beside you, without uploading everything to cloud storage first.",
+   "free_limits": "Send Anywhere moves up to 50GB directly between devices with a six-digit key while both are online, and free share links hold up to 10GB for about 48 hours. Key transfers need both sides present at the same time.",
+   "name": "Send Anywhere",
+   "official_url": "https://send-anywhere.com",
+   "slug": null
+  },
+  {
+   "best_for": "Occasional small sends to people who already know the name, where a familiar page matters more than generous limits.",
+   "free_limits": "WeTransfer's free plan now allows 10 transfers or 3GB in total, whichever comes first, in any rolling 30-day period, and links expire after up to three days. That is far tighter than its old reputation, so plan around the monthly quota.",
+   "name": "WeTransfer",
+   "official_url": "https://wetransfer.com",
+   "slug": null
+  }
+ ],
+ "type": "guide"
+}

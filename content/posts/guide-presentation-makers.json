@@ -1,82 +1,82 @@
 {
-  "slug": "guide-presentation-makers",
-  "type": "guide",
-  "title": "Best Free AI Presentation Makers for Fast Slide Decks",
-  "meta_description": "Compare free AI presentation makers Gamma, Canva and Napkin AI, plus Beautiful.ai's trial, with honest credit, branding and export limits.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "Presentation Makers",
-  "status": "published",
-  "intro": [
-    "AI presentation makers can turn rough notes into a structured deck in minutes, but free plans differ sharply: some give one-time credits that never refresh, some brand every export, and one well-known option has no free plan at all. Knowing that before you build a long deck saves you from finishing slides you cannot export cleanly.",
-    "This guide compares tools for a first draft, a designed deck you will present yourself, and visual slides that explain a process. Free limits were checked on December 13, 2026. Treat AI output as a draft: check every fact, number and image, shorten the text, and rehearse from the slides rather than reading them aloud.",
-    "If you present often for work, a paid plan may be worth it for branding and exports. For a school project, pitch draft or one-off talk, the free routes below are enough if you plan around their caps. A good test is to build one real slide with your own title, chart and image in each candidate tool, because sample decks hide problems with dense content, small text and awkward tables. Spend ten minutes on that test and the right choice usually becomes obvious."
-  ],
-  "quick_picks": [
-    "Best fast first draft: Gamma, if its one-time free credits cover your deck.",
-    "Best all-round free design: Canva, with a large free template library and manual control.",
-    "Best diagrams and infographics: Napkin AI for turning text into editable visuals.",
-    "Best polished trial: Beautiful.ai, but only as a 14-day card-required trial, not free forever."
-  ],
-  "tools": [
-    {
-      "name": "Gamma",
-      "slug": "gamma",
-      "official_url": "https://gamma.app",
-      "best_for": "Turning a prompt, pasted notes or an imported document into a card-based deck quickly, then restyling and rearranging sections without fighting a traditional slide layout.",
-      "free_limits": "Free starts with 400 one-time AI credits that do not refresh, although referrals can add more. Generations are limited to about 10 cards, and free exports reportedly carry a Made with Gamma badge."
-    },
-    {
-      "name": "Canva",
-      "slug": "canva",
-      "official_url": "https://www.canva.com",
-      "best_for": "Presentations you want to design properly, using free templates, photos, charts and animations, with easy sharing and comments for teammates or classmates.",
-      "free_limits": "Free is permanent, with 5GB storage and many free templates and assets. Premium elements are watermarked, monthly AI use is limited, and Background Remover and most Magic Studio tools need Pro."
-    },
-    {
-      "name": "Napkin AI",
-      "slug": "napkin-ai",
-      "official_url": "https://www.napkin.ai",
-      "best_for": "Explaining a process, timeline or comparison inside a deck, by turning selected text into editable flowcharts, diagrams and infographics you can then place on slides.",
-      "free_limits": "Free includes 500 AI credits per week, roughly one credit per selected word, plus unlimited visual editing and PNG and PDF export. Napkin branding stays on free visuals and slide export is limited."
-    },
-    {
-      "name": "Beautiful.ai",
-      "slug": "beautiful-ai",
-      "official_url": "https://www.beautiful.ai",
-      "best_for": "A polished business deck during a short trial, where Smart Slide layouts keep content balanced as you edit and a theme can match company colours and fonts.",
-      "free_limits": "There is no permanent free plan. The 14-day Pro or Team trial needs a credit card and charges automatically if you do not cancel, although students with a valid .edu email can get a year free."
-    }
-  ],
-  "steps": [
-    "Write your outline first: one message per slide, with the evidence or example that supports it, before asking any AI to design anything.",
-    "Paste the outline into Gamma for a fast draft, or start from a Canva template if layout and brand control matter more than speed.",
-    "Cut the generated text hard, replace generic images, and add a Napkin visual only where a diagram explains something words cannot.",
-    "Check every fact, chart and quotation against your source, because fluent slide text can still be wrong.",
-    "Export early in the format you need and open the file elsewhere, so branding, font or export limits do not surprise you on the day. Keep speaker notes separate from slide text, so the audience sees the headline while you keep the detail, examples and timings in front of you during the talk itself."
-  ],
-  "choosing_tips": [
-    "Count your slides before spending Gamma credits; long decks may need splitting or a different tool.",
-    "If a clean, unbranded export matters, test that first, since free badges and watermarks are common.",
-    "Choose Canva for collaboration and templates, Napkin for diagrams, and a trial only when you will actually finish within it.",
-    "Keep a local copy of your outline and images so you can rebuild the deck elsewhere if credits run out. Print or project one slide from the back of the room if you can; text that looks fine on a laptop often disappears on a projector."
-  ],
-  "faqs": [
-    {
-      "q": "Which free presentation maker is best for a long deck?",
-      "a": "Canva is usually safer for a long deck because its free plan is permanent and template-based. Gamma is faster for a first draft, but its free credits are one-time and each generation is limited in length."
-    },
-    {
-      "q": "Can I remove branding from free exports?",
-      "a": "Often not. Gamma free exports reportedly carry a badge and Napkin branding cannot be removed on Free. Check a test export before building the whole deck, or budget for one month of a paid plan."
-    },
-    {
-      "q": "Is Beautiful.ai free?",
-      "a": "Not as a permanent plan. It offers a 14-day trial that requires a credit card and charges if you do not cancel. Students with a valid .edu email are the exception, with a year free through its education plan."
-    }
-  ],
-  "related": [
-    "gamma",
-    "guide-logo-generators",
-    "beautiful-ai"
-  ]
+ "breadcrumb_label": "Presentation Makers",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Count your slides before spending Gamma credits; long decks may need splitting or a different tool.",
+  "If a clean, unbranded export matters, test that first, since free badges and watermarks are common.",
+  "Choose Canva for collaboration and templates, Napkin for diagrams, and a trial only when you will actually finish within it.",
+  "Keep a local copy of your outline and images so you can rebuild the deck elsewhere if credits run out. Print or project one slide from the back of the room if you can; text that looks fine on a laptop often disappears on a projector."
+ ],
+ "faqs": [
+  {
+   "a": "Canva is usually safer for a long deck because its free plan is permanent and template-based. Gamma is faster for a first draft, but its free credits are one-time and each generation is limited in length.",
+   "q": "Which free presentation maker is best for a long deck?"
+  },
+  {
+   "a": "Often not. Gamma free exports reportedly carry a badge and Napkin branding cannot be removed on Free. Check a test export before building the whole deck, or budget for one month of a paid plan.",
+   "q": "Can I remove branding from free exports?"
+  },
+  {
+   "a": "Not as a permanent plan. It offers a 14-day trial that requires a credit card and charges if you do not cancel. Students with a valid .edu email are the exception, with a year free through its education plan.",
+   "q": "Is Beautiful.ai free?"
+  }
+ ],
+ "intro": [
+  "AI presentation makers can turn rough notes into a structured deck in minutes, but free plans differ sharply: some give one-time credits that never refresh, some brand every export, and one well-known option has no free plan at all. Knowing that before you build a long deck saves you from finishing slides you cannot export cleanly.",
+  "This guide compares tools for a first draft, a designed deck you will present yourself, and visual slides that explain a process. Free limits were checked on December 13, 2026. Treat AI output as a draft: check every fact, number and image, shorten the text, and rehearse from the slides rather than reading them aloud.",
+  "If you present often for work, a paid plan may be worth it for branding and exports. For a school project, pitch draft or one-off talk, the free routes below are enough if you plan around their caps. A good test is to build one real slide with your own title, chart and image in each candidate tool, because sample decks hide problems with dense content, small text and awkward tables. Spend ten minutes on that test and the right choice usually becomes obvious."
+ ],
+ "meta_description": "Compare free AI presentation makers Gamma, Canva and Napkin AI, plus Beautiful.ai's trial, with honest credit, branding and export limits.",
+ "quick_picks": [
+  "Best fast first draft: Gamma, if its one-time free credits cover your deck.",
+  "Best all-round free design: Canva, with a large free template library and manual control.",
+  "Best diagrams and infographics: Napkin AI for turning text into editable visuals.",
+  "Best polished trial: Beautiful.ai, but only as a 14-day card-required trial, not free forever."
+ ],
+ "related": [
+  "gamma",
+  "guide-logo-generators",
+  "beautiful-ai"
+ ],
+ "slug": "guide-presentation-makers",
+ "status": "published",
+ "steps": [
+  "Write your outline first: one message per slide, with the evidence or example that supports it, before asking any AI to design anything.",
+  "Paste the outline into Gamma for a fast draft, or start from a Canva template if layout and brand control matter more than speed.",
+  "Cut the generated text hard, replace generic images, and add a Napkin visual only where a diagram explains something words cannot.",
+  "Check every fact, chart and quotation against your source, because fluent slide text can still be wrong.",
+  "Export early in the format you need and open the file elsewhere, so branding, font or export limits do not surprise you on the day. Keep speaker notes separate from slide text, so the audience sees the headline while you keep the detail, examples and timings in front of you during the talk itself."
+ ],
+ "title": "Best Free AI Presentation Makers for Fast Slide Decks",
+ "tools": [
+  {
+   "best_for": "Turning a prompt, pasted notes or an imported document into a card-based deck quickly, then restyling and rearranging sections without fighting a traditional slide layout.",
+   "free_limits": "Free starts with 400 one-time AI credits that do not refresh, although referrals can add more. Generations are limited to about 10 cards, and free exports reportedly carry a Made with Gamma badge.",
+   "name": "Gamma",
+   "official_url": "https://gamma.app",
+   "slug": "gamma"
+  },
+  {
+   "best_for": "Presentations you want to design properly, using free templates, photos, charts and animations, with easy sharing and comments for teammates or classmates.",
+   "free_limits": "Free is permanent, with 5GB storage and many free templates and assets. Premium elements are watermarked, monthly AI use is limited, and Background Remover and most Magic Studio tools need Pro.",
+   "name": "Canva",
+   "official_url": "https://www.canva.com",
+   "slug": "canva"
+  },
+  {
+   "best_for": "Explaining a process, timeline or comparison inside a deck, by turning selected text into editable flowcharts, diagrams and infographics you can then place on slides.",
+   "free_limits": "Free includes 500 AI credits per week, roughly one credit per selected word, plus unlimited visual editing and PNG and PDF export. Napkin branding stays on free visuals and slide export is limited.",
+   "name": "Napkin AI",
+   "official_url": "https://www.napkin.ai",
+   "slug": "napkin-ai"
+  },
+  {
+   "best_for": "A polished business deck during a short trial, where Smart Slide layouts keep content balanced as you edit and a theme can match company colours and fonts.",
+   "free_limits": "There is no permanent free plan. The 14-day Pro or Team trial needs a credit card and charges automatically if you do not cancel, although students with a valid .edu email can get a year free.",
+   "name": "Beautiful.ai",
+   "official_url": "https://www.beautiful.ai",
+   "slug": "beautiful-ai"
+  }
+ ],
+ "type": "guide"
 }

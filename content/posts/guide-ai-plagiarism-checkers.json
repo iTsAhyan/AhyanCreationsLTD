@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "AI Plagiarism Checkers",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Match the cap to your document: a 5,000-word dissertation chapter needs a monthly allowance or patient chunking, not a single 1,000-word box.",
+  "Check privacy terms before pasting unpublished, confidential or client text, because some free tools may retain or review submissions to improve their systems.",
+  "Remember what free tools cannot see: private student submissions and paywalled journals, so a clean free score never guarantees a clean university Turnitin result.",
+  "Test one checker with a paragraph you know is copied from a public page; if it misses that, do not trust its clean verdict on your own work."
+ ],
+ "faqs": [
+  {
+   "a": "DupliChecker for a fast one-off check with no account, and GPTZero if you check work every week and want a 10,000-word monthly allowance. For a long paper, SmallSEOTools lets you work through it in repeated 1,000-word sections, accepting that each section gets its own percentage.",
+   "q": "Which free plagiarism checker is best for most students?"
+  },
+  {
+   "a": "There is no universal safe number. Schools and publishers set their own thresholds, and a low score can still hide one copied paragraph while a higher score may be only quotations and references. Judge the highlighted passages themselves, not just the headline percentage.",
+   "q": "What similarity percentage is safe?"
+  },
+  {
+   "a": "No. Free web checkers compare against public web pages, while institutional tools also search private student submissions and licensed publications. Use free checks to fix obvious problems early, and follow your institution's own submission process for the official result.",
+   "q": "Can a free checker replace Turnitin?"
+  }
+ ],
+ "intro": [
+  "A similarity score can save an essay, a blog post or a client article, but only if you understand what it means. A free plagiarism checker compares your text against web pages and highlights matching passages, so you can fix forgotten citations, over-close paraphrasing and copied sentences before anyone else sees them.",
+  "Free limits were checked in December 2026, and they matter more than marketing claims. Well-known names such as Grammarly and QuillBot keep plagiarism checking on paid plans, so this guide sticks to tools with a genuinely free check. Expect short word caps, ads on some sites, and no access to the private student-paper databases universities use.",
+  "If you want one quick check with no sign-up, start with DupliChecker. Choose GPTZero for a monthly allowance with source links, Quetext or SmallSEOTools for checking a long document in 1,000-word pieces, and Copyleaks when you also want AI-text detection in the same report."
+ ],
+ "meta_description": "Compare free plagiarism checkers including DupliChecker, Quetext, SmallSEOTools, GPTZero and Copyleaks, with honest word limits checked in December 2026.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best no-sign-up check: DupliChecker, with a 10,000-character box and matched sources highlighted straight away.",
+  "Best monthly allowance: GPTZero, covering up to 10,000 words a month on its free plan with source links.",
+  "Best for long documents in pieces: SmallSEOTools, with unlimited 1,000-word checks under a fair-use policy.",
+  "Best combined report: Copyleaks, pairing plagiarism matches with AI detection, though its free credit amount is unpublished."
+ ],
+ "related": [
+  "guide-writing-paraphrasing",
+  "guide-free-grammar-checkers",
+  "quillbot"
+ ],
+ "slug": "guide-ai-plagiarism-checkers",
+ "status": "published",
+ "steps": [
+  "Finish your draft first, including citations, because checking half-written text wastes your limited free words on passages you will delete anyway.",
+  "Split long documents into sections under the tool's cap, keeping headings with each chunk so you can find flagged passages again quickly.",
+  "Read every highlighted match yourself. Properly quoted and cited text, common phrases, references and your own earlier work can all raise the score harmlessly.",
+  "Rewrite genuinely copied or over-close passages in your own structure and words, or quote and cite them properly instead of swapping a few synonyms.",
+  "Run one final check on the edited version, then keep the report and date saved in case a teacher, editor or client asks how you verified originality."
+ ],
+ "title": "Best Free AI Plagiarism Checkers for Students and Writers",
+ "tools": [
+  {
+   "best_for": "Students and writers who want an answer now, without creating yet another account. Paste text or upload a file and read the unique-content percentage and highlighted duplicate sentences.",
+   "free_limits": "Free with no registration, up to 10,000 characters per check, roughly 1,500 words. A daily cap is not published, and options such as excluding quotes or bibliography sit on paid plans, so quoted material can inflate your score.",
+   "name": "DupliChecker",
+   "official_url": "https://www.duplichecker.com",
+   "slug": null
+  },
+  {
+   "best_for": "Regular writers who check several pieces a month and want highlighted matches with links to each source, alongside its well-known AI-text detection.",
+   "free_limits": "The free plan covers up to 10,000 words a month, with each paste capped at 10,000 characters. That suits essays and articles in sections, but a full thesis will exhaust the month quickly.",
+   "name": "GPTZero",
+   "official_url": "https://gptzero.me",
+   "slug": null
+  },
+  {
+   "best_for": "Writers who want plagiarism and basic AI detection in one scan, plus citation help on the same account for coursework and articles.",
+   "free_limits": "Free checking covers up to 1,000 words per check for plagiarism, with a similar cap for AI detection. Longer work must be split, and you should read its privacy terms before pasting unpublished research.",
+   "name": "Quetext",
+   "official_url": "https://www.quetext.com",
+   "slug": null
+  },
+  {
+   "best_for": "Bloggers and students checking a long document section by section, who do not mind ads in exchange for repeat checks and a downloadable report.",
+   "free_limits": "Free checks cover 1,000 words at a time, with multiple scans allowed under a fair-use policy whose exact threshold is unpublished. Each chunk is scored separately, so percentages will not match a single whole-document score.",
+   "name": "SmallSEOTools",
+   "official_url": "https://smallseotools.com/plagiarism-checker/",
+   "slug": null
+  },
+  {
+   "best_for": "Anyone who needs plagiarism matches and AI-text detection together, in many languages, with sentence-level detail once you register a free account.",
+   "free_limits": "New users receive free credits for AI and plagiarism checks, but Copyleaks does not publish how many, so treat the free tier as a trial-sized allowance rather than a monthly budget you can plan around.",
+   "name": "Copyleaks",
+   "official_url": "https://copyleaks.com",
+   "slug": null
+  }
+ ],
+ "type": "guide"
+}

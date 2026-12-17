@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "Invoice Generators",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Count clients, not just invoices. Five steady clients fit Invoice Ninja free, while fifty one-off buyers need Wave, Square or Zoho's yearly allowance.",
+  "Work out the collection cost on a typical bill before choosing. On a $1,000 invoice, percentage fees differ by tens of dollars between providers.",
+  "Check country availability and payout options first. A tool that cannot pay out to your bank, or lacks your currency and tax format, is useless however free.",
+  "Keep your own copies. Export invoices and payment records regularly so changing tools later never means losing your billing history."
+ ],
+ "faqs": [
+  {
+   "a": "Zoho Invoice for most people, because reminders, recurring invoices and a client portal are free within 500 invoices a year. Choose Wave instead if you send more than that or want bookkeeping included, and Invoice Ninja if you bill five clients or fewer.",
+   "q": "Which free invoice generator is best for most freelancers?"
+  },
+  {
+   "a": "Creating and sending usually is, but collecting money often is not. Card and wallet payments carry percentage fees that vary by provider and country, while bank transfers can be cheaper. Always compare the fee on your typical invoice size, not just the monthly price.",
+   "q": "Are free invoices really free?"
+  },
+  {
+   "a": "Your business name and contact details, the client's name, a unique invoice number, the date, a clear description of the work, quantities and rates, any tax, the total due, payment terms and how to pay. Rules vary by country, so check local requirements for tax invoices.",
+   "q": "What must every invoice include?"
+  }
+ ],
+ "intro": [
+  "Sending a clear invoice should take minutes, not an evening with a spreadsheet. A good free invoice generator itemises work, calculates tax and totals, and gives the client an easy way to pay. The best choice depends less on templates and more on how many clients you bill and how they prefer to pay you.",
+  "This guide compares five genuinely free options checked in December 2026. Some cap invoices or clients, while others charge nothing until a client pays by card. Read the fee lines carefully: a free invoice that costs 3.3% to collect can be dearer than a capped tool paired with a bank transfer.",
+  "If you want one safe starting point, try Zoho Invoice for reminders and a client portal, or Wave if you also want bookkeeping in the same account. Choose Invoice Ninja with five clients or fewer, Square for card and in-person payments, and PayPal when clients already trust and use PayPal."
+ ],
+ "meta_description": "Compare free invoice generators including Zoho Invoice, Wave, Invoice Ninja, Square and PayPal, with honest free limits and payment fees.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best overall free: Zoho Invoice, with reminders, recurring invoices and a client portal, capped at 500 invoices a year.",
+  "Best with bookkeeping: Wave, whose free Starter plan allows unlimited invoices and estimates alongside your accounts.",
+  "Best for few clients: Invoice Ninja, with unlimited invoices for up to five clients and a polished client portal.",
+  "Best for card payments: Square Invoices, unlimited on the free plan, though card collection fees are comparatively high."
+ ],
+ "related": [
+  "guide-ai-email-writers",
+  "guide-free-email-marketing-tools",
+  "mailchimp"
+ ],
+ "slug": "guide-invoice-generators",
+ "status": "published",
+ "steps": [
+  "Set up your business details once: legal name, address, tax number if you have one, logo, currency and your usual payment terms, such as due in 14 days.",
+  "Create a reusable item list for your common services with clear descriptions and rates, so each invoice reads consistently and clients rarely query it.",
+  "Send the invoice the same day you finish the work, with a short covering message naming the project, the amount and the due date in plain words.",
+  "Make paying effortless: offer the method your client already uses, whether card, bank transfer or PayPal, and state any reference they must quote.",
+  "Chase politely before the due date, on it, and a week after. Automatic reminders help, but a short personal note usually settles late bills faster."
+ ],
+ "title": "Best Free Invoice Generators for Freelancers and Small Businesses",
+ "tools": [
+  {
+   "best_for": "Freelancers and small firms who want a complete invoicing routine: quotes, recurring invoices, automatic reminders, time tracking and a portal where clients can view and pay bills.",
+   "free_limits": "Zoho Invoice is free forever with no paid invoicing tier, but it caps you at 500 invoices a year, two users, three projects and two organisations. That suits most solo businesses; connect your own payment gateway and its fees still apply.",
+   "name": "Zoho Invoice",
+   "official_url": "https://www.zoho.com/invoice/",
+   "slug": null
+  },
+  {
+   "best_for": "Anyone who wants invoices and bookkeeping together, so income, expenses and receipts sit behind one login ready for tax time or an accountant.",
+   "free_limits": "The Starter plan is $0 with unlimited invoices, estimates, bills and bookkeeping records. You pay when clients pay online: card payments cost 2.9% plus 60 cents in the US, with American Express higher, so check your country rates.",
+   "name": "Wave",
+   "official_url": "https://www.waveapps.com",
+   "slug": null
+  },
+  {
+   "best_for": "Freelancers with a short, steady client list who bill the same people monthly and want recurring billing, deposits and a client portal.",
+   "free_limits": "The hosted free plan never expires and allows unlimited invoices for up to five clients, with four templates. The client cap is the deal-breaker once you grow, and automatic reminders, custom designs and removing branding need a paid plan.",
+   "name": "Invoice Ninja",
+   "official_url": "https://invoiceninja.com",
+   "slug": null
+  },
+  {
+   "best_for": "Tradespeople, shops and service businesses whose clients pay by card, especially if you also take payments in person with Square hardware.",
+   "free_limits": "Sending invoices is free on Square's $0 plan with unlimited invoices, estimates and contracts, plus recurring invoices and reminders. Collection is not free: US card payments on an invoice cost 3.3% plus 30 cents, so price that into larger jobs.",
+   "name": "Square Invoices",
+   "official_url": "https://squareup.com",
+   "slug": null
+  },
+  {
+   "best_for": "International freelancers and sellers whose clients already have PayPal and prefer paying that way, without creating another account.",
+   "free_limits": "No setup or monthly fee to send invoices. US payment fees depend on method: 2.99% plus 49 cents by card, 3.49% plus 49 cents via PayPal or Venmo, and international payments add 1.5%.",
+   "name": "PayPal Invoicing",
+   "official_url": "https://www.paypal.com",
+   "slug": null
+  }
+ ],
+ "type": "guide"
+}

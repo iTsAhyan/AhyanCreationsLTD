@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "Online Whiteboards",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Count boards, not features. Three editable boards is plenty for monthly workshops and far too few for a class or team working weekly.",
+  "Check what guests can do without an account. For teaching and client sessions, a share link that just works beats richer tools that demand sign-ups.",
+  "Decide where boards live afterwards. Browser-only tools are fast but fragile; export important boards to PNG, PDF or an editable file the same day.",
+  "Test drawing on the device you will actually use, especially a tablet or phone. Pen feel, palm rejection and zoom behaviour differ more than feature lists suggest."
+ ],
+ "faqs": [
+  {
+   "a": "Excalidraw, for most lessons: it opens instantly, needs no student accounts, and its hand-drawn style suits worked examples. Choose Miro or Mural instead when a class needs structured activities, templates and many sticky notes at once.",
+   "q": "Which free whiteboard is best for teaching?"
+  },
+  {
+   "a": "Board count. Each allows roughly three editable boards or team files for free, with older work becoming read-only or view-only. Occasional workshops fit easily; a team wanting a growing board archive will outgrow free quickly.",
+   "q": "What is the catch with free Miro, FigJam and Mural plans?"
+  },
+  {
+   "a": "Not on Excalidraw or tldraw, where a share link is enough to collaborate. Workshop platforms generally want accounts for full participation, although visitor access exists, so test the joining flow before a live session.",
+   "q": "Do students or clients need accounts to join?"
+  }
+ ],
+ "intro": [
+  "A shared whiteboard turns a messy call into visible thinking: sketches, sticky notes, diagrams and plans everyone can move around together. Teachers use them to work through problems live, teams to brainstorm and map processes. The free options below split into two kinds: open tools with almost no limits, and workshop platforms whose free plans cap your boards.",
+  "Free limits were checked on December 17, 2026. Excalidraw and tldraw work in the browser with no account and generous collaboration. Miro, FigJam and Mural are richer workshop spaces, but each free plan allows only three editable boards or files, so they suit occasional sessions better than a permanent team archive.",
+  "Start with Excalidraw for quick diagrams and lessons, tldraw for fast sketching by link, and Miro when templates and facilitation tools matter. Choose FigJam if your team already designs in Figma, and Mural for structured workshops with visitors."
+ ],
+ "meta_description": "Compare free online whiteboard tools including Excalidraw, tldraw, Miro, FigJam and Mural, with honest board and collaboration limits.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best quick diagrams: Excalidraw, for a hand-drawn canvas with unlimited collaborators and no account needed.",
+  "Best fast sketching: tldraw, for opening a clean board and sharing a link in seconds, free in the browser.",
+  "Best workshops: Miro, for templates and facilitation tools, within three editable boards on the free plan.",
+  "Best for Figma teams: FigJam, for whiteboards beside your design files, with three team files free."
+ ],
+ "related": [
+  "figma",
+  "guide-presentation-makers",
+  "canva"
+ ],
+ "slug": "guide-online-whiteboards",
+ "status": "published",
+ "steps": [
+  "Start from a question, not a blank board. Write the problem at the top, add three or four labelled areas, and people will contribute far more readily.",
+  "Give everyone two silent minutes to add sticky notes before discussion. It stops the loudest voice filling the board and surfaces quieter ideas.",
+  "Use frames or sections to separate brainstorming, sorting and decisions. A board that mixes all three becomes unreadable within one busy session.",
+  "Assign one person to tidy as you go: group duplicates, label clusters and park off-topic notes in a corner instead of deleting them in front of contributors.",
+  "Export or screenshot the finished board and share it with notes and owners. A whiteboard nobody revisits is just a photograph of a meeting."
+ ],
+ "title": "Best Free Online Whiteboard Tools for Teams and Teachers",
+ "tools": [
+  {
+   "best_for": "Teachers, developers and anyone sketching diagrams live: flowcharts, maths working, system sketches and rough ideas that should look rough.",
+   "free_limits": "The editor is open source under the MIT licence and needs no account; the free app keeps one scene in your browser, with unlimited collaborators through a share link and export to PNG, SVG or an editable file. Cloud folders and saved scenes need Excalidraw+.",
+   "name": "Excalidraw",
+   "official_url": "https://excalidraw.com",
+   "slug": null
+  },
+  {
+   "best_for": "Fast, clean sketching and annotation shared by link, when you want a board open before the meeting loses momentum.",
+   "free_limits": "The hosted whiteboard is free to use in the browser, and signing in lets you keep and share files. Note the split: using tldraw.com is free, but embedding its SDK in a commercial product is separately licensed.",
+   "name": "tldraw",
+   "official_url": "https://www.tldraw.com",
+   "slug": null
+  },
+  {
+   "best_for": "Facilitated workshops, planning sessions and brainstorms that benefit from templates, sticky notes, voting-style activities and many integrations.",
+   "free_limits": "The free plan allows unlimited team members but only three editable boards; older boards become read-only, and exports and history are limited. That is fine for occasional workshops and frustrating as a permanent workspace.",
+   "name": "Miro",
+   "official_url": "https://miro.com",
+   "slug": null
+  },
+  {
+   "best_for": "Design teams already in Figma who want brainstorms, user flows and critiques sitting beside the design files they discuss.",
+   "free_limits": "FigJam is included in Figma's free Starter plan with three FigJam files per team, unlimited drafts and 30 days of version history. Drafts can only be shared with view access, so plan which boards deserve the team slots.",
+   "name": "FigJam",
+   "official_url": "https://www.figma.com/figjam/",
+   "slug": null
+  },
+  {
+   "best_for": "Structured collaboration sessions with clients or students, where guided activities and visitor access matter more than freehand drawing.",
+   "free_limits": "The free plan allows three editable murals with unlimited members and visitors. As with Miro, the board cap is the real limit: archive or export finished sessions so your three slots stay available for live work.",
+   "name": "Mural",
+   "official_url": "https://www.mural.co",
+   "slug": null
+  }
+ ],
+ "type": "guide"
+}

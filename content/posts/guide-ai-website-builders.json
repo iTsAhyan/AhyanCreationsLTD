@@ -1,89 +1,89 @@
 {
-  "slug": "guide-ai-website-builders",
-  "type": "guide",
-  "title": "Best Free AI Website Builders to Launch a Site Fast",
-  "meta_description": "Launch a site fast with Bolt.new, Lovable, v0, Netlify and Framer, compared honestly by free credits, deploy limits and custom domain rules.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "AI Website Builders",
-  "status": "published",
-  "intro": [
-    "AI website builders can turn a plain-English description into a working landing page, portfolio or small web app in minutes. The honest catch is that free plans are built for trying and launching small, not for unlimited building: credits run out, published sites may carry a badge, and a custom domain usually needs a paid plan.",
-    "This guide separates the builders that generate your site from the hosts that publish it, because mixing those two jobs causes most disappointment. Free limits were checked on December 13, 2026. Plan your first prompt carefully, since every vague retry spends the same credits you need for fixes, pages and polish later.",
-    "Bolt.new and Lovable generate full sites and apps from prompts, v0 is strongest for polished interfaces you deploy to Vercel, Framer suits design-led marketing pages, and Netlify is the generous free host for a finished static site. Start free, prove the idea looks right and works on a phone, then pay only when a limit you have actually hit blocks you."
-  ],
-  "quick_picks": [
-    "Best all-round free builder: Bolt.new, with monthly and daily token limits and free hosting.",
-    "Best for app-style projects: Lovable, but free build credits are capped each month.",
-    "Best polished interface sections: v0 by Vercel, within a strict daily message limit.",
-    "Best free hosting for a finished site: Netlify, including custom domains with SSL."
-  ],
-  "tools": [
-    {
-      "best_for": "Describing a complete site or small web app and watching it build, run and publish in one place, without setting up a local development environment first.",
-      "free_limits": "Free includes 1M tokens per month with a 300K daily token limit, and hosting on a bolt.host address with up to 10 GB of bandwidth a month. Free sites are public, show a Made in Bolt badge and cannot use a custom domain.",
-      "name": "Bolt.new",
-      "official_url": "https://bolt.new",
-      "slug": "bolt-new"
-    },
-    {
-      "best_for": "Building a fuller product-style app with pages, data and user flows from prompts, when you are happy to iterate in short, planned bursts.",
-      "free_limits": "Free includes 5 daily build credits, capped at 30 per calendar month, so heavy prompting early in the month can leave nothing later. Custom domains, code editing, code download and removing the badge require a paid plan.",
-      "name": "Lovable",
-      "official_url": "https://lovable.dev",
-      "slug": "lovable"
-    },
-    {
-      "best_for": "Generating clean, modern interface sections and full pages, then deploying to Vercel or syncing the code to GitHub to keep developing it yourself.",
-      "free_limits": "Free is capped at 7 messages per day, so a few rounds of fixes can use up a whole day. New users get $5 in one-time credits, not a renewing monthly allowance, and deployment uses Vercel's own plan limits.",
-      "name": "v0 by Vercel",
-      "official_url": "https://v0.app",
-      "slug": "v0-by-vercel"
-    },
-    {
-      "best_for": "Publishing a finished static site you built or exported elsewhere, with drag-and-drop deploys, forms, previews and a proper custom domain at no cost.",
-      "free_limits": "Free is $0 forever with 300 credits a month as a hard limit: a production deploy costs 15 credits and bandwidth 20 credits per GB. Custom domains with SSL are included, but when credits run out, projects pause until the next cycle.",
-      "name": "Netlify",
-      "official_url": "https://www.netlify.com/",
-      "slug": "netlify"
-    },
-    {
-      "best_for": "Design-led marketing sites, portfolios and landing pages where visual editing, animations and a CMS matter more than generating application logic.",
-      "free_limits": "Free projects include 10 CMS collections, 1,000 pages, 5 MB file uploads and 500 credits to try its Agents when your workspace has no active subscription. Connecting a custom domain requires a paid plan, and Framer calls Free ideal for non-commercial use.",
-      "name": "Framer",
-      "official_url": "https://www.framer.com",
-      "slug": null
-    }
-  ],
-  "steps": [
-    "Write a specific first prompt: the site's purpose, audience, pages, sections, colours, tone and the one action visitors should take, such as booking, buying or messaging you.",
-    "Generate a first version, then spend credits on targeted fixes one at a time instead of asking for a whole redesign, which usually costs more and breaks things that worked.",
-    "Replace placeholder text and images with your real content, check every link and form, and view the site on a phone before you share the address anywhere.",
-    "Publish on the free subdomain first, whether that is bolt.host, a Lovable or Framer address, or a Netlify site, and confirm the page loads quickly for a first-time visitor.",
-    "Add a custom domain only when the site is ready to keep: expect to pay on Bolt, Lovable and Framer, while Netlify includes custom domains with SSL on Free. Keep a copy of your text and images outside the builder, so moving hosts later never means starting again from screenshots."
-  ],
-  "choosing_tips": [
-    "Budget credits like money: draft your prompt and page copy offline first, because free allowances reset daily or monthly, not when you need them.",
-    "Check the custom domain and badge rules before building a brand on a free address you may have to abandon or pay to keep.",
-    "Match the tool to the site: app logic suits Bolt or Lovable, interface polish suits v0, and a visual marketing page suits Framer.",
-    "Test forms, logins and payments end to end on the published site, not just in the editor preview, since hosting limits apply after launch. Also confirm what happens when you exceed a free limit, because some services pause your site until the next cycle."
-  ],
-  "faqs": [
-    {
-      "a": "Yes, on a free subdomain with the builder's badge or address. Bolt, Lovable and Framer reserve custom domains for paid plans, while Netlify lets you connect your own domain free if you already own one.",
-      "q": "Can I really launch a website completely free?"
-    },
-    {
-      "a": "Bolt.new is the roomiest starting point here, with 1M tokens a month, though a 300K daily cap still applies. Lovable's 30 build credits a month and v0's 7 messages a day run out much faster.",
-      "q": "Which free AI website builder gives the most building room?"
-    },
-    {
-      "a": "Confirm the paid plan removes the exact limit blocking you, such as custom domain, badge removal, code download or more credits, and check hosting bandwidth too. Paying for more generation does not help if deployment is the bottleneck.",
-      "q": "What should I check before paying for a builder?"
-    }
-  ],
-  "related": [
-    "bolt-new",
-    "lovable",
-    "guide-code-assistants"
-  ]
+ "breadcrumb_label": "AI Website Builders",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Budget credits like money: draft your prompt and page copy offline first, because free allowances reset daily or monthly, not when you need them.",
+  "Check the custom domain and badge rules before building a brand on a free address you may have to abandon or pay to keep.",
+  "Match the tool to the site: app logic suits Bolt or Lovable, interface polish suits v0, and a visual marketing page suits Framer.",
+  "Test forms, logins and payments end to end on the published site, not just in the editor preview, since hosting limits apply after launch. Also confirm what happens when you exceed a free limit, because some services pause your site until the next cycle."
+ ],
+ "faqs": [
+  {
+   "a": "Yes, on a free subdomain with the builder's badge or address. Bolt, Lovable and Framer reserve custom domains for paid plans, while Netlify lets you connect your own domain free if you already own one.",
+   "q": "Can I really launch a website completely free?"
+  },
+  {
+   "a": "Bolt.new is the roomiest starting point here, with 1M tokens a month, though a 300K daily cap still applies. Lovable's 30 build credits a month and v0's 7 messages a day run out much faster.",
+   "q": "Which free AI website builder gives the most building room?"
+  },
+  {
+   "a": "Confirm the paid plan removes the exact limit blocking you, such as custom domain, badge removal, code download or more credits, and check hosting bandwidth too. Paying for more generation does not help if deployment is the bottleneck.",
+   "q": "What should I check before paying for a builder?"
+  }
+ ],
+ "intro": [
+  "AI website builders can turn a plain-English description into a working landing page, portfolio or small web app in minutes. The honest catch is that free plans are built for trying and launching small, not for unlimited building: credits run out, published sites may carry a badge, and a custom domain usually needs a paid plan.",
+  "This guide separates the builders that generate your site from the hosts that publish it, because mixing those two jobs causes most disappointment. Free limits were checked on December 13, 2026. Plan your first prompt carefully, since every vague retry spends the same credits you need for fixes, pages and polish later.",
+  "Bolt.new and Lovable generate full sites and apps from prompts, v0 is strongest for polished interfaces you deploy to Vercel, Framer suits design-led marketing pages, and Netlify is the generous free host for a finished static site. Start free, prove the idea looks right and works on a phone, then pay only when a limit you have actually hit blocks you."
+ ],
+ "meta_description": "Launch a site fast with Bolt.new, Lovable, v0, Netlify and Framer, compared honestly by free credits, deploy limits and custom domain rules.",
+ "quick_picks": [
+  "Best all-round free builder: Bolt.new, with monthly and daily token limits and free hosting.",
+  "Best for app-style projects: Lovable, but free build credits are capped each month.",
+  "Best polished interface sections: v0 by Vercel, within a strict daily message limit.",
+  "Best free hosting for a finished site: Netlify, including custom domains with SSL."
+ ],
+ "related": [
+  "bolt-new",
+  "lovable",
+  "guide-code-assistants"
+ ],
+ "slug": "guide-ai-website-builders",
+ "status": "published",
+ "steps": [
+  "Write a specific first prompt: the site's purpose, audience, pages, sections, colours, tone and the one action visitors should take, such as booking, buying or messaging you.",
+  "Generate a first version, then spend credits on targeted fixes one at a time instead of asking for a whole redesign, which usually costs more and breaks things that worked.",
+  "Replace placeholder text and images with your real content, check every link and form, and view the site on a phone before you share the address anywhere.",
+  "Publish on the free subdomain first, whether that is bolt.host, a Lovable or Framer address, or a Netlify site, and confirm the page loads quickly for a first-time visitor.",
+  "Add a custom domain only when the site is ready to keep: expect to pay on Bolt, Lovable and Framer, while Netlify includes custom domains with SSL on Free. Keep a copy of your text and images outside the builder, so moving hosts later never means starting again from screenshots."
+ ],
+ "title": "Best Free AI Website Builders to Launch a Site Fast",
+ "tools": [
+  {
+   "best_for": "Describing a complete site or small web app and watching it build, run and publish in one place, without setting up a local development environment first.",
+   "free_limits": "Free includes 1M tokens per month with a 300K daily token limit, and hosting on a bolt.host address with up to 10 GB of bandwidth a month. Free sites are public, show a Made in Bolt badge and cannot use a custom domain.",
+   "name": "Bolt.new",
+   "official_url": "https://bolt.new",
+   "slug": "bolt-new"
+  },
+  {
+   "best_for": "Building a fuller product-style app with pages, data and user flows from prompts, when you are happy to iterate in short, planned bursts.",
+   "free_limits": "Free includes 5 daily build credits, capped at 30 per calendar month, so heavy prompting early in the month can leave nothing later. Custom domains, code editing, code download and removing the badge require a paid plan.",
+   "name": "Lovable",
+   "official_url": "https://lovable.dev",
+   "slug": "lovable"
+  },
+  {
+   "best_for": "Generating clean, modern interface sections and full pages, then deploying to Vercel or syncing the code to GitHub to keep developing it yourself.",
+   "free_limits": "Free is capped at 7 messages per day, so a few rounds of fixes can use up a whole day. New users get $5 in one-time credits, not a renewing monthly allowance, and deployment uses Vercel's own plan limits.",
+   "name": "v0 by Vercel",
+   "official_url": "https://v0.app",
+   "slug": "v0-by-vercel"
+  },
+  {
+   "best_for": "Publishing a finished static site you built or exported elsewhere, with drag-and-drop deploys, forms, previews and a proper custom domain at no cost.",
+   "free_limits": "Free is $0 forever with 300 credits a month as a hard limit: a production deploy costs 15 credits and bandwidth 20 credits per GB. Custom domains with SSL are included, but when credits run out, projects pause until the next cycle.",
+   "name": "Netlify",
+   "official_url": "https://www.netlify.com/",
+   "slug": "netlify"
+  },
+  {
+   "best_for": "Design-led marketing sites, portfolios and landing pages where visual editing, animations and a CMS matter more than generating application logic.",
+   "free_limits": "Free projects include 10 CMS collections, 1,000 pages, 5 MB file uploads and 500 credits to try its Agents when your workspace has no active subscription. Connecting a custom domain requires a paid plan, and Framer calls Free ideal for non-commercial use.",
+   "name": "Framer",
+   "official_url": "https://www.framer.com",
+   "slug": null
+  }
+ ],
+ "type": "guide"
 }

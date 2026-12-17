@@ -1,89 +1,89 @@
 {
-  "slug": "guide-social-media-tools",
-  "type": "guide",
-  "title": "Best Free Social Media Management Tools for Small Teams",
-  "meta_description": "Buffer, Metricool, Canva, CapCut and Adobe Express compared for small teams by free channels, post caps, users and design limits.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "Social Media Tools",
-  "status": "published",
-  "intro": [
-    "A small team does not need an enterprise social suite; it needs a reliable way to plan, design, schedule and check results without paying per seat before the accounts earn anything. The catch is that free plans cap different things: channels, queued posts, published posts, users or design assets.",
-    "This guide compares a scheduler-first stack with design and video tools that fill the gaps, using the caps each provider actually publishes. Free limits were checked on December 13, 2026. Note that most free plans assume one user, so a team sharing one login should agree who schedules, who approves and who replies, rather than discovering clashes after a post goes live.",
-    "Start with the networks you genuinely post to, not every network you might join one day. Three well-kept channels with a steady queue beat eight neglected profiles, and the free caps below are far easier to live with when the calendar is realistic. Batch a week of content in one sitting, then spend the saved time replying and reviewing what worked."
-  ],
-  "quick_picks": [
-    "Best free scheduler for three channels: Buffer, with 10 queued posts per channel that refill as posts publish.",
-    "Best free analytics for one brand: Metricool, covering many networks but capped at 20 published posts a month.",
-    "Best free design companion: Canva, with a permanent free editor, templates and 5GB of storage for one person.",
-    "Best free short-video editor: CapCut, for captions and templates, watching for premium assets at export time."
-  ],
-  "tools": [
-    {
-      "name": "Buffer",
-      "slug": "buffer",
-      "official_url": "https://buffer.com",
-      "best_for": "Scheduling a steady queue across a few channels with a simple calendar, ideas list, community inbox and basic analytics that a small team can learn quickly.",
-      "free_limits": "Free is free forever for one user and up to three channels, with 10 scheduled posts per channel at a time, refillable as posts publish. It includes 100 ideas, unlimited drafts and analytics with 30-day history."
-    },
-    {
-      "name": "Metricool",
-      "slug": null,
-      "official_url": "https://metricool.com",
-      "best_for": "Planning and measuring one brand across many networks, with competitor tracking and analytics that go deeper than most free schedulers offer.",
-      "free_limits": "Free never expires and needs no card: one brand, one profile per network and up to 20 published posts per month, counted per network. LinkedIn and X are not included, analytics history is 30 days with a watermark, and report downloads are paid."
-    },
-    {
-      "name": "Canva",
-      "slug": "canva",
-      "official_url": "https://www.canva.com",
-      "best_for": "Designing posts, carousels, thumbnails and simple brand graphics from templates, then exporting sizes for each network without a professional design tool.",
-      "free_limits": "Canva Free is a permanent plan for one person with the editor, a large template and free-asset library, one Brand Kit limited to three colours and 5GB of storage. Premium templates and elements are watermarked, and social scheduling is a Pro feature."
-    },
-    {
-      "name": "CapCut",
-      "slug": "capcut",
-      "official_url": "https://www.capcut.com",
-      "best_for": "Editing Reels, TikToks and Shorts with auto captions, templates and quick cuts, especially when one person shoots and edits on a phone.",
-      "free_limits": "Free includes basic editing tools and free templates, but no monthly AI credit allowance is listed for Free. Watermark-free export is conditional, since templates can add an ending logo and premium assets or AI elements may prompt an upgrade."
-    },
-    {
-      "name": "Adobe Express",
-      "slug": "adobe-express",
-      "official_url": "https://www.adobe.com/express/",
-      "best_for": "Teams already using Adobe fonts and stock who want quick graphics, short videos and light scheduling inside one familiar design tool.",
-      "free_limits": "Free needs no credit card and includes 5GB of storage, a large template and Adobe Stock library and scheduling for one account per social network. Premium templates, brand kits, one-click Resize and 4K video export require Premium."
-    }
-  ],
-  "steps": [
-    "List the channels you will post to weekly, then pick Buffer for three channels or Metricool for one brand across many networks without LinkedIn or X.",
-    "Set up one shared content calendar with owners for writing, design, approval and replies, since free plans here are built around a single user.",
-    "Batch-design a week of graphics in Canva or Adobe Express and edit short videos in CapCut, checking every export for watermarks before scheduling.",
-    "Queue posts inside your cap, remembering Buffer refills as posts publish while Metricool counts each network toward its 20 published posts a month.",
-    "Review the last 30 days of analytics together each month, keep the formats that earned replies and saves, and drop channels nobody has time to maintain."
-  ],
-  "choosing_tips": [
-    "Count published posts, not drafts: a cross-post to three networks can use three of Metricool's 20 monthly posts, while Buffer's queue refills.",
-    "Check the networks you need before anything else, because Metricool Free excludes LinkedIn and X and Buffer Free stops at three channels total.",
-    "Treat design and scheduling as separate jobs; Canva Free designs well but does not schedule, so pair it with Buffer or Metricool.",
-    "Agree approval rules outside the tool, since approval workflows and multiple users are paid features on the schedulers listed here."
-  ],
-  "faqs": [
-    {
-      "a": "Choose Buffer for up to three channels with a refillable queue of 10 posts each. Choose Metricool for one brand across many networks, if 20 published posts a month and no LinkedIn or X still fits.",
-      "q": "Buffer or Metricool: which free plan suits a small team better?"
-    },
-    {
-      "a": "Only informally. Buffer Free includes one user and Canva Free is for one person, so teams usually share a login and agree roles. Proper seats, permissions and approvals generally require a paid plan.",
-      "q": "Can a whole team use these free plans together?"
-    },
-    {
-      "a": "Usually yes. Schedulers publish and measure, while Canva, Adobe Express and CapCut create the graphics and short videos. A free scheduler plus one free design tool covers most small-team workflows.",
-      "q": "Do we still need a design tool if we have a scheduler?"
-    }
-  ],
-  "related": [
-    "buffer",
-    "canva",
-    "capcut"
-  ]
+ "breadcrumb_label": "Social Media Tools",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Count published posts, not drafts: a cross-post to three networks can use three of Metricool's 20 monthly posts, while Buffer's queue refills.",
+  "Check the networks you need before anything else, because Metricool Free excludes LinkedIn and X and Buffer Free stops at three channels total.",
+  "Treat design and scheduling as separate jobs; Canva Free designs well but does not schedule, so pair it with Buffer or Metricool.",
+  "Agree approval rules outside the tool, since approval workflows and multiple users are paid features on the schedulers listed here."
+ ],
+ "faqs": [
+  {
+   "a": "Choose Buffer for up to three channels with a refillable queue of 10 posts each. Choose Metricool for one brand across many networks, if 20 published posts a month and no LinkedIn or X still fits.",
+   "q": "Buffer or Metricool: which free plan suits a small team better?"
+  },
+  {
+   "a": "Only informally. Buffer Free includes one user and Canva Free is for one person, so teams usually share a login and agree roles. Proper seats, permissions and approvals generally require a paid plan.",
+   "q": "Can a whole team use these free plans together?"
+  },
+  {
+   "a": "Usually yes. Schedulers publish and measure, while Canva, Adobe Express and CapCut create the graphics and short videos. A free scheduler plus one free design tool covers most small-team workflows.",
+   "q": "Do we still need a design tool if we have a scheduler?"
+  }
+ ],
+ "intro": [
+  "A small team does not need an enterprise social suite; it needs a reliable way to plan, design, schedule and check results without paying per seat before the accounts earn anything. The catch is that free plans cap different things: channels, queued posts, published posts, users or design assets.",
+  "This guide compares a scheduler-first stack with design and video tools that fill the gaps, using the caps each provider actually publishes. Free limits were checked on December 13, 2026. Note that most free plans assume one user, so a team sharing one login should agree who schedules, who approves and who replies, rather than discovering clashes after a post goes live.",
+  "Start with the networks you genuinely post to, not every network you might join one day. Three well-kept channels with a steady queue beat eight neglected profiles, and the free caps below are far easier to live with when the calendar is realistic. Batch a week of content in one sitting, then spend the saved time replying and reviewing what worked."
+ ],
+ "meta_description": "Buffer, Metricool, Canva, CapCut and Adobe Express compared for small teams by free channels, post caps, users and design limits.",
+ "quick_picks": [
+  "Best free scheduler for three channels: Buffer, with 10 queued posts per channel that refill as posts publish.",
+  "Best free analytics for one brand: Metricool, covering many networks but capped at 20 published posts a month.",
+  "Best free design companion: Canva, with a permanent free editor, templates and 5GB of storage for one person.",
+  "Best free short-video editor: CapCut, for captions and templates, watching for premium assets at export time."
+ ],
+ "related": [
+  "buffer",
+  "canva",
+  "capcut"
+ ],
+ "slug": "guide-social-media-tools",
+ "status": "published",
+ "steps": [
+  "List the channels you will post to weekly, then pick Buffer for three channels or Metricool for one brand across many networks without LinkedIn or X.",
+  "Set up one shared content calendar with owners for writing, design, approval and replies, since free plans here are built around a single user.",
+  "Batch-design a week of graphics in Canva or Adobe Express and edit short videos in CapCut, checking every export for watermarks before scheduling.",
+  "Queue posts inside your cap, remembering Buffer refills as posts publish while Metricool counts each network toward its 20 published posts a month.",
+  "Review the last 30 days of analytics together each month, keep the formats that earned replies and saves, and drop channels nobody has time to maintain."
+ ],
+ "title": "Best Free Social Media Management Tools for Small Teams",
+ "tools": [
+  {
+   "best_for": "Scheduling a steady queue across a few channels with a simple calendar, ideas list, community inbox and basic analytics that a small team can learn quickly.",
+   "free_limits": "Free is free forever for one user and up to three channels, with 10 scheduled posts per channel at a time, refillable as posts publish. It includes 100 ideas, unlimited drafts and analytics with 30-day history.",
+   "name": "Buffer",
+   "official_url": "https://buffer.com",
+   "slug": "buffer"
+  },
+  {
+   "best_for": "Planning and measuring one brand across many networks, with competitor tracking and analytics that go deeper than most free schedulers offer.",
+   "free_limits": "Free never expires and needs no card: one brand, one profile per network and up to 20 published posts per month, counted per network. LinkedIn and X are not included, analytics history is 30 days with a watermark, and report downloads are paid.",
+   "name": "Metricool",
+   "official_url": "https://metricool.com",
+   "slug": null
+  },
+  {
+   "best_for": "Designing posts, carousels, thumbnails and simple brand graphics from templates, then exporting sizes for each network without a professional design tool.",
+   "free_limits": "Canva Free is a permanent plan for one person with the editor, a large template and free-asset library, one Brand Kit limited to three colours and 5GB of storage. Premium templates and elements are watermarked, and social scheduling is a Pro feature.",
+   "name": "Canva",
+   "official_url": "https://www.canva.com",
+   "slug": "canva"
+  },
+  {
+   "best_for": "Editing Reels, TikToks and Shorts with auto captions, templates and quick cuts, especially when one person shoots and edits on a phone.",
+   "free_limits": "Free includes basic editing tools and free templates, but no monthly AI credit allowance is listed for Free. Watermark-free export is conditional, since templates can add an ending logo and premium assets or AI elements may prompt an upgrade.",
+   "name": "CapCut",
+   "official_url": "https://www.capcut.com",
+   "slug": "capcut"
+  },
+  {
+   "best_for": "Teams already using Adobe fonts and stock who want quick graphics, short videos and light scheduling inside one familiar design tool.",
+   "free_limits": "Free needs no credit card and includes 5GB of storage, a large template and Adobe Stock library and scheduling for one account per social network. Premium templates, brand kits, one-click Resize and 4K video export require Premium.",
+   "name": "Adobe Express",
+   "official_url": "https://www.adobe.com/express/",
+   "slug": "adobe-express"
+  }
+ ],
+ "type": "guide"
 }

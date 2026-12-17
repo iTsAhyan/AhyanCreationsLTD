@@ -1,1 +1,90 @@
-{"breadcrumb_label": "Free Keyword Research Tools", "category": "Guides & How-Tos", "choosing_tips": ["Plan searches before spending them. Free daily caps are small, so batch your seed topics and write down results instead of re-checking the same phrase.", "Judge intent before volume. A phrase like best shoes for standing all day tells you exactly what page to write; a vague one-word term does not.", "Compare tools on the same keyword. Estimates differ between databases, and the pattern across sources matters more than any single precise-looking number.", "Do not buy a suite until free limits genuinely slow you down every week. Content quality and consistency usually matter more at the beginner stage."], "faqs": [{"a": "Start with AnswerThePublic or AlsoAsked for real questions, then check the best phrases in Google Keyword Planner or Ubersuggest. That combination costs nothing, teaches you search intent quickly, and avoids obsessing over volume before you have content.", "q": "Which free keyword tool should a beginner start with?"}, {"a": "They are estimates, and different tools disagree. Use them to compare phrases roughly and spot demand, not to forecast exact traffic. Your own Search Console data becomes the most trustworthy source once pages start appearing in results.", "q": "Are free keyword volumes accurate?"}, {"a": "One main keyword and a cluster of closely related phrases that share the same intent. If two phrases need different answers, they probably deserve different pages; forcing them together usually makes the page weaker for both searches.", "q": "How many keywords should one page target?"}], "intro": ["Keyword research is simply finding the words real people type into search engines, then matching your pages to those searches honestly. Beginners do not need an expensive suite on day one. A few free lookups, used carefully, can reveal what customers ask, which topics are crowded, and which specific long-tail phrases a small new site can realistically win.", "This guide compares five free starting points with very different strengths: search-volume data, question ideas and visual maps of related searches. Free limits were checked on December 15, 2026. Treat every volume figure as an estimate, not a promise, and remember that a keyword with modest traffic but clear buying or learning intent often beats a huge term you will never rank for.", "Start with questions your customers already ask, check a handful of phrases for demand and competition, then write one genuinely useful page per main topic. Save your limited free searches for decisions that matter, keep a simple spreadsheet of findings, and revisit it monthly. The tools below are best used together in that order, rather than expecting one free dashboard to do everything."], "meta_description": "Compare free keyword research tools for SEO beginners, including Keyword Planner, Ubersuggest, Mangools, AnswerThePublic and AlsoAsked.", "published_date": "2026-12-15", "quick_picks": ["Best free volume data: Google Keyword Planner, straight from Google Ads, though billing details and campaign status affect what you see.", "Best beginner dashboard: Ubersuggest, within three free searches a day, one project and 25 tracked keywords.", "Best question ideas: AnswerThePublic and AlsoAsked, for the exact questions people ask around a topic.", "Best to test in depth: Mangools, after its 10-day Free+ period, within five keyword and five SERP lookups per day."], "related": ["ahrefs", "semrush", "ubersuggest"], "slug": "guide-free-keyword-research-tools", "status": "published", "steps": ["List ten seed topics from your products, services and customer questions, using the words customers use rather than industry jargon or brand names alone.", "Run each seed through a question tool first, and note the who, what, how and why searches that suggest guides, comparisons or helpful explanations.", "Check your shortlist in Keyword Planner or Ubersuggest for rough demand, and drop phrases with no interest unless they are valuable local or buying terms.", "Search the best phrases yourself and study page one: if giant brands and ads fill it, target a narrower version with a place, audience or use case added.", "Record each chosen keyword, its intent and the page that will target it in a spreadsheet, then write that page before researching the next batch."], "title": "Best Free Keyword Research Tools for SEO Beginners", "tools": [{"best_for": "Checking whether people search for a phrase at all, and finding closely related terms from Google's own advertising data. It suits local businesses and anyone planning pages around services, products or locations.", "free_limits": "It is free inside Google Ads, but billing information is needed for full access, and accounts without an active campaign may see broad volume ranges instead of exact figures. That still separates dead phrases from promising ones.", "name": "Google Keyword Planner", "official_url": "https://ads.google.com", "slug": "google-keyword-planner"}, {"best_for": "Beginners who want keyword ideas, content suggestions and a simple view of difficulty without learning a professional SEO suite. Its reports are readable, and the project tools help track a small site over time.", "free_limits": "The free plan allows three searches a day, one project and 25 tracked keywords. That is enough for a focused weekly session if you prepare seed topics first, but not for exploring dozens of ideas in one sitting.", "name": "Ubersuggest", "official_url": "https://neilpatel.com/ubersuggest", "slug": "ubersuggest"}, {"best_for": "A cleaner, friendlier look at keyword difficulty and search results pages, especially when deciding whether a phrase is winnable. Its KWFinder-style view helps beginners see competitors without drowning in metrics.", "free_limits": "After a 10-day Free+ period, the free allowance is five keyword lookups and five SERP lookups per 24 hours. Use those lookups on final candidates, not early brainstorming, and record every result before the window resets.", "name": "Mangools", "official_url": "https://mangools.com", "slug": "mangools"}, {"best_for": "Turning one seed topic into the questions, comparisons and preposition searches people actually type. It is excellent for blog ideas, FAQ sections and video topics, because each branch suggests a page or section angle.", "free_limits": "The free plan allows three searches a day. One well-chosen seed topic per search goes a long way, so download or copy the useful questions immediately and organise them by intent before spending the next search.", "name": "AnswerThePublic", "official_url": "https://answerthepublic.com", "slug": "answerthepublic"}, {"best_for": "Mapping the follow-up questions search engines associate with a topic, which helps structure an article so it answers the whole journey. It is particularly good for headings, subheadings and spotting gaps competitors missed.", "free_limits": "AlsoAsked gives three free credits a day with no account needed. A deep search costs four credits, so it is not available on the free allowance; plan around standard searches and save the question trees you generate.", "name": "AlsoAsked", "official_url": "https://alsoasked.com", "slug": "alsoasked"}], "type": "guide"}
+{
+ "breadcrumb_label": "Free Keyword Research Tools",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Plan searches before spending them. Free daily caps are small, so batch your seed topics and write down results instead of re-checking the same phrase.",
+  "Judge intent before volume. A phrase like best shoes for standing all day tells you exactly what page to write; a vague one-word term does not.",
+  "Compare tools on the same keyword. Estimates differ between databases, and the pattern across sources matters more than any single precise-looking number.",
+  "Do not buy a suite until free limits genuinely slow you down every week. Content quality and consistency usually matter more at the beginner stage."
+ ],
+ "faqs": [
+  {
+   "a": "Start with AnswerThePublic or AlsoAsked for real questions, then check the best phrases in Google Keyword Planner or Ubersuggest. That combination costs nothing, teaches you search intent quickly, and avoids obsessing over volume before you have content.",
+   "q": "Which free keyword tool should a beginner start with?"
+  },
+  {
+   "a": "They are estimates, and different tools disagree. Use them to compare phrases roughly and spot demand, not to forecast exact traffic. Your own Search Console data becomes the most trustworthy source once pages start appearing in results.",
+   "q": "Are free keyword volumes accurate?"
+  },
+  {
+   "a": "One main keyword and a cluster of closely related phrases that share the same intent. If two phrases need different answers, they probably deserve different pages; forcing them together usually makes the page weaker for both searches.",
+   "q": "How many keywords should one page target?"
+  }
+ ],
+ "intro": [
+  "Keyword research is simply finding the words real people type into search engines, then matching your pages to those searches honestly. Beginners do not need an expensive suite on day one. A few free lookups, used carefully, can reveal what customers ask, which topics are crowded, and which specific long-tail phrases a small new site can realistically win.",
+  "This guide compares five free starting points with very different strengths: search-volume data, question ideas and visual maps of related searches. Free limits were checked on December 15, 2026. Treat every volume figure as an estimate, not a promise, and remember that a keyword with modest traffic but clear buying or learning intent often beats a huge term you will never rank for.",
+  "Start with questions your customers already ask, check a handful of phrases for demand and competition, then write one genuinely useful page per main topic. Save your limited free searches for decisions that matter, keep a simple spreadsheet of findings, and revisit it monthly. The tools below are best used together in that order, rather than expecting one free dashboard to do everything."
+ ],
+ "meta_description": "Compare free keyword research tools for SEO beginners, including Keyword Planner, Ubersuggest, Mangools, AnswerThePublic and AlsoAsked.",
+ "published_date": "2026-12-15",
+ "quick_picks": [
+  "Best free volume data: Google Keyword Planner, straight from Google Ads, though billing details and campaign status affect what you see.",
+  "Best beginner dashboard: Ubersuggest, within three free searches a day, one project and 25 tracked keywords.",
+  "Best question ideas: AnswerThePublic and AlsoAsked, for the exact questions people ask around a topic.",
+  "Best to test in depth: Mangools, after its 10-day Free+ period, within five keyword and five SERP lookups per day."
+ ],
+ "related": [
+  "ahrefs",
+  "semrush",
+  "ubersuggest"
+ ],
+ "slug": "guide-free-keyword-research-tools",
+ "status": "published",
+ "steps": [
+  "List ten seed topics from your products, services and customer questions, using the words customers use rather than industry jargon or brand names alone.",
+  "Run each seed through a question tool first, and note the who, what, how and why searches that suggest guides, comparisons or helpful explanations.",
+  "Check your shortlist in Keyword Planner or Ubersuggest for rough demand, and drop phrases with no interest unless they are valuable local or buying terms.",
+  "Search the best phrases yourself and study page one: if giant brands and ads fill it, target a narrower version with a place, audience or use case added.",
+  "Record each chosen keyword, its intent and the page that will target it in a spreadsheet, then write that page before researching the next batch."
+ ],
+ "title": "Best Free Keyword Research Tools for SEO Beginners",
+ "tools": [
+  {
+   "best_for": "Checking whether people search for a phrase at all, and finding closely related terms from Google's own advertising data. It suits local businesses and anyone planning pages around services, products or locations.",
+   "free_limits": "It is free inside Google Ads, but billing information is needed for full access, and accounts without an active campaign may see broad volume ranges instead of exact figures. That still separates dead phrases from promising ones.",
+   "name": "Google Keyword Planner",
+   "official_url": "https://ads.google.com",
+   "slug": "google-keyword-planner"
+  },
+  {
+   "best_for": "Beginners who want keyword ideas, content suggestions and a simple view of difficulty without learning a professional SEO suite. Its reports are readable, and the project tools help track a small site over time.",
+   "free_limits": "The free plan allows three searches a day, one project and 25 tracked keywords. That is enough for a focused weekly session if you prepare seed topics first, but not for exploring dozens of ideas in one sitting.",
+   "name": "Ubersuggest",
+   "official_url": "https://neilpatel.com/ubersuggest",
+   "slug": "ubersuggest"
+  },
+  {
+   "best_for": "A cleaner, friendlier look at keyword difficulty and search results pages, especially when deciding whether a phrase is winnable. Its KWFinder-style view helps beginners see competitors without drowning in metrics.",
+   "free_limits": "After a 10-day Free+ period, the free allowance is five keyword lookups and five SERP lookups per 24 hours. Use those lookups on final candidates, not early brainstorming, and record every result before the window resets.",
+   "name": "Mangools",
+   "official_url": "https://mangools.com",
+   "slug": "mangools"
+  },
+  {
+   "best_for": "Turning one seed topic into the questions, comparisons and preposition searches people actually type. It is excellent for blog ideas, FAQ sections and video topics, because each branch suggests a page or section angle.",
+   "free_limits": "The free plan allows three searches a day. One well-chosen seed topic per search goes a long way, so download or copy the useful questions immediately and organise them by intent before spending the next search.",
+   "name": "AnswerThePublic",
+   "official_url": "https://answerthepublic.com",
+   "slug": "answerthepublic"
+  },
+  {
+   "best_for": "Mapping the follow-up questions search engines associate with a topic, which helps structure an article so it answers the whole journey. It is particularly good for headings, subheadings and spotting gaps competitors missed.",
+   "free_limits": "AlsoAsked gives three free credits a day with no account needed. A deep search costs four credits, so it is not available on the free allowance; plan around standard searches and save the question trees you generate.",
+   "name": "AlsoAsked",
+   "official_url": "https://alsoasked.com",
+   "slug": "alsoasked"
+  }
+ ],
+ "type": "guide"
+}

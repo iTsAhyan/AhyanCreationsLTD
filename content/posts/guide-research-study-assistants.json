@@ -1,98 +1,98 @@
 {
-  "slug": "guide-research-study-assistants",
-  "type": "guide",
-  "title": "Top Free AI Research and Study Assistants for Students",
-  "meta_description": "Compare free AI research assistants for students, from cited paper search to notebook chat, with honest free limits checked in December 2026.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "Research & Study Assistants",
-  "status": "published",
-  "intro": [
-    "Studying is easier when a tool finds sources, explains them, and shows where each claim came from. The assistants below cover different jobs: searching the web with citations, searching academic papers, chatting with your own course files, and checking maths. Free limits were checked on December 13, 2026, and several tools do not publish an exact free cap, so watch the usage counter in your own account.",
-    "Use these tools to understand a topic, find papers, and test yourself, not to produce work you pass off as your own. Always open the cited source, check that it really supports the claim, and write your assignment in your own words. If your school has rules on AI use, follow them and disclose help where required.",
-    "A practical routine is to combine two tools rather than forcing one to do everything. Find papers in Elicit or Consensus, load the readings you choose into NotebookLM, and use ChatGPT only to explain a concept you still find confusing. That keeps citations attached to real sources while still giving you a patient tutor for the difficult parts."
-  ],
-  "quick_picks": [
-    "Best cited web answers: Perplexity AI, with practically unlimited basic searches free.",
-    "Best for academic papers: Consensus and Elicit, both with unlimited paper search free.",
-    "Best for your own notes and PDFs: Google NotebookLM, with 50 sources per notebook free.",
-    "Best for maths answers: WolframAlpha, though step-by-step working is a paid feature.",
-    "Best general tutor chat: ChatGPT, with limited uploads on the free plan."
-  ],
-  "tools": [
-    {
-      "name": "Perplexity AI",
-      "slug": "perplexity-ai",
-      "official_url": "https://www.perplexity.ai",
-      "best_for": "Quick, cited answers to factual questions and a first map of an unfamiliar topic before you read deeper sources.",
-      "free_limits": "Free includes practically unlimited basic searches, three Pro Searches per day, and one Research query per month. File uploads are limited, and advanced models and image generation are not included."
-    },
-    {
-      "name": "Consensus",
-      "slug": "consensus",
-      "official_url": "https://consensus.app",
-      "best_for": "Evidence questions where you want claims linked to scholarly papers you can inspect, such as whether an intervention works.",
-      "free_limits": "Paper search is unlimited free, but AI analysis draws on a limited monthly usage pool with no exact published cap. Data extraction is capped at 100 table cells per month on Free."
-    },
-    {
-      "name": "Elicit",
-      "slug": "elicit",
-      "official_url": "https://elicit.com",
-      "best_for": "Exploring a literature topic, summarising papers, and asking follow-up questions about methods and findings.",
-      "free_limits": "Basic is free and not a trial: unlimited search across over 138 million papers, unlimited summaries, and unlimited chat with full-text papers. Research Agent use is limited monthly, and exports need a paid plan."
-    },
-    {
-      "name": "Google NotebookLM",
-      "slug": "google-notebooklm",
-      "official_url": "https://notebook.google.com",
-      "best_for": "Studying from your own lecture slides, readings, and notes, with answers grounded in the sources you added.",
-      "free_limits": "Free allows 100 notebooks and 50 sources per notebook, each up to 500,000 words or 200 MB. Chat uses compute-based limits that refresh every five hours up to a weekly cap."
-    },
-    {
-      "name": "WolframAlpha",
-      "slug": "wolframalpha",
-      "official_url": "https://www.wolframalpha.com",
-      "best_for": "Checking calculations, equations, units, and science data where a computed answer beats a guessed one.",
-      "free_limits": "Basic is free with sign-in and has no published daily query cap, but it explicitly excludes step-by-step solutions. Those worked explanations, practice problems, and longer computation time are Pro features."
-    },
-    {
-      "name": "ChatGPT",
-      "slug": "chatgpt",
-      "official_url": "https://chatgpt.com",
-      "best_for": "Explaining concepts at your level, making practice questions, and talking through an essay outline before you write it.",
-      "free_limits": "Free text chat is generous and described as unlimited subject to abuse guardrails. Messages with uploads, image creation, voice, deep research, and memory are limited, with no exact daily cap published."
-    }
-  ],
-  "steps": [
-    "Start with your question, not the tool: use Perplexity for orientation, Consensus or Elicit for papers, and NotebookLM for course materials.",
-    "Open at least two cited sources and confirm the authors, date, and whether the quote supports the claim being made.",
-    "Ask follow-ups that test understanding, such as requesting a simpler example or a counterargument, then close the tool and summarise from memory.",
-    "Save useful papers and notes in your own reference manager, and record citations as you go rather than reconstructing them later.",
-    "Write the final answer yourself, citing sources you actually read, and check your institution's AI disclosure rules."
-  ],
-  "choosing_tips": [
-    "Prefer tools that show sources for academic claims; an uncited fluent answer is the hardest kind to verify.",
-    "Save scarce allowances, such as Perplexity Pro Searches, for questions that genuinely need depth.",
-    "For maths, compare WolframAlpha's result with your own working instead of copying an answer you cannot explain.",
-    "If a free cap is unpublished, assume it can run out near a deadline and keep a second tool ready.",
-    "Keep a simple source log with the paper title, authors, year, and one line on why it matters; future you will thank present you during referencing."
-  ],
-  "faqs": [
-    {
-      "q": "Can I submit text produced by a writing tool as my own work?",
-      "a": "No. Use these assistants to find sources and understand ideas, then write in your own words and cite what you read. Submitting text produced for you as your own can breach academic integrity rules."
-    },
-    {
-      "q": "Which tool is best for finding research papers?",
-      "a": "Consensus and Elicit are built for scholarly search, and both offer unlimited paper search free. Check each paper's methods and date yourself before relying on its findings."
-    },
-    {
-      "q": "Are the free plans enough for a whole term?",
-      "a": "Often yes for searching and summaries, especially Elicit Basic and NotebookLM. Scarce features such as deep research reports are tightly limited, so plan around monthly resets."
-    }
-  ],
-  "related": [
-    "perplexity-ai",
-    "guide-summarize-pdfs",
-    "consensus"
-  ]
+ "breadcrumb_label": "Research & Study Assistants",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Prefer tools that show sources for academic claims; an uncited fluent answer is the hardest kind to verify.",
+  "Save scarce allowances, such as Perplexity Pro Searches, for questions that genuinely need depth.",
+  "For maths, compare WolframAlpha's result with your own working instead of copying an answer you cannot explain.",
+  "If a free cap is unpublished, assume it can run out near a deadline and keep a second tool ready.",
+  "Keep a simple source log with the paper title, authors, year, and one line on why it matters; future you will thank present you during referencing."
+ ],
+ "faqs": [
+  {
+   "a": "No. Use these assistants to find sources and understand ideas, then write in your own words and cite what you read. Submitting text produced for you as your own can breach academic integrity rules.",
+   "q": "Can I submit text produced by a writing tool as my own work?"
+  },
+  {
+   "a": "Consensus and Elicit are built for scholarly search, and both offer unlimited paper search free. Check each paper's methods and date yourself before relying on its findings.",
+   "q": "Which tool is best for finding research papers?"
+  },
+  {
+   "a": "Often yes for searching and summaries, especially Elicit Basic and NotebookLM. Scarce features such as deep research reports are tightly limited, so plan around monthly resets.",
+   "q": "Are the free plans enough for a whole term?"
+  }
+ ],
+ "intro": [
+  "Studying is easier when a tool finds sources, explains them, and shows where each claim came from. The assistants below cover different jobs: searching the web with citations, searching academic papers, chatting with your own course files, and checking maths. Free limits were checked on December 13, 2026, and several tools do not publish an exact free cap, so watch the usage counter in your own account.",
+  "Use these tools to understand a topic, find papers, and test yourself, not to produce work you pass off as your own. Always open the cited source, check that it really supports the claim, and write your assignment in your own words. If your school has rules on AI use, follow them and disclose help where required.",
+  "A practical routine is to combine two tools rather than forcing one to do everything. Find papers in Elicit or Consensus, load the readings you choose into NotebookLM, and use ChatGPT only to explain a concept you still find confusing. That keeps citations attached to real sources while still giving you a patient tutor for the difficult parts."
+ ],
+ "meta_description": "Compare free AI research assistants for students, from cited paper search to notebook chat, with honest free limits checked in December 2026.",
+ "quick_picks": [
+  "Best cited web answers: Perplexity AI, with practically unlimited basic searches free.",
+  "Best for academic papers: Consensus and Elicit, both with unlimited paper search free.",
+  "Best for your own notes and PDFs: Google NotebookLM, with 50 sources per notebook free.",
+  "Best for maths answers: WolframAlpha, though step-by-step working is a paid feature.",
+  "Best general tutor chat: ChatGPT, with limited uploads on the free plan."
+ ],
+ "related": [
+  "perplexity-ai",
+  "guide-summarize-pdfs",
+  "consensus"
+ ],
+ "slug": "guide-research-study-assistants",
+ "status": "published",
+ "steps": [
+  "Start with your question, not the tool: use Perplexity for orientation, Consensus or Elicit for papers, and NotebookLM for course materials.",
+  "Open at least two cited sources and confirm the authors, date, and whether the quote supports the claim being made.",
+  "Ask follow-ups that test understanding, such as requesting a simpler example or a counterargument, then close the tool and summarise from memory.",
+  "Save useful papers and notes in your own reference manager, and record citations as you go rather than reconstructing them later.",
+  "Write the final answer yourself, citing sources you actually read, and check your institution's AI disclosure rules."
+ ],
+ "title": "Top Free AI Research and Study Assistants for Students",
+ "tools": [
+  {
+   "best_for": "Quick, cited answers to factual questions and a first map of an unfamiliar topic before you read deeper sources.",
+   "free_limits": "Free includes practically unlimited basic searches, three Pro Searches per day, and one Research query per month. File uploads are limited, and advanced models and image generation are not included.",
+   "name": "Perplexity AI",
+   "official_url": "https://www.perplexity.ai",
+   "slug": "perplexity-ai"
+  },
+  {
+   "best_for": "Evidence questions where you want claims linked to scholarly papers you can inspect, such as whether an intervention works.",
+   "free_limits": "Paper search is unlimited free, but AI analysis draws on a limited monthly usage pool with no exact published cap. Data extraction is capped at 100 table cells per month on Free.",
+   "name": "Consensus",
+   "official_url": "https://consensus.app",
+   "slug": "consensus"
+  },
+  {
+   "best_for": "Exploring a literature topic, summarising papers, and asking follow-up questions about methods and findings.",
+   "free_limits": "Basic is free and not a trial: unlimited search across over 138 million papers, unlimited summaries, and unlimited chat with full-text papers. Research Agent use is limited monthly, and exports need a paid plan.",
+   "name": "Elicit",
+   "official_url": "https://elicit.com",
+   "slug": "elicit"
+  },
+  {
+   "best_for": "Studying from your own lecture slides, readings, and notes, with answers grounded in the sources you added.",
+   "free_limits": "Free allows 100 notebooks and 50 sources per notebook, each up to 500,000 words or 200 MB. Chat uses compute-based limits that refresh every five hours up to a weekly cap.",
+   "name": "Google NotebookLM",
+   "official_url": "https://notebook.google.com",
+   "slug": "google-notebooklm"
+  },
+  {
+   "best_for": "Checking calculations, equations, units, and science data where a computed answer beats a guessed one.",
+   "free_limits": "Basic is free with sign-in and has no published daily query cap, but it explicitly excludes step-by-step solutions. Those worked explanations, practice problems, and longer computation time are Pro features.",
+   "name": "WolframAlpha",
+   "official_url": "https://www.wolframalpha.com",
+   "slug": "wolframalpha"
+  },
+  {
+   "best_for": "Explaining concepts at your level, making practice questions, and talking through an essay outline before you write it.",
+   "free_limits": "Free text chat is generous and described as unlimited subject to abuse guardrails. Messages with uploads, image creation, voice, deep research, and memory are limited, with no exact daily cap published.",
+   "name": "ChatGPT",
+   "official_url": "https://chatgpt.com",
+   "slug": "chatgpt"
+  }
+ ],
+ "type": "guide"
 }

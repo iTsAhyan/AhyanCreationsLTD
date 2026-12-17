@@ -1,88 +1,88 @@
 {
-  "slug": "guide-notion-alternatives",
-  "type": "guide",
-  "title": "Best Free Alternatives to Notion for Notes and Task Lists",
-  "meta_description": "Free Notion alternatives for notes and tasks compared honestly: Capacities, Obsidian, Joplin and Reclaim, with limits checked on December 13, 2026.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "Notion Alternatives",
-  "status": "published",
-  "intro": [
-    "Notion is a fine all-in-one workspace, but its free plan has storage and history limits, and Notion AI is not a free add-on: full access sits on Business and Enterprise plans, with only a limited number of complimentary AI responses on Free and Plus. If you mainly need notes and task lists, several alternatives are genuinely free rather than trials. We checked the free limits below on December 13, 2026.",
-    "The right choice depends on where you want your data to live. Capacities keeps Notion's connected, object-based feel in the cloud, Obsidian and Joplin keep notes as local files you control, and Reclaim.ai handles the task-scheduling side inside your calendar. We include Notion AI itself as the baseline so you can see exactly what you would be leaving or paying for."
-  ],
-  "quick_picks": [
-    "Capacities: closest free Notion-like feel, with objects, backlinks, daily notes and sync included.",
-    "Obsidian: best if you want local Markdown files, plugins and no account, and can arrange your own sync.",
-    "Joplin: best open-source option, with notebooks, to-dos and free sync through services you already use.",
-    "Reclaim.ai: best add-on for task lists that need automatic time-blocking in Google Calendar or Outlook."
-  ],
-  "tools": [
-    {
-      "name": "Capacities",
-      "slug": "capacities",
-      "official_url": "https://capacities.io",
-      "best_for": "Capacities treats notes as objects such as people, books, meetings and projects, each with properties, backlinks, daily notes and a graph view. It will feel familiar to Notion users who like connected pages more than folders.",
-      "free_limits": "Basic is free forever with unlimited spaces, objects, blocks and custom object types, plus sync, offline support and full-text search. Media uploads are capped at 5 GB total then 100 MB a month, and AI, tasks, calendar integration and whiteboards are paid features."
-    },
-    {
-      "name": "Obsidian",
-      "slug": null,
-      "official_url": "https://obsidian.md",
-      "best_for": "Obsidian stores notes as plain Markdown files in a local vault, with backlinks, graph view, canvases and a large plugin ecosystem for tasks and databases. It suits people who want ownership and offline access over built-in collaboration.",
-      "free_limits": "Obsidian's own site says all features are available free without limits, with no account required, including for work, and notes stay locally in Markdown files. Official Sync and Publish are paid add-ons, so free users sync through services such as iCloud or another file-sync tool."
-    },
-    {
-      "name": "Joplin",
-      "slug": null,
-      "official_url": "https://joplinapp.org",
-      "best_for": "Joplin is a free, open-source note-taking and to-do app using Markdown, organised into notebooks with tags, search and attachments. It is a practical Evernote-style replacement for people who want simple notes plus checklists.",
-      "free_limits": "Joplin's official site describes it as a free, open-source note taking and to-do application, and notes can sync through the file system, Nextcloud, Dropbox, OneDrive or WebDAV. Joplin Cloud, its hosted sync and sharing service, is a paid extra rather than part of the free app."
-    },
-    {
-      "name": "Reclaim.ai",
-      "slug": "reclaim-ai",
-      "official_url": "https://www.reclaim.ai",
-      "best_for": "Reclaim is not a notes app; it is the task-list half of a Notion replacement, automatically time-blocking tasks, habits and focus time around meetings in your calendar. Pair it with Capacities, Obsidian or Joplin for notes.",
-      "free_limits": "The Lite plan is free for a single user with no stated time limit, but it schedules only one week ahead and allows five AI agents, two connected calendars and one scheduling link. Todoist, Asana, ClickUp and similar integrations need a paid plan."
-    },
-    {
-      "name": "Notion AI",
-      "slug": "notion-ai",
-      "official_url": "https://www.notion.com",
-      "best_for": "Notion AI remains the baseline if your team already lives in Notion and wants drafting, summarising and search inside existing pages and databases. For a solo notes-and-tasks setup, it is usually more workspace than you need to pay for.",
-      "free_limits": "Notion AI is available on Business and Enterprise plans, not as a standalone free tool; Free and Plus users get only a limited, unpublished number of complimentary AI responses. The Free Notion plan itself includes 512 MB storage, 5 MB uploads and 7-day page history."
-    }
-  ],
-  "steps": [
-    "List what you actually use in Notion: notes, databases, tasks, calendar, sharing or AI, and drop features you never open.",
-    "Export a small sample of pages and test importing or recreating them in Capacities, Obsidian or Joplin before moving everything.",
-    "Decide your sync method early, especially with Obsidian or Joplin, so phone and computer stay in step from day one.",
-    "Recreate only your daily system first: inbox, today list, project notes and a weekly review page.",
-    "Run the new setup for two weeks alongside Notion, then migrate the archive once the habit sticks."
-  ],
-  "choosing_tips": [
-    "If collaboration is essential, cloud tools like Capacities or Notion beat local-first apps that need extra sync services.",
-    "If data ownership matters most, Obsidian's Markdown files and Joplin's open-source apps are easier to leave later.",
-    "Check where tasks live: Capacities tasks are paid, Joplin has to-dos built in, and Reclaim schedules tasks but stores no notes.",
-    "Beware free plans that are really trials; every main pick above has a permanent free route, unlike trial-only schedulers."
-  ],
-  "faqs": [
-    {
-      "q": "Which Notion alternative is most similar for free?",
-      "a": "Capacities, because its object-based notes, properties, backlinks, daily notes and sync are included on the free Basic plan. The main free limits are media storage and the absence of AI, tasks and calendar integration, which are paid features."
-    },
-    {
-      "q": "Is Obsidian really free for work?",
-      "a": "Yes. Obsidian's own announcement says anyone can use it for work for free, with all features available without limits and no account required. You only pay for optional add-ons such as official Sync or Publish, or arrange your own file sync."
-    },
-    {
-      "q": "Do I still need Notion AI if I switch?",
-      "a": "Only if you rely on AI inside a shared Notion workspace, since full Notion AI requires Business or Enterprise. Solo users can pair a free notes app with a separate AI assistant and avoid paying for a whole workspace upgrade."
-    }
-  ],
-  "related": [
-    "capacities",
-    "guide-research-study-assistants",
-    "notion-ai"
-  ]
+ "breadcrumb_label": "Notion Alternatives",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "If collaboration is essential, cloud tools like Capacities or Notion beat local-first apps that need extra sync services.",
+  "If data ownership matters most, Obsidian's Markdown files and Joplin's open-source apps are easier to leave later.",
+  "Check where tasks live: Capacities tasks are paid, Joplin has to-dos built in, and Reclaim schedules tasks but stores no notes.",
+  "Beware free plans that are really trials; every main pick above has a permanent free route, unlike trial-only schedulers."
+ ],
+ "faqs": [
+  {
+   "a": "Capacities, because its object-based notes, properties, backlinks, daily notes and sync are included on the free Basic plan. The main free limits are media storage and the absence of AI, tasks and calendar integration, which are paid features.",
+   "q": "Which Notion alternative is most similar for free?"
+  },
+  {
+   "a": "Yes. Obsidian's own announcement says anyone can use it for work for free, with all features available without limits and no account required. You only pay for optional add-ons such as official Sync or Publish, or arrange your own file sync.",
+   "q": "Is Obsidian really free for work?"
+  },
+  {
+   "a": "Only if you rely on AI inside a shared Notion workspace, since full Notion AI requires Business or Enterprise. Solo users can pair a free notes app with a separate AI assistant and avoid paying for a whole workspace upgrade.",
+   "q": "Do I still need Notion AI if I switch?"
+  }
+ ],
+ "intro": [
+  "Notion is a fine all-in-one workspace, but its free plan has storage and history limits, and Notion AI is not a free add-on: full access sits on Business and Enterprise plans, with only a limited number of complimentary AI responses on Free and Plus. If you mainly need notes and task lists, several alternatives are genuinely free rather than trials. We checked the free limits below on December 13, 2026.",
+  "The right choice depends on where you want your data to live. Capacities keeps Notion's connected, object-based feel in the cloud, Obsidian and Joplin keep notes as local files you control, and Reclaim.ai handles the task-scheduling side inside your calendar. We include Notion AI itself as the baseline so you can see exactly what you would be leaving or paying for."
+ ],
+ "meta_description": "Free Notion alternatives for notes and tasks compared honestly: Capacities, Obsidian, Joplin and Reclaim, with limits checked on December 13, 2026.",
+ "quick_picks": [
+  "Capacities: closest free Notion-like feel, with objects, backlinks, daily notes and sync included.",
+  "Obsidian: best if you want local Markdown files, plugins and no account, and can arrange your own sync.",
+  "Joplin: best open-source option, with notebooks, to-dos and free sync through services you already use.",
+  "Reclaim.ai: best add-on for task lists that need automatic time-blocking in Google Calendar or Outlook."
+ ],
+ "related": [
+  "capacities",
+  "guide-research-study-assistants",
+  "notion-ai"
+ ],
+ "slug": "guide-notion-alternatives",
+ "status": "published",
+ "steps": [
+  "List what you actually use in Notion: notes, databases, tasks, calendar, sharing or AI, and drop features you never open.",
+  "Export a small sample of pages and test importing or recreating them in Capacities, Obsidian or Joplin before moving everything.",
+  "Decide your sync method early, especially with Obsidian or Joplin, so phone and computer stay in step from day one.",
+  "Recreate only your daily system first: inbox, today list, project notes and a weekly review page.",
+  "Run the new setup for two weeks alongside Notion, then migrate the archive once the habit sticks."
+ ],
+ "title": "Best Free Alternatives to Notion for Notes and Task Lists",
+ "tools": [
+  {
+   "best_for": "Capacities treats notes as objects such as people, books, meetings and projects, each with properties, backlinks, daily notes and a graph view. It will feel familiar to Notion users who like connected pages more than folders.",
+   "free_limits": "Basic is free forever with unlimited spaces, objects, blocks and custom object types, plus sync, offline support and full-text search. Media uploads are capped at 5 GB total then 100 MB a month, and AI, tasks, calendar integration and whiteboards are paid features.",
+   "name": "Capacities",
+   "official_url": "https://capacities.io",
+   "slug": "capacities"
+  },
+  {
+   "best_for": "Obsidian stores notes as plain Markdown files in a local vault, with backlinks, graph view, canvases and a large plugin ecosystem for tasks and databases. It suits people who want ownership and offline access over built-in collaboration.",
+   "free_limits": "Obsidian's own site says all features are available free without limits, with no account required, including for work, and notes stay locally in Markdown files. Official Sync and Publish are paid add-ons, so free users sync through services such as iCloud or another file-sync tool.",
+   "name": "Obsidian",
+   "official_url": "https://obsidian.md",
+   "slug": null
+  },
+  {
+   "best_for": "Joplin is a free, open-source note-taking and to-do app using Markdown, organised into notebooks with tags, search and attachments. It is a practical Evernote-style replacement for people who want simple notes plus checklists.",
+   "free_limits": "Joplin's official site describes it as a free, open-source note taking and to-do application, and notes can sync through the file system, Nextcloud, Dropbox, OneDrive or WebDAV. Joplin Cloud, its hosted sync and sharing service, is a paid extra rather than part of the free app.",
+   "name": "Joplin",
+   "official_url": "https://joplinapp.org",
+   "slug": null
+  },
+  {
+   "best_for": "Reclaim is not a notes app; it is the task-list half of a Notion replacement, automatically time-blocking tasks, habits and focus time around meetings in your calendar. Pair it with Capacities, Obsidian or Joplin for notes.",
+   "free_limits": "The Lite plan is free for a single user with no stated time limit, but it schedules only one week ahead and allows five AI agents, two connected calendars and one scheduling link. Todoist, Asana, ClickUp and similar integrations need a paid plan.",
+   "name": "Reclaim.ai",
+   "official_url": "https://www.reclaim.ai",
+   "slug": "reclaim-ai"
+  },
+  {
+   "best_for": "Notion AI remains the baseline if your team already lives in Notion and wants drafting, summarising and search inside existing pages and databases. For a solo notes-and-tasks setup, it is usually more workspace than you need to pay for.",
+   "free_limits": "Notion AI is available on Business and Enterprise plans, not as a standalone free tool; Free and Plus users get only a limited, unpublished number of complimentary AI responses. The Free Notion plan itself includes 512 MB storage, 5 MB uploads and 7-day page history.",
+   "name": "Notion AI",
+   "official_url": "https://www.notion.com",
+   "slug": "notion-ai"
+  }
+ ],
+ "type": "guide"
 }

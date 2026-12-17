@@ -1,96 +1,96 @@
 {
-  "slug": "guide-chatgpt-plus-alternatives",
-  "type": "guide",
-  "title": "Best Free Alternatives to ChatGPT Plus for Daily Tasks",
-  "meta_description": "Free alternatives to ChatGPT Plus compared honestly: Claude, Gemini, DeepSeek, Copilot, Perplexity and Poe, with caps and who should still pay.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "ChatGPT Plus Alternatives",
-  "status": "published",
-  "intro": [
-    "You do not need a ChatGPT Plus subscription for everyday writing, study help, brainstorming or quick research, but free alternatives are not a like-for-like replacement. Free tiers cap how much you can use, may route you to weaker or slower models at busy times, and restrict tools such as deep research, file uploads, image generation and long conversations.",
-    "This guide matches each free option to the job it does best, so you can combine two or three instead of expecting one to do everything. Free limits were checked on December 13, 2026. Note that ChatGPT itself has a free plan with generous plain text chat, while uploads, image creation, voice and deep research are limited.",
-    "If you rely on AI all day for paid work, need higher limits without interruptions, or depend on specific Plus tools and models, paying is still the honest recommendation. For lighter daily use, start free and only upgrade when a cap repeatedly blocks real work. Keeping your best prompts and source material in your own notes also makes switching painless when one service is busy, changes its limits or answers poorly. That small habit turns free tiers from a gamble into a practical toolkit."
-  ],
-  "quick_picks": [
-    "Best writing and documents: Claude, within its five-hour and weekly free limits.",
-    "Best Google-connected everyday help: Google Gemini, including image tools and Deep Research.",
-    "Best cited answers: Perplexity AI for research questions where sources matter.",
-    "Best model variety in one app: Poe, if you manage its daily compute points carefully."
-  ],
-  "tools": [
-    {
-      "name": "Claude",
-      "slug": "claude",
-      "official_url": "https://claude.ai",
-      "best_for": "Writing, editing, summarising documents and structured outputs, with web search, file creation, code execution, memory and Artifacts available even on the free plan.",
-      "free_limits": "Free usage is limited every five hours and every week, and Anthropic publishes no exact message count. Long chats and large files use the allowance faster, so heavy daily work will hit caps."
-    },
-    {
-      "name": "Google Gemini",
-      "slug": "google-gemini",
-      "official_url": "https://gemini.google.com",
-      "best_for": "Everyday questions, writing and brainstorming with a Google Account, plus image generation and editing, Deep Research, Gemini Live voice chat and Canvas.",
-      "free_limits": "Limits are compute-based rather than a published prompt count, refreshing every five hours until a weekly limit. Automatic model selection means you do not always control which model answers."
-    },
-    {
-      "name": "DeepSeek",
-      "slug": "deepseek",
-      "official_url": "https://chat.deepseek.com",
-      "best_for": "Reasoning-heavy questions, maths, planning and drafting, using DeepThink for multi-step problems and web search when an answer needs current information.",
-      "free_limits": "The free chat is usage-limited in practice and no exact daily message cap is published. Expect possible slowdowns or limits at busy times, and do not confuse the paid developer API with the free chat."
-    },
-    {
-      "name": "Microsoft Copilot",
-      "slug": "microsoft-copilot",
-      "official_url": "https://copilot.microsoft.com",
-      "best_for": "Quick questions, drafts and summaries, especially if you already live in Windows or Microsoft services and want an assistant close at hand.",
-      "free_limits": "Microsoft calls the free version limited and subject to available capacity, with no exact daily prompt cap published. Copilot inside Word, Excel and other Microsoft 365 apps needs an eligible subscription."
-    },
-    {
-      "name": "Perplexity AI",
-      "slug": "perplexity-ai",
-      "official_url": "https://www.perplexity.ai",
-      "best_for": "Research questions where you want cited sources you can open and verify, rather than a confident paragraph with no evidence attached.",
-      "free_limits": "Basic searches are practically unlimited, but free users get only three Pro Searches a day and one Research query a month. Advanced models and image generation are not included free."
-    },
-    {
-      "name": "Poe",
-      "slug": "poe",
-      "official_url": "https://poe.com",
-      "best_for": "Comparing several AI models and specialist bots in one app, including image and media bots, without subscribing to each provider separately.",
-      "free_limits": "Free users receive daily compute points that reset every 24 hours and do not roll over, and each bot costs a different amount. The exact free point allowance is not published."
-    }
-  ],
-  "steps": [
-    "List your real daily tasks first, such as writing, research, coding help or image creation, rather than choosing by brand name.",
-    "Pick one main free assistant for writing and chat, then add Perplexity for cited research instead of forcing one tool to do both.",
-    "Test each with the same real prompt and a follow-up, checking accuracy, tone and whether it admits uncertainty.",
-    "Note when you hit a cap and what caused it; long files and deep research usually drain free allowances fastest.",
-    "Upgrade only if the same limit blocks important work repeatedly, and compare the paid plan of the tool you actually use most."
-  ],
-  "choosing_tips": [
-    "Free tiers are a shared, rationed resource: expect caps, queues or weaker models when demand is high.",
-    "Keep prompts and files focused, since long conversations can consume a free allowance surprisingly quickly.",
-    "Verify facts, citations and calculations yourself, whichever assistant produced them, before publishing or submitting work.",
-    "Pay for Plus or a rival plan if uninterrupted heavy use, specific tools or priority access earn back the cost."
-  ],
-  "faqs": [
-    {
-      "q": "Can free alternatives fully replace ChatGPT Plus?",
-      "a": "For light daily tasks, often yes, especially by combining two free tools. For heavy all-day use, higher limits, priority access and the full toolset, Plus or another paid plan is still more reliable."
-    },
-    {
-      "q": "Which free option is best for research?",
-      "a": "Perplexity is strongest when citations matter, with practically unlimited basic searches free. Save its three daily Pro Searches and one monthly Research query for questions that genuinely need depth."
-    },
-    {
-      "q": "Why did a free assistant suddenly slow down or stop?",
-      "a": "You probably reached a session, weekly or capacity limit, or used a costly feature such as deep research or a large file. Wait for the reset, shorten the task, or switch to another free tool meanwhile."
-    }
-  ],
-  "related": [
-    "claude",
-    "guide-writing-paraphrasing",
-    "chatgpt"
-  ]
+ "breadcrumb_label": "ChatGPT Plus Alternatives",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Free tiers are a shared, rationed resource: expect caps, queues or weaker models when demand is high.",
+  "Keep prompts and files focused, since long conversations can consume a free allowance surprisingly quickly.",
+  "Verify facts, citations and calculations yourself, whichever assistant produced them, before publishing or submitting work.",
+  "Pay for Plus or a rival plan if uninterrupted heavy use, specific tools or priority access earn back the cost."
+ ],
+ "faqs": [
+  {
+   "a": "For light daily tasks, often yes, especially by combining two free tools. For heavy all-day use, higher limits, priority access and the full toolset, Plus or another paid plan is still more reliable.",
+   "q": "Can free alternatives fully replace ChatGPT Plus?"
+  },
+  {
+   "a": "Perplexity is strongest when citations matter, with practically unlimited basic searches free. Save its three daily Pro Searches and one monthly Research query for questions that genuinely need depth.",
+   "q": "Which free option is best for research?"
+  },
+  {
+   "a": "You probably reached a session, weekly or capacity limit, or used a costly feature such as deep research or a large file. Wait for the reset, shorten the task, or switch to another free tool meanwhile.",
+   "q": "Why did a free assistant suddenly slow down or stop?"
+  }
+ ],
+ "intro": [
+  "You do not need a ChatGPT Plus subscription for everyday writing, study help, brainstorming or quick research, but free alternatives are not a like-for-like replacement. Free tiers cap how much you can use, may route you to weaker or slower models at busy times, and restrict tools such as deep research, file uploads, image generation and long conversations.",
+  "This guide matches each free option to the job it does best, so you can combine two or three instead of expecting one to do everything. Free limits were checked on December 13, 2026. Note that ChatGPT itself has a free plan with generous plain text chat, while uploads, image creation, voice and deep research are limited.",
+  "If you rely on AI all day for paid work, need higher limits without interruptions, or depend on specific Plus tools and models, paying is still the honest recommendation. For lighter daily use, start free and only upgrade when a cap repeatedly blocks real work. Keeping your best prompts and source material in your own notes also makes switching painless when one service is busy, changes its limits or answers poorly. That small habit turns free tiers from a gamble into a practical toolkit."
+ ],
+ "meta_description": "Free alternatives to ChatGPT Plus compared honestly: Claude, Gemini, DeepSeek, Copilot, Perplexity and Poe, with caps and who should still pay.",
+ "quick_picks": [
+  "Best writing and documents: Claude, within its five-hour and weekly free limits.",
+  "Best Google-connected everyday help: Google Gemini, including image tools and Deep Research.",
+  "Best cited answers: Perplexity AI for research questions where sources matter.",
+  "Best model variety in one app: Poe, if you manage its daily compute points carefully."
+ ],
+ "related": [
+  "claude",
+  "guide-writing-paraphrasing",
+  "chatgpt"
+ ],
+ "slug": "guide-chatgpt-plus-alternatives",
+ "status": "published",
+ "steps": [
+  "List your real daily tasks first, such as writing, research, coding help or image creation, rather than choosing by brand name.",
+  "Pick one main free assistant for writing and chat, then add Perplexity for cited research instead of forcing one tool to do both.",
+  "Test each with the same real prompt and a follow-up, checking accuracy, tone and whether it admits uncertainty.",
+  "Note when you hit a cap and what caused it; long files and deep research usually drain free allowances fastest.",
+  "Upgrade only if the same limit blocks important work repeatedly, and compare the paid plan of the tool you actually use most."
+ ],
+ "title": "Best Free Alternatives to ChatGPT Plus for Daily Tasks",
+ "tools": [
+  {
+   "best_for": "Writing, editing, summarising documents and structured outputs, with web search, file creation, code execution, memory and Artifacts available even on the free plan.",
+   "free_limits": "Free usage is limited every five hours and every week, and Anthropic publishes no exact message count. Long chats and large files use the allowance faster, so heavy daily work will hit caps.",
+   "name": "Claude",
+   "official_url": "https://claude.ai",
+   "slug": "claude"
+  },
+  {
+   "best_for": "Everyday questions, writing and brainstorming with a Google Account, plus image generation and editing, Deep Research, Gemini Live voice chat and Canvas.",
+   "free_limits": "Limits are compute-based rather than a published prompt count, refreshing every five hours until a weekly limit. Automatic model selection means you do not always control which model answers.",
+   "name": "Google Gemini",
+   "official_url": "https://gemini.google.com",
+   "slug": "google-gemini"
+  },
+  {
+   "best_for": "Reasoning-heavy questions, maths, planning and drafting, using DeepThink for multi-step problems and web search when an answer needs current information.",
+   "free_limits": "The free chat is usage-limited in practice and no exact daily message cap is published. Expect possible slowdowns or limits at busy times, and do not confuse the paid developer API with the free chat.",
+   "name": "DeepSeek",
+   "official_url": "https://chat.deepseek.com",
+   "slug": "deepseek"
+  },
+  {
+   "best_for": "Quick questions, drafts and summaries, especially if you already live in Windows or Microsoft services and want an assistant close at hand.",
+   "free_limits": "Microsoft calls the free version limited and subject to available capacity, with no exact daily prompt cap published. Copilot inside Word, Excel and other Microsoft 365 apps needs an eligible subscription.",
+   "name": "Microsoft Copilot",
+   "official_url": "https://copilot.microsoft.com",
+   "slug": "microsoft-copilot"
+  },
+  {
+   "best_for": "Research questions where you want cited sources you can open and verify, rather than a confident paragraph with no evidence attached.",
+   "free_limits": "Basic searches are practically unlimited, but free users get only three Pro Searches a day and one Research query a month. Advanced models and image generation are not included free.",
+   "name": "Perplexity AI",
+   "official_url": "https://www.perplexity.ai",
+   "slug": "perplexity-ai"
+  },
+  {
+   "best_for": "Comparing several AI models and specialist bots in one app, including image and media bots, without subscribing to each provider separately.",
+   "free_limits": "Free users receive daily compute points that reset every 24 hours and do not roll over, and each bot costs a different amount. The exact free point allowance is not published.",
+   "name": "Poe",
+   "official_url": "https://poe.com",
+   "slug": "poe"
+  }
+ ],
+ "type": "guide"
 }

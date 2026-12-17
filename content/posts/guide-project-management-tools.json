@@ -1,0 +1,90 @@
+{
+  "breadcrumb_label": "Project Management Tools",
+  "category": "Guides & How-Tos",
+  "choosing_tips": [
+    "Free seats matter more than free features. A beautiful tool your third teammate cannot join is not free for your team.",
+    "Keep big files outside the tool and link them. Storage caps, especially ClickUp's 60 MB, disappear fast with videos and design files.",
+    "Do not build critical client work on a two-seat free plan if a hire or contractor is coming soon; migration mid-project is painful.",
+    "Export or back up your task data regularly where the tool allows it, so a pricing change never holds your project history hostage."
+  ],
+  "faqs": [
+    {
+      "a": "ClickUp or Trello. ClickUp allows unlimited free members and tasks if you can live with 60 MB of storage and keep files elsewhere. Trello allows up to 10 collaborators and 10 boards, and is simpler to learn. Asana and monday.com free plans stop at two people, so they do not fit a team of five.",
+      "q": "Which free project management tool is best for a team of five?"
+    },
+    {
+      "a": "Only lightly. One person gets a generous free workspace, but once two or more members share it, the total is limited to 1,000 blocks, with 5 MB per file. That is fine for a small wiki and task list, but a team writing daily notes will need a paid plan or a different task tool alongside it.",
+      "q": "Is Notion free for a small team?"
+    },
+    {
+      "a": "When the free limit starts costing time: teammates cannot join, boards or storage run out, or you need automations, timelines or client guest access. Paying for the tool the team already uses is usually cheaper than switching, so choose a free plan whose paid tier you could afford.",
+      "q": "When should a small team start paying?"
+    }
+  ],
+  "intro": [
+    "A small team does not need enterprise software. It needs one place where everyone can see what is being done, who owns it and when it is due, without paying per seat before the work earns anything. The catch with free tools is rarely the task list. It is the seat, board or storage cap that arrives as the team starts relying on it.",
+    "This guide compares five options with free limits checked in December 2026. ClickUp and Trello can genuinely hold a small team for free. Notion suits teams that live in documents. Asana and monday.com are excellent, but their free plans stop at two people, so treat them as a solo or pair option rather than a free team home.",
+    "Start by counting people, not features. If three or more people must update tasks daily, begin with ClickUp or Trello. If it is just you and one partner, Asana and monday.com come back into play. Run one real project for two weeks before moving everything across."
+  ],
+  "meta_description": "Compare free project management tools including ClickUp, Trello, Notion, Asana and monday.com, with honest seat, board and storage limits.",
+  "published_date": "2026-12-17",
+  "quick_picks": [
+    "Best for a growing team: ClickUp, with unlimited free members and tasks, held back mainly by 60 MB of storage.",
+    "Best simple boards: Trello, free for up to 10 collaborators and 10 boards per Workspace, with unlimited cards.",
+    "Best for docs plus tasks: Notion, if meeting notes, wikis and a lightweight task database belong in one place.",
+    "Best for two people: Asana, with unlimited tasks and projects for a pair who want clear owners and due dates."
+  ],
+  "related": [
+    "guide-notion-alternatives",
+    "guide-ai-meeting-note-takers",
+    "notion-ai"
+  ],
+  "slug": "guide-project-management-tools",
+  "status": "published",
+  "steps": [
+    "Count everyone who must create or update tasks, including part-time help. That number eliminates tools faster than any feature comparison.",
+    "Pick one real, current project and rebuild it in your top two choices, with real owners, dates and files, not sample data.",
+    "Check the limit you will hit first: seats in Asana and monday.com, boards in Trello, storage in ClickUp, blocks in Notion.",
+    "Agree simple rules before inviting everyone: one owner per task, a due date on everything, and Done means finished, not started.",
+    "Review after two weeks. If the team updates the tool without being chased, move the rest of your work in; if not, switch while it is still cheap."
+  ],
+  "title": "Best Free Project Management Tools for Small Teams",
+  "tools": [
+    {
+      "best_for": "Teams that want tasks, boards, calendar views, docs and sprint-style planning in one workspace, and expect to add people without immediately paying per seat.",
+      "free_limits": "Free Forever costs $0 with unlimited tasks and free members, but only 60 MB of total storage and a small number of Spaces. Keep large files in Drive or similar and link them, or storage will be your first upgrade trigger.",
+      "name": "ClickUp",
+      "official_url": "https://clickup.com",
+      "slug": null
+    },
+    {
+      "best_for": "Visual thinkers and simple workflows: To do, Doing, Done. Cards, checklists, labels and due dates are easy for non-technical teammates to learn in minutes.",
+      "free_limits": "Free covers up to 10 collaborators and 10 open boards per Workspace, with unlimited cards and a 10 MB limit per file. An eleventh collaborator or board is where the free plan ends, so archive old boards promptly.",
+      "name": "Trello",
+      "official_url": "https://trello.com",
+      "slug": null
+    },
+    {
+      "best_for": "Teams whose projects are half documents: briefs, meeting notes, wikis and a task database with board and calendar views in the same pages.",
+      "free_limits": "The free plan is generous for one person, but a shared workspace with two or more members is limited to 1,000 blocks in total, with 5 MB per file and 10 guests. A busy team wiki will hit that limit sooner than expected.",
+      "name": "Notion",
+      "official_url": "https://www.notion.com",
+      "slug": null
+    },
+    {
+      "best_for": "A founder and one partner, or a solo operator, who want structured tasks, projects, owners and due dates without board clutter.",
+      "free_limits": "The Personal plan is free for up to 2 users, with unlimited tasks and projects, list, board and calendar views, and 100 MB per file. A third teammate means a paid plan, and timeline views and automations sit on paid tiers.",
+      "name": "Asana",
+      "official_url": "https://asana.com",
+      "slug": null
+    },
+    {
+      "best_for": "Pairs who like colourful status boards and want to test whether monday.com's way of working suits them before paying for the wider team.",
+      "free_limits": "Free covers up to 2 seats, 3 boards and 3 Docs, with a limited item allowance and no automations or guests. It is a taster, not a free home for three or more people, so plan the upgrade cost before building on it.",
+      "name": "monday.com",
+      "official_url": "https://monday.com",
+      "slug": null
+    }
+  ],
+  "type": "guide"
+}

@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "Icon Libraries",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Consistency beats quantity. One library at one stroke weight looks professional; five libraries mixed together never does, however good each icon is alone.",
+  "Check the licence of the exact set you use, not the website you found it on. Aggregators like Iconify host sets with very different terms side by side.",
+  "Test icons at the smallest size they will appear. Detailed outline icons that look great large can turn into mush in a mobile menu or table row.",
+  "Pair every icon-only button with an accessible label for screen readers, and never rely on an icon alone for an action users might misunderstand, like delete."
+ ],
+ "faqs": [
+  {
+   "a": "Lucide, Tabler Icons and Heroicons are free for commercial use with no credit required, under ISC or MIT licences. Font Awesome Free is also commercial-friendly, but its icons are CC BY 4.0, so keep the attribution that ships inside its files.",
+   "q": "Are these icon libraries really free for commercial projects?"
+  },
+  {
+   "a": "Lucide, for most websites and apps: one clean style, plenty of icons and packages for common frameworks. Choose Heroicons instead if your design already uses Tailwind, and Tabler Icons if you expect to need thousands of symbols.",
+   "q": "Which library should a beginner choose?"
+  },
+  {
+   "a": "You can, and brand icons often force it, but keep one main set for interface symbols and match size, stroke and corner style as closely as possible. Mixing outline, filled and duotone icons in one menu is what looks unpolished.",
+   "q": "Can I mix icons from several libraries?"
+  }
+ ],
+ "intro": [
+  "Icons do quiet, important work: they label menus, explain features and make an interface feel finished. Mixing five icon styles on one page looks amateur fast. A single well-made library, used consistently at one size and stroke weight, looks deliberate even on a simple website.",
+  "Free limits and licences were checked on December 17, 2026. Four of these five libraries are genuinely free for commercial use, and the fifth, Iconify, is a search layer across hundreds of open-source sets whose licences vary. The main thing to watch is attribution: most sets here need no credit, but Font Awesome Free icons are CC BY 4.0.",
+  "Start with Lucide for a modern interface, Tabler Icons when you need the widest choice in one style, and Heroicons for a small, tidy set. Keep Font Awesome for brand icons, and Iconify to search everything at once."
+ ],
+ "meta_description": "Compare free icon libraries including Lucide, Tabler Icons, Heroicons, Font Awesome and Iconify, with honest licence and attribution limits.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best all-rounder: Lucide, for a clean outline style with packages for most frameworks and no credit required.",
+  "Best widest single set: Tabler Icons, with thousands of outline icons plus filled versions, under the MIT licence.",
+  "Best small and tidy: Heroicons, a focused set in outline, solid, mini and micro styles from the Tailwind team.",
+  "Best for brand icons: Font Awesome Free, for recognisable solid, regular and brand symbols, with credit kept in the files."
+ ],
+ "related": [
+  "iconify",
+  "figma",
+  "google-fonts"
+ ],
+ "slug": "guide-icon-libraries",
+ "status": "published",
+ "steps": [
+  "List the icons your page actually needs first: navigation, actions, features and social links. Designing around a real list stops you choosing a library for icons you never use.",
+  "Pick one primary library and one style, such as outline at a consistent stroke. Reserve a second source only for brand logos, which outline sets usually cannot provide.",
+  "Use SVG where possible rather than icon fonts or PNG files. SVGs stay sharp at every size, can inherit your text colour, and keep page weight low.",
+  "Set a small size scale, for example 16, 20 and 24 pixels, and align icons optically with nearby text. Random sizes are the most common reason icon rows look untidy.",
+  "Save the licence name and source link in your project notes. If a client or employer later asks where an icon came from, you can answer in seconds."
+ ],
+ "title": "Best Free Icon Libraries for Websites and Apps",
+ "tools": [
+  {
+   "best_for": "Modern websites and apps that want one consistent outline style. It grew out of Feather Icons and has official packages for popular frameworks.",
+   "free_limits": "Lucide is free under the ISC licence, with over 2,000 outline icons whose stroke width you can adjust. Commercial use needs no credit, but keep the licence notice with copies of the files, as the licence asks.",
+   "name": "Lucide",
+   "official_url": "https://lucide.dev",
+   "slug": null
+  },
+  {
+   "best_for": "Projects that keep needing one more symbol: dashboards, admin panels and feature lists where a small set runs out quickly.",
+   "free_limits": "Tabler Icons is free under the MIT licence, with over 6,000 icons on a 24-pixel grid in outline style and filled versions of many of them. No attribution is required, though keeping the licence notice with copies is part of MIT.",
+   "name": "Tabler Icons",
+   "official_url": "https://tabler.io/icons",
+   "slug": null
+  },
+  {
+   "best_for": "Clean marketing sites and interfaces, especially alongside Tailwind CSS, where a smaller curated set keeps design decisions simple.",
+   "free_limits": "Heroicons is free under the MIT licence, with a few hundred icons in outline, solid, mini and micro styles made for different display sizes. The smaller catalogue is the trade-off: unusual symbols may simply not exist.",
+   "name": "Heroicons",
+   "official_url": "https://heroicons.com",
+   "slug": null
+  },
+  {
+   "best_for": "Familiar interface symbols and brand icons for social links, payment marks and well-known services that outline sets often lack.",
+   "free_limits": "The free tier includes solid, regular and brand icons, over 2,000 of them, while many more sit in paid Pro. Free icons are CC BY 4.0, fonts are SIL OFL 1.1 and code is MIT; Font Awesome says the credit already inside its files satisfies attribution, so do not strip it out.",
+   "name": "Font Awesome Free",
+   "official_url": "https://fontawesome.com",
+   "slug": null
+  },
+  {
+   "best_for": "Searching hundreds of open-source sets in one place, then loading only the icons you use through its components, plugins or API.",
+   "free_limits": "Iconify itself is free, but each set keeps its own licence, shown beside the set name. Many are MIT, ISC or Apache 2.0, while some require credit or rule out commercial use, so check before shipping.",
+   "name": "Iconify",
+   "official_url": "https://iconify.design",
+   "slug": "iconify"
+  }
+ ],
+ "type": "guide"
+}

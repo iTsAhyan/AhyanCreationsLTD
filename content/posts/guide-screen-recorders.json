@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "Screen Recorders",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Start from length: lessons and meetings need OBS Studio or ShareX, while 5-minute caps suit only updates, feedback and quick demonstrations.",
+  "Decide whether you need a file or a link. Local recorders give you an archive you own; Loom-style links are convenient but depend on the service.",
+  "Check audio carefully, especially system sound for meetings and videos, because some free plans record only your microphone.",
+  "Confirm watermark, resolution and download rules before recording anything important, since free-plan branding often appears only at export time."
+ ],
+ "faqs": [
+  {
+   "a": "OBS Studio on Windows, macOS and Linux, and ShareX on Windows. Both are free and open source with no account required. OBS suits lessons and streaming scenes, while ShareX suits quick clips, screenshots and GIFs.",
+   "q": "Which free screen recorder has no watermark or time limit?"
+  },
+  {
+   "a": "Use your meeting platform's own recording where permission and policy allow, or OBS Studio to capture the window with microphone and computer audio. Always tell participants before recording, and check workplace or school rules about storing and sharing the result.",
+   "q": "What is best for recording online meetings?"
+  },
+  {
+   "a": "Usually the capture resolution is lower than your screen, text is too small, or speakers are feeding back into the microphone. Record at your screen's native resolution, zoom the app in, wear headphones and test levels before the real take.",
+   "q": "Why does my recording look blurry or sound echoey?"
+  }
+ ],
+ "intro": [
+  "A clear screen recording explains in two minutes what a long message cannot: a software tutorial, a bug report, a lesson or a meeting recap. The best free recorder depends on whether you need long lessons, quick shareable clips, webcam overlay or simply a file saved on your own computer.",
+  "Free limits were checked in December 2026. OBS Studio and ShareX are fully free with no watermark or time limit, while friendly services trade convenience for caps: ScreenPal stops at 15 minutes, and Loom and Bandicam at 5 minutes per free recording.",
+  "For tutorials and meetings you plan to keep, start with OBS Studio. Choose ScreenPal for gentle, classroom-friendly recording, Loom for short clips shared by link, ShareX for fast Windows captures and GIFs, and Bandicam only for brief game or desktop demos. A short practice recording before an important lesson or client meeting prevents most avoidable problems, including muted microphones, wrong windows and unreadable small text on screen."
+ ],
+ "meta_description": "Compare free screen recorders including OBS Studio, ShareX, ScreenPal, Loom and Bandicam, with honest time limits checked in December 2026.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best overall: OBS Studio, free and open source with no watermark, time limit or account required.",
+  "Best for beginners: ScreenPal, with simple recording and editing, capped at 15 minutes per free recording.",
+  "Best for shareable clips: Loom, instant links for short videos, limited to 25 videos of 5 minutes free.",
+  "Best Windows capture toolbox: ShareX, combining screenshots, GIFs and recording with no time limit."
+ ],
+ "related": [
+  "guide-free-video-editors-no-watermark",
+  "guide-youtube-creator-tools",
+  "capcut"
+ ],
+ "slug": "guide-screen-recorders",
+ "status": "published",
+ "steps": [
+  "Write a short outline and close unrelated tabs, notifications and private documents before recording, because viewers notice distractions more than production polish.",
+  "Record a 20-second test first and listen back with headphones to confirm microphone level, computer audio and screen text are all clear and readable.",
+  "Zoom your browser or app to 125 percent or more so menus and small text stay legible when the video is watched on a phone.",
+  "Speak in short sections and pause between steps; pauses make editing easy and give viewers time to follow what changed on screen.",
+  "Watch the finished recording once at double speed, trim dead air and mistakes, then export or share with a descriptive title and chapters if supported."
+ ],
+ "title": "Best Free Screen Recorders for Tutorials and Meetings",
+ "tools": [
+  {
+   "best_for": "Teachers, creators and streamers recording full lessons, tutorials or meetings with webcam, microphone, computer audio and switchable scenes on Windows, macOS or Linux.",
+   "free_limits": "Completely free and open source, with no watermark, no time limit and commercial use allowed. The trade-off is a learning curve and no built-in editor, so recordings are local files you trim elsewhere.",
+   "name": "OBS Studio",
+   "official_url": "https://obsproject.com",
+   "slug": null
+  },
+  {
+   "best_for": "Windows power users who constantly capture screenshots, short clips and GIFs for bug reports, documentation and quick explanations to colleagues or clients.",
+   "free_limits": "Free and open source with no stated time limit or watermark, and no account needed. It is Windows-only, webcam overlay is not its focus, and the many options can overwhelm first-time users.",
+   "name": "ShareX",
+   "official_url": "https://getsharex.com",
+   "slug": null
+  },
+  {
+   "best_for": "Teachers and trainers who want a friendly recorder with drawing tools, webcam options and a basic editor, without OBS Studio's complexity.",
+   "free_limits": "The free plan records up to 15 minutes at a time with no watermark, at 720p, and hosts a limited number of videos. System audio recording and longer lessons require a paid plan.",
+   "name": "ScreenPal",
+   "official_url": "https://screenpal.com",
+   "slug": null
+  },
+  {
+   "best_for": "Remote workers sending short updates, feedback and walkthroughs where an instant shareable link with comments matters more than owning the video file.",
+   "free_limits": "Free Starter accounts keep 25 videos per person, each up to 5 minutes at up to 720p, with Loom branding. Free users cannot download their videos, so it suits messages, not an archive.",
+   "name": "Loom",
+   "official_url": "https://www.loom.com",
+   "slug": null
+  },
+  {
+   "best_for": "Windows users recording short game clips or desktop demos who like its lightweight capture and drawing tools.",
+   "free_limits": "The current free version stops each recording at 5 minutes; recordings carry no watermark, but edited exports can. Older versions allowed 10 minutes with a watermark, so check which version you install.",
+   "name": "Bandicam",
+   "official_url": "https://www.bandicam.com",
+   "slug": null
+  }
+ ],
+ "type": "guide"
+}

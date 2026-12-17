@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "Stock Photo Sites",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Match the library to the asset: photos from Pexels or Unsplash, illustrations and music from Pixabay, shop scenes from Burst, unusual subjects from Openverse.",
+  "Credit photographers when space allows, even when it is not required. It costs nothing, supports the people supplying your free images, and avoids most attribution mistakes.",
+  "Be extra careful with recognisable people, logos and artwork inside a photo. A free licence covers the photograph itself, not every trademark or face shown in the frame.",
+  "Build a saved collection for recurring topics, so weekly posts reuse a consistent visual style instead of starting from an empty search."
+ ],
+ "faqs": [
+  {
+   "a": "Yes, on Pexels, Unsplash, Pixabay and Burst, commercial use is allowed without paying or crediting, within each licence's limits. On Openverse it depends on the individual file, so filter for commercial use and read that file's licence before downloading.",
+   "q": "Can I use these free stock photos for commercial work?"
+  },
+  {
+   "a": "Not on the four main libraries here, although credit is appreciated and often good practice. Some Openverse files use Creative Commons licences that legally require attribution, and failing to credit those is a licence breach, so always check.",
+   "q": "Do I have to credit the photographer?"
+  },
+  {
+   "a": "Be careful. Selling the unaltered photo itself, such as a poster, print or wallpaper file, is banned by these licences. Using a photo inside a larger original design is a different question, and merchandise with recognisable people or brands needs extra caution.",
+   "q": "Can I sell products printed with a free stock photo?"
+  }
+ ],
+ "intro": [
+  "Good photos make a website or social post look trustworthy in seconds, but paying for every image is impossible when you publish often. Free stock libraries solve that, if you understand each licence. These five cover polished website photos, video, illustrations, shop imagery and hard-to-find historical subjects.",
+  "Free limits and licences were checked on December 17, 2026. On Pexels, Unsplash, Pixabay and Burst, commercial use is allowed and credit is not required, though it is appreciated. The catch is consistent too: you may use a photo inside your work, but you may not sell the unaltered photo itself, imply the person endorses your product, or build a rival stock library from downloads.",
+  "If you only bookmark two, make them Pexels and Unsplash. Add Pixabay for illustrations or music, Burst for ecommerce scenes, and Openverse when normal search fails and you will check each licence."
+ ],
+ "meta_description": "Compare free stock photo sites including Pexels, Unsplash, Pixabay, Burst and Openverse, with honest license limits for commercial use.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best all-rounder: Pexels, for free photos and video clips under one simple licence, with no credit required.",
+  "Best polished website photos: Unsplash, for clean, editorial-looking images that suit blogs, landing pages and presentations.",
+  "Best beyond photos: Pixabay, for illustrations, vectors, video, music and sound effects as well as photographs.",
+  "Best for online shops: Burst by Shopify, for product, retail and small-business scenes made for commercial pages."
+ ],
+ "related": [
+  "pexels",
+  "unsplash",
+  "guide-how-to-make-thumbnail"
+ ],
+ "slug": "guide-stock-photo-sites",
+ "status": "published",
+ "steps": [
+  "Decide the job first: website header, social post, product page or video background. Note the orientation and how much empty space you need for text before searching.",
+  "Search with specific phrases, such as small bakery counter morning, rather than one broad word. Add copy space, top view or portrait to narrow results.",
+  "Open the licence note on the download page, especially on Openverse. Save the source page link with your project files so you can prove where an image came from later.",
+  "Download a size larger than you need, then compress and resize it for the web. A huge original slows pages down, while a tiny one looks blurry on modern phone screens.",
+  "Crop thoughtfully and add your own caption, overlay or layout. Never place a recognisable person's photo beside a claim that suggests they use or endorse your product."
+ ],
+ "title": "Best Free Stock Photo Sites for Websites and Social Media",
+ "tools": [
+  {
+   "best_for": "Websites, blogs and social media that need both photos and short video clips from one search, with a consistent, modern look.",
+   "free_limits": "Photos and videos are free to download and use commercially, edited or not, with no attribution required. You cannot sell unaltered copies as prints or posters, redistribute them on stock or wallpaper sites, use them in a trademark, or show identifiable people in a bad light.",
+   "name": "Pexels",
+   "official_url": "https://www.pexels.com",
+   "slug": "pexels"
+  },
+  {
+   "best_for": "Blog headers, landing pages and presentations where image quality matters most. Its photography tends to look editorial rather than staged.",
+   "free_limits": "Free images can be used commercially without permission or credit, though credit is appreciated. You may not sell an image without significant modification or compile images to replicate a competing service, and some content sits behind the paid Unsplash+ tier.",
+   "name": "Unsplash",
+   "official_url": "https://unsplash.com",
+   "slug": "unsplash"
+  },
+  {
+   "best_for": "Mixed media projects: illustrations, vectors, icons, video, music and sound effects alongside ordinary photos, all from one account.",
+   "free_limits": "Content is free to use commercially without attribution under the Pixabay Content License. Selling content on a standalone basis is banned, and recognisable brands or trademarks in an image cannot be used to sell goods, so check product shots carefully.",
+   "name": "Pixabay",
+   "official_url": "https://pixabay.com",
+   "slug": null
+  },
+  {
+   "best_for": "Online stores and small businesses needing product, retail, flat-lay and work-from-home scenes that look made for a shop page.",
+   "free_limits": "Photos are free for commercial and noncommercial use with no attribution required, and editing is allowed. You may not sell the photos themselves in any form, compile them into a competing service, or claim you took them. The library is smaller than the big three.",
+   "name": "Burst by Shopify",
+   "official_url": "https://www.shopify.com/stock-photos",
+   "slug": null
+  },
+  {
+   "best_for": "Hard-to-find subjects: historical images, museum collections and scientific material that commercial stock sites do not carry.",
+   "free_limits": "Openverse is a search engine over openly licensed work, so there is no single licence. Each file ranges from CC0 and public domain to Creative Commons terms that may require credit or ban commercial use, so filter by licence and check every download.",
+   "name": "Openverse",
+   "official_url": "https://openverse.org",
+   "slug": null
+  }
+ ],
+ "type": "guide"
+}

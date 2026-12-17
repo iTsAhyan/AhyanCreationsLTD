@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "Cloud Storage",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Compare usable space, not headlines: subtract email and photo usage from shared plans before deciding a service is big enough for you.",
+  "Think about who can read your files. MEGA and Proton Drive encrypt so the provider cannot, while Google, Microsoft and Dropbox can access content under their policies.",
+  "Check device and transfer limits if you share large files often; a generous allowance is less useful when downloads pause at a quota.",
+  "Test recovery before trusting a service: delete a test file, restore it, and confirm version history works the way you expect."
+ ],
+ "faqs": [
+  {
+   "a": "MEGA, with 20 GB free and encryption included. Google Drive follows at up to 15 GB, but that space is shared with Gmail and Google Photos, and some new accounts start at 5 GB until a phone number is verified.",
+   "q": "Which free cloud storage gives the most space?"
+  },
+  {
+   "a": "For documents and a modest photo collection, yes. Heavy photographers will fill 5 GB quickly and even 15 or 20 GB within a year or two of video. Use free storage for access and sharing, and keep a separate backup drive for the full archive.",
+   "q": "Is free cloud storage enough for phone photos?"
+  },
+  {
+   "a": "Uploads and backups generally stop, email may stop working on shared Google storage, and providers can eventually delete data from long-over-limit or inactive accounts after warnings. Free space early by clearing large attachments, duplicates and old device backups.",
+   "q": "What happens if I exceed the free limit?"
+  }
+ ],
+ "intro": [
+  "Free cloud storage is where phone photos, coursework, client files and backups quietly live, until the account fills up and uploads stop. The headline gigabytes matter, but so do the catches: space shared with email, device limits, transfer quotas and accounts that expire when left inactive.",
+  "Free limits were checked in December 2026. MEGA offers the most space at 20 GB, Google Drive up to 15 GB shared across Gmail and Photos, and Proton Drive, OneDrive and Dropbox sit at 5 GB or less. None of these replaces a real backup of irreplaceable files.",
+  "If you want one all-rounder, Google Drive is easiest. Choose MEGA for maximum free space with encryption, Proton Drive for private documents, OneDrive if you live in Windows and Microsoft 365, and Dropbox only for small, frequently shared folders."
+ ],
+ "meta_description": "Compare free cloud storage from MEGA, Google Drive, Proton Drive, OneDrive and Dropbox, with honest gigabyte limits checked in December 2026.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Most free space: MEGA, with 20 GB and zero-knowledge encryption on every free account.",
+  "Best all-rounder: Google Drive, up to 15 GB shared with Gmail and Google Photos, with excellent sharing.",
+  "Best for privacy: Proton Drive, up to 5 GB end-to-end encrypted after completing setup tasks.",
+  "Best for Windows users: OneDrive, with 5 GB free and tight Microsoft 365 and File Explorer integration."
+ ],
+ "related": [
+  "cloudconvert",
+  "convertio",
+  "ilovepdf"
+ ],
+ "slug": "guide-cloud-storage",
+ "status": "published",
+ "steps": [
+  "Decide what actually needs the cloud: active documents and phone photos first, not every download and duplicate video already on your computer.",
+  "Check how much space your email and photo backup already use, because shared allowances mean the free gigabytes are rarely all available for files.",
+  "Turn on automatic photo backup on your phone, then confirm a recent photo truly appears in the web app before deleting anything locally.",
+  "Organise shared folders with clear names and view-only links by default, granting edit access only to people who genuinely need to change files.",
+  "Keep a second copy of irreplaceable files on an external drive or another service, and sign in occasionally so an inactive free account is not closed."
+ ],
+ "title": "Best Free Cloud Storage Services for Files and Photos",
+ "tools": [
+  {
+   "best_for": "Anyone whose main problem is simply space: photo archives, video projects and large shared folders, with encryption applied by default rather than as a paid extra.",
+   "free_limits": "Free accounts get 20 GB of encrypted storage, the most of any mainstream service. Downloads are subject to a transfer quota whose exact figure is not published, and inactive free accounts can eventually be closed after notice.",
+   "name": "MEGA",
+   "official_url": "https://mega.io",
+   "slug": null
+  },
+  {
+   "best_for": "Students, freelancers and teams who share documents daily and already use Gmail, Docs and Google Photos across phone and computer.",
+   "free_limits": "Each account includes up to 15 GB, shared across Drive, Gmail and Google Photos, so a busy inbox eats your file space. Newer accounts may start at 5 GB until a phone number is verified.",
+   "name": "Google Drive",
+   "official_url": "https://drive.google.com",
+   "slug": null
+  },
+  {
+   "best_for": "Private documents, scans and backups you do not want a provider able to read, especially alongside Proton Mail and Proton Pass.",
+   "free_limits": "The free plan starts at 2 GB and rises to 5 GB after completing setup tasks within the first 30 days. Files are end-to-end encrypted, but 5 GB fills quickly with phone photos or video.",
+   "name": "Proton Drive",
+   "official_url": "https://proton.me/drive",
+   "slug": null
+  },
+  {
+   "best_for": "Windows and Microsoft 365 users who want documents backed up from File Explorer and Office apps without learning another service.",
+   "free_limits": "Free Microsoft accounts include 5 GB, shared across OneDrive files, Outlook.com attachments and Microsoft 365 apps. That is comfortable for documents, but one phone photo backup can consume most of it.",
+   "name": "Microsoft OneDrive",
+   "official_url": "https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage",
+   "slug": null
+  },
+  {
+   "best_for": "Small teams and freelancers who value dependable sync and simple shared links for a modest set of active project files.",
+   "free_limits": "Dropbox Basic is free with only 2 GB, the smallest allowance here, on up to three devices, with 30 days of file recovery. Referrals can add space, but plan on documents, not photo libraries.",
+   "name": "Dropbox",
+   "official_url": "https://www.dropbox.com",
+   "slug": null
+  }
+ ],
+ "type": "guide"
+}

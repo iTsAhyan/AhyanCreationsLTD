@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "Link in Bio Tools",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Count the real cost of selling, not just the subscription. A free page taking 9% of every sale can cost more than a cheap paid plan once sales grow.",
+  "Branding on a free page is normal, but weigh it if clients judge you on polish. Carrd and Lnk.Bio remove it cheaply; others keep it until higher tiers.",
+  "Your bio page is rented land. Capture emails where the plan allows, so an account problem on one platform does not erase your audience.",
+  "Test the page on a phone over mobile data, not just desktop Wi-Fi. Most visitors arrive from a social app, and slow or cluttered pages lose them."
+ ],
+ "faqs": [
+  {
+   "a": "Linktree, if you mainly route visitors to content, a shop and a newsletter, because it is familiar and unlimited links are free. Choose Beacons or Bio Sites instead if selling digital products or taking bookings from the page itself is the priority.",
+   "q": "Which free link in bio tool is best for most people?"
+  },
+  {
+   "a": "Yes, on Beacons and Bio Sites, but both take a percentage of each sale on free plans, 9% and 8% respectively, before payment processing. That is fair while sales are small, and worth revisiting once volume grows.",
+   "q": "Can I sell products from a free bio page?"
+  },
+  {
+   "a": "Not to start. A linktr.ee or similar address works fine and visitors trust it. A custom domain looks more professional and survives changing tools, but no free plan here includes one, so treat it as a later upgrade.",
+   "q": "Do I need a custom domain for my bio link?"
+  }
+ ],
+ "intro": [
+  "Instagram, TikTok and most social profiles give you one clickable link, then expect it to do everything: shop, videos, newsletter, bookings and contact details. A link in bio page turns that single slot into a tidy menu. The free plans below are genuinely usable, but they differ sharply on branding, selling fees and analytics.",
+  "Free limits were checked on December 17, 2026. Every free plan here keeps the tool's branding on your page, and none includes a custom domain for free. Where they split is selling: Beacons and Bio Sites let you sell from a free page for a percentage fee, while Linktree's free plan is mainly about routing visitors well.",
+  "Choose Linktree for the page visitors already recognise, Beacons if selling digital products matters most, and Bio Sites for a fully free page with tips and bookings. Pick Carrd when you want a page that looks like a small website, and Lnk.Bio for a cheap one-time upgrade path."
+ ],
+ "meta_description": "Compare free link in bio tools including Linktree, Beacons, Bio Sites, Carrd and Lnk.Bio, with honest branding, selling and analytics limits.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best recognised default: Linktree, for unlimited links and email sign-ups on the address visitors already know.",
+  "Best free selling: Beacons, for unlimited digital products, a media kit and email tools, with a 9% seller fee.",
+  "Best fully free: Bio Sites by Squarespace, with unlimited links, tips, downloads and bookings and no paid tier.",
+  "Best website-like page: Carrd, for designing a one-page site yourself, with up to three free sites."
+ ],
+ "related": [
+  "guide-social-media-tools",
+  "guide-qr-codes-short-links",
+  "guide-youtube-creator-tools"
+ ],
+ "slug": "guide-link-in-bio-tools",
+ "status": "published",
+ "steps": [
+  "Decide the one action that matters most this month: a sale, a booking, an email sign-up or a video view. Put that link first and make its label say exactly what happens.",
+  "Keep the list short. Five to eight clear links outperform twenty vague ones, because visitors decide in a few seconds whether to tap or leave.",
+  "Write labels as outcomes, not destinations: Get the free checklist beats My website. Add a short line under your name saying who you help and how.",
+  "Use the same profile photo, name and colours as your social accounts, so visitors arriving from a video instantly know they are in the right place.",
+  "Check the built-in analytics monthly. Move rising links up, remove links nobody taps, and never leave an expired offer or old event at the top."
+ ],
+ "title": "Best Free Link in Bio Tools for Creators and Businesses",
+ "tools": [
+  {
+   "best_for": "Creators and businesses who want the safest default: a simple, familiar list of links that loads fast and needs no explanation.",
+   "free_limits": "The free plan includes unlimited basic links, email and phone sign-ups and a QR code, with analytics covering roughly the last 28 days. Linktree branding stays on free pages, and selling tools are limited compared with rivals.",
+   "name": "Linktree",
+   "official_url": "https://linktr.ee",
+   "slug": null
+  },
+  {
+   "best_for": "Creators who sell digital products, take requests or pitch brands, and want a store, media kit and email capture in one account.",
+   "free_limits": "Free includes unlimited digital products, a daily-updating media kit, real-time analytics and 50 email sends a month. The cost is a 9% seller fee on free-plan sales, and Beacons branding remains until a higher paid tier.",
+   "name": "Beacons",
+   "official_url": "https://beacons.ai",
+   "slug": null
+  },
+  {
+   "best_for": "Anyone who wants a complete page without a paid tier at all: links, tips, downloads, appointments and analytics from Squarespace.",
+   "free_limits": "Bio Sites is free to create and launch, with unlimited links and up to 10 sites per account. It takes an 8% commission on digital product and appointment sales, plus payment processing, and offers no custom domain.",
+   "name": "Bio Sites",
+   "official_url": "https://bio.site",
+   "slug": null
+  },
+  {
+   "best_for": "People who want their bio link to look like a designed one-page website, with sections, images and buttons arranged their way.",
+   "free_limits": "A free account allows up to three sites with core features and a Made with Carrd footer. Forms, embeds, analytics and custom domains need paid Pro plans, although Pro Lite is only $9 a year.",
+   "name": "Carrd",
+   "official_url": "https://carrd.co",
+   "slug": null
+  },
+  {
+   "best_for": "Simple link lists where a cheap lifetime upgrade matters more than a store, with many free themes to choose from.",
+   "free_limits": "The free plan includes unlimited links, themes and basic statistics showing views and per-link clicks, with Lnk.Bio branding on the page. Removing branding is a one-time paid upgrade rather than a monthly subscription.",
+   "name": "Lnk.Bio",
+   "official_url": "https://lnk.bio",
+   "slug": null
+  }
+ ],
+ "type": "guide"
+}

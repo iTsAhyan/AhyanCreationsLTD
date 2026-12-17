@@ -1,89 +1,89 @@
 {
-  "breadcrumb_label": "AI Resume Builders",
-  "category": "Guides & How-Tos",
-  "choosing_tips": [
-    "Test the download before investing an hour: a builder that watermarks or paywalls the final PDF is not really free.",
-    "Prefer a simple single-column layout for large employers, and save decorative designs for roles where presentation is the skill.",
-    "Watch one-time AI credits; spend them on your summary and strongest bullets rather than rewriting every line.",
-    "Never invent qualifications, dates or metrics, and remove personal details such as your full home address before uploading anywhere. If a tool asks for more personal data than a resume needs, pause and check its privacy settings before continuing with your real details."
-  ],
-  "faqs": [
-    {
-      "a": "Kickresume and Teal both list unlimited free resumes and PDF downloads on their official pages. Canva also exports free, provided every template and element in the design is free rather than premium and watermarked.",
-      "q": "Which free AI resume builder lets me download without paying?"
-    },
-    {
-      "a": "Not always. Tracking systems read plain text best, so avoid putting key details inside graphics, tables or sidebars. For large employers, a clean single-column resume from Kickresume or Teal is the safer choice.",
-      "q": "Are colourful Canva resumes safe for applicant tracking systems?"
-    },
-    {
-      "a": "It can draft and tighten the wording in free text chat, but it cannot format or export a finished resume file. Paste the checked text into a builder, verify every fact yourself, and proofread before sending.",
-      "q": "Can ChatGPT write my whole resume for free?"
-    }
-  ],
-  "intro": [
-    "A good free resume builder should let you finish and download a clean PDF without a surprise paywall at the last step. The strongest free options now split into three kinds: dedicated builders with templates and job tracking, design tools that make a resume look polished, and writing assistants that sharpen the words before you lay them out.",
-    "This guide compares five routes job seekers actually use in 2026, with the caps that matter: how many resumes and downloads are free, which templates are locked, and how much AI writing help is included before credits run out. Free limits were checked on December 13, 2026. Treat every generated bullet as a draft, never as a fact, and check dates, job titles and numbers against your real history before sending anything.",
-    "Start from the job advert, not from a blank template. Note the skills and keywords the employer repeats, choose evidence from your own experience that matches them honestly, and keep the layout simple enough for applicant tracking systems to read. A plain, well-matched one-page resume usually beats a colourful design that hides headings, dates or contact details inside graphics. Save a master copy, then tailor a separate version for each serious application so you always know exactly what each employer received."
-  ],
-  "meta_description": "Compare free AI resume builders for 2026: Kickresume, Teal, Canva, ChatGPT and Grammarly, by downloads, templates, AI credits and ATS checks.",
-  "quick_picks": [
-    "Best free dedicated builder: Kickresume, with unlimited resumes and downloads on its free templates.",
-    "Best for tracking many applications: Teal, with unlimited resumes, PDF downloads and job tracking free.",
-    "Best-looking design templates: Canva, as long as you stick to free elements to avoid watermarks.",
-    "Best free writing help: ChatGPT for drafting bullets, then Grammarly for a final spelling and grammar pass."
-  ],
-  "related": [
-    "canva",
-    "grammarly",
-    "guide-writing-paraphrasing"
-  ],
-  "slug": "guide-ai-resume-builders",
-  "status": "published",
-  "steps": [
-    "Collect the facts first: job titles, employers, dates, tools you used and results you can prove, plus the advert for the role you want next.",
-    "Pick your builder by job: Kickresume or Teal for structure and downloads, Canva for design, and keep headings plain for applicant tracking systems.",
-    "Draft each bullet as action plus result, using ChatGPT to tighten wording, then delete anything you could not explain confidently in an interview.",
-    "Match the advert honestly by moving your most relevant experience higher and mirroring its skill words only where they truly describe your work.",
-    "Proofread with Grammarly, export a PDF, open it on your phone to check layout and links, and save it with your name and the role in the filename. Keep the editable master version too, so the next application starts from a clean copy instead of a downloaded file you cannot easily change."
-  ],
-  "title": "Best Free AI Resume Builders for Job Seekers in 2026",
-  "tools": [
-    {
-      "best_for": "Building a complete resume and matching cover letter in one place, with guided sections, samples and AI help for bullet points when you are staring at a blank page.",
-      "free_limits": "Its official pages list unlimited resumes, cover letters and downloads on the free plan, with 4 basic resume templates and matching cover letter templates. Premium templates and fuller AI use are paid, and students and teachers can get six months of Premium free.",
-      "name": "Kickresume",
-      "official_url": "https://www.kickresume.com",
-      "slug": null
-    },
-    {
-      "best_for": "Tailoring a separate resume version for each job you save, checking it against that job's keywords, and tracking every application from one workspace.",
-      "free_limits": "Teal's official pages list unlimited resumes, unlimited PDF downloads and unlimited job tracking free, with 10 free templates. Free AI writing is a one-time set of credits for 5 bullets, 2 summaries and 2 cover letters, and matching shows the top 5 keywords per job.",
-      "name": "Teal",
-      "official_url": "https://www.tealhq.com",
-      "slug": null
-    },
-    {
-      "best_for": "A visually polished resume for creative, marketing or customer-facing roles, where layout, colour and typography are part of the impression you want to make.",
-      "free_limits": "Canva Free is a permanent plan with the editor, a large free template library and 5GB of storage. Premium templates and elements stay watermarked until licensed or upgraded, and monthly AI use on Free is limited, so check each element before exporting.",
-      "name": "Canva",
-      "official_url": "https://www.canva.com",
-      "slug": "canva"
-    },
-    {
-      "best_for": "Turning rough notes about your duties into clear, measurable bullet points, drafting summaries, and practising answers for the interview that follows.",
-      "free_limits": "OpenAI's pricing page lists unlimited text chats on the free plan, subject to abuse guardrails, with uploads and some other tools limited. It does not publish an exact daily cap for those limited tools, and it produces text, not a formatted resume file.",
-      "name": "ChatGPT",
-      "official_url": "https://chatgpt.com",
-      "slug": "chatgpt"
-    },
-    {
-      "best_for": "A final proofread of your resume text and cover letter, catching spelling, grammar and punctuation slips that make an otherwise strong application look careless.",
-      "free_limits": "Grammarly's official plans list Free at $0 with mistake checking, tone detection and 100 AI prompts a month for generating text. Full-sentence rewrites, tone adjustment and plagiarism detection sit in paid Pro, so free is a checker first.",
-      "name": "Grammarly",
-      "official_url": "https://www.grammarly.com",
-      "slug": "grammarly"
-    }
-  ],
-  "type": "guide"
+ "breadcrumb_label": "AI Resume Builders",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Test the download before investing an hour: a builder that watermarks or paywalls the final PDF is not really free.",
+  "Prefer a simple single-column layout for large employers, and save decorative designs for roles where presentation is the skill.",
+  "Watch one-time AI credits; spend them on your summary and strongest bullets rather than rewriting every line.",
+  "Never invent qualifications, dates or metrics, and remove personal details such as your full home address before uploading anywhere. If a tool asks for more personal data than a resume needs, pause and check its privacy settings before continuing with your real details."
+ ],
+ "faqs": [
+  {
+   "a": "Kickresume and Teal both list unlimited free resumes and PDF downloads on their official pages. Canva also exports free, provided every template and element in the design is free rather than premium and watermarked.",
+   "q": "Which free AI resume builder lets me download without paying?"
+  },
+  {
+   "a": "Not always. Tracking systems read plain text best, so avoid putting key details inside graphics, tables or sidebars. For large employers, a clean single-column resume from Kickresume or Teal is the safer choice.",
+   "q": "Are colourful Canva resumes safe for applicant tracking systems?"
+  },
+  {
+   "a": "It can draft and tighten the wording in free text chat, but it cannot format or export a finished resume file. Paste the checked text into a builder, verify every fact yourself, and proofread before sending.",
+   "q": "Can ChatGPT write my whole resume for free?"
+  }
+ ],
+ "intro": [
+  "A good free resume builder should let you finish and download a clean PDF without a surprise paywall at the last step. The strongest free options now split into three kinds: dedicated builders with templates and job tracking, design tools that make a resume look polished, and writing assistants that sharpen the words before you lay them out.",
+  "This guide compares five routes job seekers actually use in 2026, with the caps that matter: how many resumes and downloads are free, which templates are locked, and how much AI writing help is included before credits run out. Free limits were checked on December 13, 2026. Treat every generated bullet as a draft, never as a fact, and check dates, job titles and numbers against your real history before sending anything.",
+  "Start from the job advert, not from a blank template. Note the skills and keywords the employer repeats, choose evidence from your own experience that matches them honestly, and keep the layout simple enough for applicant tracking systems to read. A plain, well-matched one-page resume usually beats a colourful design that hides headings, dates or contact details inside graphics. Save a master copy, then tailor a separate version for each serious application so you always know exactly what each employer received."
+ ],
+ "meta_description": "Compare free AI resume builders for 2026: Kickresume, Teal, Canva, ChatGPT and Grammarly, by downloads, templates, AI credits and ATS checks.",
+ "quick_picks": [
+  "Best free dedicated builder: Kickresume, with unlimited resumes and downloads on its free templates.",
+  "Best for tracking many applications: Teal, with unlimited resumes, PDF downloads and job tracking free.",
+  "Best-looking design templates: Canva, as long as you stick to free elements to avoid watermarks.",
+  "Best free writing help: ChatGPT for drafting bullets, then Grammarly for a final spelling and grammar pass."
+ ],
+ "related": [
+  "canva",
+  "grammarly",
+  "guide-writing-paraphrasing"
+ ],
+ "slug": "guide-ai-resume-builders",
+ "status": "published",
+ "steps": [
+  "Collect the facts first: job titles, employers, dates, tools you used and results you can prove, plus the advert for the role you want next.",
+  "Pick your builder by job: Kickresume or Teal for structure and downloads, Canva for design, and keep headings plain for applicant tracking systems.",
+  "Draft each bullet as action plus result, using ChatGPT to tighten wording, then delete anything you could not explain confidently in an interview.",
+  "Match the advert honestly by moving your most relevant experience higher and mirroring its skill words only where they truly describe your work.",
+  "Proofread with Grammarly, export a PDF, open it on your phone to check layout and links, and save it with your name and the role in the filename. Keep the editable master version too, so the next application starts from a clean copy instead of a downloaded file you cannot easily change."
+ ],
+ "title": "Best Free AI Resume Builders for Job Seekers in 2026",
+ "tools": [
+  {
+   "best_for": "Building a complete resume and matching cover letter in one place, with guided sections, samples and AI help for bullet points when you are staring at a blank page.",
+   "free_limits": "Its official pages list unlimited resumes, cover letters and downloads on the free plan, with 4 basic resume templates and matching cover letter templates. Premium templates and fuller AI use are paid, and students and teachers can get six months of Premium free.",
+   "name": "Kickresume",
+   "official_url": "https://www.kickresume.com",
+   "slug": null
+  },
+  {
+   "best_for": "Tailoring a separate resume version for each job you save, checking it against that job's keywords, and tracking every application from one workspace.",
+   "free_limits": "Teal's official pages list unlimited resumes, unlimited PDF downloads and unlimited job tracking free, with 10 free templates. Free AI writing is a one-time set of credits for 5 bullets, 2 summaries and 2 cover letters, and matching shows the top 5 keywords per job.",
+   "name": "Teal",
+   "official_url": "https://www.tealhq.com",
+   "slug": null
+  },
+  {
+   "best_for": "A visually polished resume for creative, marketing or customer-facing roles, where layout, colour and typography are part of the impression you want to make.",
+   "free_limits": "Canva Free is a permanent plan with the editor, a large free template library and 5GB of storage. Premium templates and elements stay watermarked until licensed or upgraded, and monthly AI use on Free is limited, so check each element before exporting.",
+   "name": "Canva",
+   "official_url": "https://www.canva.com",
+   "slug": "canva"
+  },
+  {
+   "best_for": "Turning rough notes about your duties into clear, measurable bullet points, drafting summaries, and practising answers for the interview that follows.",
+   "free_limits": "OpenAI's pricing page lists unlimited text chats on the free plan, subject to abuse guardrails, with uploads and some other tools limited. It does not publish an exact daily cap for those limited tools, and it produces text, not a formatted resume file.",
+   "name": "ChatGPT",
+   "official_url": "https://chatgpt.com",
+   "slug": "chatgpt"
+  },
+  {
+   "best_for": "A final proofread of your resume text and cover letter, catching spelling, grammar and punctuation slips that make an otherwise strong application look careless.",
+   "free_limits": "Grammarly's official plans list Free at $0 with mistake checking, tone detection and 100 AI prompts a month for generating text. Full-sentence rewrites, tone adjustment and plagiarism detection sit in paid Pro, so free is a checker first.",
+   "name": "Grammarly",
+   "official_url": "https://www.grammarly.com",
+   "slug": "grammarly"
+  }
+ ],
+ "type": "guide"
 }

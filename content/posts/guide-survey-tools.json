@@ -1,0 +1,90 @@
+{
+  "breadcrumb_label": "Survey Tools",
+  "category": "Guides & How-Tos",
+  "choosing_tips": [
+    "Response cap first: estimate replies honestly, then choose a tool whose free plan can actually hold them.",
+    "Check what free hides. Some tools collect responses they will not fully show you until you pay.",
+    "Mind privacy: collect only personal data you need, say why, and avoid sensitive questions in casual feedback forms.",
+    "Branding matters less than completion. A plain form people finish beats a beautiful form capped at ten responses."
+  ],
+  "faqs": [
+    {
+      "a": "Tally, if you want unlimited forms and submissions with logic and uploads included free. Google Forms is the better pick if your team already lives in Google Workspace and wants answers in Sheets with no new account. Both avoid the small response caps that limit Typeform and SurveyMonkey free plans.",
+      "q": "Which free survey tool is best for most people?"
+    },
+    {
+      "a": "Five to ten questions is a good range for customer or audience feedback, with one optional open-text box at the end. Every extra question costs completions, so keep only questions tied to a decision you will actually make.",
+      "q": "How many questions should a feedback survey have?"
+    },
+    {
+      "a": "Yes, with the right tool. Tally includes payments and file uploads on its free plan, and Jotform includes limited payment submissions and upload storage. Google Forms supports uploads but respondents must sign in to Google, and it has no payment fields.",
+      "q": "Can I collect payments or file uploads in a free survey?"
+    }
+  ],
+  "intro": [
+    "Feedback is only useful if people finish the survey and you can read the answers without paying to unlock them. That is where free survey tools differ most: some allow unlimited responses, while others stop after a handful and hold the rest behind a subscription. Checking the response cap before you share a link saves an awkward surprise mid-campaign.",
+    "This guide compares five popular options with free limits checked in December 2026. Tally and Google Forms are the generous routes for most small teams and creators. Jotform suits template-heavy forms within a monthly submission cap. Typeform looks beautiful but allows very few free responses, and SurveyMonkey's free plan is best treated as a small test.",
+    "Keep the survey short, ask only questions you will act on, and test the full flow on your phone before sending it. A five-question survey people complete beats a thirty-question survey they abandon. Also decide in advance who will read the results and by when, because unanswered feedback quietly teaches people that responding was a waste of their time."
+  ],
+  "meta_description": "Compare free survey tools including Tally, Google Forms, Jotform, Typeform and SurveyMonkey, with honest response and question limits.",
+  "published_date": "2026-12-17",
+  "quick_picks": [
+    "Best generous free plan: Tally, with unlimited forms and submissions under fair use.",
+    "Best familiar option: Google Forms, free with a Google account and answers flowing into Sheets.",
+    "Best templates: Jotform, free for 5 forms and 100 submissions a month.",
+    "Best-looking short surveys: Typeform, but only 10 free responses a month."
+  ],
+  "related": [
+    "guide-free-email-marketing-tools",
+    "mailchimp",
+    "guide-ai-data-analysis-tools"
+  ],
+  "slug": "guide-survey-tools",
+  "status": "published",
+  "steps": [
+    "Write the decision first: what will you change based on the answers? Delete every question that does not inform that decision.",
+    "Keep it short, put easy questions first, and make open-text boxes optional so busy respondents can still finish.",
+    "Test on your phone as a respondent, including the thank-you page, and check that answers appear where you expect.",
+    "Share with a clear deadline and one reminder, rather than repeated messages that train people to ignore you.",
+    "Export and back up responses, read the open comments yourself, and tell respondents what you changed because of their feedback."
+  ],
+  "title": "Best Free Survey Tools to Collect Feedback Online",
+  "tools": [
+    {
+      "best_for": "Creators, small businesses and communities who want a clean document-style builder with conditional logic, file uploads and payments included free.",
+      "free_limits": "Tally's free plan includes unlimited forms and unlimited submissions within fair-use guidelines, with branding on forms and a 10 MB file-upload limit. Removing branding and using a custom domain require the paid Pro plan, but response volume is not the free bottleneck.",
+      "name": "Tally",
+      "official_url": "https://tally.so",
+      "slug": null
+    },
+    {
+      "best_for": "Anyone with a Google account who needs a quick feedback form, registration, quiz or poll, with charts and spreadsheet export built in.",
+      "free_limits": "Google Forms is free with a Google account, with unlimited forms and no small published response cap for ordinary use; very large forms can approach account and spreadsheet limits. Design options are basic, file uploads require respondents to sign in to Google, and there are no payment fields.",
+      "name": "Google Forms",
+      "official_url": "https://forms.google.com",
+      "slug": null
+    },
+    {
+      "best_for": "Businesses that want a huge template library, widgets, signatures and payment collection in a drag-and-drop builder.",
+      "free_limits": "The free Starter plan allows 5 active forms and 100 submissions a month, with 100 MB of upload storage and Jotform branding on forms. That suits a steady small form, but a successful campaign can pass 100 submissions quickly, so watch the counter after sharing.",
+      "name": "Jotform",
+      "official_url": "https://www.jotform.com",
+      "slug": null
+    },
+    {
+      "best_for": "Short, polished customer-facing surveys where one question at a time and strong design matter more than response volume.",
+      "free_limits": "The free plan allows only 10 responses a month, with up to 10 questions per form and Typeform branding. That is enough to test wording with a few people, not to run a real feedback campaign, so budget for a paid plan if responses matter.",
+      "name": "Typeform",
+      "official_url": "https://www.typeform.com",
+      "slug": null
+    },
+    {
+      "best_for": "Teams that want established survey templates, question banks and research-style analysis, and may later pay for deeper reporting.",
+      "free_limits": "The free Basic plan allows 10 questions per survey, with only a small number of responses viewable before paid plans are needed; the exact viewable cap is shown in your account and has varied. Confirm it before sending a survey you cannot afford to have truncated.",
+      "name": "SurveyMonkey",
+      "official_url": "https://www.surveymonkey.com",
+      "slug": null
+    }
+  ],
+  "type": "guide"
+}

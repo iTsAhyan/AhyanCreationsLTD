@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "AI Translation Tools",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Check your exact language pair first; a tool famous for German or Spanish may be weak for your language, and coverage lists change over time.",
+  "Separate understanding from publishing: free machine translation is fine for grasping a document, but public, legal or medical text needs human review.",
+  "Watch document limits and formatting, because character caps, file counts and broken tables matter more than small quality differences on long work.",
+  "Keep confidential text off free services unless their terms satisfy you; paid plans often add the privacy guarantees businesses actually need."
+ ],
+ "faqs": [
+  {
+   "a": "DeepL usually sounds most natural for major European languages, while Google Translate covers far more languages and handles images and websites well. Accuracy depends on the language pair and subject, so compare both on a sample of your real text before committing.",
+   "q": "Which free translation tool is most accurate?"
+  },
+  {
+   "a": "Yes, within limits. Google Translate accepts free document uploads, DeepL's free version includes one file translation a month, and Yandex Translate handles documents on the web. Always check formatting, tables and numbers in the translated file afterwards.",
+   "q": "Can I translate a whole document for free?"
+  },
+  {
+   "a": "Be cautious. Free consumer services may process or retain text under their terms, and privacy guarantees are typically a paid feature. Remove personal data where possible, and use a paid plan or professional translator for contracts and sensitive records.",
+   "q": "Is it safe to translate confidential documents free?"
+  }
+ ],
+ "intro": [
+  "Translation tools now handle whole documents and websites, not just single words, which makes them useful for coursework, client emails, product listings and research in another language. Quality varies sharply by language pair, and formatting, tone and technical terms still need a human check.",
+  "Free limits were checked in December 2026. DeepL's free version covers 50,000 characters a month with one file translation, while Google Translate, Microsoft Translator, Yandex Translate and Reverso offer free web translation with different strengths and unpublished fair-use boundaries.",
+  "For natural wording in major European languages, start with DeepL. Choose Google Translate for the widest language coverage and quick documents, Microsoft Translator inside Office workflows, Yandex Translate for Russian and Eastern European languages, and Reverso when examples and context matter. Keeping a small glossary of your product names, course terms and preferred phrases also makes repeated translations faster, more consistent and much easier for a reviewer to correct."
+ ],
+ "meta_description": "Compare free AI translation tools including DeepL, Google Translate, Microsoft Translator, Yandex Translate and Reverso, with limits checked in December 2026.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best natural wording: DeepL, especially for European languages, with 50,000 free characters a month.",
+  "Best language coverage: Google Translate, free on web and mobile for text, documents, images and websites.",
+  "Best for Office users: Microsoft Translator, free for everyday use with a generous developer free tier.",
+  "Best for Russian and Slavic languages: Yandex Translate, free on the web for text, documents and sites."
+ ],
+ "related": [
+  "guide-writing-paraphrasing",
+  "grammarly",
+  "quillbot"
+ ],
+ "slug": "guide-ai-translation-tools",
+ "status": "published",
+ "steps": [
+  "Prepare the source text first: fix typos, split very long sentences and replace slang or idioms that rarely survive translation cleanly.",
+  "Translate a short sample in two tools and compare, especially names, numbers, technical terms and anything with legal, medical or financial meaning.",
+  "For documents, keep the original file untouched, translate a copy, then check headings, tables, links and page layout in the result before sharing.",
+  "For websites, translate page by page or use the browser's built-in translation for reading, and have key sales or support pages reviewed by a fluent speaker.",
+  "Read the translation aloud or back-translate a paragraph to catch meaning flips, missing negations and dates or prices that changed format unexpectedly."
+ ],
+ "title": "Best Free AI Translation Tools for Documents and Websites",
+ "tools": [
+  {
+   "best_for": "Professional emails, articles and formatted documents in major European languages, where natural phrasing matters more than covering every language on earth.",
+   "free_limits": "The free version includes 50,000 characters a month and one file translation, based on December 2026 plan reads. Glossaries, formality controls and stronger privacy guarantees are paid features, so keep confidential documents off the free tier.",
+   "name": "DeepL",
+   "official_url": "https://www.deepl.com/translator",
+   "slug": null
+  },
+  {
+   "best_for": "Everyday translation across the widest language range: web pages, signs and images, conversations, and quick document uploads for understanding rather than publishing.",
+   "free_limits": "Free for personal use on web and mobile, including document uploads; exact fair-use caps for the consumer service are not published. Businesses translating at scale use the paid Cloud Translation API instead.",
+   "name": "Google Translate",
+   "official_url": "https://translate.google.com",
+   "slug": null
+  },
+  {
+   "best_for": "Microsoft 365 users translating documents and conversations, plus developers who need a translation API with a large free allowance.",
+   "free_limits": "Consumer web and app translation is free. The Azure Translator free tier includes 2 million characters a month for developers, which is generous, though setting up an Azure account is more work than a web translator.",
+   "name": "Microsoft Translator",
+   "official_url": "https://www.microsoft.com/en-us/translator",
+   "slug": null
+  },
+  {
+   "best_for": "Russian, Ukrainian, Turkish and other Eastern European or Central Asian language pairs, plus free website and document translation as a second opinion.",
+   "free_limits": "Free on web and mobile for text, images, documents and websites, covering more than 100 languages. Precise consumer usage caps are not prominently published, and availability can vary by region.",
+   "name": "Yandex Translate",
+   "official_url": "https://translate.yandex.com",
+   "slug": null
+  },
+  {
+   "best_for": "Language learners and writers checking how a phrase is actually used, with real translated examples from documents, films and books alongside the translation.",
+   "free_limits": "Free web translation is supported by ads and covers roughly two dozen, mainly European, languages. Document allowances are limited on free use, with Premium and Professional plans raising word limits for heavier work.",
+   "name": "Reverso",
+   "official_url": "https://www.reverso.net",
+   "slug": null
+  }
+ ],
+ "type": "guide"
+}

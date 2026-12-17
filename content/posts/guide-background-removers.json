@@ -1,81 +1,81 @@
 {
-  "slug": "guide-background-removers",
-  "type": "guide",
-  "title": "Best Free AI Background Removers for Clean Product Photos",
-  "meta_description": "Compare free AI background removers for product photos, with honest download limits, watermarks and Pro-only catches checked on December 13, 2026.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "Background Removers",
-  "status": "published",
-  "intro": [
-    "A clean white or transparent background makes a product photo look trustworthy on a marketplace, shop page or social post, and you no longer need studio software to get one. The catch is that 'free' means very different things: some tools give a few full-resolution downloads a day, some watermark exports, and some keep background removal itself behind a paid plan. We checked the free limits below on December 13, 2026, so you can pick based on how many photos you actually process.",
-    "For most sellers, start with Pixelcut for a handful of listing photos or Photoroom if you want a larger monthly export allowance to test. Photopea is the manual fallback when an automatic cutout mangles hair, jewellery or transparent edges, while Canva only makes sense here if you already pay for Pro. Note that the standalone remove.bg service closed in December 2026, which is why it is not recommended below."
-  ],
-  "quick_picks": [
-    "Pixelcut: best first try for a few product photos a day, with no watermark on free exports.",
-    "Photoroom: best for testing a seller workflow at higher volume before paying for batch tools.",
-    "Photopea: best free manual fix for tricky edges, using masks in a Photoshop-style editor.",
-    "Canva: best only if you already have Pro, because its Background Remover is a Pro feature."
-  ],
-  "tools": [
-    {
-      "name": "Pixelcut",
-      "slug": "pixelcut",
-      "official_url": "https://www.pixelcut.ai",
-      "best_for": "Pixelcut is built for sellers: automatic cutouts, a Refine brush for hair and jewellery, white or AI-generated backgrounds, upscaling and consistent padding for listings. It is the simplest route from a phone photo to a clean catalogue image.",
-      "free_limits": "Free exports have no watermark, but full-resolution downloads are limited: a preview on a computer, 2 a day in a phone browser, or 3 a day with a free sign-in. AI Backgrounds and Pro Eraser are paid, and generative tools are typically limited to about 3 uses a day."
-    },
-    {
-      "name": "Photoroom",
-      "slug": null,
-      "official_url": "https://www.photoroom.com",
-      "best_for": "Photoroom is another seller-focused editor for turning ordinary product shots into listing-ready images with background removal, templates and retouching. It suits people processing a steady stream of similar products who may later want batch mode.",
-      "free_limits": "Photoroom's own tool pages describe a free plan with 250 exports a month using Background Remover, Retouch and Templates, plus limited access to AI features. Batch mode, higher export limits and the full AI toolset are paid, so check the export and commercial terms shown in your account before building a shop workflow on the free plan."
-    },
-    {
-      "name": "Photopea",
-      "slug": "photopea",
-      "official_url": "https://www.photopea.com",
-      "best_for": "Photopea is a free Photoshop-style editor in the browser, ideal when you need layer masks and manual brush work to rescue edges an AI cutout got wrong. Files are processed on your device rather than uploaded.",
-      "free_limits": "The editor is free for any purpose, including commercial work, supported by ads, with no account needed. One-click AI background removal uses Premium AI credits, though free users can reportedly watch a short ad to use a Premium AI feature once; manual masking stays free."
-    },
-    {
-      "name": "Canva",
-      "slug": "canva",
-      "official_url": "https://www.canva.com",
-      "best_for": "Canva is best when the cutout is one step in a wider design, such as a sale graphic, presentation or social post built from templates. Its editor and stock library are excellent, but it is not a free background remover.",
-      "free_limits": "Canva Free is a permanent free plan, yet Background Remover, Magic Resize and most Magic Studio tools are Pro features, and premium templates and elements are watermarked for free users. Only choose it for this job if you already subscribe to Pro."
-    }
-  ],
-  "steps": [
-    "Photograph the product against a plain, contrasting background in even light; good contrast matters more than camera quality.",
-    "Upload the photo to Pixelcut or Photoroom and let the automatic cutout run, then zoom in on edges, shadows and transparent parts.",
-    "Fix mistakes with the refine or erase brush, or open the image in Photopea and paint on a layer mask for full manual control.",
-    "Place the cutout on white for marketplaces or transparent PNG for design work, keeping consistent padding and size across listings.",
-    "Export at the highest resolution your plan allows and check the file for watermarks or soft edges before uploading it to your shop."
-  ],
-  "choosing_tips": [
-    "Count your weekly photos first: a few a day fits Pixelcut free, while catalogue work quickly needs a paid batch plan.",
-    "Check resolution, not just price: a watermark-free preview that is too small for your marketplace is not really free.",
-    "Keep original photos untouched so you can re-cut them later if a tool improves or you change background style.",
-    "For glass, fur and jewellery, budget manual cleanup time and prefer tools with a refine brush or masks."
-  ],
-  "faqs": [
-    {
-      "q": "Which free background remover has no watermark?",
-      "a": "Pixelcut free exports carry no watermark, although full-resolution downloads are limited to a few per day depending on device and sign-in. Photopea also exports without a watermark, but its one-click AI removal is a Premium feature, so manual masking is the truly free route there."
-    },
-    {
-      "q": "Can I remove backgrounds free in Canva?",
-      "a": "Not with the built-in Background Remover, which is a Canva Pro feature. Canva Free is still useful for designing around a cutout you made elsewhere, but premium elements are watermarked until you licence them or subscribe."
-    },
-    {
-      "q": "What happened to remove.bg?",
-      "a": "The standalone remove.bg service closed in December 2026, so old tutorials pointing there are out of date. Pixelcut and Photoroom now cover the same one-click product-photo job, with the free limits described above."
-    }
-  ],
-  "related": [
-    "guide-remove-watermarks-objects",
-    "pixelcut",
-    "guide-image-resizers-converters"
-  ]
+ "breadcrumb_label": "Background Removers",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Count your weekly photos first: a few a day fits Pixelcut free, while catalogue work quickly needs a paid batch plan.",
+  "Check resolution, not just price: a watermark-free preview that is too small for your marketplace is not really free.",
+  "Keep original photos untouched so you can re-cut them later if a tool improves or you change background style.",
+  "For glass, fur and jewellery, budget manual cleanup time and prefer tools with a refine brush or masks."
+ ],
+ "faqs": [
+  {
+   "a": "Pixelcut free exports carry no watermark, although full-resolution downloads are limited to a few per day depending on device and sign-in. Photopea also exports without a watermark, but its one-click AI removal is a Premium feature, so manual masking is the truly free route there.",
+   "q": "Which free background remover has no watermark?"
+  },
+  {
+   "a": "Not with the built-in Background Remover, which is a Canva Pro feature. Canva Free is still useful for designing around a cutout you made elsewhere, but premium elements are watermarked until you licence them or subscribe.",
+   "q": "Can I remove backgrounds free in Canva?"
+  },
+  {
+   "a": "The standalone remove.bg service closed in December 2026, so old tutorials pointing there are out of date. Pixelcut and Photoroom now cover the same one-click product-photo job, with the free limits described above.",
+   "q": "What happened to remove.bg?"
+  }
+ ],
+ "intro": [
+  "A clean white or transparent background makes a product photo look trustworthy on a marketplace, shop page or social post, and you no longer need studio software to get one. The catch is that 'free' means very different things: some tools give a few full-resolution downloads a day, some watermark exports, and some keep background removal itself behind a paid plan. We checked the free limits below on December 13, 2026, so you can pick based on how many photos you actually process.",
+  "For most sellers, start with Pixelcut for a handful of listing photos or Photoroom if you want a larger monthly export allowance to test. Photopea is the manual fallback when an automatic cutout mangles hair, jewellery or transparent edges, while Canva only makes sense here if you already pay for Pro. Note that the standalone remove.bg service closed in December 2026, which is why it is not recommended below."
+ ],
+ "meta_description": "Compare free AI background removers for product photos, with honest download limits, watermarks and Pro-only catches checked on December 13, 2026.",
+ "quick_picks": [
+  "Pixelcut: best first try for a few product photos a day, with no watermark on free exports.",
+  "Photoroom: best for testing a seller workflow at higher volume before paying for batch tools.",
+  "Photopea: best free manual fix for tricky edges, using masks in a Photoshop-style editor.",
+  "Canva: best only if you already have Pro, because its Background Remover is a Pro feature."
+ ],
+ "related": [
+  "guide-remove-watermarks-objects",
+  "pixelcut",
+  "guide-image-resizers-converters"
+ ],
+ "slug": "guide-background-removers",
+ "status": "published",
+ "steps": [
+  "Photograph the product against a plain, contrasting background in even light; good contrast matters more than camera quality.",
+  "Upload the photo to Pixelcut or Photoroom and let the automatic cutout run, then zoom in on edges, shadows and transparent parts.",
+  "Fix mistakes with the refine or erase brush, or open the image in Photopea and paint on a layer mask for full manual control.",
+  "Place the cutout on white for marketplaces or transparent PNG for design work, keeping consistent padding and size across listings.",
+  "Export at the highest resolution your plan allows and check the file for watermarks or soft edges before uploading it to your shop."
+ ],
+ "title": "Best Free AI Background Removers for Clean Product Photos",
+ "tools": [
+  {
+   "best_for": "Pixelcut is built for sellers: automatic cutouts, a Refine brush for hair and jewellery, white or AI-generated backgrounds, upscaling and consistent padding for listings. It is the simplest route from a phone photo to a clean catalogue image.",
+   "free_limits": "Free exports have no watermark, but full-resolution downloads are limited: a preview on a computer, 2 a day in a phone browser, or 3 a day with a free sign-in. AI Backgrounds and Pro Eraser are paid, and generative tools are typically limited to about 3 uses a day.",
+   "name": "Pixelcut",
+   "official_url": "https://www.pixelcut.ai",
+   "slug": "pixelcut"
+  },
+  {
+   "best_for": "Photoroom is another seller-focused editor for turning ordinary product shots into listing-ready images with background removal, templates and retouching. It suits people processing a steady stream of similar products who may later want batch mode.",
+   "free_limits": "Photoroom's own tool pages describe a free plan with 250 exports a month using Background Remover, Retouch and Templates, plus limited access to AI features. Batch mode, higher export limits and the full AI toolset are paid, so check the export and commercial terms shown in your account before building a shop workflow on the free plan.",
+   "name": "Photoroom",
+   "official_url": "https://www.photoroom.com",
+   "slug": null
+  },
+  {
+   "best_for": "Photopea is a free Photoshop-style editor in the browser, ideal when you need layer masks and manual brush work to rescue edges an AI cutout got wrong. Files are processed on your device rather than uploaded.",
+   "free_limits": "The editor is free for any purpose, including commercial work, supported by ads, with no account needed. One-click AI background removal uses Premium AI credits, though free users can reportedly watch a short ad to use a Premium AI feature once; manual masking stays free.",
+   "name": "Photopea",
+   "official_url": "https://www.photopea.com",
+   "slug": "photopea"
+  },
+  {
+   "best_for": "Canva is best when the cutout is one step in a wider design, such as a sale graphic, presentation or social post built from templates. Its editor and stock library are excellent, but it is not a free background remover.",
+   "free_limits": "Canva Free is a permanent free plan, yet Background Remover, Magic Resize and most Magic Studio tools are Pro features, and premium templates and elements are watermarked for free users. Only choose it for this job if you already subscribe to Pro.",
+   "name": "Canva",
+   "official_url": "https://www.canva.com",
+   "slug": "canva"
+  }
+ ],
+ "type": "guide"
 }

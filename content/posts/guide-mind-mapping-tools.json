@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "Mind Mapping Tools",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Count how many maps you will keep. Three free maps suit a single project; ongoing study or client work needs XMind's ten or Coggle's public option.",
+  "Test exporting before you commit. Watermarks, blocked downloads and low resolution only hurt when a deadline arrives and the map must leave the tool.",
+  "Decide who must edit, not just view. Unlimited collaborators matter for workshops, while solo planners should favour map allowance and good apps.",
+  "Keep private work private. Check whether free boards or diagrams are visible to your whole team or the public before adding client or personal details."
+ ],
+ "faqs": [
+  {
+   "a": "XMind, because ten free online maps and proper desktop and mobile apps cover most planning and study. Choose Coggle for the simplest browser experience, MindMeister for group editing, and Miro when your map belongs on a broader workshop board.",
+   "q": "Which free mind mapping tool is best for most people?"
+  },
+  {
+   "a": "Yes, they work well for revision: put the topic in the centre, branch into subtopics, then add key facts, examples and dates. Redrawing a map from memory, then checking what you missed, is a stronger test than simply rereading your notes.",
+   "q": "Can I use mind maps for studying?"
+  },
+  {
+   "a": "A mind map radiates from one central idea to show how topics relate, with no fixed order. A flowchart shows steps and decisions in sequence, usually with arrows and yes-or-no branches, so use it for processes rather than brainstorming.",
+   "q": "What is the difference between a mind map and a flowchart?"
+  }
+ ],
+ "intro": [
+  "A mind map turns a tangled idea into branches you can actually see: one centre, main themes around it, then details hanging off each theme. It suits planning a project, revising a topic, outlining an article or running a brainstorm where a list would hide how ideas connect.",
+  "This guide compares five free tools checked in December 2026. The free limits differ sharply: some cap you at three maps or boards, one allows ten, and one counts new objects each month instead. Export rules matter too, because a map you cannot download is hard to share or keep.",
+  "For most people, XMind is the roomiest dedicated mapper, while Coggle is simplest in a browser. Choose MindMeister for live group editing, Miro when the map is part of a wider workshop board, and Whimsical if you mix maps with flowcharts and docs and edit lightly."
+ ],
+ "meta_description": "Compare free mind mapping tools including XMind, Coggle, MindMeister, Miro and Whimsical, with honest free map and board limits.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best dedicated mapper: XMind, with ten free online maps across Windows, Mac, Linux and mobile apps.",
+  "Best simple browser tool: Coggle, with unlimited public diagrams and three private ones, plus clean PDF export.",
+  "Best for live collaboration: MindMeister, where unlimited collaborators can edit your three free maps in real time.",
+  "Best workshop board: Miro, with three editable boards, unlimited members and templates far beyond mind maps."
+ ],
+ "related": [
+  "guide-presentation-makers",
+  "figma",
+  "guide-notion-alternatives"
+ ],
+ "slug": "guide-mind-mapping-tools",
+ "status": "published",
+ "steps": [
+  "Put the topic in the centre in a few words, then add five to seven main branches for the biggest themes before writing any detail.",
+  "Keep each node short, ideally one to four words. Long sentences turn a map back into a document and hide the structure you came for.",
+  "Expand one branch at a time, asking what, why, who and when. Colour-code branches by theme so related ideas stay easy to scan later.",
+  "Rearrange ruthlessly once ideas stop coming: merge duplicates, move misplaced branches and delete anything that does not serve the central topic.",
+  "Turn the finished map into action by exporting it, or converting branches into a checklist, outline or task list with owners and dates."
+ ],
+ "title": "Best Free Mind Mapping Tools for Planning and Brainstorming",
+ "tools": [
+  {
+   "best_for": "Students, writers and planners who want a proper mind mapping app on desktop and phone, with tidy themes and presentation options for finished maps.",
+   "free_limits": "The free plan allows up to ten online maps, basic themes and stickers, three days of version history and up to five Pitch slides. Exports are limited and can carry a watermark, so test an export before building a map you must present.",
+   "name": "XMind",
+   "official_url": "https://xmind.app",
+   "slug": null
+  },
+  {
+   "best_for": "Quick, clean maps in a browser with no learning curve: lesson plans, project outlines and shared diagrams you can edit together in real time.",
+   "free_limits": "Coggle's Free Forever plan allows unlimited public diagrams but only three private ones, with real-time collaboration, full change history and PDF and image downloads. Never put sensitive plans in a public diagram just to dodge the private cap.",
+   "name": "Coggle",
+   "official_url": "https://coggle.it",
+   "slug": null
+  },
+  {
+   "best_for": "Teams and classes brainstorming together live, where several people need to add branches at once and present the result without passing files around.",
+   "free_limits": "The free Basic plan includes three mind maps with unlimited collaborators, templates and a presentation mode. Exporting and printing need a paid plan, so free maps largely live in the browser; screenshot or upgrade if you need a file.",
+   "name": "MindMeister",
+   "official_url": "https://www.mindmeister.com",
+   "slug": null
+  },
+  {
+   "best_for": "Workshops and project planning where a mind map sits beside sticky notes, diagrams, timelines and documents on one shared whiteboard.",
+   "free_limits": "Miro's free plan gives unlimited team members but only three editable boards, and boards are visible to the whole team rather than private. That is plenty for occasional sessions, but a busy team will feel the board cap quickly.",
+   "name": "Miro",
+   "official_url": "https://miro.com",
+   "slug": null
+  },
+  {
+   "best_for": "Product and design teams who mix mind maps with flowcharts, wireframes and docs, with many viewers and only a few people editing.",
+   "free_limits": "Whimsical's free plan allows unlimited boards and docs but only 50 new board objects and 50 doc blocks a month, with seven days of history and watermarked exports. Light monthly use fits; a big mapping session can spend the allowance fast.",
+   "name": "Whimsical",
+   "official_url": "https://whimsical.com",
+   "slug": null
+  }
+ ],
+ "type": "guide"
+}

@@ -1,91 +1,91 @@
 {
-  "slug": "guide-ocr-tools",
-  "type": "guide",
-  "title": "Free Online OCR Tools to Extract Text from Scanned Images",
-  "meta_description": "Extract editable text from scans and photos with free online OCR tools, comparing page, file-size, and hourly limits checked in December 2026.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "OCR Tools",
-  "status": "published",
-  "intro": [
-    "Optical character recognition, or OCR, turns a scanned page or photo into text you can copy, search, and edit. The right free tool depends on your file: a single photo, a long scanned PDF, and a table each need something slightly different. Free limits were checked on December 13, 2026, including which features sit behind a paywall.",
-    "Accuracy depends heavily on the scan. Straight, high-contrast pages in the correct language recognise well, while skewed photos, handwriting, and dense tables produce errors. Always proofread names, numbers, and totals against the original before using extracted text anywhere important.",
-    "Choose based on the destination as much as the scan itself. If you need to quote a paragraph in an essay, plain text is enough. If you need to edit a form, Word output matters more. If you need to find a clause months later, a searchable PDF that preserves the original page is usually the safest result to keep."
-  ],
-  "quick_picks": [
-    "Best no-cap starting point: PDF24 Tools, whose online tools are described as 100% free.",
-    "Best for a searchable PDF: Sejda, within three free tasks per hour on the web.",
-    "Best familiar PDF toolbox: iLovePDF, though advanced OCR is a Premium feature.",
-    "Best quick guest conversion: OnlineOCR, at five files per hour up to 15 MB.",
-    "Best for one tricky image: ChatGPT vision, with limited free uploads."
-  ],
-  "tools": [
-    {
-      "name": "PDF24 Tools",
-      "slug": "pdf24-tools",
-      "official_url": "https://tools.pdf24.org",
-      "best_for": "Making scanned PDFs searchable and converting pages to reusable text without watching a daily task counter.",
-      "free_limits": "PDF24 describes its online tools as 100% free thanks to advertising and publishes no general daily task or page cap. That is not a promise for every huge file, so very large scans may still fail."
-    },
-    {
-      "name": "Sejda",
-      "slug": "sejda",
-      "official_url": "https://www.sejda.com",
-      "best_for": "Occasional OCR and PDF editing in one place, especially when you also need to merge, split, or annotate the result.",
-      "free_limits": "Free web use needs no signup and most tools allow documents up to 200 pages or 50 MB, limited to three tasks per hour. Free desktop OCR is capped at 10 pages."
-    },
-    {
-      "name": "iLovePDF",
-      "slug": "ilovepdf",
-      "official_url": "https://www.ilovepdf.com",
-      "best_for": "Everyday PDF jobs around your scan, such as merging, compressing, or converting, in a simple one-tool-per-page interface.",
-      "free_limits": "Free limits are per task, for example Merge allows 25 files up to 100 MB, and no single daily cap is published. OCR inside Office conversions and advanced OCR are Premium-only, so check before uploading."
-    },
-    {
-      "name": "OnlineOCR",
-      "slug": null,
-      "official_url": "https://www.onlineocr.net",
-      "best_for": "A fast one-off conversion of an image or scanned PDF to Word, Excel, or plain text without creating an account.",
-      "free_limits": "Guests can convert five files per hour, each up to 15 MB, and guest files are deleted after conversion. Signing up adds 50 free pages and raises the file limit to 200 MB."
-    },
-    {
-      "name": "ChatGPT",
-      "slug": "chatgpt",
-      "official_url": "https://chatgpt.com",
-      "best_for": "Reading one photo, screenshot, or whiteboard image and immediately asking questions about the text it contains.",
-      "free_limits": "Free text chat is generous, but messages with uploads are limited and no exact daily upload cap is published. Treat it as a helper for single images, not a batch OCR service."
-    }
-  ],
-  "steps": [
-    "Prepare the scan first: straighten the page, crop out the desk or fingers, and use the highest resolution you reasonably can.",
-    "Choose the document language in the OCR tool, because the wrong language setting quietly ruins accents and spelling.",
-    "Pick the output you need: a searchable PDF keeps the layout, Word suits editing, and plain text suits copying into notes.",
-    "Run one page first and inspect names, numbers, and punctuation before spending free tasks on the whole document.",
-    "Proofread the result against the original, then save both files so you can recheck anything later."
-  ],
-  "choosing_tips": [
-    "For long documents, check page and hourly caps before starting; three tasks per hour can stall a big batch.",
-    "Do not upload identity documents, contracts, or medical scans to a free website unless its deletion policy satisfies you.",
-    "Tables and multi-column layouts are the first things OCR mangles, so verify row and column alignment cell by cell.",
-    "If recognition is poor, rescan with better light rather than repeatedly converting the same blurry image.",
-    "Rename outputs clearly with the document name and date, because a downloads folder full of identical converted files becomes unusable within a week."
-  ],
-  "faqs": [
-    {
-      "q": "Is free OCR accurate enough for important documents?",
-      "a": "It can be, for clean printed pages, but never assume so. Proofread every name, number, and date against the original, because a single misread digit can change the meaning. If the document is long, split it into sections, convert each part within the free caps, and keep a note of which pages are done so nothing is duplicated or missed."
-    },
-    {
-      "q": "What is the difference between OCR and a searchable PDF?",
-      "a": "OCR is the recognition process itself. A searchable PDF keeps the scanned page visible and adds a hidden text layer, so you can search and copy while seeing the original layout. Keeping the original scan beside the extracted text also makes later checking much faster, because you can search the text layer and immediately see the page it came from."
-    },
-    {
-      "q": "Can OCR read handwriting?",
-      "a": "Usually poorly. These tools are designed for printed text, so neat handwriting may partly work while cursive often fails. Test one page before committing a whole notebook."
-    }
-  ],
-  "related": [
-    "ilovepdf",
-    "guide-summarize-pdfs",
-    "sejda"
-  ]
+ "breadcrumb_label": "OCR Tools",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "For long documents, check page and hourly caps before starting; three tasks per hour can stall a big batch.",
+  "Do not upload identity documents, contracts, or medical scans to a free website unless its deletion policy satisfies you.",
+  "Tables and multi-column layouts are the first things OCR mangles, so verify row and column alignment cell by cell.",
+  "If recognition is poor, rescan with better light rather than repeatedly converting the same blurry image.",
+  "Rename outputs clearly with the document name and date, because a downloads folder full of identical converted files becomes unusable within a week."
+ ],
+ "faqs": [
+  {
+   "a": "It can be, for clean printed pages, but never assume so. Proofread every name, number, and date against the original, because a single misread digit can change the meaning. If the document is long, split it into sections, convert each part within the free caps, and keep a note of which pages are done so nothing is duplicated or missed.",
+   "q": "Is free OCR accurate enough for important documents?"
+  },
+  {
+   "a": "OCR is the recognition process itself. A searchable PDF keeps the scanned page visible and adds a hidden text layer, so you can search and copy while seeing the original layout. Keeping the original scan beside the extracted text also makes later checking much faster, because you can search the text layer and immediately see the page it came from.",
+   "q": "What is the difference between OCR and a searchable PDF?"
+  },
+  {
+   "a": "Usually poorly. These tools are designed for printed text, so neat handwriting may partly work while cursive often fails. Test one page before committing a whole notebook.",
+   "q": "Can OCR read handwriting?"
+  }
+ ],
+ "intro": [
+  "Optical character recognition, or OCR, turns a scanned page or photo into text you can copy, search, and edit. The right free tool depends on your file: a single photo, a long scanned PDF, and a table each need something slightly different. Free limits were checked on December 13, 2026, including which features sit behind a paywall.",
+  "Accuracy depends heavily on the scan. Straight, high-contrast pages in the correct language recognise well, while skewed photos, handwriting, and dense tables produce errors. Always proofread names, numbers, and totals against the original before using extracted text anywhere important.",
+  "Choose based on the destination as much as the scan itself. If you need to quote a paragraph in an essay, plain text is enough. If you need to edit a form, Word output matters more. If you need to find a clause months later, a searchable PDF that preserves the original page is usually the safest result to keep."
+ ],
+ "meta_description": "Extract editable text from scans and photos with free online OCR tools, comparing page, file-size, and hourly limits checked in December 2026.",
+ "quick_picks": [
+  "Best no-cap starting point: PDF24 Tools, whose online tools are described as 100% free.",
+  "Best for a searchable PDF: Sejda, within three free tasks per hour on the web.",
+  "Best familiar PDF toolbox: iLovePDF, though advanced OCR is a Premium feature.",
+  "Best quick guest conversion: OnlineOCR, at five files per hour up to 15 MB.",
+  "Best for one tricky image: ChatGPT vision, with limited free uploads."
+ ],
+ "related": [
+  "ilovepdf",
+  "guide-summarize-pdfs",
+  "sejda"
+ ],
+ "slug": "guide-ocr-tools",
+ "status": "published",
+ "steps": [
+  "Prepare the scan first: straighten the page, crop out the desk or fingers, and use the highest resolution you reasonably can.",
+  "Choose the document language in the OCR tool, because the wrong language setting quietly ruins accents and spelling.",
+  "Pick the output you need: a searchable PDF keeps the layout, Word suits editing, and plain text suits copying into notes.",
+  "Run one page first and inspect names, numbers, and punctuation before spending free tasks on the whole document.",
+  "Proofread the result against the original, then save both files so you can recheck anything later."
+ ],
+ "title": "Free Online OCR Tools to Extract Text from Scanned Images",
+ "tools": [
+  {
+   "best_for": "Making scanned PDFs searchable and converting pages to reusable text without watching a daily task counter.",
+   "free_limits": "PDF24 describes its online tools as 100% free thanks to advertising and publishes no general daily task or page cap. That is not a promise for every huge file, so very large scans may still fail.",
+   "name": "PDF24 Tools",
+   "official_url": "https://tools.pdf24.org",
+   "slug": "pdf24-tools"
+  },
+  {
+   "best_for": "Occasional OCR and PDF editing in one place, especially when you also need to merge, split, or annotate the result.",
+   "free_limits": "Free web use needs no signup and most tools allow documents up to 200 pages or 50 MB, limited to three tasks per hour. Free desktop OCR is capped at 10 pages.",
+   "name": "Sejda",
+   "official_url": "https://www.sejda.com",
+   "slug": "sejda"
+  },
+  {
+   "best_for": "Everyday PDF jobs around your scan, such as merging, compressing, or converting, in a simple one-tool-per-page interface.",
+   "free_limits": "Free limits are per task, for example Merge allows 25 files up to 100 MB, and no single daily cap is published. OCR inside Office conversions and advanced OCR are Premium-only, so check before uploading.",
+   "name": "iLovePDF",
+   "official_url": "https://www.ilovepdf.com",
+   "slug": "ilovepdf"
+  },
+  {
+   "best_for": "A fast one-off conversion of an image or scanned PDF to Word, Excel, or plain text without creating an account.",
+   "free_limits": "Guests can convert five files per hour, each up to 15 MB, and guest files are deleted after conversion. Signing up adds 50 free pages and raises the file limit to 200 MB.",
+   "name": "OnlineOCR",
+   "official_url": "https://www.onlineocr.net",
+   "slug": null
+  },
+  {
+   "best_for": "Reading one photo, screenshot, or whiteboard image and immediately asking questions about the text it contains.",
+   "free_limits": "Free text chat is generous, but messages with uploads are limited and no exact daily upload cap is published. Treat it as a helper for single images, not a batch OCR service.",
+   "name": "ChatGPT",
+   "official_url": "https://chatgpt.com",
+   "slug": "chatgpt"
+  }
+ ],
+ "type": "guide"
 }

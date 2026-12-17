@@ -1,98 +1,98 @@
 {
-  "slug": "guide-code-assistants",
-  "type": "guide",
-  "title": "Best Free AI Code Assistants and Debugging Helpers",
-  "meta_description": "Compare free AI code assistants for completions, chat, and debugging, with honest monthly and quota limits checked in December 2026.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "Code Assistants",
-  "status": "published",
-  "intro": [
-    "A good free code assistant should do more than autocomplete: it should explain errors, suggest a fix you understand, and fit the editor you already use. The tools below range from in-editor completions to browser playgrounds for isolating a bug. Free limits were checked on December 13, 2026, and two familiar names have changed, so check which product you are actually installing.",
-    "Whatever you choose, review generated code before running it, especially anything touching passwords, payments, or deleting data. Ask the assistant to explain its fix, run your tests, and keep commits small so a bad suggestion is easy to undo.",
-    "Free tiers also differ in where your code goes. An editor assistant sees project context, a browser chat sees only what you paste, and a public playground shows your example to everyone. That distinction matters for coursework, client work, and anything containing credentials, so decide what you are comfortable sharing before you start pasting files into a new service."
-  ],
-  "quick_picks": [
-    "Best in-editor completions: Muse Free, capped at 2,000 completions per month.",
-    "Best free tab completions: Windsurf, now Devin Desktop, with unlimited Tab and inline edits.",
-    "Best agent-style editor to try: Cursor, now renamed Grok Build, with limited free Agent and Chat.",
-    "Best general debugging chat: ChatGPT or DeepSeek for explaining an error message.",
-    "Best for isolating front-end bugs: CodePen, with unlimited public Pens free."
-  ],
-  "tools": [
-    {
-      "name": "Muse",
-      "slug": "github-copilot",
-      "official_url": "https://github.com/features/copilot",
-      "best_for": "Inline completions and chat inside supported IDEs while you work in your real project and repository.",
-      "free_limits": "Copilot Free costs nothing for individual developers and allows 2,000 completions per month, plus an unpublished allowance of AI credits for chat and agent work. Models are chosen automatically on Free."
-    },
-    {
-      "name": "Cursor (now Grok Build)",
-      "slug": "cursor",
-      "official_url": "https://cursor.com",
-      "best_for": "Trying an agent-style editor that can plan and edit across files, if you accept the recent rename and plan changes.",
-      "free_limits": "Cursor was renamed Grok Build on November 30, 2026. The Free plan includes Agent and Chat with limited usage and no third-party models, and no exact free request count is published."
-    },
-    {
-      "name": "Windsurf (now Devin Desktop)",
-      "slug": "windsurf",
-      "official_url": "https://devin.ai",
-      "best_for": "Everyday coding in a full desktop IDE where completions keep working after the small agent quota runs out.",
-      "free_limits": "Free includes a light agent quota, limited model availability, and unlimited inline edits and Tab completions. Premium models and Devin Cloud are paid, and the exact free quota is unpublished."
-    },
-    {
-      "name": "DeepSeek",
-      "slug": "deepseek",
-      "official_url": "https://chat.deepseek.com",
-      "best_for": "Talking through an algorithm, error, or tricky logic problem in a browser chat with a reasoning mode.",
-      "free_limits": "The consumer chat is free but usage-limited in practice, and no exact daily message cap is published. The developer API is a separate paid service, not part of the free chat."
-    },
-    {
-      "name": "ChatGPT",
-      "slug": "chatgpt",
-      "official_url": "https://chatgpt.com",
-      "best_for": "Explaining unfamiliar code, drafting tests, and debugging when you can paste a small, self-contained example.",
-      "free_limits": "Free text chat is generous and described as unlimited subject to abuse guardrails. Uploads, deep research, memory, and Codex access are limited, with no exact daily cap published."
-    },
-    {
-      "name": "CodePen",
-      "slug": "codepen",
-      "official_url": "https://codepen.io",
-      "best_for": "Reproducing an HTML, CSS, or JavaScript bug in a shareable live playground before touching your real project.",
-      "free_limits": "Free includes unlimited public Pens with three files per Pen and unlimited Collections. Private Pens, asset hosting, collaborators, and CodePen AI are PRO features, so do not paste private code."
-    }
-  ],
-  "steps": [
-    "Reproduce the bug first, ideally in a small example, so you can tell whether a suggested fix actually works.",
-    "Paste the exact error message, the relevant code, and what you expected to happen, rather than asking a vague question.",
-    "Ask for an explanation and a minimal change, then apply it yourself instead of accepting a large rewrite blindly.",
-    "Run your tests and check edge cases such as empty input, then commit the working fix with a clear message.",
-    "If the assistant loops, start a fresh chat with the smaller example and the facts you have already ruled out."
-  ],
-  "choosing_tips": [
-    "Match the tool to the job: completions for typing speed, chat for explanations, and an agent only for well-scoped changes.",
-    "Unpublished quotas mean a free agent can stop mid-task, so keep important deadline work possible without it.",
-    "Never paste API keys, passwords, or customer data into a chat or a public playground.",
-    "Check renamed products carefully: Cursor is now Grok Build and Windsurf is now Devin Desktop, with new plan names.",
-    "Compare two assistants on the same small bug before committing; explanation quality varies more than marketing suggests, and the clearer teacher usually wins."
-  ],
-  "faqs": [
-    {
-      "q": "Which free assistant is best for beginners?",
-      "a": "ChatGPT or DeepSeek for explanations, paired with Muse Free or Devin Desktop in your editor. Ask why a fix works, not just for code to paste. Keep the question small enough that you can judge the answer; if you cannot explain the suggested code line by line, ask for a simpler version before using it."
-    },
-    {
-      "q": "Can free AI assistants debug my whole project?",
-      "a": "They can help with scoped problems, but free agent quotas are limited or unpublished. Small reproductions, exact errors, and your own tests still do most of the real debugging."
-    },
-    {
-      "q": "Is my code private on free plans?",
-      "a": "It depends on the tool and settings, and public playgrounds such as free CodePen Pens are visible to others. Remove secrets and check each product's privacy terms before sharing proprietary code."
-    }
-  ],
-  "related": [
-    "github-copilot",
-    "guide-chatgpt-plus-alternatives",
-    "cursor"
-  ]
+ "breadcrumb_label": "Code Assistants",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Match the tool to the job: completions for typing speed, chat for explanations, and an agent only for well-scoped changes.",
+  "Unpublished quotas mean a free agent can stop mid-task, so keep important deadline work possible without it.",
+  "Never paste API keys, passwords, or customer data into a chat or a public playground.",
+  "Check renamed products carefully: Cursor is now Grok Build and Windsurf is now Devin Desktop, with new plan names.",
+  "Compare two assistants on the same small bug before committing; explanation quality varies more than marketing suggests, and the clearer teacher usually wins."
+ ],
+ "faqs": [
+  {
+   "a": "ChatGPT or DeepSeek for explanations, paired with Muse Free or Devin Desktop in your editor. Ask why a fix works, not just for code to paste. Keep the question small enough that you can judge the answer; if you cannot explain the suggested code line by line, ask for a simpler version before using it.",
+   "q": "Which free assistant is best for beginners?"
+  },
+  {
+   "a": "They can help with scoped problems, but free agent quotas are limited or unpublished. Small reproductions, exact errors, and your own tests still do most of the real debugging.",
+   "q": "Can free AI assistants debug my whole project?"
+  },
+  {
+   "a": "It depends on the tool and settings, and public playgrounds such as free CodePen Pens are visible to others. Remove secrets and check each product's privacy terms before sharing proprietary code.",
+   "q": "Is my code private on free plans?"
+  }
+ ],
+ "intro": [
+  "A good free code assistant should do more than autocomplete: it should explain errors, suggest a fix you understand, and fit the editor you already use. The tools below range from in-editor completions to browser playgrounds for isolating a bug. Free limits were checked on December 13, 2026, and two familiar names have changed, so check which product you are actually installing.",
+  "Whatever you choose, review generated code before running it, especially anything touching passwords, payments, or deleting data. Ask the assistant to explain its fix, run your tests, and keep commits small so a bad suggestion is easy to undo.",
+  "Free tiers also differ in where your code goes. An editor assistant sees project context, a browser chat sees only what you paste, and a public playground shows your example to everyone. That distinction matters for coursework, client work, and anything containing credentials, so decide what you are comfortable sharing before you start pasting files into a new service."
+ ],
+ "meta_description": "Compare free AI code assistants for completions, chat, and debugging, with honest monthly and quota limits checked in December 2026.",
+ "quick_picks": [
+  "Best in-editor completions: Muse Free, capped at 2,000 completions per month.",
+  "Best free tab completions: Windsurf, now Devin Desktop, with unlimited Tab and inline edits.",
+  "Best agent-style editor to try: Cursor, now renamed Grok Build, with limited free Agent and Chat.",
+  "Best general debugging chat: ChatGPT or DeepSeek for explaining an error message.",
+  "Best for isolating front-end bugs: CodePen, with unlimited public Pens free."
+ ],
+ "related": [
+  "github-copilot",
+  "guide-chatgpt-plus-alternatives",
+  "cursor"
+ ],
+ "slug": "guide-code-assistants",
+ "status": "published",
+ "steps": [
+  "Reproduce the bug first, ideally in a small example, so you can tell whether a suggested fix actually works.",
+  "Paste the exact error message, the relevant code, and what you expected to happen, rather than asking a vague question.",
+  "Ask for an explanation and a minimal change, then apply it yourself instead of accepting a large rewrite blindly.",
+  "Run your tests and check edge cases such as empty input, then commit the working fix with a clear message.",
+  "If the assistant loops, start a fresh chat with the smaller example and the facts you have already ruled out."
+ ],
+ "title": "Best Free AI Code Assistants and Debugging Helpers",
+ "tools": [
+  {
+   "best_for": "Inline completions and chat inside supported IDEs while you work in your real project and repository.",
+   "free_limits": "Copilot Free costs nothing for individual developers and allows 2,000 completions per month, plus an unpublished allowance of AI credits for chat and agent work. Models are chosen automatically on Free.",
+   "name": "Muse",
+   "official_url": "https://github.com/features/copilot",
+   "slug": "github-copilot"
+  },
+  {
+   "best_for": "Trying an agent-style editor that can plan and edit across files, if you accept the recent rename and plan changes.",
+   "free_limits": "Cursor was renamed Grok Build on November 30, 2026. The Free plan includes Agent and Chat with limited usage and no third-party models, and no exact free request count is published.",
+   "name": "Cursor (now Grok Build)",
+   "official_url": "https://cursor.com",
+   "slug": null
+  },
+  {
+   "best_for": "Everyday coding in a full desktop IDE where completions keep working after the small agent quota runs out.",
+   "free_limits": "Free includes a light agent quota, limited model availability, and unlimited inline edits and Tab completions. Premium models and Devin Cloud are paid, and the exact free quota is unpublished.",
+   "name": "Windsurf (now Devin Desktop)",
+   "official_url": "https://devin.ai",
+   "slug": null
+  },
+  {
+   "best_for": "Talking through an algorithm, error, or tricky logic problem in a browser chat with a reasoning mode.",
+   "free_limits": "The consumer chat is free but usage-limited in practice, and no exact daily message cap is published. The developer API is a separate paid service, not part of the free chat.",
+   "name": "DeepSeek",
+   "official_url": "https://chat.deepseek.com",
+   "slug": "deepseek"
+  },
+  {
+   "best_for": "Explaining unfamiliar code, drafting tests, and debugging when you can paste a small, self-contained example.",
+   "free_limits": "Free text chat is generous and described as unlimited subject to abuse guardrails. Uploads, deep research, memory, and Codex access are limited, with no exact daily cap published.",
+   "name": "ChatGPT",
+   "official_url": "https://chatgpt.com",
+   "slug": "chatgpt"
+  },
+  {
+   "best_for": "Reproducing an HTML, CSS, or JavaScript bug in a shareable live playground before touching your real project.",
+   "free_limits": "Free includes unlimited public Pens with three files per Pen and unlimited Collections. Private Pens, asset hosting, collaborators, and CodePen AI are PRO features, so do not paste private code.",
+   "name": "CodePen",
+   "official_url": "https://codepen.io",
+   "slug": "codepen"
+  }
+ ],
+ "type": "guide"
 }

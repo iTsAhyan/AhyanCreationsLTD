@@ -1,1 +1,90 @@
-{"breadcrumb_label":"Free SEO Audit Tools","category":"Guides & How-Tos","choosing_tips":["Prioritise crawl errors, indexation blockers, broken internal links and slow templates before minor warnings that affect one low-value page.","Do not chase a 100 performance score by removing analytics, consent tools or features visitors actually need; aim for fast, stable pages.","Check mobile and desktop separately, because menus, images and advertisements often create problems only on smaller screens.","Save exports outside the tools, since free report history, crawl saving and monthly credits can disappear sooner than expected."],"faqs":[{"a":"Yes. Ahrefs Free needs no card for verified sites, PageSpeed Insights needs no account, Screaming Frog Free crawls 500 URLs, and Semrush Free gives 10 reports a day. GTmetrix requires a validated free account.","q":"Can I audit my website free without a credit card?"},{"a":"For a site you own, Ahrefs Free is the strongest ongoing audit, while Screaming Frog gives deeper crawl detail for small sites. Pair either with PageSpeed Insights so technical SEO and performance are both covered.","q":"Which free SEO audit tool is best overall?"},{"a":"Run a light check after major design, theme or content changes, and a fuller audit monthly for an active site. Fix critical template issues promptly, then monitor whether traffic, indexing and speed actually improve.","q":"How often should I run an SEO audit?"}],"intro":["A useful SEO audit tells you what to fix first: broken pages, missing titles, slow templates, weak internal links or content search engines cannot crawl properly. Free tools can reveal most of those problems, but each one rationing something different, from verified-site access to daily reports, monthly tests or crawl size.","Free limits were checked on December 15, 2026. Start with the site you own and can verify, export or screenshot important findings before a short report history expires, and fix templates before chasing hundreds of individual page warnings. A perfect score is less valuable than fast pages and clear, helpful content.","Use Ahrefs Free for an ongoing audit of your verified site, Semrush for a small number of daily checks, PageSpeed Insights for Google performance data, GTmetrix for a second speed view, and Screaming Frog when you need a detailed crawl of up to 500 URLs on your own computer. Together they cover crawl health, search visibility and loading speed without forcing you into a paid plan before you know which data you will actually use each month."],"meta_description":"Compare Ahrefs, Semrush, PageSpeed Insights, GTmetrix and Screaming Frog for free website SEO audits, speed checks and technical fixes.","published_date":"2026-12-15","quick_picks":["Best free audit for your own site: Ahrefs Free, with Site Audit for verified websites and 5,000 crawl credits a month per project.","Best quick competitor and keyword checks: Semrush Free, limited to one demo project and 10 reports a day across vital tools.","Best free speed check: PageSpeed Insights, with lab results and real-user field data when enough Chrome data exists, no account required.","Best detailed technical crawl: Screaming Frog Free, covering titles, links, redirects and duplicates for up to 500 URLs per crawl."],"related":["ahrefs","semrush","guide-free-keyword-research-tools"],"slug":"guide-free-website-analytics-seo-audit","status":"published","steps":["Verify your site in Ahrefs, run Site Audit, and group issues by template so one header, image or internal-link fix repairs many pages.","Crawl the site in Screaming Frog and export broken links, redirect chains, missing titles, duplicate metadata and pages with thin or missing headings.","Test the homepage, a category page and a typical article in PageSpeed Insights, then fix the largest images and blocking scripts first.","Use Semrush sparingly for the questions free audits cannot answer, such as competitor pages, keyword gaps and which topics deserve new content.","Record the date, scores and fixes in a simple spreadsheet, then retest after changes have deployed and caches have cleared."],"title":"Best Free SEO Audit Tools to Check Your Website","tools":[{"best_for":"Site owners who can verify their website and want recurring technical audits, backlink and keyword visibility, plus web analytics in one free account.","free_limits":"Ahrefs Free is permanent, needs no credit card, and works for verified websites you own. Limits include 5,000 Site Audit crawl credits per month per project, 1,000 backlinks and keywords visible at once, and 1 free AI Content Helper document monthly.","name":"Ahrefs","official_url":"https://ahrefs.com","slug":"ahrefs"},{"best_for":"Quick checks of a domain, keyword ideas, competitor visibility and a taste of Semrush reporting before deciding whether a paid toolkit is worthwhile.","free_limits":"The Free plan includes 1 demo project, 10 reports per day across all vital tools, Help Center access and AI Visibility features. A separate seven-day trial of paid plans is reported to require a card, so do not confuse it with Free.","name":"Semrush","official_url":"https://semrush.com","slug":"semrush"},{"best_for":"Checking Core Web Vitals, mobile and desktop performance, image weight, render-blocking resources and the exact opportunities Google highlights for a page.","free_limits":"The web tool is free and does not require an account. Field data needs enough real Chrome samples, so new or low-traffic pages may show origin data or none, while lab results vary between simulated runs.","name":"PageSpeed Insights","official_url":"https://pagespeed.web.dev","slug":"pagespeed-insights"},{"best_for":"A second opinion on loading waterfalls, largest elements, server response and page weight, especially when comparing before-and-after optimisation work.","free_limits":"A validated free account is required. Basic users get 5 on-demand tests per month for 3 months, 1 monitored slot daily, summary-only PDFs and test locations limited to London and Seattle, with short report retention.","name":"GTmetrix","official_url":"https://gtmetrix.com","slug":"gtmetrix"},{"best_for":"Hands-on technical audits of titles, meta descriptions, headings, broken links, redirects, canonicals, hreflang, duplicates and XML sitemaps across a small site.","free_limits":"The free SEO Spider crawls up to 500 URLs per crawl and covers errors, redirects, metadata, duplicates, sitemaps and visualisations. Free crawls cannot be saved or reopened, and scheduling, JavaScript rendering and custom extraction need a licence.","name":"Screaming Frog","official_url":"https://www.screamingfrog.co.uk","slug":"screaming-frog"}],"type":"guide"}
+{
+ "breadcrumb_label": "Free SEO Audit Tools",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Prioritise crawl errors, indexation blockers, broken internal links and slow templates before minor warnings that affect one low-value page.",
+  "Do not chase a 100 performance score by removing analytics, consent tools or features visitors actually need; aim for fast, stable pages.",
+  "Check mobile and desktop separately, because menus, images and advertisements often create problems only on smaller screens.",
+  "Save exports outside the tools, since free report history, crawl saving and monthly credits can disappear sooner than expected."
+ ],
+ "faqs": [
+  {
+   "a": "Yes. Ahrefs Free needs no card for verified sites, PageSpeed Insights needs no account, Screaming Frog Free crawls 500 URLs, and Semrush Free gives 10 reports a day. GTmetrix requires a validated free account.",
+   "q": "Can I audit my website free without a credit card?"
+  },
+  {
+   "a": "For a site you own, Ahrefs Free is the strongest ongoing audit, while Screaming Frog gives deeper crawl detail for small sites. Pair either with PageSpeed Insights so technical SEO and performance are both covered.",
+   "q": "Which free SEO audit tool is best overall?"
+  },
+  {
+   "a": "Run a light check after major design, theme or content changes, and a fuller audit monthly for an active site. Fix critical template issues promptly, then monitor whether traffic, indexing and speed actually improve.",
+   "q": "How often should I run an SEO audit?"
+  }
+ ],
+ "intro": [
+  "A useful SEO audit tells you what to fix first: broken pages, missing titles, slow templates, weak internal links or content search engines cannot crawl properly. Free tools can reveal most of those problems, but each one rationing something different, from verified-site access to daily reports, monthly tests or crawl size.",
+  "Free limits were checked on December 15, 2026. Start with the site you own and can verify, export or screenshot important findings before a short report history expires, and fix templates before chasing hundreds of individual page warnings. A perfect score is less valuable than fast pages and clear, helpful content.",
+  "Use Ahrefs Free for an ongoing audit of your verified site, Semrush for a small number of daily checks, PageSpeed Insights for Google performance data, GTmetrix for a second speed view, and Screaming Frog when you need a detailed crawl of up to 500 URLs on your own computer. Together they cover crawl health, search visibility and loading speed without forcing you into a paid plan before you know which data you will actually use each month."
+ ],
+ "meta_description": "Compare Ahrefs, Semrush, PageSpeed Insights, GTmetrix and Screaming Frog for free website SEO audits, speed checks and technical fixes.",
+ "published_date": "2026-12-15",
+ "quick_picks": [
+  "Best free audit for your own site: Ahrefs Free, with Site Audit for verified websites and 5,000 crawl credits a month per project.",
+  "Best quick competitor and keyword checks: Semrush Free, limited to one demo project and 10 reports a day across vital tools.",
+  "Best free speed check: PageSpeed Insights, with lab results and real-user field data when enough Chrome data exists, no account required.",
+  "Best detailed technical crawl: Screaming Frog Free, covering titles, links, redirects and duplicates for up to 500 URLs per crawl."
+ ],
+ "related": [
+  "ahrefs",
+  "semrush",
+  "guide-free-keyword-research-tools"
+ ],
+ "slug": "guide-free-website-analytics-seo-audit",
+ "status": "published",
+ "steps": [
+  "Verify your site in Ahrefs, run Site Audit, and group issues by template so one header, image or internal-link fix repairs many pages.",
+  "Crawl the site in Screaming Frog and export broken links, redirect chains, missing titles, duplicate metadata and pages with thin or missing headings.",
+  "Test the homepage, a category page and a typical article in PageSpeed Insights, then fix the largest images and blocking scripts first.",
+  "Use Semrush sparingly for the questions free audits cannot answer, such as competitor pages, keyword gaps and which topics deserve new content.",
+  "Record the date, scores and fixes in a simple spreadsheet, then retest after changes have deployed and caches have cleared."
+ ],
+ "title": "Best Free SEO Audit Tools to Check Your Website",
+ "tools": [
+  {
+   "best_for": "Site owners who can verify their website and want recurring technical audits, backlink and keyword visibility, plus web analytics in one free account.",
+   "free_limits": "Ahrefs Free is permanent, needs no credit card, and works for verified websites you own. Limits include 5,000 Site Audit crawl credits per month per project, 1,000 backlinks and keywords visible at once, and 1 free AI Content Helper document monthly.",
+   "name": "Ahrefs",
+   "official_url": "https://ahrefs.com",
+   "slug": "ahrefs"
+  },
+  {
+   "best_for": "Quick checks of a domain, keyword ideas, competitor visibility and a taste of Semrush reporting before deciding whether a paid toolkit is worthwhile.",
+   "free_limits": "The Free plan includes 1 demo project, 10 reports per day across all vital tools, Help Center access and AI Visibility features. A separate seven-day trial of paid plans is reported to require a card, so do not confuse it with Free.",
+   "name": "Semrush",
+   "official_url": "https://semrush.com",
+   "slug": "semrush"
+  },
+  {
+   "best_for": "Checking Core Web Vitals, mobile and desktop performance, image weight, render-blocking resources and the exact opportunities Google highlights for a page.",
+   "free_limits": "The web tool is free and does not require an account. Field data needs enough real Chrome samples, so new or low-traffic pages may show origin data or none, while lab results vary between simulated runs.",
+   "name": "PageSpeed Insights",
+   "official_url": "https://pagespeed.web.dev",
+   "slug": "pagespeed-insights"
+  },
+  {
+   "best_for": "A second opinion on loading waterfalls, largest elements, server response and page weight, especially when comparing before-and-after optimisation work.",
+   "free_limits": "A validated free account is required. Basic users get 5 on-demand tests per month for 3 months, 1 monitored slot daily, summary-only PDFs and test locations limited to London and Seattle, with short report retention.",
+   "name": "GTmetrix",
+   "official_url": "https://gtmetrix.com",
+   "slug": "gtmetrix"
+  },
+  {
+   "best_for": "Hands-on technical audits of titles, meta descriptions, headings, broken links, redirects, canonicals, hreflang, duplicates and XML sitemaps across a small site.",
+   "free_limits": "The free SEO Spider crawls up to 500 URLs per crawl and covers errors, redirects, metadata, duplicates, sitemaps and visualisations. Free crawls cannot be saved or reopened, and scheduling, JavaScript rendering and custom extraction need a licence.",
+   "name": "Screaming Frog",
+   "official_url": "https://www.screamingfrog.co.uk",
+   "slug": "screaming-frog"
+  }
+ ],
+ "type": "guide"
+}

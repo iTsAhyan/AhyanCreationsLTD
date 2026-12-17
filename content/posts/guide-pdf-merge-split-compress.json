@@ -1,82 +1,82 @@
 {
-  "slug": "guide-pdf-merge-split-compress",
-  "type": "guide",
-  "title": "Free Browser Tools to Merge, Split, and Compress PDFs Online",
-  "meta_description": "Merge, split and compress PDFs free in your browser with iLovePDF, Smallpdf, Sejda and PDF24, with real limits checked on December 13, 2026.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "PDF Tools",
-  "status": "published",
-  "intro": [
-    "Merging scans for an application, splitting one chapter out of a report, or shrinking a PDF so it fits an email limit should not require installing a heavy desktop suite. Browser PDF tools handle all three in minutes, but their free limits differ sharply: per-task file sizes, hourly caps, daily downloads, or no published cap at all. We checked the free limits below on December 13, 2026.",
-    "For occasional jobs, iLovePDF and Sejda are easy starting points with clearly stated limits, Smallpdf is polished but stricter about daily downloads, and PDF24 is the most generous because its online tools are ad-supported and described as 100% free. Whichever you choose, remember files are uploaded to a server, so check deletion promises before sending sensitive documents. If you only do these jobs a few times a month, any of them will serve you well; the differences below matter when files are large, deadlines are tight, or the documents are too sensitive to upload casually."
-  ],
-  "quick_picks": [
-    "PDF24 Tools: most generous free option, with no published daily cap for its online tools.",
-    "iLovePDF: best clearly stated per-task limits for merge, split and compress jobs.",
-    "Sejda: best no-signup option for occasional tasks, with page and hourly limits stated up front.",
-    "Smallpdf: best polished interface, but free daily downloads are the tightest here."
-  ],
-  "tools": [
-    {
-      "name": "iLovePDF",
-      "slug": "ilovepdf",
-      "official_url": "https://www.ilovepdf.com",
-      "best_for": "iLovePDF covers merge, split, compress, organise, convert and sign tools in a clean browser interface, making it a reliable default for everyday document jobs. Its per-task limits are published, so you know before uploading whether a file fits.",
-      "free_limits": "Free examples include Merge with 25 files up to 100 MB, Split with 1 file up to 100 MB, and Compress with 2 files up to 200 MB. No single daily task number is published, uploads are deleted within 2 hours, and features such as AI Summarizer are Premium-only."
-    },
-    {
-      "name": "Smallpdf",
-      "slug": "smallpdf",
-      "official_url": "https://smallpdf.com",
-      "best_for": "Smallpdf offers 30+ tools including merge, split and basic compression, plus AI summarising and signing, in one of the friendliest interfaces. It suits people who value simplicity over volume.",
-      "free_limits": "Free use has limited document downloads, reported as about 2 conversions a day, while Strong Compression, batch work and direct text editing are Pro features. Account files are deleted within one hour unless saved, according to its Privacy Notice."
-    },
-    {
-      "name": "Sejda",
-      "slug": "sejda",
-      "official_url": "https://www.sejda.com",
-      "best_for": "Sejda provides single-purpose tools for merging, splitting, compressing, editing and signing PDFs, plus a desktop app that processes files locally. It is a good fit for form-filling and page surgery as well as the basics.",
-      "free_limits": "Free web use needs no signup and most tools allow documents up to 200 pages or 50 MB with 3 tasks per hour, though Merge is stricter at 50 pages or 50 MB. Web uploads are stated to be deleted after 2 hours, and a $5 Week Pass removes limits temporarily."
-    },
-    {
-      "name": "PDF24 Tools",
-      "slug": "pdf24-tools",
-      "official_url": "https://tools.pdf24.org",
-      "best_for": "PDF24 offers dozens of browser tools for merging, splitting, compressing, converting, OCR, signing and redacting, plus a free Windows Creator app for offline work. It is the closest thing here to a free desktop suite.",
-      "free_limits": "PDF24 describes its online tools as 100% free thanks to advertising and publishes no general daily task, page or file-count cap. Files are removed no later than one hour after last use, and Creator is free for private and commercial use on Windows."
-    }
-  ],
-  "steps": [
-    "Decide the job first: merge several files into one, split out specific pages, or compress a file that is too large to send.",
-    "Check your file size and page count against the tool's free limit before uploading, especially Sejda Merge and Smallpdf downloads.",
-    "Upload the PDF, arrange the file or page order, and choose compression strength, remembering stronger compression can blur scans.",
-    "Download the result and open it to confirm page order, readability and final file size before deleting your originals.",
-    "For sensitive documents, use the site's delete-now option if offered, or process the file offline with PDF24 Creator or Sejda Desktop."
-  ],
-  "choosing_tips": [
-    "For one urgent job, pick the tool whose stated limit fits your file rather than creating accounts everywhere.",
-    "Compress a copy, never your only original, and compare text sharpness at 100% zoom before sending.",
-    "If you merge PDFs weekly for work, a free offline app avoids upload limits and privacy worries altogether.",
-    "Watch for Premium-only labels on OCR, strong compression and AI tools, which are common upsells in free suites.",
-    "Name merged files clearly with dates and version numbers, so recipients can tell the final combined document from earlier partial versions."
-  ],
-  "faqs": [
-    {
-      "q": "Which PDF tool is most generous for free?",
-      "a": "PDF24 Tools, because its online tools are described as 100% free through advertising with no published daily cap. iLovePDF is also generous per task, such as merging 25 files up to 100 MB, while Smallpdf's daily download limit is the strictest."
-    },
-    {
-      "q": "Is it safe to upload PDFs to these sites?",
-      "a": "For everyday documents, generally yes, but files do leave your device. iLovePDF and Sejda state deletion within 2 hours, PDF24 within one hour after last use, and Smallpdf within one hour for unsaved account files; for confidential material, use an offline app instead."
-    },
-    {
-      "q": "Why did compression make my PDF blurry?",
-      "a": "Strong compression downsamples images, which hurts scanned pages and small text. Try basic compression first, keep an untouched original, and check the result at full zoom; if the file is mostly scanned images, a moderate setting usually balances size and readability."
-    }
-  ],
-  "related": [
-    "ilovepdf",
-    "guide-summarize-pdfs",
-    "smallpdf"
-  ]
+ "breadcrumb_label": "PDF Tools",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "For one urgent job, pick the tool whose stated limit fits your file rather than creating accounts everywhere.",
+  "Compress a copy, never your only original, and compare text sharpness at 100% zoom before sending.",
+  "If you merge PDFs weekly for work, a free offline app avoids upload limits and privacy worries altogether.",
+  "Watch for Premium-only labels on OCR, strong compression and AI tools, which are common upsells in free suites.",
+  "Name merged files clearly with dates and version numbers, so recipients can tell the final combined document from earlier partial versions."
+ ],
+ "faqs": [
+  {
+   "a": "PDF24 Tools, because its online tools are described as 100% free through advertising with no published daily cap. iLovePDF is also generous per task, such as merging 25 files up to 100 MB, while Smallpdf's daily download limit is the strictest.",
+   "q": "Which PDF tool is most generous for free?"
+  },
+  {
+   "a": "For everyday documents, generally yes, but files do leave your device. iLovePDF and Sejda state deletion within 2 hours, PDF24 within one hour after last use, and Smallpdf within one hour for unsaved account files; for confidential material, use an offline app instead.",
+   "q": "Is it safe to upload PDFs to these sites?"
+  },
+  {
+   "a": "Strong compression downsamples images, which hurts scanned pages and small text. Try basic compression first, keep an untouched original, and check the result at full zoom; if the file is mostly scanned images, a moderate setting usually balances size and readability.",
+   "q": "Why did compression make my PDF blurry?"
+  }
+ ],
+ "intro": [
+  "Merging scans for an application, splitting one chapter out of a report, or shrinking a PDF so it fits an email limit should not require installing a heavy desktop suite. Browser PDF tools handle all three in minutes, but their free limits differ sharply: per-task file sizes, hourly caps, daily downloads, or no published cap at all. We checked the free limits below on December 13, 2026.",
+  "For occasional jobs, iLovePDF and Sejda are easy starting points with clearly stated limits, Smallpdf is polished but stricter about daily downloads, and PDF24 is the most generous because its online tools are ad-supported and described as 100% free. Whichever you choose, remember files are uploaded to a server, so check deletion promises before sending sensitive documents. If you only do these jobs a few times a month, any of them will serve you well; the differences below matter when files are large, deadlines are tight, or the documents are too sensitive to upload casually."
+ ],
+ "meta_description": "Merge, split and compress PDFs free in your browser with iLovePDF, Smallpdf, Sejda and PDF24, with real limits checked on December 13, 2026.",
+ "quick_picks": [
+  "PDF24 Tools: most generous free option, with no published daily cap for its online tools.",
+  "iLovePDF: best clearly stated per-task limits for merge, split and compress jobs.",
+  "Sejda: best no-signup option for occasional tasks, with page and hourly limits stated up front.",
+  "Smallpdf: best polished interface, but free daily downloads are the tightest here."
+ ],
+ "related": [
+  "ilovepdf",
+  "guide-summarize-pdfs",
+  "smallpdf"
+ ],
+ "slug": "guide-pdf-merge-split-compress",
+ "status": "published",
+ "steps": [
+  "Decide the job first: merge several files into one, split out specific pages, or compress a file that is too large to send.",
+  "Check your file size and page count against the tool's free limit before uploading, especially Sejda Merge and Smallpdf downloads.",
+  "Upload the PDF, arrange the file or page order, and choose compression strength, remembering stronger compression can blur scans.",
+  "Download the result and open it to confirm page order, readability and final file size before deleting your originals.",
+  "For sensitive documents, use the site's delete-now option if offered, or process the file offline with PDF24 Creator or Sejda Desktop."
+ ],
+ "title": "Free Browser Tools to Merge, Split, and Compress PDFs Online",
+ "tools": [
+  {
+   "best_for": "iLovePDF covers merge, split, compress, organise, convert and sign tools in a clean browser interface, making it a reliable default for everyday document jobs. Its per-task limits are published, so you know before uploading whether a file fits.",
+   "free_limits": "Free examples include Merge with 25 files up to 100 MB, Split with 1 file up to 100 MB, and Compress with 2 files up to 200 MB. No single daily task number is published, uploads are deleted within 2 hours, and features such as AI Summarizer are Premium-only.",
+   "name": "iLovePDF",
+   "official_url": "https://www.ilovepdf.com",
+   "slug": "ilovepdf"
+  },
+  {
+   "best_for": "Smallpdf offers 30+ tools including merge, split and basic compression, plus AI summarising and signing, in one of the friendliest interfaces. It suits people who value simplicity over volume.",
+   "free_limits": "Free use has limited document downloads, reported as about 2 conversions a day, while Strong Compression, batch work and direct text editing are Pro features. Account files are deleted within one hour unless saved, according to its Privacy Notice.",
+   "name": "Smallpdf",
+   "official_url": "https://smallpdf.com",
+   "slug": "smallpdf"
+  },
+  {
+   "best_for": "Sejda provides single-purpose tools for merging, splitting, compressing, editing and signing PDFs, plus a desktop app that processes files locally. It is a good fit for form-filling and page surgery as well as the basics.",
+   "free_limits": "Free web use needs no signup and most tools allow documents up to 200 pages or 50 MB with 3 tasks per hour, though Merge is stricter at 50 pages or 50 MB. Web uploads are stated to be deleted after 2 hours, and a $5 Week Pass removes limits temporarily.",
+   "name": "Sejda",
+   "official_url": "https://www.sejda.com",
+   "slug": "sejda"
+  },
+  {
+   "best_for": "PDF24 offers dozens of browser tools for merging, splitting, compressing, converting, OCR, signing and redacting, plus a free Windows Creator app for offline work. It is the closest thing here to a free desktop suite.",
+   "free_limits": "PDF24 describes its online tools as 100% free thanks to advertising and publishes no general daily task, page or file-count cap. Files are removed no later than one hour after last use, and Creator is free for private and commercial use on Windows.",
+   "name": "PDF24 Tools",
+   "official_url": "https://tools.pdf24.org",
+   "slug": "pdf24-tools"
+  }
+ ],
+ "type": "guide"
 }

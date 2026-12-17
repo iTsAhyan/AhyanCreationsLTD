@@ -1,82 +1,82 @@
 {
-  "slug": "guide-convert-audio-video",
-  "type": "guide",
-  "title": "Free Web Tools to Convert Audio and Video Formats Fast",
-  "meta_description": "Convert audio and video online for free with CloudConvert, Convertio, CapCut and Clideo, comparing daily credits, file sizes and watermark limits.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "Convert Audio & Video",
-  "status": "published",
-  "intro": [
-    "Converting a file should take a minute: a WAV recording becomes an MP3 for sharing, or a MOV clip becomes an MP4 that plays everywhere. The hard part is picking a site that will finish the job without a watermark, a tiny file-size cap or a surprise paywall halfway through the upload.",
-    "We checked the free limits on December 13, 2026. For a straight format change, a dedicated converter is usually faster and cleaner than a video editor. Use an editor only when you also need to trim, caption or resize the clip, and check the export rules before you spend time on the edit. Audio-only jobs are usually quicker and use fewer credits than long video files, so test with a short clip first if you are unsure which output settings you need."
-  ],
-  "quick_picks": [
-    "Best all-round converter: CloudConvert, with 10 free credits a day and files up to 1GB.",
-    "Best simple alternative: Convertio, also credit-based, with up to 10 conversions running at once.",
-    "Best if you also need to edit: CapCut, for trimming and templates before export.",
-    "Best single-purpose video tools: Clideo, but free exports carry a watermark and cap at 720p."
-  ],
-  "tools": [
-    {
-      "name": "CloudConvert",
-      "slug": "cloudconvert",
-      "official_url": "https://cloudconvert.com",
-      "best_for": "Reliable audio and video conversion in the browser, including less common formats. It suits a few important files a day where you want clear limits and files deleted automatically after conversion.",
-      "free_limits": "Free is for personal use, testing and hobby projects, with 10 conversion credits a day, a 1GB maximum file size, 5 minutes maximum processing time and 5 concurrent tasks. A general conversion costs at least 1 credit, and longer jobs cost extra, so ten credits do not always mean ten files."
-    },
-    {
-      "name": "Convertio",
-      "slug": "convertio",
-      "official_url": "https://convertio.co",
-      "best_for": "Quick everyday conversions with a very simple upload, choose format, download flow. It is a good second option when CloudConvert's daily credits are used up or a queue is slow.",
-      "free_limits": "The free web tier allows files up to 1GB each and up to 10 concurrent conversions, with 10 conversion credits per 24 hours. Larger or more complex conversions may use extra credits, input files are deleted instantly after conversion, and outputs are deleted after 24 hours."
-    },
-    {
-      "name": "CapCut",
-      "slug": "capcut",
-      "official_url": "https://www.capcut.com",
-      "best_for": "Converting as part of a bigger job: trim a clip, add captions or a template, then export in a shareable format. It is better for social video than for converting a folder of audio files.",
-      "free_limits": "Free costs USD 0 and includes free templates and basic editing tools, with no monthly AI credit allowance listed for Free. Watermark-free export is conditional: templates can add an ending CapCut logo, and premium assets or AI elements may prompt an upgrade at export."
-    },
-    {
-      "name": "Clideo",
-      "slug": null,
-      "official_url": "https://clideo.com/",
-      "best_for": "Single-purpose browser tools such as converting, trimming, merging or compressing one video without installing software. It is handy for a quick fix when a watermark does not matter, such as a draft.",
-      "free_limits": "Clideo's official pricing and help pages say free exports include a small watermark in the bottom-right corner and cap video at 720p, with uploads up to 500MB per file and 14 days of storage. Registered free users get 10 AI credits a month; removing the watermark needs Pro."
-    }
-  ],
-  "steps": [
-    "Check what format you actually need: MP3 for audio sharing, MP4 for video that must play on phones and browsers.",
-    "Pick a converter and upload the original file, keeping your only copy safe on your device.",
-    "Choose the output format and, if offered, a sensible quality setting rather than the maximum for every file.",
-    "Convert, download the result, then play it from start to finish to check sound, picture and length.",
-    "Rename the converted file clearly and delete the online copy early if the tool gives you a delete button."
-  ],
-  "choosing_tips": [
-    "Count credits, not files. Long or complex conversions can cost more than one credit, so a daily allowance runs out sooner than expected.",
-    "For private recordings, read the deletion policy first and prefer tools that delete inputs and outputs automatically within a day.",
-    "Avoid converting a converted file again and again; each lossy step, such as MP3 to MP3, can reduce quality.",
-    "If an editor adds a watermark on free export, use a plain converter for the format change and edit afterwards.",
-    "Keep the original file until you have checked the converted copy on the device or platform where it will actually be played."
-  ],
-  "faqs": [
-    {
-      "q": "What is the best free format for sharing video?",
-      "a": "MP4 is the safest choice for phones, browsers and social platforms. For audio, MP3 plays almost everywhere and keeps files small, while WAV is better when you plan to edit the recording further and need the original quality."
-    },
-    {
-      "q": "Why did my free conversions run out so quickly?",
-      "a": "Most converters ration work with credits, and a long video or complex format pair can cost several credits. File-size and processing-time caps also apply, so splitting a very long recording or converting overnight can help you stay inside a free tier."
-    },
-    {
-      "q": "Is it safe to upload files to an online converter?",
-      "a": "Use a well-known service, check its privacy and deletion policy, and avoid uploading sensitive recordings at all. CloudConvert and Convertio both describe automatic deletion within about a day, but the safest copy of a private file is the one you never upload."
-    }
-  ],
-  "related": [
-    "cloudconvert",
-    "guide-trim-crop-compress-mp4",
-    "convertio"
-  ]
+ "breadcrumb_label": "Convert Audio & Video",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Count credits, not files. Long or complex conversions can cost more than one credit, so a daily allowance runs out sooner than expected.",
+  "For private recordings, read the deletion policy first and prefer tools that delete inputs and outputs automatically within a day.",
+  "Avoid converting a converted file again and again; each lossy step, such as MP3 to MP3, can reduce quality.",
+  "If an editor adds a watermark on free export, use a plain converter for the format change and edit afterwards.",
+  "Keep the original file until you have checked the converted copy on the device or platform where it will actually be played."
+ ],
+ "faqs": [
+  {
+   "a": "MP4 is the safest choice for phones, browsers and social platforms. For audio, MP3 plays almost everywhere and keeps files small, while WAV is better when you plan to edit the recording further and need the original quality.",
+   "q": "What is the best free format for sharing video?"
+  },
+  {
+   "a": "Most converters ration work with credits, and a long video or complex format pair can cost several credits. File-size and processing-time caps also apply, so splitting a very long recording or converting overnight can help you stay inside a free tier.",
+   "q": "Why did my free conversions run out so quickly?"
+  },
+  {
+   "a": "Use a well-known service, check its privacy and deletion policy, and avoid uploading sensitive recordings at all. CloudConvert and Convertio both describe automatic deletion within about a day, but the safest copy of a private file is the one you never upload.",
+   "q": "Is it safe to upload files to an online converter?"
+  }
+ ],
+ "intro": [
+  "Converting a file should take a minute: a WAV recording becomes an MP3 for sharing, or a MOV clip becomes an MP4 that plays everywhere. The hard part is picking a site that will finish the job without a watermark, a tiny file-size cap or a surprise paywall halfway through the upload.",
+  "We checked the free limits on December 13, 2026. For a straight format change, a dedicated converter is usually faster and cleaner than a video editor. Use an editor only when you also need to trim, caption or resize the clip, and check the export rules before you spend time on the edit. Audio-only jobs are usually quicker and use fewer credits than long video files, so test with a short clip first if you are unsure which output settings you need."
+ ],
+ "meta_description": "Convert audio and video online for free with CloudConvert, Convertio, CapCut and Clideo, comparing daily credits, file sizes and watermark limits.",
+ "quick_picks": [
+  "Best all-round converter: CloudConvert, with 10 free credits a day and files up to 1GB.",
+  "Best simple alternative: Convertio, also credit-based, with up to 10 conversions running at once.",
+  "Best if you also need to edit: CapCut, for trimming and templates before export.",
+  "Best single-purpose video tools: Clideo, but free exports carry a watermark and cap at 720p."
+ ],
+ "related": [
+  "cloudconvert",
+  "guide-trim-crop-compress-mp4",
+  "convertio"
+ ],
+ "slug": "guide-convert-audio-video",
+ "status": "published",
+ "steps": [
+  "Check what format you actually need: MP3 for audio sharing, MP4 for video that must play on phones and browsers.",
+  "Pick a converter and upload the original file, keeping your only copy safe on your device.",
+  "Choose the output format and, if offered, a sensible quality setting rather than the maximum for every file.",
+  "Convert, download the result, then play it from start to finish to check sound, picture and length.",
+  "Rename the converted file clearly and delete the online copy early if the tool gives you a delete button."
+ ],
+ "title": "Free Web Tools to Convert Audio and Video Formats Fast",
+ "tools": [
+  {
+   "best_for": "Reliable audio and video conversion in the browser, including less common formats. It suits a few important files a day where you want clear limits and files deleted automatically after conversion.",
+   "free_limits": "Free is for personal use, testing and hobby projects, with 10 conversion credits a day, a 1GB maximum file size, 5 minutes maximum processing time and 5 concurrent tasks. A general conversion costs at least 1 credit, and longer jobs cost extra, so ten credits do not always mean ten files.",
+   "name": "CloudConvert",
+   "official_url": "https://cloudconvert.com",
+   "slug": "cloudconvert"
+  },
+  {
+   "best_for": "Quick everyday conversions with a very simple upload, choose format, download flow. It is a good second option when CloudConvert's daily credits are used up or a queue is slow.",
+   "free_limits": "The free web tier allows files up to 1GB each and up to 10 concurrent conversions, with 10 conversion credits per 24 hours. Larger or more complex conversions may use extra credits, input files are deleted instantly after conversion, and outputs are deleted after 24 hours.",
+   "name": "Convertio",
+   "official_url": "https://convertio.co",
+   "slug": "convertio"
+  },
+  {
+   "best_for": "Converting as part of a bigger job: trim a clip, add captions or a template, then export in a shareable format. It is better for social video than for converting a folder of audio files.",
+   "free_limits": "Free costs USD 0 and includes free templates and basic editing tools, with no monthly AI credit allowance listed for Free. Watermark-free export is conditional: templates can add an ending CapCut logo, and premium assets or AI elements may prompt an upgrade at export.",
+   "name": "CapCut",
+   "official_url": "https://www.capcut.com",
+   "slug": "capcut"
+  },
+  {
+   "best_for": "Single-purpose browser tools such as converting, trimming, merging or compressing one video without installing software. It is handy for a quick fix when a watermark does not matter, such as a draft.",
+   "free_limits": "Clideo's official pricing and help pages say free exports include a small watermark in the bottom-right corner and cap video at 720p, with uploads up to 500MB per file and 14 days of storage. Registered free users get 10 AI credits a month; removing the watermark needs Pro.",
+   "name": "Clideo",
+   "official_url": "https://clideo.com/",
+   "slug": null
+  }
+ ],
+ "type": "guide"
 }

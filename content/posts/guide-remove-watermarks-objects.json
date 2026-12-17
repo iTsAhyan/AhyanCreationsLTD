@@ -1,83 +1,83 @@
 {
-  "slug": "guide-remove-watermarks-objects",
-  "type": "guide",
-  "title": "How to Remove Watermarks or Unwanted Objects from Images Free",
-  "meta_description": "Remove unwanted objects, people or your own watermark from photos you own, free. Compare Pixelcut, Photopea, Canva and Adobe Express limits.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "Remove Objects from Images",
-  "status": "published",
-  "intro": [
-    "A stray person in your holiday photo, a bin behind a product shot, or an old watermark on an image you created yourself can usually be cleaned up free in a browser. This guide is only for images you own or have the rights to edit, such as your own photos or licensed stock you are allowed to retouch. Do not use these tools to strip a copyright watermark from someone else's work so you can reuse it; that removes the owner's mark, not your problem, and the correct route is to buy a licence or use a free alternative.",
-    "The right tool depends on the size of the job. One-tap AI erasers are fastest for small clutter on simple backgrounds, while a layer editor with clone and healing tools gives you control when the background is detailed. Free limits were checked on December 13, 2026, and several popular eraser features turn out to be paid, rationed by the day, or hidden behind a watermarked premium asset, so check each entry before you start.",
-    "Work on a copy, zoom in, and remove objects in small sections rather than painting over a large area at once. That habit, plus choosing the tool below that matches your image, matters more than any single AI model."
-  ],
-  "quick_picks": [
-    "Best quick AI cleanup: Pixelcut Magic Eraser for clutter in your own product and social photos.",
-    "Best free manual control: Photopea, with clone stamp and healing tools and no export watermark.",
-    "Best if you already design there: Canva, but its stronger Magic Studio tools are mainly Pro.",
-    "Best for templates plus light edits: Adobe Express, although its Erase feature is Premium."
-  ],
-  "tools": [
-    {
-      "name": "Pixelcut",
-      "slug": "pixelcut",
-      "official_url": "https://www.pixelcut.ai",
-      "best_for": "Fast removal of small objects, clutter and background distractions from your own product photos, portraits and social images, with Magic Eraser and Generative Fill doing most of the work for you.",
-      "free_limits": "Free exports have no watermark, but full-resolution downloads are capped, typically three a day when signed in. Powerful generative tools are typically limited to about three uses a day, and Pro Eraser is a paid feature."
-    },
-    {
-      "name": "Photopea",
-      "slug": "photopea",
-      "official_url": "https://www.photopea.com",
-      "best_for": "Careful manual retouching of your own images, using layers, masks, clone stamp and healing tools to rebuild patterned or detailed backgrounds that one-tap AI often smears.",
-      "free_limits": "The editor is free for any purpose, including commercial work, and shows advertisements. Premium mainly removes ads and adds storage, history steps and AI credits, so manual cleanup stays genuinely free."
-    },
-    {
-      "name": "Canva",
-      "slug": "canva",
-      "official_url": "https://www.canva.com",
-      "best_for": "Cleaning up an image inside a design you are already making, such as a poster or social post, where templates and layout tools matter as much as the edit itself.",
-      "free_limits": "Canva Free is a permanent plan with 5GB storage, but premium templates and elements are watermarked, AI use is limited each month, and Background Remover and most Magic Studio tools are Pro features."
-    },
-    {
-      "name": "Adobe Express",
-      "slug": "adobe-express",
-      "official_url": "https://www.adobe.com/express/",
-      "best_for": "Simple edits combined with templates, fonts and stock for flyers and social graphics, especially if you already use other Adobe tools and like its editor.",
-      "free_limits": "Free includes 5GB storage, many templates and limited generative AI, with no exact daily number published. Erase, one-click Resize and brand kits are Premium, so object removal is not fully free here."
-    }
-  ],
-  "steps": [
-    "Confirm you own the image or have a licence that allows editing, then duplicate the file so the original stays untouched if the cleanup goes wrong.",
-    "Choose Pixelcut for a small object on a simple background, or Photopea when you need clone and healing control over texture, edges or repeating patterns.",
-    "Zoom in and paint or select just the unwanted object, keeping the selection tight; large, loose selections give AI more background to invent and usually look worse.",
-    "Run the eraser or generative fill, then inspect edges, shadows and reflections at full size. Repeat in smaller sections instead of accepting one blurry patch.",
-    "If a pattern looks wrong, switch to clone stamp in Photopea and copy nearby texture over the area, using a soft brush and sampling often.",
-    "Export at the size you actually need, compare it beside the original, and only then replace the version you publish."
-  ],
-  "choosing_tips": [
-    "Never remove another creator's copyright watermark to reuse their image; license it, ask permission, or choose a genuinely free photo instead.",
-    "Small objects on plain backgrounds suit AI erasers; faces, text, fences and patterned fabric usually need manual clone work.",
-    "Check the download cap before editing a whole batch, because a free preview is not the same as a full-resolution export.",
-    "Keep your original file and note what you changed, especially for product photos where edits should not mislead buyers."
-  ],
-  "faqs": [
-    {
-      "q": "Can I remove a watermark from a stock photo I have not bought?",
-      "a": "No. That watermark shows the image is not licensed to you yet. Buy the licence, use the preview only as the stock site allows, or replace it with a free image. This guide is for your own photos and images you have rights to edit."
-    },
-    {
-      "q": "Which free tool gives the cleanest result?",
-      "a": "Pixelcut is quickest for small clutter, while Photopea gives the most control for detailed backgrounds because you can clone real texture yourself. Try the AI result first, then repair any smudged area manually."
-    },
-    {
-      "q": "Why does the repaired area look blurry or invented?",
-      "a": "The tool has to guess what was behind the object. Smaller selections, a simpler background and working in sections help. If the missing area contains text, faces or a strict pattern, cropping or retaking the photo may look better."
-    }
-  ],
-  "related": [
-    "pixelcut",
-    "guide-background-removers",
-    "canva"
-  ]
+ "breadcrumb_label": "Remove Objects from Images",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Never remove another creator's copyright watermark to reuse their image; license it, ask permission, or choose a genuinely free photo instead.",
+  "Small objects on plain backgrounds suit AI erasers; faces, text, fences and patterned fabric usually need manual clone work.",
+  "Check the download cap before editing a whole batch, because a free preview is not the same as a full-resolution export.",
+  "Keep your original file and note what you changed, especially for product photos where edits should not mislead buyers."
+ ],
+ "faqs": [
+  {
+   "a": "No. That watermark shows the image is not licensed to you yet. Buy the licence, use the preview only as the stock site allows, or replace it with a free image. This guide is for your own photos and images you have rights to edit.",
+   "q": "Can I remove a watermark from a stock photo I have not bought?"
+  },
+  {
+   "a": "Pixelcut is quickest for small clutter, while Photopea gives the most control for detailed backgrounds because you can clone real texture yourself. Try the AI result first, then repair any smudged area manually.",
+   "q": "Which free tool gives the cleanest result?"
+  },
+  {
+   "a": "The tool has to guess what was behind the object. Smaller selections, a simpler background and working in sections help. If the missing area contains text, faces or a strict pattern, cropping or retaking the photo may look better.",
+   "q": "Why does the repaired area look blurry or invented?"
+  }
+ ],
+ "intro": [
+  "A stray person in your holiday photo, a bin behind a product shot, or an old watermark on an image you created yourself can usually be cleaned up free in a browser. This guide is only for images you own or have the rights to edit, such as your own photos or licensed stock you are allowed to retouch. Do not use these tools to strip a copyright watermark from someone else's work so you can reuse it; that removes the owner's mark, not your problem, and the correct route is to buy a licence or use a free alternative.",
+  "The right tool depends on the size of the job. One-tap AI erasers are fastest for small clutter on simple backgrounds, while a layer editor with clone and healing tools gives you control when the background is detailed. Free limits were checked on December 13, 2026, and several popular eraser features turn out to be paid, rationed by the day, or hidden behind a watermarked premium asset, so check each entry before you start.",
+  "Work on a copy, zoom in, and remove objects in small sections rather than painting over a large area at once. That habit, plus choosing the tool below that matches your image, matters more than any single AI model."
+ ],
+ "meta_description": "Remove unwanted objects, people or your own watermark from photos you own, free. Compare Pixelcut, Photopea, Canva and Adobe Express limits.",
+ "quick_picks": [
+  "Best quick AI cleanup: Pixelcut Magic Eraser for clutter in your own product and social photos.",
+  "Best free manual control: Photopea, with clone stamp and healing tools and no export watermark.",
+  "Best if you already design there: Canva, but its stronger Magic Studio tools are mainly Pro.",
+  "Best for templates plus light edits: Adobe Express, although its Erase feature is Premium."
+ ],
+ "related": [
+  "pixelcut",
+  "guide-background-removers",
+  "canva"
+ ],
+ "slug": "guide-remove-watermarks-objects",
+ "status": "published",
+ "steps": [
+  "Confirm you own the image or have a licence that allows editing, then duplicate the file so the original stays untouched if the cleanup goes wrong.",
+  "Choose Pixelcut for a small object on a simple background, or Photopea when you need clone and healing control over texture, edges or repeating patterns.",
+  "Zoom in and paint or select just the unwanted object, keeping the selection tight; large, loose selections give AI more background to invent and usually look worse.",
+  "Run the eraser or generative fill, then inspect edges, shadows and reflections at full size. Repeat in smaller sections instead of accepting one blurry patch.",
+  "If a pattern looks wrong, switch to clone stamp in Photopea and copy nearby texture over the area, using a soft brush and sampling often.",
+  "Export at the size you actually need, compare it beside the original, and only then replace the version you publish."
+ ],
+ "title": "How to Remove Watermarks or Unwanted Objects from Images Free",
+ "tools": [
+  {
+   "best_for": "Fast removal of small objects, clutter and background distractions from your own product photos, portraits and social images, with Magic Eraser and Generative Fill doing most of the work for you.",
+   "free_limits": "Free exports have no watermark, but full-resolution downloads are capped, typically three a day when signed in. Powerful generative tools are typically limited to about three uses a day, and Pro Eraser is a paid feature.",
+   "name": "Pixelcut",
+   "official_url": "https://www.pixelcut.ai",
+   "slug": "pixelcut"
+  },
+  {
+   "best_for": "Careful manual retouching of your own images, using layers, masks, clone stamp and healing tools to rebuild patterned or detailed backgrounds that one-tap AI often smears.",
+   "free_limits": "The editor is free for any purpose, including commercial work, and shows advertisements. Premium mainly removes ads and adds storage, history steps and AI credits, so manual cleanup stays genuinely free.",
+   "name": "Photopea",
+   "official_url": "https://www.photopea.com",
+   "slug": "photopea"
+  },
+  {
+   "best_for": "Cleaning up an image inside a design you are already making, such as a poster or social post, where templates and layout tools matter as much as the edit itself.",
+   "free_limits": "Canva Free is a permanent plan with 5GB storage, but premium templates and elements are watermarked, AI use is limited each month, and Background Remover and most Magic Studio tools are Pro features.",
+   "name": "Canva",
+   "official_url": "https://www.canva.com",
+   "slug": "canva"
+  },
+  {
+   "best_for": "Simple edits combined with templates, fonts and stock for flyers and social graphics, especially if you already use other Adobe tools and like its editor.",
+   "free_limits": "Free includes 5GB storage, many templates and limited generative AI, with no exact daily number published. Erase, one-click Resize and brand kits are Premium, so object removal is not fully free here.",
+   "name": "Adobe Express",
+   "official_url": "https://www.adobe.com/express/",
+   "slug": "adobe-express"
+  }
+ ],
+ "type": "guide"
 }
