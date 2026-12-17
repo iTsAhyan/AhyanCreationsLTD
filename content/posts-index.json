@@ -15,8 +15,8 @@
     "tool_count": 100,
     "date_checked": "2026-12-13"
   },
-  "total_posts": 140,
-  "published_count": 140,
+  "total_posts": 160,
+  "published_count": 160,
   "draft_count": 0,
   "categories": [
     {
@@ -76,8 +76,8 @@
     {
       "name": "Guides & How-Tos",
       "slug": "guides-how-tos",
-      "count": 40,
-      "published_count": 40,
+      "count": 60,
+      "published_count": 60,
       "draft_count": 0,
       "path": "/category/guides-how-tos",
       "canonical_url": "https://ahyancreations.top/category/guides-how-tos"
@@ -3038,7 +3038,7 @@
         },
         {
           "name": "Perplexity",
-          "slug": "perplexity-ai",
+          "slug": null,
           "official_url": "https://perplexity.ai"
         },
         {
@@ -3106,6 +3106,58 @@
       "date_modified": "2026-12-15"
     },
     {
+      "slug": "guide-ai-headshot-generators",
+      "title": "Best Free AI Headshot Generators for Professional Profiles",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-headshot-generators-for-professional-profiles.html",
+      "path": "/best-free-ai-headshot-generators-for-professional-profiles",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-headshot-generators-for-professional-profiles",
+      "meta_description": "Compare free AI headshot options including Remini, Fotor, Leonardo AI, Canva and Adobe Firefly, with honest watermarks, credits and likeness limits.",
+      "word_count": 936,
+      "official_url": null,
+      "related": [
+        "guide-ai-image-generators",
+        "leonardo-ai",
+        "canva-magic-media"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Remini",
+          "slug": null,
+          "official_url": "https://remini.ai"
+        },
+        {
+          "name": "Fotor",
+          "slug": null,
+          "official_url": "https://www.fotor.com"
+        },
+        {
+          "name": "Leonardo AI",
+          "slug": "leonardo-ai",
+          "official_url": "https://leonardo.ai"
+        },
+        {
+          "name": "Canva Magic Media",
+          "slug": "canva-magic-media",
+          "official_url": "https://www.canva.com"
+        },
+        {
+          "name": "Adobe Firefly",
+          "slug": "adobe-firefly",
+          "official_url": "https://firefly.adobe.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/30468665/pexels-photo-30468665.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Professional studio headshot of a young businesswoman against a neutral background",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    {
       "slug": "guide-ai-image-generators",
       "title": "Best Free AI Image Generators with Generous Free Tiers",
       "tool_name": null,
@@ -3137,7 +3189,7 @@
         },
         {
           "name": "Magnific (formerly Freepik) AI Image Generator",
-          "slug": "freepik-ai-image-generator",
+          "slug": null,
           "official_url": "https://www.magnific.com/ai/image-generator"
         },
         {
@@ -3267,6 +3319,58 @@
       "date_modified": "2026-12-15"
     },
     {
+      "slug": "guide-ai-plagiarism-checkers",
+      "title": "Best Free AI Plagiarism Checkers for Students and Writers",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-plagiarism-checkers-for-students-and-writers.html",
+      "path": "/best-free-ai-plagiarism-checkers-for-students-and-writers",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-plagiarism-checkers-for-students-and-writers",
+      "meta_description": "Compare free plagiarism checkers including DupliChecker, Quetext, SmallSEOTools, GPTZero and Copyleaks, with honest word limits checked in December 2026.",
+      "word_count": 875,
+      "official_url": null,
+      "related": [
+        "guide-writing-paraphrasing",
+        "guide-free-grammar-checkers",
+        "quillbot"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "DupliChecker",
+          "slug": null,
+          "official_url": "https://www.duplichecker.com"
+        },
+        {
+          "name": "GPTZero",
+          "slug": null,
+          "official_url": "https://gptzero.me"
+        },
+        {
+          "name": "Quetext",
+          "slug": null,
+          "official_url": "https://www.quetext.com"
+        },
+        {
+          "name": "SmallSEOTools",
+          "slug": null,
+          "official_url": "https://smallseotools.com/plagiarism-checker/"
+        },
+        {
+          "name": "Copyleaks",
+          "slug": null,
+          "official_url": "https://copyleaks.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/7129007/pexels-photo-7129007.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Student writing notes at a desk with a laptop and papers",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    {
       "slug": "guide-ai-resume-builders",
       "title": "Best Free AI Resume Builders for Job Seekers in 2026",
       "tool_name": null,
@@ -3317,6 +3421,58 @@
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-ai-translation-tools",
+      "title": "Best Free AI Translation Tools for Documents and Websites",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-ai-translation-tools-for-documents-and-websites.html",
+      "path": "/best-free-ai-translation-tools-for-documents-and-websites",
+      "canonical_url": "https://ahyancreations.top/best-free-ai-translation-tools-for-documents-and-websites",
+      "meta_description": "Compare free AI translation tools including DeepL, Google Translate, Microsoft Translator, Yandex Translate and Reverso, with limits checked in December 2026.",
+      "word_count": 842,
+      "official_url": null,
+      "related": [
+        "guide-writing-paraphrasing",
+        "grammarly",
+        "quillbot"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "DeepL",
+          "slug": null,
+          "official_url": "https://www.deepl.com/translator"
+        },
+        {
+          "name": "Google Translate",
+          "slug": null,
+          "official_url": "https://translate.google.com"
+        },
+        {
+          "name": "Microsoft Translator",
+          "slug": null,
+          "official_url": "https://www.microsoft.com/en-us/translator"
+        },
+        {
+          "name": "Yandex Translate",
+          "slug": null,
+          "official_url": "https://translate.yandex.com"
+        },
+        {
+          "name": "Reverso",
+          "slug": null,
+          "official_url": "https://www.reverso.net"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/5238126/pexels-photo-5238126.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Person underlining words in a dictionary beside a laptop",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
     },
     {
       "slug": "guide-ai-website-builders",
@@ -3475,6 +3631,58 @@
       "date_modified": "2026-12-13"
     },
     {
+      "slug": "guide-cloud-storage",
+      "title": "Best Free Cloud Storage Services for Files and Photos",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-cloud-storage-services-for-files-and-photos.html",
+      "path": "/best-free-cloud-storage-services-for-files-and-photos",
+      "canonical_url": "https://ahyancreations.top/best-free-cloud-storage-services-for-files-and-photos",
+      "meta_description": "Compare free cloud storage from MEGA, Google Drive, Proton Drive, OneDrive and Dropbox, with honest gigabyte limits checked in December 2026.",
+      "word_count": 841,
+      "official_url": null,
+      "related": [
+        "cloudconvert",
+        "convertio",
+        "ilovepdf"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "MEGA",
+          "slug": null,
+          "official_url": "https://mega.io"
+        },
+        {
+          "name": "Google Drive",
+          "slug": null,
+          "official_url": "https://drive.google.com"
+        },
+        {
+          "name": "Proton Drive",
+          "slug": null,
+          "official_url": "https://proton.me/drive"
+        },
+        {
+          "name": "Microsoft OneDrive",
+          "slug": null,
+          "official_url": "https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage"
+        },
+        {
+          "name": "Dropbox",
+          "slug": null,
+          "official_url": "https://www.dropbox.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/24845744/pexels-photo-24845744.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Hand holding a smartphone displaying storage space usage",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    {
       "slug": "guide-code-assistants",
       "title": "Best Free AI Code Assistants and Debugging Helpers",
       "tool_name": null,
@@ -3501,12 +3709,12 @@
         },
         {
           "name": "Cursor (now Grok Build)",
-          "slug": "cursor",
+          "slug": null,
           "official_url": "https://cursor.com"
         },
         {
           "name": "Windsurf (now Devin Desktop)",
-          "slug": "windsurf",
+          "slug": null,
           "official_url": "https://devin.ai"
         },
         {
@@ -3629,6 +3837,110 @@
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-file-transfer-tools",
+      "title": "Best Free File Sharing Tools to Send Large Files Online",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-file-sharing-tools-to-send-large-files-online.html",
+      "path": "/best-free-file-sharing-tools-to-send-large-files-online",
+      "canonical_url": "https://ahyancreations.top/best-free-file-sharing-tools-to-send-large-files-online",
+      "meta_description": "Compare free file sharing tools including SwissTransfer, Smash, TransferNow, Send Anywhere and WeTransfer, with honest size and expiry limits.",
+      "word_count": 888,
+      "official_url": null,
+      "related": [
+        "guide-pdf-merge-split-compress",
+        "cloudconvert",
+        "guide-compress-images"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "SwissTransfer",
+          "slug": null,
+          "official_url": "https://www.swisstransfer.com"
+        },
+        {
+          "name": "Smash",
+          "slug": null,
+          "official_url": "https://fromsmash.com"
+        },
+        {
+          "name": "TransferNow",
+          "slug": null,
+          "official_url": "https://www.transfernow.net"
+        },
+        {
+          "name": "Send Anywhere",
+          "slug": null,
+          "official_url": "https://send-anywhere.com"
+        },
+        {
+          "name": "WeTransfer",
+          "slug": null,
+          "official_url": "https://wetransfer.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/8903683/pexels-photo-8903683.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Person typing on a laptop with envelopes on a white desk, sending files online",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    {
+      "slug": "guide-form-builders",
+      "title": "Best Free Form Builders for Surveys and Lead Capture",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-form-builders-for-surveys-and-lead-capture.html",
+      "path": "/best-free-form-builders-for-surveys-and-lead-capture",
+      "canonical_url": "https://ahyancreations.top/best-free-form-builders-for-surveys-and-lead-capture",
+      "meta_description": "Compare free form builders including Tally, Google Forms, Fillout, Jotform and Typeform, with honest free response limits.",
+      "word_count": 875,
+      "official_url": null,
+      "related": [
+        "guide-free-email-marketing-tools",
+        "mailchimp",
+        "guide-ai-website-builders"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Tally",
+          "slug": null,
+          "official_url": "https://tally.so"
+        },
+        {
+          "name": "Google Forms",
+          "slug": null,
+          "official_url": "https://forms.google.com"
+        },
+        {
+          "name": "Fillout",
+          "slug": null,
+          "official_url": "https://www.fillout.com"
+        },
+        {
+          "name": "Jotform",
+          "slug": null,
+          "official_url": "https://www.jotform.com"
+        },
+        {
+          "name": "Typeform",
+          "slug": null,
+          "official_url": "https://www.typeform.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/4101416/pexels-photo-4101416.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Application form on a clipboard beside a pen and laptop on an office desk",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
     },
     {
       "slug": "guide-free-email-marketing-tools",
@@ -3891,6 +4203,58 @@
       "date_modified": "2026-12-15"
     },
     {
+      "slug": "guide-habit-trackers",
+      "title": "Best Free Habit Tracker Apps and Tools to Stay Consistent",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-habit-tracker-apps-and-tools-to-stay-consistent.html",
+      "path": "/best-free-habit-tracker-apps-and-tools-to-stay-consistent",
+      "canonical_url": "https://ahyancreations.top/best-free-habit-tracker-apps-and-tools-to-stay-consistent",
+      "meta_description": "Compare free habit tracker apps including Loop, Habitica, Finch, HabitNow and Way of Life, with honest habit caps and platform limits.",
+      "word_count": 862,
+      "official_url": null,
+      "related": [
+        "capacities",
+        "motion",
+        "guide-notion-alternatives"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Loop Habit Tracker",
+          "slug": null,
+          "official_url": "https://loophabits.org"
+        },
+        {
+          "name": "Habitica",
+          "slug": null,
+          "official_url": "https://habitica.com"
+        },
+        {
+          "name": "Finch",
+          "slug": null,
+          "official_url": "https://finchcare.com"
+        },
+        {
+          "name": "HabitNow",
+          "slug": null,
+          "official_url": "https://habitnow.app"
+        },
+        {
+          "name": "Way of Life",
+          "slug": null,
+          "official_url": "https://wayoflifeapp.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/36950612/pexels-photo-36950612.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Person writing a daily checklist in a planner notebook on a desk",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    {
       "slug": "guide-how-to-make-thumbnail",
       "title": "How to Make a YouTube Thumbnail Free Online",
       "tool_name": null,
@@ -3964,7 +4328,7 @@
       "tools": [
         {
           "name": "Perplexity",
-          "slug": "perplexity-ai",
+          "slug": null,
           "official_url": "https://www.perplexity.ai"
         },
         {
@@ -3993,6 +4357,58 @@
       "thumbnail_credit": "Photo via Pexels (Pexels License)",
       "date_published": "2026-12-15",
       "date_modified": "2026-12-15"
+    },
+    {
+      "slug": "guide-icon-libraries",
+      "title": "Best Free Icon Libraries for Websites and Apps",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-icon-libraries-for-websites-and-apps.html",
+      "path": "/best-free-icon-libraries-for-websites-and-apps",
+      "canonical_url": "https://ahyancreations.top/best-free-icon-libraries-for-websites-and-apps",
+      "meta_description": "Compare free icon libraries including Lucide, Tabler Icons, Heroicons, Font Awesome and Iconify, with honest licence and attribution limits.",
+      "word_count": 913,
+      "official_url": null,
+      "related": [
+        "iconify",
+        "figma",
+        "google-fonts"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Lucide",
+          "slug": null,
+          "official_url": "https://lucide.dev"
+        },
+        {
+          "name": "Tabler Icons",
+          "slug": null,
+          "official_url": "https://tabler.io/icons"
+        },
+        {
+          "name": "Heroicons",
+          "slug": null,
+          "official_url": "https://heroicons.com"
+        },
+        {
+          "name": "Font Awesome Free",
+          "slug": null,
+          "official_url": "https://fontawesome.com"
+        },
+        {
+          "name": "Iconify",
+          "slug": "iconify",
+          "official_url": "https://iconify.design"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/5956083/pexels-photo-5956083.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Close-up of a smartphone screen displaying various popular social media app icons",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
     },
     {
       "slug": "guide-image-resizers-converters",
@@ -4047,6 +4463,110 @@
       "date_modified": "2026-12-13"
     },
     {
+      "slug": "guide-invoice-generators",
+      "title": "Best Free Invoice Generators for Freelancers and Small Businesses",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-invoice-generators-for-freelancers-and-small-businesses.html",
+      "path": "/best-free-invoice-generators-for-freelancers-and-small-businesses",
+      "canonical_url": "https://ahyancreations.top/best-free-invoice-generators-for-freelancers-and-small-businesses",
+      "meta_description": "Compare free invoice generators including Zoho Invoice, Wave, Invoice Ninja, Square and PayPal, with honest free limits and payment fees.",
+      "word_count": 912,
+      "official_url": null,
+      "related": [
+        "guide-ai-email-writers",
+        "guide-free-email-marketing-tools",
+        "mailchimp"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Zoho Invoice",
+          "slug": null,
+          "official_url": "https://www.zoho.com/invoice/"
+        },
+        {
+          "name": "Wave",
+          "slug": null,
+          "official_url": "https://www.waveapps.com"
+        },
+        {
+          "name": "Invoice Ninja",
+          "slug": null,
+          "official_url": "https://invoiceninja.com"
+        },
+        {
+          "name": "Square Invoices",
+          "slug": null,
+          "official_url": "https://squareup.com"
+        },
+        {
+          "name": "PayPal Invoicing",
+          "slug": null,
+          "official_url": "https://www.paypal.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/6963053/pexels-photo-6963053.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Two people working together on paperwork with a calculator at a wooden desk",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    {
+      "slug": "guide-link-in-bio-tools",
+      "title": "Best Free Link in Bio Tools for Creators and Businesses",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-link-in-bio-tools-for-creators-and-businesses.html",
+      "path": "/best-free-link-in-bio-tools-for-creators-and-businesses",
+      "canonical_url": "https://ahyancreations.top/best-free-link-in-bio-tools-for-creators-and-businesses",
+      "meta_description": "Compare free link in bio tools including Linktree, Beacons, Bio Sites, Carrd and Lnk.Bio, with honest branding, selling and analytics limits.",
+      "word_count": 905,
+      "official_url": null,
+      "related": [
+        "guide-social-media-tools",
+        "guide-qr-codes-short-links",
+        "guide-youtube-creator-tools"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Linktree",
+          "slug": null,
+          "official_url": "https://linktr.ee"
+        },
+        {
+          "name": "Beacons",
+          "slug": null,
+          "official_url": "https://beacons.ai"
+        },
+        {
+          "name": "Bio Sites",
+          "slug": null,
+          "official_url": "https://bio.site"
+        },
+        {
+          "name": "Carrd",
+          "slug": null,
+          "official_url": "https://carrd.co"
+        },
+        {
+          "name": "Lnk.Bio",
+          "slug": null,
+          "official_url": "https://lnk.bio"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/5081926/pexels-photo-5081926.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "A person using a smartphone with social media apps, sitting at a wooden table",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    {
       "slug": "guide-logo-generators",
       "title": "Best Free AI Logo and Brand Identity Generators",
       "tool_name": null,
@@ -4097,6 +4617,58 @@
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-mind-mapping-tools",
+      "title": "Best Free Mind Mapping Tools for Planning and Brainstorming",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-mind-mapping-tools-for-planning-and-brainstorming.html",
+      "path": "/best-free-mind-mapping-tools-for-planning-and-brainstorming",
+      "canonical_url": "https://ahyancreations.top/best-free-mind-mapping-tools-for-planning-and-brainstorming",
+      "meta_description": "Compare free mind mapping tools including XMind, Coggle, MindMeister, Miro and Whimsical, with honest free map and board limits.",
+      "word_count": 890,
+      "official_url": null,
+      "related": [
+        "guide-presentation-makers",
+        "figma",
+        "guide-notion-alternatives"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "XMind",
+          "slug": null,
+          "official_url": "https://xmind.app"
+        },
+        {
+          "name": "Coggle",
+          "slug": null,
+          "official_url": "https://coggle.it"
+        },
+        {
+          "name": "MindMeister",
+          "slug": null,
+          "official_url": "https://www.mindmeister.com"
+        },
+        {
+          "name": "Miro",
+          "slug": null,
+          "official_url": "https://miro.com"
+        },
+        {
+          "name": "Whimsical",
+          "slug": null,
+          "official_url": "https://whimsical.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/7414042/pexels-photo-7414042.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Hand pointing at a mind map with colourful sticky notes on a whiteboard",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
     },
     {
       "slug": "guide-notion-alternatives",
@@ -4201,6 +4773,110 @@
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-online-whiteboards",
+      "title": "Best Free Online Whiteboard Tools for Teams and Teachers",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-online-whiteboard-tools-for-teams-and-teachers.html",
+      "path": "/best-free-online-whiteboard-tools-for-teams-and-teachers",
+      "canonical_url": "https://ahyancreations.top/best-free-online-whiteboard-tools-for-teams-and-teachers",
+      "meta_description": "Compare free online whiteboard tools including Excalidraw, tldraw, Miro, FigJam and Mural, with honest board and collaboration limits.",
+      "word_count": 853,
+      "official_url": null,
+      "related": [
+        "figma",
+        "guide-presentation-makers",
+        "canva"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Excalidraw",
+          "slug": null,
+          "official_url": "https://excalidraw.com"
+        },
+        {
+          "name": "tldraw",
+          "slug": null,
+          "official_url": "https://www.tldraw.com"
+        },
+        {
+          "name": "Miro",
+          "slug": null,
+          "official_url": "https://miro.com"
+        },
+        {
+          "name": "FigJam",
+          "slug": null,
+          "official_url": "https://www.figma.com/figjam/"
+        },
+        {
+          "name": "Mural",
+          "slug": null,
+          "official_url": "https://www.mural.co"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/29521529/pexels-photo-29521529.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Sticky notes on a whiteboard during a creative brainstorming session in an office",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    {
+      "slug": "guide-password-managers",
+      "title": "Best Free Password Managers to Keep Accounts Safe",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-password-managers-to-keep-accounts-safe.html",
+      "path": "/best-free-password-managers-to-keep-accounts-safe",
+      "canonical_url": "https://ahyancreations.top/best-free-password-managers-to-keep-accounts-safe",
+      "meta_description": "Compare free password managers including Bitwarden, Proton Pass, KeePassXC, NordPass and LastPass, with honest device limits checked in December 2026.",
+      "word_count": 865,
+      "official_url": null,
+      "related": [
+        "have-i-been-pwned",
+        "virustotal",
+        "guide-qr-codes-short-links"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Bitwarden",
+          "slug": null,
+          "official_url": "https://bitwarden.com"
+        },
+        {
+          "name": "Proton Pass",
+          "slug": null,
+          "official_url": "https://proton.me/pass"
+        },
+        {
+          "name": "KeePassXC",
+          "slug": null,
+          "official_url": "https://keepassxc.org"
+        },
+        {
+          "name": "NordPass",
+          "slug": null,
+          "official_url": "https://nordpass.com"
+        },
+        {
+          "name": "LastPass",
+          "slug": null,
+          "official_url": "https://www.lastpass.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/4973899/pexels-photo-4973899.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Laptop displaying a security lock icon on a table",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
     },
     {
       "slug": "guide-pdf-merge-split-compress",
@@ -4347,6 +5023,58 @@
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-project-management-tools",
+      "title": "Best Free Project Management Tools for Small Teams",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-project-management-tools-for-small-teams.html",
+      "path": "/best-free-project-management-tools-for-small-teams",
+      "canonical_url": "https://ahyancreations.top/best-free-project-management-tools-for-small-teams",
+      "meta_description": "Compare free project management tools including ClickUp, Trello, Notion, Asana and monday.com, with honest seat, board and storage limits.",
+      "word_count": 958,
+      "official_url": null,
+      "related": [
+        "guide-notion-alternatives",
+        "guide-ai-meeting-note-takers",
+        "notion-ai"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "ClickUp",
+          "slug": null,
+          "official_url": "https://clickup.com"
+        },
+        {
+          "name": "Trello",
+          "slug": null,
+          "official_url": "https://trello.com"
+        },
+        {
+          "name": "Notion",
+          "slug": null,
+          "official_url": "https://www.notion.com"
+        },
+        {
+          "name": "Asana",
+          "slug": null,
+          "official_url": "https://asana.com"
+        },
+        {
+          "name": "monday.com",
+          "slug": null,
+          "official_url": "https://monday.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/6804091/pexels-photo-6804091.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Project manager organising tasks with sticky notes on a wall in a modern office",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
     },
     {
       "slug": "guide-qr-codes-short-links",
@@ -4562,6 +5290,110 @@
       "date_modified": "2026-12-13"
     },
     {
+      "slug": "guide-scheduling-tools",
+      "title": "Best Free Calendar Scheduling Tools to Book Meetings Faster",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-calendar-scheduling-tools-to-book-meetings-faster.html",
+      "path": "/best-free-calendar-scheduling-tools-to-book-meetings-faster",
+      "canonical_url": "https://ahyancreations.top/best-free-calendar-scheduling-tools-to-book-meetings-faster",
+      "meta_description": "Compare free scheduling tools including Cal.com, Calendly, Google Calendar, Doodle and HubSpot, with honest free booking limits.",
+      "word_count": 864,
+      "official_url": null,
+      "related": [
+        "guide-ai-meeting-note-takers",
+        "fireflies-ai",
+        "guide-social-media-tools"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Cal.com",
+          "slug": null,
+          "official_url": "https://cal.com"
+        },
+        {
+          "name": "Calendly",
+          "slug": null,
+          "official_url": "https://calendly.com"
+        },
+        {
+          "name": "Google Calendar Appointment Schedules",
+          "slug": null,
+          "official_url": "https://calendar.google.com"
+        },
+        {
+          "name": "Doodle",
+          "slug": null,
+          "official_url": "https://doodle.com"
+        },
+        {
+          "name": "HubSpot Meetings",
+          "slug": null,
+          "official_url": "https://www.hubspot.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/5053733/pexels-photo-5053733.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Person checking a calendar on a tablet beside a notebook and coffee",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    {
+      "slug": "guide-screen-recorders",
+      "title": "Best Free Screen Recorders for Tutorials and Meetings",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-screen-recorders-for-tutorials-and-meetings.html",
+      "path": "/best-free-screen-recorders-for-tutorials-and-meetings",
+      "canonical_url": "https://ahyancreations.top/best-free-screen-recorders-for-tutorials-and-meetings",
+      "meta_description": "Compare free screen recorders including OBS Studio, ShareX, ScreenPal, Loom and Bandicam, with honest time limits checked in December 2026.",
+      "word_count": 840,
+      "official_url": null,
+      "related": [
+        "guide-free-video-editors-no-watermark",
+        "guide-youtube-creator-tools",
+        "capcut"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "OBS Studio",
+          "slug": null,
+          "official_url": "https://obsproject.com"
+        },
+        {
+          "name": "ShareX",
+          "slug": null,
+          "official_url": "https://getsharex.com"
+        },
+        {
+          "name": "ScreenPal",
+          "slug": null,
+          "official_url": "https://screenpal.com"
+        },
+        {
+          "name": "Loom",
+          "slug": null,
+          "official_url": "https://www.loom.com"
+        },
+        {
+          "name": "Bandicam",
+          "slug": null,
+          "official_url": "https://www.bandicam.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/33316597/pexels-photo-33316597.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Technician managing multiple video feeds using a laptop and monitor in a studio",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    {
       "slug": "guide-social-media-tools",
       "title": "Best Free Social Media Management Tools for Small Teams",
       "tool_name": null,
@@ -4614,6 +5446,58 @@
       "date_modified": "2026-12-13"
     },
     {
+      "slug": "guide-stock-photo-sites",
+      "title": "Best Free Stock Photo Sites for Websites and Social Media",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-stock-photo-sites-for-websites-and-social-media.html",
+      "path": "/best-free-stock-photo-sites-for-websites-and-social-media",
+      "canonical_url": "https://ahyancreations.top/best-free-stock-photo-sites-for-websites-and-social-media",
+      "meta_description": "Compare free stock photo sites including Pexels, Unsplash, Pixabay, Burst and Openverse, with honest license limits for commercial use.",
+      "word_count": 911,
+      "official_url": null,
+      "related": [
+        "pexels",
+        "unsplash",
+        "guide-how-to-make-thumbnail"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Pexels",
+          "slug": "pexels",
+          "official_url": "https://www.pexels.com"
+        },
+        {
+          "name": "Unsplash",
+          "slug": "unsplash",
+          "official_url": "https://unsplash.com"
+        },
+        {
+          "name": "Pixabay",
+          "slug": null,
+          "official_url": "https://pixabay.com"
+        },
+        {
+          "name": "Burst by Shopify",
+          "slug": null,
+          "official_url": "https://www.shopify.com/stock-photos"
+        },
+        {
+          "name": "Openverse",
+          "slug": null,
+          "official_url": "https://openverse.org"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/30387548/pexels-photo-30387548.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Top view of a camera and lenses on a desk, showcasing photography equipment",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
+    },
+    {
       "slug": "guide-summarize-pdfs",
       "title": "How to Summarize Long PDFs Free Using AI Tools",
       "tool_name": null,
@@ -4659,6 +5543,58 @@
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-survey-tools",
+      "title": "Best Free Survey Tools to Collect Feedback Online",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-survey-tools-to-collect-feedback-online.html",
+      "path": "/best-free-survey-tools-to-collect-feedback-online",
+      "canonical_url": "https://ahyancreations.top/best-free-survey-tools-to-collect-feedback-online",
+      "meta_description": "Compare free survey tools including Tally, Google Forms, Jotform, Typeform and SurveyMonkey, with honest response and question limits.",
+      "word_count": 874,
+      "official_url": null,
+      "related": [
+        "guide-free-email-marketing-tools",
+        "mailchimp",
+        "guide-ai-data-analysis-tools"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Tally",
+          "slug": null,
+          "official_url": "https://tally.so"
+        },
+        {
+          "name": "Google Forms",
+          "slug": null,
+          "official_url": "https://forms.google.com"
+        },
+        {
+          "name": "Jotform",
+          "slug": null,
+          "official_url": "https://www.jotform.com"
+        },
+        {
+          "name": "Typeform",
+          "slug": null,
+          "official_url": "https://www.typeform.com"
+        },
+        {
+          "name": "SurveyMonkey",
+          "slug": null,
+          "official_url": "https://www.surveymonkey.com"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/18512803/pexels-photo-18512803.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Wooden letter tiles spelling feedback, representing online survey responses",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
     },
     {
       "slug": "guide-text-to-video",
@@ -4716,6 +5652,58 @@
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-time-tracking-tools",
+      "title": "Best Free Time Tracking Tools for Freelancers and Teams",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-time-tracking-tools-for-freelancers-and-teams.html",
+      "path": "/best-free-time-tracking-tools-for-freelancers-and-teams",
+      "canonical_url": "https://ahyancreations.top/best-free-time-tracking-tools-for-freelancers-and-teams",
+      "meta_description": "Compare free time tracking tools including Clockify, Toggl Track, Harvest, RescueTime and Jibble, with honest user and project limits.",
+      "word_count": 864,
+      "official_url": null,
+      "related": [
+        "reclaim-ai",
+        "notion-ai",
+        "guide-notion-alternatives"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "Clockify",
+          "slug": null,
+          "official_url": "https://clockify.me"
+        },
+        {
+          "name": "Toggl Track",
+          "slug": null,
+          "official_url": "https://toggl.com/track/"
+        },
+        {
+          "name": "Harvest",
+          "slug": null,
+          "official_url": "https://www.getharvest.com"
+        },
+        {
+          "name": "RescueTime",
+          "slug": null,
+          "official_url": "https://www.rescuetime.com"
+        },
+        {
+          "name": "Jibble",
+          "slug": null,
+          "official_url": "https://www.jibble.io"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/714701/pexels-photo-714701.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "A classic analog alarm clock on a modern desk setup with a laptop and pens",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
     },
     {
       "slug": "guide-transcribe-audio-video",
@@ -4820,6 +5808,58 @@
       "thumbnail_credit": "Photo via Pexels",
       "date_published": "2026-12-13",
       "date_modified": "2026-12-13"
+    },
+    {
+      "slug": "guide-uptime-monitors",
+      "title": "Best Free Website Uptime Monitors to Catch Downtime Early",
+      "tool_name": null,
+      "category": "Guides & How-Tos",
+      "type": "guide",
+      "status": "published",
+      "file": "best-free-website-uptime-monitors-to-catch-downtime-early.html",
+      "path": "/best-free-website-uptime-monitors-to-catch-downtime-early",
+      "canonical_url": "https://ahyancreations.top/best-free-website-uptime-monitors-to-catch-downtime-early",
+      "meta_description": "Compare free website uptime monitors including UptimeRobot, HetrixTools, Better Stack, StatusCake and Uptime Kuma, with honest check intervals.",
+      "word_count": 902,
+      "official_url": null,
+      "related": [
+        "guide-free-website-analytics-seo-audit",
+        "pagespeed-insights",
+        "cloudflare-pages"
+      ],
+      "alternatives": [],
+      "tools": [
+        {
+          "name": "UptimeRobot",
+          "slug": null,
+          "official_url": "https://uptimerobot.com"
+        },
+        {
+          "name": "HetrixTools",
+          "slug": null,
+          "official_url": "https://hetrixtools.com"
+        },
+        {
+          "name": "Better Stack",
+          "slug": null,
+          "official_url": "https://betterstack.com"
+        },
+        {
+          "name": "StatusCake",
+          "slug": null,
+          "official_url": "https://www.statuscake.com"
+        },
+        {
+          "name": "Uptime Kuma",
+          "slug": null,
+          "official_url": "https://github.com/louislam/uptime-kuma"
+        }
+      ],
+      "thumbnail": "https://images.pexels.com/photos/1181354/pexels-photo-1181354.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "thumbnail_alt": "Engineer with a laptop monitoring servers beside racks in a data centre",
+      "thumbnail_credit": "Photo via Pexels",
+      "date_published": "2026-12-17",
+      "date_modified": "2026-12-17"
     },
     {
       "slug": "guide-voice-text-to-speech",
