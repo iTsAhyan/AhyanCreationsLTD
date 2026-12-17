@@ -1,0 +1,90 @@
+{
+ "breadcrumb_label": "Time Tracking Tools",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Match the cap to your real headcount. Five free users sounds generous until a contractor, assistant and bookkeeper all need access.",
+  "Decide manual versus automatic honestly. Timers give billable records you control; automatic tracking shows habits but needs categorising and raises privacy questions for teams.",
+  "If invoices matter, test the full path from timer to sent invoice on the free plan before committing. That is where Harvest earns its tight limits.",
+  "For teams, agree what is tracked and why, in writing. Time data used for billing and planning builds trust; surprise surveillance destroys it."
+ ],
+ "faqs": [
+  {
+   "a": "Clockify, for most freelancers, because five users, unlimited tracking and reports cover solo work and small collaborations. Choose Harvest instead if invoicing from tracked hours matters more, and Toggl Track if the simplest possible timer is what keeps you consistent.",
+   "q": "Which free time tracker is best for freelancers?"
+  },
+  {
+   "a": "For up to five people, Clockify's free plan usually is. Beyond that, Jibble's unlimited free clock-ins suit attendance, while project-based teams should budget for paid seats rather than squeezing into caps that changed during 2026.",
+   "q": "Are free plans enough for a team?"
+  },
+  {
+   "a": "Use a timer for anything billable, because the record should reflect work you chose to log. Use automatic tracking like RescueTime for personal insight into focus and distractions, and review its categories before trusting the totals.",
+   "q": "Should I track time automatically or with a timer?"
+  }
+ ],
+ "intro": [
+  "You cannot price freelance work, plan a week or argue for a raise without knowing where hours actually go. Time trackers range from a simple start-stop button to automatic recording of every app you open. The free plans below are strong, but 2026 shrank several of them, so user caps deserve a close look before you build habits around one.",
+  "Free limits were checked on December 17, 2026. Clockify covers up to five users free, Toggl Track up to three on new accounts, and Harvest just one seat with two projects. RescueTime tracks automatically with a short history, while Jibble removes the user cap entirely for attendance-style clock-ins.",
+  "Choose Clockify for a small team, Toggl Track for the cleanest solo timer, and Harvest if tracked hours must become invoices. Pick RescueTime to understand your own habits without pressing buttons, and Jibble when many people need to clock in free."
+ ],
+ "meta_description": "Compare free time tracking tools including Clockify, Toggl Track, Harvest, RescueTime and Jibble, with honest user and project limits.",
+ "published_date": "2026-12-17",
+ "quick_picks": [
+  "Best small team: Clockify, for up to five users with unlimited tracking, projects, timesheets and reports free.",
+  "Best simple timer: Toggl Track, for a clean start-stop habit with calendar integrations, free for up to three users.",
+  "Best solo billing: Harvest, for turning tracked hours into invoices, within one seat and two projects free.",
+  "Best automatic tracking: RescueTime, for recording app and website time in the background, with two weeks of history free."
+ ],
+ "related": [
+  "reclaim-ai",
+  "notion-ai",
+  "guide-notion-alternatives"
+ ],
+ "slug": "guide-time-tracking-tools",
+ "status": "published",
+ "steps": [
+  "Create projects and clients before your first timer, using names that match your invoices. Renaming a month of entries later is miserable work.",
+  "Track in the moment for one full week, including admin, messages and revisions. The unbillable hours are usually the surprise that changes your pricing.",
+  "Add a short note to each entry saying what was done. Future you, writing an invoice or a dispute reply, will be grateful for specifics.",
+  "Review a weekly report at a fixed time. Look for projects that overran, clients who generate endless small tasks, and hours that should have been billed.",
+  "Export or back up your data monthly, even on a free plan. Your time history is business evidence; never leave the only copy inside one account."
+ ],
+ "title": "Best Free Time Tracking Tools for Freelancers and Teams",
+ "tools": [
+  {
+   "best_for": "Freelancers and small teams who want timers, timesheets, a calendar view and reports without paying per seat immediately.",
+   "free_limits": "The free plan covers up to five users with unlimited tracking, projects and clients, plus desktop and mobile apps. Billable rates, invoicing, approvals and screenshots sit in paid plans, so check which billing features you truly need.",
+   "name": "Clockify",
+   "official_url": "https://clockify.me",
+   "slug": null
+  },
+  {
+   "best_for": "Solo workers and tiny teams who will only track time if starting a timer takes one click and never gets in the way.",
+   "free_limits": "Free covers up to three users on new accounts, with timers, focus mode, calendar integrations, tasks and personal reports. Older listings still show five users, so confirm what your own workspace shows before inviting a team.",
+   "name": "Toggl Track",
+   "official_url": "https://toggl.com/track/",
+   "slug": null
+  },
+  {
+   "best_for": "Freelancers who bill by the hour and want timers, expenses and invoices to come from the same tracked hours.",
+   "free_limits": "The free plan is $0 forever for one seat and two projects, including time tracking, basic reporting, invoicing and expense tracking. A third client or a collaborator means upgrading, so it fits focused solo work best.",
+   "name": "Harvest",
+   "official_url": "https://www.getharvest.com",
+   "slug": null
+  },
+  {
+   "best_for": "People who forget timers and want an honest picture of app and website use, focus time and distracting habits.",
+   "free_limits": "The free Lite plan tracks apps and websites automatically, with activity reports, weekly summaries, one goal and two weeks of report history. Focus Sessions, alerts and longer history need a paid plan, and it is not built for client billing.",
+   "name": "RescueTime",
+   "official_url": "https://www.rescuetime.com",
+   "slug": null
+  },
+  {
+   "best_for": "Larger teams, hourly staff and deskless workers who need clock-ins rather than project timers, without a per-seat bill.",
+   "free_limits": "Jibble is free forever for unlimited users, with web and mobile clock-ins, desktop tracking, basic timesheets and Slack, Microsoft Teams and QuickBooks integrations. Timesheets are basic, so check reporting and export needs before relying on it for payroll.",
+   "name": "Jibble",
+   "official_url": "https://www.jibble.io",
+   "slug": null
+  }
+ ],
+ "type": "guide"
+}

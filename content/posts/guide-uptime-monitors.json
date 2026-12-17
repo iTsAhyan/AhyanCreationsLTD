@@ -1,0 +1,90 @@
+{
+  "breadcrumb_label": "Uptime Monitors",
+  "category": "Guides & How-Tos",
+  "choosing_tips": [
+    "Check interval is detection time. Five-minute checks are fine for content sites; shops and client sites may justify one-minute checks.",
+    "Monitor a page that proves the site works, ideally one that loads your database or key content, not only a static homepage.",
+    "Keep the monitor independent from your hosting. A self-hosted monitor on the same server cannot tell you that server is down.",
+    "Review alert history monthly. Repeated short outages at the same time of day usually point to hosting limits, backups or cron jobs worth fixing."
+  ],
+  "faqs": [
+    {
+      "a": "UptimeRobot, because 50 free monitors cover a portfolio of small sites and setup takes minutes. Choose HetrixTools instead if you have fewer sites and want one-minute checks free, or Better Stack if a public status page matters to your customers.",
+      "q": "Which free uptime monitor is best for most small websites?"
+    },
+    {
+      "a": "Every five minutes is enough for a blog or brochure site. For an online shop, booking page or client site, one-minute checks shorten the time between failure and your first alert, which is why HetrixTools and paid plans are popular there. Remember the interval is only the first check; confirmation checks can add a little more time.",
+      "q": "How often should an uptime monitor check my site?"
+    },
+    {
+      "a": "No. A monitor tells you something is wrong and when it recovered; it does not fix the server, restore backups or explain the cause. Pair it with automatic backups, updates you control, and a hosting plan you can contact when an alert arrives.",
+      "q": "Can a free monitor replace proper hosting support?"
+    }
+  ],
+  "intro": [
+    "The worst way to learn your website is down is from a customer. An uptime monitor checks your site every few minutes from outside your own network and alerts you when it stops responding, so a hosting problem, an expired certificate or a broken update reaches you in minutes rather than hours. For a small site, a free plan is usually enough.",
+    "This guide compares five options with free limits checked in December 2026. The differences that matter are how many monitors you get, how often they check, and where alerts can go. A five-minute check interval means up to five minutes of downtime before the first alert, which is fine for a blog and less fine for a shop taking orders.",
+    "Start with UptimeRobot if you have several sites, or HetrixTools if one-minute checks matter most. Add a status page only if customers actually need one, and always test your alert by pointing a monitor at a page you can break safely, so you know the notification really arrives."
+  ],
+  "meta_description": "Compare free website uptime monitors including UptimeRobot, HetrixTools, Better Stack, StatusCake and Uptime Kuma, with honest check intervals.",
+  "published_date": "2026-12-17",
+  "quick_picks": [
+    "Best for many sites: UptimeRobot, with 50 free monitors checked every 5 minutes.",
+    "Best fast free checks: HetrixTools, with 15 uptime monitors checked every minute.",
+    "Best status page: Better Stack, with 10 free monitors and a polished public status page.",
+    "Best self-hosted: Uptime Kuma, free open-source software you run on your own server."
+  ],
+  "related": [
+    "guide-free-website-analytics-seo-audit",
+    "pagespeed-insights",
+    "cloudflare-pages"
+  ],
+  "slug": "guide-uptime-monitors",
+  "status": "published",
+  "steps": [
+    "List what actually needs watching: homepage, checkout or login page, and any API or scheduled job your income depends on.",
+    "Create monitors for the real URLs customers use, including the https version, not just the domain name.",
+    "Send alerts somewhere you will notice at night, such as a phone app or Telegram, not only an inbox you check twice a day.",
+    "Test the alert once by monitoring a temporary broken page or pausing a test service, and confirm the notification arrives.",
+    "Add SSL certificate and domain expiry checks where available, because expired certificates and domains cause very avoidable downtime."
+  ],
+  "title": "Best Free Website Uptime Monitors to Catch Downtime Early",
+  "tools": [
+    {
+      "best_for": "Owners of several small sites, blogs and side projects who want one dashboard watching everything, with email and app alerts.",
+      "free_limits": "The free plan includes 50 monitors checked every 5 minutes and one basic status page. Faster intervals, SSL and DNS checks, and some alert integrations are paid features, and SMS or voice alerts use credits.",
+      "name": "UptimeRobot",
+      "official_url": "https://uptimerobot.com",
+      "slug": null
+    },
+    {
+      "best_for": "Anyone who wants downtime alerts within about a minute without paying, plus SSL and domain expiry warnings alongside uptime checks.",
+      "free_limits": "Free includes 15 uptime monitors and 15 server monitors, all checked every minute, with alerts to channels such as email, Slack, Discord and Telegram. Free accounts must log in periodically to stay active, so do not set it up and forget it for a year.",
+      "name": "HetrixTools",
+      "official_url": "https://hetrixtools.com",
+      "slug": null
+    },
+    {
+      "best_for": "Small products that want monitoring, heartbeats for scheduled jobs and a clean public status page customers can check during an incident.",
+      "free_limits": "The free tier includes 10 monitors and 10 heartbeats with one status page, and is aimed at personal projects. Phone and SMS alerts and on-call scheduling belong to paid responder licences, so email or Slack alerts are the free route.",
+      "name": "Better Stack",
+      "official_url": "https://betterstack.com",
+      "slug": null
+    },
+    {
+      "best_for": "Site owners who want uptime checks combined with page speed, SSL and domain monitoring in one account.",
+      "free_limits": "StatusCake's free limits have differed between versions of its pricing page in December 2026, with smaller and larger monitor allowances shown in different places. Confirm the exact monitor count and check interval inside your own account before relying on it, and treat it as a few free tests rather than a large free fleet.",
+      "name": "StatusCake",
+      "official_url": "https://www.statuscake.com",
+      "slug": null
+    },
+    {
+      "best_for": "Technical owners with a small server or home lab who want unlimited monitors, keyword checks and status pages under their own control.",
+      "free_limits": "Uptime Kuma is free, open-source software with no monitor cap in the software itself; your limit is your own hardware and hosting cost. Run it somewhere separate from the site it watches, or one server failure takes both the website and its monitor down together.",
+      "name": "Uptime Kuma",
+      "official_url": "https://github.com/louislam/uptime-kuma",
+      "slug": null
+    }
+  ],
+  "type": "guide"
+}

@@ -1,89 +1,89 @@
 {
-  "slug": "guide-word-to-pdf",
-  "type": "guide",
-  "title": "How to Convert Word to PDF Free Online Without Losing Formatting",
-  "meta_description": "Convert Word to PDF free online with iLovePDF, Smallpdf, Sejda, PDF24 and CloudConvert, compared by file limits, formatting tips and privacy.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "Word to PDF",
-  "status": "published",
-  "intro": [
-    "Turning a Word document into a PDF is the safest way to send a CV, assignment, invoice or report that must look the same on every screen. The catch is formatting: unusual fonts, floating tables, text boxes and tight page breaks can shift during conversion, so the best free converter is the one whose limits fit your file and whose output you actually check before sending.",
-    "This guide compares five established converters by their real free caps rather than headline claims. Free limits were checked on December 13, 2026. One warning matters more than any limit: every online converter uploads your document to someone else's server, so do not upload sensitive contracts, identity documents, medical records or confidential work files to random converters you found in an advert.",
-    "For an ordinary document under 15 MB, iLovePDF or Sejda will usually finish in seconds. PDF24 is the most generous for repeated jobs, Smallpdf is polished but strict about daily downloads, and CloudConvert suits larger files if you budget its credits. Whichever you pick, keep the original .docx, download the PDF, and compare page count, fonts, tables and images side by side before you share it."
-  ],
-  "quick_picks": [
-    "Best simple Word to PDF conversion: iLovePDF, one file up to 15 MB per free task.",
-    "Best no-signup option: Sejda, with page, size and hourly limits stated on each tool page.",
-    "Best for repeated free jobs: PDF24 Tools, ad-supported with no published daily cap.",
-    "Best for a large document: CloudConvert, if you spend its daily credits carefully."
-  ],
-  "tools": [
-    {
-      "best_for": "A straightforward Word to PDF conversion in a clean interface, especially when you may also need to merge, compress or sign the result afterwards.",
-      "free_limits": "Free Office conversions allow 1 file up to 15 MB per task, and no single daily task number is published. Uploads are deleted within 2 hours, or immediately if you use Delete now.",
-      "name": "iLovePDF",
-      "official_url": "https://www.ilovepdf.com",
-      "slug": "ilovepdf"
-    },
-    {
-      "best_for": "Occasional conversions when you value a friendly interface and may use its other PDF tools, signing or summarising features in the same place.",
-      "free_limits": "Free use includes 30+ tools but limited document downloads, reported as about 2 conversions a day; the exact number is not published on its pricing page. Batch conversion is a Pro feature.",
-      "name": "Smallpdf",
-      "official_url": "https://smallpdf.com",
-      "slug": "smallpdf"
-    },
-    {
-      "best_for": "Converting without creating an account, with limits shown before you start, plus a desktop version if you would rather keep files on your own computer.",
-      "free_limits": "Most free web tools state documents up to 200 pages or 50 MB and 3 tasks per hour, though some tools are stricter, so check the Word to PDF page. Web uploads are deleted after 2 hours.",
-      "name": "Sejda",
-      "official_url": "https://www.sejda.com",
-      "slug": "sejda"
-    },
-    {
-      "best_for": "Frequent conversions and follow-up jobs such as compressing or merging the PDF, without watching a daily counter. Its free Windows Creator program also converts offline.",
-      "free_limits": "The online tools are described as 100% free thanks to advertising, with no published general daily task, page or file-count cap. Files and results are removed no later than one hour after their last use.",
-      "name": "PDF24 Tools",
-      "official_url": "https://tools.pdf24.org",
-      "slug": "pdf24-tools"
-    },
-    {
-      "best_for": "A large Word file or a document with many embedded images that exceeds the smaller caps elsewhere, and for people who convert many different file types.",
-      "free_limits": "Free gives 10 conversion credits a day, files up to 1 GB and 5 minutes of processing. Office to PDF costs at least 2 credits, so expect roughly five such documents a day, fewer if they process slowly.",
-      "name": "CloudConvert",
-      "official_url": "https://cloudconvert.com",
-      "slug": "cloudconvert"
-    }
-  ],
-  "steps": [
-    "Tidy the Word file first: use common fonts, fix table widths, add page breaks where sections must start, and remove tracked changes and comments you do not want shared.",
-    "Choose by size and sensitivity: iLovePDF or Sejda for a normal document, PDF24 for repeated jobs, CloudConvert for a large file, and offline software for anything confidential.",
-    "Upload the .doc or .docx file to the converter's Word to PDF tool, wait for processing, then download the finished PDF rather than viewing it only in the browser preview.",
-    "Check the PDF page by page against the original: headings, fonts, tables, images, headers, footers, page numbers, hyperlinks and any text that sat near a page edge.",
-    "If formatting shifted, simplify the source document and convert again, or try a second converter for comparison. Rename the final file clearly, keep the editable Word original, and only then email or upload the PDF. Checking the file size also helps, since an image-heavy PDF may need compressing before it fits an application portal limit."
-  ],
-  "choosing_tips": [
-    "Treat privacy as the first filter: use a known converter with a clear deletion policy, and keep sensitive documents offline entirely.",
-    "Watch the cap that actually applies to Word files, which is often far smaller than the headline limit for merging or compressing PDFs.",
-    "Avoid decorative fonts and floating text boxes when layout matters; standard fonts and simple tables survive conversion best.",
-    "Never send the first output unchecked. A shifted table or missing image is easy to spot in a two-minute comparison and embarrassing afterwards. If a portal rejects the file, check whether it wants a smaller size or a specific PDF version before converting again."
-  ],
-  "faqs": [
-    {
-      "a": "No converter can promise a perfect result for every document, because missing fonts and complex tables cause most shifts. Start with iLovePDF or Sejda for a normal file, check the output, and compare PDF24 if anything moves.",
-      "q": "Which free converter keeps Word formatting best?"
-    },
-    {
-      "a": "Batch conversion is often a paid feature, as it is on Smallpdf, and iLovePDF free Office tasks take one file at a time. Convert files individually, or use PDF24, which publishes no general daily cap for its online tools.",
-      "q": "Can I convert several Word files to PDF free at once?"
-    },
-    {
-      "a": "No online converter is the right choice for truly sensitive files, however good its deletion policy sounds. Convert those locally with Word itself, LibreOffice, or PDF24 Creator on Windows, so the document never leaves your computer.",
-      "q": "Is it safe to convert a confidential document online?"
-    }
-  ],
-  "related": [
-    "ilovepdf",
-    "guide-pdf-merge-split-compress",
-    "cloudconvert"
-  ]
+ "breadcrumb_label": "Word to PDF",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Treat privacy as the first filter: use a known converter with a clear deletion policy, and keep sensitive documents offline entirely.",
+  "Watch the cap that actually applies to Word files, which is often far smaller than the headline limit for merging or compressing PDFs.",
+  "Avoid decorative fonts and floating text boxes when layout matters; standard fonts and simple tables survive conversion best.",
+  "Never send the first output unchecked. A shifted table or missing image is easy to spot in a two-minute comparison and embarrassing afterwards. If a portal rejects the file, check whether it wants a smaller size or a specific PDF version before converting again."
+ ],
+ "faqs": [
+  {
+   "a": "No converter can promise a perfect result for every document, because missing fonts and complex tables cause most shifts. Start with iLovePDF or Sejda for a normal file, check the output, and compare PDF24 if anything moves.",
+   "q": "Which free converter keeps Word formatting best?"
+  },
+  {
+   "a": "Batch conversion is often a paid feature, as it is on Smallpdf, and iLovePDF free Office tasks take one file at a time. Convert files individually, or use PDF24, which publishes no general daily cap for its online tools.",
+   "q": "Can I convert several Word files to PDF free at once?"
+  },
+  {
+   "a": "No online converter is the right choice for truly sensitive files, however good its deletion policy sounds. Convert those locally with Word itself, LibreOffice, or PDF24 Creator on Windows, so the document never leaves your computer.",
+   "q": "Is it safe to convert a confidential document online?"
+  }
+ ],
+ "intro": [
+  "Turning a Word document into a PDF is the safest way to send a CV, assignment, invoice or report that must look the same on every screen. The catch is formatting: unusual fonts, floating tables, text boxes and tight page breaks can shift during conversion, so the best free converter is the one whose limits fit your file and whose output you actually check before sending.",
+  "This guide compares five established converters by their real free caps rather than headline claims. Free limits were checked on December 13, 2026. One warning matters more than any limit: every online converter uploads your document to someone else's server, so do not upload sensitive contracts, identity documents, medical records or confidential work files to random converters you found in an advert.",
+  "For an ordinary document under 15 MB, iLovePDF or Sejda will usually finish in seconds. PDF24 is the most generous for repeated jobs, Smallpdf is polished but strict about daily downloads, and CloudConvert suits larger files if you budget its credits. Whichever you pick, keep the original .docx, download the PDF, and compare page count, fonts, tables and images side by side before you share it."
+ ],
+ "meta_description": "Convert Word to PDF free online with iLovePDF, Smallpdf, Sejda, PDF24 and CloudConvert, compared by file limits, formatting tips and privacy.",
+ "quick_picks": [
+  "Best simple Word to PDF conversion: iLovePDF, one file up to 15 MB per free task.",
+  "Best no-signup option: Sejda, with page, size and hourly limits stated on each tool page.",
+  "Best for repeated free jobs: PDF24 Tools, ad-supported with no published daily cap.",
+  "Best for a large document: CloudConvert, if you spend its daily credits carefully."
+ ],
+ "related": [
+  "ilovepdf",
+  "guide-pdf-merge-split-compress",
+  "cloudconvert"
+ ],
+ "slug": "guide-word-to-pdf",
+ "status": "published",
+ "steps": [
+  "Tidy the Word file first: use common fonts, fix table widths, add page breaks where sections must start, and remove tracked changes and comments you do not want shared.",
+  "Choose by size and sensitivity: iLovePDF or Sejda for a normal document, PDF24 for repeated jobs, CloudConvert for a large file, and offline software for anything confidential.",
+  "Upload the .doc or .docx file to the converter's Word to PDF tool, wait for processing, then download the finished PDF rather than viewing it only in the browser preview.",
+  "Check the PDF page by page against the original: headings, fonts, tables, images, headers, footers, page numbers, hyperlinks and any text that sat near a page edge.",
+  "If formatting shifted, simplify the source document and convert again, or try a second converter for comparison. Rename the final file clearly, keep the editable Word original, and only then email or upload the PDF. Checking the file size also helps, since an image-heavy PDF may need compressing before it fits an application portal limit."
+ ],
+ "title": "How to Convert Word to PDF Free Online Without Losing Formatting",
+ "tools": [
+  {
+   "best_for": "A straightforward Word to PDF conversion in a clean interface, especially when you may also need to merge, compress or sign the result afterwards.",
+   "free_limits": "Free Office conversions allow 1 file up to 15 MB per task, and no single daily task number is published. Uploads are deleted within 2 hours, or immediately if you use Delete now.",
+   "name": "iLovePDF",
+   "official_url": "https://www.ilovepdf.com",
+   "slug": "ilovepdf"
+  },
+  {
+   "best_for": "Occasional conversions when you value a friendly interface and may use its other PDF tools, signing or summarising features in the same place.",
+   "free_limits": "Free use includes 30+ tools but limited document downloads, reported as about 2 conversions a day; the exact number is not published on its pricing page. Batch conversion is a Pro feature.",
+   "name": "Smallpdf",
+   "official_url": "https://smallpdf.com",
+   "slug": "smallpdf"
+  },
+  {
+   "best_for": "Converting without creating an account, with limits shown before you start, plus a desktop version if you would rather keep files on your own computer.",
+   "free_limits": "Most free web tools state documents up to 200 pages or 50 MB and 3 tasks per hour, though some tools are stricter, so check the Word to PDF page. Web uploads are deleted after 2 hours.",
+   "name": "Sejda",
+   "official_url": "https://www.sejda.com",
+   "slug": "sejda"
+  },
+  {
+   "best_for": "Frequent conversions and follow-up jobs such as compressing or merging the PDF, without watching a daily counter. Its free Windows Creator program also converts offline.",
+   "free_limits": "The online tools are described as 100% free thanks to advertising, with no published general daily task, page or file-count cap. Files and results are removed no later than one hour after their last use.",
+   "name": "PDF24 Tools",
+   "official_url": "https://tools.pdf24.org",
+   "slug": "pdf24-tools"
+  },
+  {
+   "best_for": "A large Word file or a document with many embedded images that exceeds the smaller caps elsewhere, and for people who convert many different file types.",
+   "free_limits": "Free gives 10 conversion credits a day, files up to 1 GB and 5 minutes of processing. Office to PDF costs at least 2 credits, so expect roughly five such documents a day, fewer if they process slowly.",
+   "name": "CloudConvert",
+   "official_url": "https://cloudconvert.com",
+   "slug": "cloudconvert"
+  }
+ ],
+ "type": "guide"
 }

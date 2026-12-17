@@ -1,82 +1,82 @@
 {
-  "slug": "guide-voice-text-to-speech",
-  "type": "guide",
-  "title": "Best Free AI Voice and Text-to-Speech Tools in 2026",
-  "meta_description": "Best free AI voice and text-to-speech tools in 2026, with honest character caps, attribution and commercial limits checked on December 13, 2026.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "Voice & TTS Tools",
-  "status": "published",
-  "intro": [
-    "AI voices now narrate videos, lessons, audiobooks and product demos well enough that many creators never record a voiceover themselves. The free tiers, however, are mostly for testing: character caps, attribution requirements, no commercial licence, or no downloads at all. We checked the free limits below on December 13, 2026, so you know which tools can publish and which only preview.",
-    "ElevenLabs gives the most realistic voices and a real monthly free allowance, but free audio cannot be used commercially and needs attribution. CapCut is the practical free route for video creators, Murf is a polished studio whose free offer is only a trial without downloads, and Descript suits people editing recorded speech who occasionally need AI fixes. The differences matter most at publishing time, because a voice that sounds perfect in a preview is useless if the plan forbids downloads or monetisation. Read the licence line for each tool before you build a channel, course or client project around its free tier."
-  ],
-  "quick_picks": [
-    "ElevenLabs: best voice quality and a genuine monthly free allowance, but no commercial use free.",
-    "CapCut: best free text-to-speech inside a video editor for social and product videos.",
-    "Murf AI: best studio controls for e-learning narration, but free use is a trial with no downloads.",
-    "Descript: best if you mainly edit recordings and only sometimes need AI speech corrections."
-  ],
-  "tools": [
-    {
-      "name": "ElevenLabs",
-      "slug": "elevenlabs",
-      "official_url": "https://elevenlabs.io",
-      "best_for": "ElevenLabs produces expressive, natural narration for videos, audiobooks, lessons and character voices, with a large voice library and voice design tools. It is the quality benchmark most creators compare others against.",
-      "free_limits": "Free includes 10,000 credits a month, roughly 10 minutes of text-to-speech, shared across tools. Free content has no commercial licence, even if you upgrade later, and non-commercial publishing requires attribution to elevenlabs.io or 11.ai in the title; voice cloning starts on paid Starter."
-    },
-    {
-      "name": "CapCut",
-      "slug": "capcut",
-      "official_url": "https://www.capcut.com",
-      "best_for": "CapCut combines text-to-speech with a full video editor on web, desktop and mobile, so narration, captions, music and templates live in one timeline. It suits short-form creators and small businesses making regular videos.",
-      "free_limits": "CapCut's official text-to-speech pages say core text-to-speech is free, many voices are free, and generated audio can be used for commercial projects, while some premium voices and assets need Pro. Watermark-free export is conditional, as templates or premium elements can prompt an upgrade at export."
-    },
-    {
-      "name": "Murf AI",
-      "slug": "murf-ai",
-      "official_url": "https://murf.ai",
-      "best_for": "Murf is a voiceover studio with many languages and accents, per-sentence pitch, speed and emphasis controls, and a pronunciation editor. It fits explainer videos, training and presentations needing a consistent corporate narrator.",
-      "free_limits": "The free offer is a trial, not a permanent tier: 10 minutes of voice generation and 10 minutes of transcription, expiring when the time is used up. Downloads and commercial rights are not included free, so you can preview and share links but not export audio."
-    },
-    {
-      "name": "Descript",
-      "slug": "descript",
-      "official_url": "https://www.descript.com",
-      "best_for": "Descript edits audio and video by editing the transcript, with AI cleanup, filler-word removal and AI Speech for fixing misspoken lines. It is best for podcasters and tutorial makers who record their own voice.",
-      "free_limits": "Free includes 1 media hour a month and 100 AI credits one time, with a limited trial of AI Speech. Free video exports are capped at 720p with a Descript watermark, and custom voice clones are a paid-plan feature requiring recorded consent."
-    }
-  ],
-  "steps": [
-    "Write and proofread the script first, spelling out numbers and abbreviations the way they should be spoken.",
-    "Pick a voice that matches the content and audience, then generate a short test paragraph before committing credits.",
-    "Adjust pacing, pauses and emphasis, and use pronunciation tools for names, brands and technical terms.",
-    "Check the licence before publishing: confirm commercial rights, attribution duties and whether downloads are included free.",
-    "Export the audio, keep the script and project file, and note the voice used so future episodes stay consistent."
-  ],
-  "choosing_tips": [
-    "Match the tool to the output: ElevenLabs for quality, CapCut for video workflow, Murf for studio control, Descript for editing recordings.",
-    "Budget credits by minutes, not characters alone, and test with short scripts before generating a full episode.",
-    "Never clone someone else's voice without clear consent; reputable tools require it and platforms enforce it.",
-    "If the video will earn money, treat free tiers without commercial rights as demos and upgrade before publishing.",
-    "Keep a small voice test file for each project, recording the tool, voice name, speed settings and licence terms, so a later editor can reproduce the same sound without guessing or accidentally reusing audio outside its permitted scope."
-  ],
-  "faqs": [
-    {
-      "q": "Can I use ElevenLabs free audio in a monetised video?",
-      "a": "No. ElevenLabs free-plan content has no commercial licence, so it cannot be used for monetised videos, ads or client work, even if you upgrade later. Non-commercial publishing is allowed with attribution to elevenlabs.io or 11.ai in the title."
-    },
-    {
-      "q": "Which free text-to-speech tool allows commercial use?",
-      "a": "CapCut's official text-to-speech pages say generated audio can be used for commercial projects, with core text-to-speech free and some premium voices on Pro. Still check template and asset terms at export, since premium elements can prompt an upgrade."
-    },
-    {
-      "q": "Is Murf AI free to download from?",
-      "a": "No. Murf's free trial includes 10 minutes of voice generation for previewing and sharing, but downloads and commercial rights require a paid plan. It is best treated as an evaluation of voices and controls before subscribing."
-    }
-  ],
-  "related": [
-    "elevenlabs",
-    "guide-transcribe-audio-video",
-    "murf-ai"
-  ]
+ "breadcrumb_label": "Voice & TTS Tools",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Match the tool to the output: ElevenLabs for quality, CapCut for video workflow, Murf for studio control, Descript for editing recordings.",
+  "Budget credits by minutes, not characters alone, and test with short scripts before generating a full episode.",
+  "Never clone someone else's voice without clear consent; reputable tools require it and platforms enforce it.",
+  "If the video will earn money, treat free tiers without commercial rights as demos and upgrade before publishing.",
+  "Keep a small voice test file for each project, recording the tool, voice name, speed settings and licence terms, so a later editor can reproduce the same sound without guessing or accidentally reusing audio outside its permitted scope."
+ ],
+ "faqs": [
+  {
+   "a": "No. ElevenLabs free-plan content has no commercial licence, so it cannot be used for monetised videos, ads or client work, even if you upgrade later. Non-commercial publishing is allowed with attribution to elevenlabs.io or 11.ai in the title.",
+   "q": "Can I use ElevenLabs free audio in a monetised video?"
+  },
+  {
+   "a": "CapCut's official text-to-speech pages say generated audio can be used for commercial projects, with core text-to-speech free and some premium voices on Pro. Still check template and asset terms at export, since premium elements can prompt an upgrade.",
+   "q": "Which free text-to-speech tool allows commercial use?"
+  },
+  {
+   "a": "No. Murf's free trial includes 10 minutes of voice generation for previewing and sharing, but downloads and commercial rights require a paid plan. It is best treated as an evaluation of voices and controls before subscribing.",
+   "q": "Is Murf AI free to download from?"
+  }
+ ],
+ "intro": [
+  "AI voices now narrate videos, lessons, audiobooks and product demos well enough that many creators never record a voiceover themselves. The free tiers, however, are mostly for testing: character caps, attribution requirements, no commercial licence, or no downloads at all. We checked the free limits below on December 13, 2026, so you know which tools can publish and which only preview.",
+  "ElevenLabs gives the most realistic voices and a real monthly free allowance, but free audio cannot be used commercially and needs attribution. CapCut is the practical free route for video creators, Murf is a polished studio whose free offer is only a trial without downloads, and Descript suits people editing recorded speech who occasionally need AI fixes. The differences matter most at publishing time, because a voice that sounds perfect in a preview is useless if the plan forbids downloads or monetisation. Read the licence line for each tool before you build a channel, course or client project around its free tier."
+ ],
+ "meta_description": "Best free AI voice and text-to-speech tools in 2026, with honest character caps, attribution and commercial limits checked on December 13, 2026.",
+ "quick_picks": [
+  "ElevenLabs: best voice quality and a genuine monthly free allowance, but no commercial use free.",
+  "CapCut: best free text-to-speech inside a video editor for social and product videos.",
+  "Murf AI: best studio controls for e-learning narration, but free use is a trial with no downloads.",
+  "Descript: best if you mainly edit recordings and only sometimes need AI speech corrections."
+ ],
+ "related": [
+  "elevenlabs",
+  "guide-transcribe-audio-video",
+  "murf-ai"
+ ],
+ "slug": "guide-voice-text-to-speech",
+ "status": "published",
+ "steps": [
+  "Write and proofread the script first, spelling out numbers and abbreviations the way they should be spoken.",
+  "Pick a voice that matches the content and audience, then generate a short test paragraph before committing credits.",
+  "Adjust pacing, pauses and emphasis, and use pronunciation tools for names, brands and technical terms.",
+  "Check the licence before publishing: confirm commercial rights, attribution duties and whether downloads are included free.",
+  "Export the audio, keep the script and project file, and note the voice used so future episodes stay consistent."
+ ],
+ "title": "Best Free AI Voice and Text-to-Speech Tools in 2026",
+ "tools": [
+  {
+   "best_for": "ElevenLabs produces expressive, natural narration for videos, audiobooks, lessons and character voices, with a large voice library and voice design tools. It is the quality benchmark most creators compare others against.",
+   "free_limits": "Free includes 10,000 credits a month, roughly 10 minutes of text-to-speech, shared across tools. Free content has no commercial licence, even if you upgrade later, and non-commercial publishing requires attribution to elevenlabs.io or 11.ai in the title; voice cloning starts on paid Starter.",
+   "name": "ElevenLabs",
+   "official_url": "https://elevenlabs.io",
+   "slug": "elevenlabs"
+  },
+  {
+   "best_for": "CapCut combines text-to-speech with a full video editor on web, desktop and mobile, so narration, captions, music and templates live in one timeline. It suits short-form creators and small businesses making regular videos.",
+   "free_limits": "CapCut's official text-to-speech pages say core text-to-speech is free, many voices are free, and generated audio can be used for commercial projects, while some premium voices and assets need Pro. Watermark-free export is conditional, as templates or premium elements can prompt an upgrade at export.",
+   "name": "CapCut",
+   "official_url": "https://www.capcut.com",
+   "slug": "capcut"
+  },
+  {
+   "best_for": "Murf is a voiceover studio with many languages and accents, per-sentence pitch, speed and emphasis controls, and a pronunciation editor. It fits explainer videos, training and presentations needing a consistent corporate narrator.",
+   "free_limits": "The free offer is a trial, not a permanent tier: 10 minutes of voice generation and 10 minutes of transcription, expiring when the time is used up. Downloads and commercial rights are not included free, so you can preview and share links but not export audio.",
+   "name": "Murf AI",
+   "official_url": "https://murf.ai",
+   "slug": "murf-ai"
+  },
+  {
+   "best_for": "Descript edits audio and video by editing the transcript, with AI cleanup, filler-word removal and AI Speech for fixing misspoken lines. It is best for podcasters and tutorial makers who record their own voice.",
+   "free_limits": "Free includes 1 media hour a month and 100 AI credits one time, with a limited trial of AI Speech. Free video exports are capped at 720p with a Descript watermark, and custom voice clones are a paid-plan feature requiring recorded consent.",
+   "name": "Descript",
+   "official_url": "https://www.descript.com",
+   "slug": "descript"
+  }
+ ],
+ "type": "guide"
 }

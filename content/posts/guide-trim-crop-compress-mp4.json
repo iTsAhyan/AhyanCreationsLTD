@@ -1,92 +1,92 @@
 {
-  "slug": "guide-trim-crop-compress-mp4",
-  "type": "guide",
-  "title": "How to Trim, Crop, and Compress MP4 Videos in Your Browser",
-  "meta_description": "Trim, crop, and compress MP4 videos in your browser with free tools, comparing watermark, resolution, and credit limits checked in December 2026.",
-  "category": "Guides & How-Tos",
-  "breadcrumb_label": "Trim & Compress MP4",
-  "status": "published",
-  "intro": [
-    "You do not need desktop software to shorten a clip, change its shape for social media, or shrink a file that is too large to send. Browser editors handle trimming and cropping, while converters handle compression settings. Free limits were checked on December 13, 2026, with special attention to watermarks, because a free export with a logo is not always usable.",
-    "Work on a copy and keep your original untouched. Trimming first and cropping second usually gives the smallest, cleanest result, and compressing last avoids repeatedly re-encoding the same footage and losing quality each time.",
-    "The order matters because every export re-encodes the video. Doing all your cuts and framing in one editing pass, then compressing once at the end, preserves more detail than exporting after each small change. It also saves free credits, since converters charge by the job or by processing time rather than by how happy you are with the result."
-  ],
-  "quick_picks": [
-    "Best all-round free editor: CapCut, with basic tools and free templates.",
-    "Best single-purpose browser tools: Clideo, but free exports carry a watermark at up to 720p.",
-    "Best for talking-head edits: Descript, though free exports are 720p with a watermark.",
-    "Best controlled compression: CloudConvert, with 10 free conversion credits per day.",
-    "Best simple file shrinking: Convertio, with 10 free credits per 24 hours."
-  ],
-  "tools": [
-    {
-      "name": "CapCut",
-      "slug": "capcut",
-      "official_url": "https://www.capcut.com",
-      "best_for": "Trimming, cropping to vertical or square, captions, and social templates in one beginner-friendly timeline editor.",
-      "free_limits": "Free includes basic editing tools and free templates, with no monthly AI credit allowance listed. Watermark-free export is conditional: templates can add an ending logo and premium assets may prompt an upgrade."
-    },
-    {
-      "name": "Clideo",
-      "slug": null,
-      "official_url": "https://clideo.com/",
-      "best_for": "One quick browser job, such as cutting, cropping, resizing, or compressing, without installing anything or learning a timeline.",
-      "free_limits": "Free uploads are capped at 500 MB per file and exports are limited to 480p or 720p with a small Clideo watermark. Registered free accounts get 10 AI credits per month and 14 days of storage."
-    },
-    {
-      "name": "Descript",
-      "slug": "descript",
-      "official_url": "https://www.descript.com",
-      "best_for": "Cutting interviews and talking-head videos by editing the transcript, deleting words to remove the matching footage.",
-      "free_limits": "Free includes one media hour per month and 100 AI credits one time, not monthly. Free video exports are capped at 720p and carry a Descript watermark."
-    },
-    {
-      "name": "CloudConvert",
-      "slug": "cloudconvert",
-      "official_url": "https://cloudconvert.com",
-      "best_for": "Compressing an already-edited MP4 with control over resolution, codec, and bitrate rather than one fixed preset.",
-      "free_limits": "Free gives 10 conversion credits per day, files up to 1 GB, five minutes maximum processing time, and low priority. Credits are not always one per file, so longer jobs cost more."
-    },
-    {
-      "name": "Convertio",
-      "slug": "convertio",
-      "official_url": "https://convertio.co",
-      "best_for": "A straightforward conversion or compression when you just need a smaller MP4 and do not need editing controls.",
-      "free_limits": "Free allows files up to 1 GB and 10 conversion credits per 24 hours, and larger or more complex conversions may use extra credits. Ten credits therefore do not always mean ten files."
-    }
-  ],
-  "steps": [
-    "Make a copy of the original MP4, then upload the copy to your chosen editor and check the preview plays correctly.",
-    "Trim first: drag the start and end points, or split the clip and delete the sections you do not want.",
-    "Crop or resize next, choosing the aspect ratio your destination needs, such as 9:16 for vertical or 16:9 for widescreen, and reposition the frame so faces are not cut off.",
-    "Export at the resolution you actually need; sending a 720p copy is often fine and far smaller than 4K.",
-    "If the file is still too large, run it through CloudConvert or Convertio, lowering resolution or bitrate one step at a time and checking quality after each attempt.",
-    "Watch the exported file from start to finish, checking for watermarks, cropped captions, and audio sync before sharing it."
-  ],
-  "choosing_tips": [
-    "Decide whether a watermark is acceptable before editing; Clideo and Descript free exports include one, and CapCut templates can add an ending logo.",
-    "Compression trades quality for size, so lower resolution before crushing bitrate if the video will be watched small.",
-    "Long or large files hit free caps quickly, so trim before uploading to a converter with credit limits.",
-    "Keep the original and one high-quality export; you can always compress again, but lost detail does not come back.",
-    "Check the destination's size and length limits before exporting, so you compress to a target instead of guessing and repeating the job."
-  ],
-  "faqs": [
-    {
-      "q": "How do I compress an MP4 without losing much quality?",
-      "a": "Trim unwanted footage first, export at the resolution viewers need, then reduce bitrate gradually. Check a busy, fast-moving scene after each change, because that is where compression artefacts appear first. A short test export of the busiest ten seconds is a cheap way to check settings before spending time and credits on the full video."
-    },
-    {
-      "q": "Can I remove a watermark from a free export?",
-      "a": "Not legitimately within these tools; watermark-free export is a paid feature on Clideo and Descript. Choose an editor whose free terms suit you, or upgrade for that one project."
-    },
-    {
-      "q": "Should I crop or resize for vertical video?",
-      "a": "Crop if the subject stays framed well in 9:16. If important action sits at the edges, resize with a blurred or plain background instead of cutting it off."
-    }
-  ],
-  "related": [
-    "capcut",
-    "guide-convert-audio-video",
-    "cloudconvert"
-  ]
+ "breadcrumb_label": "Trim & Compress MP4",
+ "category": "Guides & How-Tos",
+ "choosing_tips": [
+  "Decide whether a watermark is acceptable before editing; Clideo and Descript free exports include one, and CapCut templates can add an ending logo.",
+  "Compression trades quality for size, so lower resolution before crushing bitrate if the video will be watched small.",
+  "Long or large files hit free caps quickly, so trim before uploading to a converter with credit limits.",
+  "Keep the original and one high-quality export; you can always compress again, but lost detail does not come back.",
+  "Check the destination's size and length limits before exporting, so you compress to a target instead of guessing and repeating the job."
+ ],
+ "faqs": [
+  {
+   "a": "Trim unwanted footage first, export at the resolution viewers need, then reduce bitrate gradually. Check a busy, fast-moving scene after each change, because that is where compression artefacts appear first. A short test export of the busiest ten seconds is a cheap way to check settings before spending time and credits on the full video.",
+   "q": "How do I compress an MP4 without losing much quality?"
+  },
+  {
+   "a": "Not legitimately within these tools; watermark-free export is a paid feature on Clideo and Descript. Choose an editor whose free terms suit you, or upgrade for that one project.",
+   "q": "Can I remove a watermark from a free export?"
+  },
+  {
+   "a": "Crop if the subject stays framed well in 9:16. If important action sits at the edges, resize with a blurred or plain background instead of cutting it off.",
+   "q": "Should I crop or resize for vertical video?"
+  }
+ ],
+ "intro": [
+  "You do not need desktop software to shorten a clip, change its shape for social media, or shrink a file that is too large to send. Browser editors handle trimming and cropping, while converters handle compression settings. Free limits were checked on December 13, 2026, with special attention to watermarks, because a free export with a logo is not always usable.",
+  "Work on a copy and keep your original untouched. Trimming first and cropping second usually gives the smallest, cleanest result, and compressing last avoids repeatedly re-encoding the same footage and losing quality each time.",
+  "The order matters because every export re-encodes the video. Doing all your cuts and framing in one editing pass, then compressing once at the end, preserves more detail than exporting after each small change. It also saves free credits, since converters charge by the job or by processing time rather than by how happy you are with the result."
+ ],
+ "meta_description": "Trim, crop, and compress MP4 videos in your browser with free tools, comparing watermark, resolution, and credit limits checked in December 2026.",
+ "quick_picks": [
+  "Best all-round free editor: CapCut, with basic tools and free templates.",
+  "Best single-purpose browser tools: Clideo, but free exports carry a watermark at up to 720p.",
+  "Best for talking-head edits: Descript, though free exports are 720p with a watermark.",
+  "Best controlled compression: CloudConvert, with 10 free conversion credits per day.",
+  "Best simple file shrinking: Convertio, with 10 free credits per 24 hours."
+ ],
+ "related": [
+  "capcut",
+  "guide-convert-audio-video",
+  "cloudconvert"
+ ],
+ "slug": "guide-trim-crop-compress-mp4",
+ "status": "published",
+ "steps": [
+  "Make a copy of the original MP4, then upload the copy to your chosen editor and check the preview plays correctly.",
+  "Trim first: drag the start and end points, or split the clip and delete the sections you do not want.",
+  "Crop or resize next, choosing the aspect ratio your destination needs, such as 9:16 for vertical or 16:9 for widescreen, and reposition the frame so faces are not cut off.",
+  "Export at the resolution you actually need; sending a 720p copy is often fine and far smaller than 4K.",
+  "If the file is still too large, run it through CloudConvert or Convertio, lowering resolution or bitrate one step at a time and checking quality after each attempt.",
+  "Watch the exported file from start to finish, checking for watermarks, cropped captions, and audio sync before sharing it."
+ ],
+ "title": "How to Trim, Crop, and Compress MP4 Videos in Your Browser",
+ "tools": [
+  {
+   "best_for": "Trimming, cropping to vertical or square, captions, and social templates in one beginner-friendly timeline editor.",
+   "free_limits": "Free includes basic editing tools and free templates, with no monthly AI credit allowance listed. Watermark-free export is conditional: templates can add an ending logo and premium assets may prompt an upgrade.",
+   "name": "CapCut",
+   "official_url": "https://www.capcut.com",
+   "slug": "capcut"
+  },
+  {
+   "best_for": "One quick browser job, such as cutting, cropping, resizing, or compressing, without installing anything or learning a timeline.",
+   "free_limits": "Free uploads are capped at 500 MB per file and exports are limited to 480p or 720p with a small Clideo watermark. Registered free accounts get 10 AI credits per month and 14 days of storage.",
+   "name": "Clideo",
+   "official_url": "https://clideo.com/",
+   "slug": null
+  },
+  {
+   "best_for": "Cutting interviews and talking-head videos by editing the transcript, deleting words to remove the matching footage.",
+   "free_limits": "Free includes one media hour per month and 100 AI credits one time, not monthly. Free video exports are capped at 720p and carry a Descript watermark.",
+   "name": "Descript",
+   "official_url": "https://www.descript.com",
+   "slug": "descript"
+  },
+  {
+   "best_for": "Compressing an already-edited MP4 with control over resolution, codec, and bitrate rather than one fixed preset.",
+   "free_limits": "Free gives 10 conversion credits per day, files up to 1 GB, five minutes maximum processing time, and low priority. Credits are not always one per file, so longer jobs cost more.",
+   "name": "CloudConvert",
+   "official_url": "https://cloudconvert.com",
+   "slug": "cloudconvert"
+  },
+  {
+   "best_for": "A straightforward conversion or compression when you just need a smaller MP4 and do not need editing controls.",
+   "free_limits": "Free allows files up to 1 GB and 10 conversion credits per 24 hours, and larger or more complex conversions may use extra credits. Ten credits therefore do not always mean ten files.",
+   "name": "Convertio",
+   "official_url": "https://convertio.co",
+   "slug": "convertio"
+  }
+ ],
+ "type": "guide"
 }
